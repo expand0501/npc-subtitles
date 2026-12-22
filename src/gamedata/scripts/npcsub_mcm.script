@@ -1,0 +1,16 @@
+-- MCM page of NPC Subtitles by Expand. Defaults: npcsub.defaults.
+function on_mcm_load()
+	local d = npcsub.defaults
+	return {
+		id = "npcsub", sh = true, gr = {
+			{ id = "title", type = "slide", link = "ui_options_slider_player", text = "ui_mcm_npcsub_title", size = {512, 50}, spacing = 20 },
+			{ id = "credits", type = "desc", text = "ui_mcm_npcsub_credits" },
+			{ id = "enabled", type = "check", val = 1, def = d.enabled },
+			{ id = "max", type = "track", val = 2, min = 1, max = npcsub.MAX_SLOTS, step = 1, def = d.max },
+			{ id = "distance", type = "track", val = 2, min = 3, max = 40, step = 1, def = d.distance },
+			{ id = "font", type = "list", val = 0, def = d.font, content = { {"small", "small"}, {"medium", "medium"}, {"large", "large"} } },
+			{ id = "lang", type = "list", val = 0, def = d.lang, content = { {"auto", "auto"}, {"en", "en"}, {"ru", "ru"} } },
+			{ id = "debug", type = "check", val = 1, def = d.debug },
+		}
+	}
+end

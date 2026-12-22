@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<!-- NPC Subtitles 0.1.0 by Expand -->
+<string_table>
+	<string id="npcsub_game_language">
+		<text>ru</text>
+	</string>
+	<string id="ui_mcm_menu_npcsub">
+		<text>Субтитры NPC</text>
+	</string>
+	<string id="ui_mcm_npcsub_title">
+		<text>Субтитры NPC</text>
+	</string>
+	<string id="ui_mcm_npcsub_credits">
+		<text>NPC Subtitles от Expand. Показывает реплики NPC над головой. Эта версия охватывает анекдоты у костра для одного набора голосов.</text>
+	</string>
+	<string id="ui_mcm_npcsub_enabled">
+		<text>Показывать субтитры</text>
+	</string>
+	<string id="ui_mcm_npcsub_enabled_desc">
+		<text>Показывает текст реплики над говорящим NPC.</text>
+	</string>
+	<string id="ui_mcm_npcsub_max">
+		<text>Субтитров одновременно</text>
+	</string>
+	<string id="ui_mcm_npcsub_max_desc">
+		<text>У скольких NPC субтитры видны одновременно. Сначала показываются ближайшие видимые NPC.</text>
+	</string>
+	<string id="ui_mcm_npcsub_distance">
+		<text>Дистанция (м)</text>
+	</string>
+	<string id="ui_mcm_npcsub_distance_desc">
+		<text>Субтитры видны только у NPC в пределах этого расстояния в метрах.</text>
+	</string>
+	<string id="ui_mcm_npcsub_font">
+		<text>Размер текста</text>
+	</string>
+	<string id="ui_mcm_npcsub_font_desc">
+		<text>Размер текста субтитров.</text>
+	</string>
+	<string id="npcsub_font_lst_small">
+		<text>Мелкий</text>
+	</string>
+	<string id="npcsub_font_lst_medium">
+		<text>Средний</text>
+	</string>
+	<string id="npcsub_font_lst_large">
+		<text>Крупный</text>
+	</string>
+	<string id="ui_mcm_npcsub_lang">
+		<text>Язык субтитров</text>
+	</string>
+	<string id="ui_mcm_npcsub_lang_desc">
+		<text>Язык субтитров. На озвучку не влияет. Уже показанный субтитр сменится со следующей строкой.</text>
+	</string>
+	<string id="npcsub_lang_lst_auto">
+		<text>Как в игре</text>
+	</string>
+	<string id="npcsub_lang_lst_en">
+		<text>Английский</text>
+	</string>
+	<string id="npcsub_lang_lst_ru">
+		<text>Русский</text>
+	</string>
+	<string id="ui_mcm_npcsub_debug">
+		<text>Отладочный лог</text>
+	</string>
+	<string id="ui_mcm_npcsub_debug_desc">
+		<text>Пишет распознанные реплики в лог игры с меткой [NPCSub]. Нужно только для поиска ошибок.</text>
+	</string>
+</string_table>

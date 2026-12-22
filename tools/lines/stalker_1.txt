@@ -1,0 +1,273 @@
+# NPC Subtitles source text: voice set stalker_1 (UTF-8). build_lines.py turns it into the game files.
+# Block: == <id> | <recording under sounds\characters_voice\, no .ogg> | <origin>
+#   origin: ce = Campfire Expanded, vanilla = Anomaly's sounds_voices.db0 (its length identifies the recording)
+# Line:  <start in seconds> | <Russian> | <English>. The text stays until the next line starts.
+# Ukrainian recordings have a Russian translation.
+
+== ce_intro_1 | human/stalker_1/talk/intros/intro_joke_1 | ce
+0 | Вспомнил вот. | Just remembered one.
+== ce_intro_2 | human/stalker_1/talk/intros/intro_joke_2 | ce
+0 | А чего я как-то слышал... | Here's one I heard a while back...
+== ce_intro_3 | human/stalker_1/talk/intros/intro_joke_3 | ce
+0 | Внимание! Выдаю шутку юмора! | Attention! Incoming joke!
+== ce_intro_4 | human/stalker_1/talk/intros/intro_joke_4 | ce
+0 | Вот такое знает кто? | Anyone know this one?
+
+== van_music_1 | human/stalker_1/talk/intros/intro_music_1 | vanilla
+0 | Чего заскучали, мужики? | Why so glum, fellas?
+== van_music_2 | human/stalker_1/talk/intros/intro_music_2 | vanilla
+0 | Послушайте, мужики! | Listen to this, fellas!
+== van_music_3 | human/stalker_1/talk/intros/intro_music_3 | vanilla
+0 | А вот такое вам как? | How about this one?
+== van_music_4 | human/stalker_1/talk/intros/intro_music_4 | vanilla
+0 | Всё, музыкальная пауза. | All right, music break.
+
+== ce_joke_1 | human/stalker_1/talk/jokes/joke_1 | ce
+0 | Говорит новый русский знакомому сталкеру: | A nouveau riche gangster says to a stalker he knows:
+2.5 | «Это, слышь, золотую рыбку мне подгони, бабла кину, сколько скажешь. | "Hey, listen, get me one of them Goldfish. I'll pay whatever you want.
+7.2 | А то у пацанов у всех в натуре есть, а я один вроде лох получаюсь». | All the boys have got one already, and I'm the only one looking like a chump."
+11.4 | Ну, сталкер обалдел: | The stalker's stunned:
+13 | «Так это ж, — говорит, — артефакт такой, радиоактивный!» | "But that's an artefact," he says. "It's radioactive!"
+16.5 | Новый русский: | And the gangster:
+17.5 | «Не, ну харэ гнать! Артефакт-шмартефакт... Я ж его не в трусы положу! | "Quit messing with me! Artefact, shmartefact... It's not like I'm gonna keep it in my pants!
+22.3 | Я, как полагается, на цепуру желтявую, чтоб всё как у людей». | I'll hang it on a fat gold chain, nice and proper, like everybody else."
+== ce_joke_2 | human/stalker_1/talk/jokes/joke_2 | ce
+0 | Пересеклись двое. | Two guys run into each other.
+1.4 | «Ты Васю помнишь? | "Remember Vasya?
+2.7 | Ну, того, который каждому рассказывал, как он в лётное три раза поступал?» | The one who kept telling everybody how he tried to get into flight school three times?"
+6.7 | «Помню. А чего?» | "Yeah. What about him?"
+9 | «Так он того... на днях в трамплин вляпался». | "Well, he, uh... stepped into a Springboard the other day."
+12.3 | «Ого!» | "Whoa!"
+13.6 | «Вот так. Сбылась у человека мечта. | "Yep. The man's dream came true.
+16.6 | Полетел». | He flew."
+== ce_joke_3 | human/stalker_1/talk/jokes/joke_3 | ce
+0 | Сидят два сталкера на берегу озера. Один другому говорит: | Two stalkers are sitting by a lake. One says to the other:
+3.6 | «Насчёт радиации я тебе чего скажу: гонят, как не знаю кто. | "I'll tell you something about radiation: it's all a load of bull.
+7.5 | Я тут уже лет пять шарюсь безвылазно, изменений никаких не заметил. | I've been poking around here for five years straight and haven't noticed any changes.
+12.1 | Сам как думаешь?» | What do you think?"
+13.4 | «Да фигня, однозначно. | "Yeah, total nonsense.
+15.5 | Хотя, с другой стороны, чешуя-то в последнее время чешется всё чаще». | Then again, my scales have been itching more and more lately."
+== ce_joke_4 | human/stalker_1/talk/jokes/joke_4 | ce
+0 | Один сталкер другому говорит: «На днях вот к «Долгу» заходил, на огонёк». | One stalker says to another: "Dropped in on Duty the other day, just to say hi."
+4.8 | «И как?» — «Ну как... Должен остался. А потом к «Свободе» заглянул». | "And?" - "Well... I left owing a duty. Then I went to see Freedom."
+9.2 | «Ну и что?» — «А мне там говорят: мужик, свободен!» | "And how was that?" - "They told me: man, you're free to go!"
+== ce_joke_5 | human/stalker_1/talk/jokes/joke_5 | ce
+0 | В общем, сталкер пришёл к доктору и говорит: | So, a stalker goes to a doctor and says:
+2.6 | «Доктор, я совсем не могу спать. | "Doctor, I can't sleep at all.
+5.2 | Мне снится, будто я заперт в саркофаге с кучей монстров, | I keep dreaming I'm locked in the Sarcophagus with a pack of monsters,
+8.6 | и они медленно разрывают меня на кусочки». | and they're slowly tearing me to pieces."
+11.2 | «Это вас, уважаемый, контролёр предупреждает. | "That, my good man, is a Controller giving you a warning.
+14.4 | Рецепт мой такой: в следующий раз пойдёте вглубь Зоны — обязательно бутылку ему проставьте. | Here's my prescription: next time you go deep into the Zone, be sure to bring him a bottle.
+19.7 | А то не ровён час сон в явь превратится». | Otherwise that dream might just come true."
+23.3 | «Ну, спасибо вам большое, доктор». | "Well, thank you very much, doctor."
+25 | «Да не за что, — говорит контролёр. — | "Don't mention it," says the Controller.
+27 | Это тебе за «доктора» спасибо. Мелочь, а приятно!» | "Thank you for the 'doctor'. It's the little things that count!"
+== ce_joke_6 | human/stalker_1/talk/jokes/joke_6 | ce
+0 | Висит на базе «Долга» объявление: | There's a notice on the wall at the Duty base:
+2.3 | «Организуется поход в Зону с целью охоты на монстров и поиска артефактов. | "We are organizing a trip into the Zone to hunt monsters and look for artefacts.
+7.2 | Сбор всех желающих, любителей этого дела, назначен на 9:00. | All those who enjoy that sort of thing are to assemble at 9:00.
+12 | «Этого дела» брать с собой по две бутылки». | Bring two bottles of 'that sort of thing' each."
+== ce_joke_7 | human/stalker_1/talk/jokes/joke_7 | ce
+0 | Заблудился как-то вояка-контрактник в Зоне. Ходит и кричит: | A contract soldier gets lost in the Zone. He wanders around shouting:
+4 | «Люди! Кто-нибудь! Помогите!» | "People! Anybody! Help!"
+6.9 | А в кустах, значит, сталкер сидит и тихо прётся: | And there's a stalker sitting in the bushes, quietly loving it:
+10 | «Ну да, ну да. Значит, на блокпосту по три шкуры драть — так «козлы» и «ублюдки», | "Right, right. When you're bleeding us dry at the checkpoint, it's 'scumbags' and 'bastards',
+15.5 | а как залез в жопу — так сразу «люди, помогите»!» | but the moment you're neck-deep in shit, it's 'people, help!'"
+== ce_joke_8 | human/stalker_1/talk/jokes/joke_8 | ce
+0 | Допрашивает как-то погонник матёрого сталкерюгу: | An officer is interrogating a hardened old stalker:
+2.8 | «Значит, вы признаёте, что в нетрезвом виде пытались покинуть территорию Зоны в районе 12-го блокпоста | "So you admit that, while intoxicated, you attempted to leave the Zone near checkpoint 12,
+8.3 | и имели при себе запрещённые к выносу за её пределы предметы?» | carrying items that are forbidden to be taken outside?"
+11.9 | Ну, того запарило третий час под конвоем сидеть, он ему и говорит: | The guy's fed up after three hours under guard, so he says:
+15.4 | «Так я признаю, командир, всё признаю, вот тебе крест! | "I admit it, chief, I admit everything, cross my heart!
+19.3 | Был бы трезвый — я бы в жизни мимо вас, уродов, с хабаром бы не попёрся!» | If I'd been sober, I'd never have tried hauling loot past you freaks!"
+== ce_joke_9 | human/stalker_1/talk/jokes/joke_9 | ce
+0 | Стоит как-то бывалый сталкер у третьего перекрёстка и указатели читает: | A veteran stalker stands at the third crossroads, reading the signs:
+4.3 | «Направо — аномалии и чуток хабара. | "Right: anomalies and a bit of loot.
+7.9 | Вперёд — монстров немерено и средне хабара. | Straight ahead: tons of monsters and a fair amount of loot.
+11.9 | Налево — кабаки, девки и хабара до фигища». | Left: bars, girls and a shitload of loot."
+16.3 | Ну, он подумал-подумал и вперёд двинулся. | He thinks and thinks, and goes straight ahead.
+19.7 | Думает: «Что-то я про это слыхал, да забыл, блин. | He's thinking: "I've heard something about that, but damn, I forgot.
+23.1 | Надо будет на Баре у приятелей уточнить, что за фигня такая — «кабаки» и «девки»». | Gotta ask my buddies at the Bar what the hell 'bars' and 'girls' are."
+== ce_joke_10 | human/stalker_1/talk/jokes/joke_10 | ce
+0 | Заблудился как-то долговец, идёт и кричит: | A Duty guy gets lost. He walks along, shouting:
+2.4 | «Люди! Отзовитесь, кто-нибудь! Ау!» | "People! Answer me, anybody! Hello!"
+5.6 | Тут его кто-то догоняет и хлоп сзади по рюкзаку. | Then somebody catches up with him and slaps him on the backpack.
+8.2 | Ну, он оборачивается, а там стоит кровосос. Грустный такой. | He turns around, and there's a Bloodsucker. Looking kinda sad.
+11.8 | И хлюпает ему, значит: «Чего орёшь, а?» | And it slurps at him: "What're you yelling for, huh?"
+15.2 | У долговца уже полные штаны ёжиков, но он всё-таки отвечает: | The Duty guy's scared out of his pants, but he still answers:
+18.5 | «Я того... заплутал. Кричу вот — может быть, кто-нибудь услышит». | "I, uh... got lost. So I'm shouting. Maybe somebody will hear me."
+22.7 | Кровосос помолчал-помолчал и говорит ему: | The Bloodsucker is quiet for a while, then says:
+25.1 | «Ну, я вот услышал. И чего теперь делать будем?» | "Well, I heard you. So what do we do now?"
+
+== ua_intro_1 | human/stalker_1/talk/campfire_expanded_ua/intro_joke_1 | ce
+0 | А вот анекдот. | Here's a joke.
+== ua_intro_2 | human/stalker_1/talk/campfire_expanded_ua/intro_joke_2 | ce
+0 | Вспомнилось вот! | Just remembered one!
+== ua_intro_3 | human/stalker_1/talk/campfire_expanded_ua/intro_joke_3 | ce
+0 | А что я как-то слышал, значит... | So, here's one I heard a while back...
+== ua_intro_4 | human/stalker_1/talk/campfire_expanded_ua/intro_joke_4 | ce
+0 | А вот такое кто знает? | Anyone know this one?
+== ua_joke_1 | human/stalker_1/talk/campfire_expanded_ua/joke_1 | ce
+0 | Сидят двое сталкеров в баре, выпили уже немало, ну и, значит, обсуждают всех вокруг. | Two stalkers are sitting in a bar. They've had plenty to drink, so they're gossiping about everyone.
+5.7 | Один говорит: «Самые большие лентяи — это военные на периметре. | One says: "The laziest of all are the soldiers on the perimeter.
+10.1 | Отобрал у сталкера хабар да и за сто метров продал Сидоровичу». | They take a stalker's loot and sell it to Sidorovich a hundred meters away."
+14.3 | Другой ему: «Ой нет, ты не прав. Самые большие лентяи — это торговцы. | The other one: "Oh no, you're wrong. The laziest are the traders.
+18.5 | Я вот знаю одного — так он специально на рассвете встаёт, чтобы подольше ни фига не делать». | I know one who gets up at dawn on purpose, just to do jack shit for longer."
+== ua_joke_2 | human/stalker_1/talk/campfire_expanded_ua/joke_2 | ce
+0 | Зона, лес, поляна. Возле хижины сидит кровосос. | The Zone, a forest, a clearing. A Bloodsucker sits by a hut.
+4 | Тихо вокруг, погода чудесная, ну полная идиллия. | It's quiet, the weather's lovely, a perfect idyll.
+8.1 | Тут из хижины выбегает маленький кровососик и, значит, к отцу — и давай того тормошить: | Then a little Bloodsucker runs out of the hut to his father and starts tugging at him:
+13.9 | «Папа, папа, а покажи сталкеров! Папа, ну покажи сталкеров!» | "Daddy, daddy, show me the stalkers! Come on, daddy, show me the stalkers!"
+18.8 | Большой кровосос идёт в хижину, возвращается, и в обеих руках у него по черепу. | The big Bloodsucker goes into the hut and comes back with a skull in each hand.
+24.2 | И выходит это как в кукольном театре. Левый череп так тоненько: | And it goes like a puppet show. The left skull, in a squeaky voice:
+27.8 | «Семёныч, слушай, как думаешь, тут кровососы есть?» | "Semyonych, listen, you think there are Bloodsuckers around here?"
+32.5 | А правый ему так басом: «Ну ты и придумал, Пётр! | And the right one, in a deep voice: "What an idea, Pyotr!
+35.9 | Да какие тут, к чёрту, кровососы?» | What the hell would Bloodsuckers be doing here?"
+== ua_joke_3 | human/stalker_1/talk/campfire_expanded_ua/joke_3 | ce
+0 | Разговор на блокпосту на самом Кордоне. | A conversation at a checkpoint, right on the Cordon.
+2.6 | «Товарищ прапорщик, а можно телевизор посмотреть?» | "Comrade Warrant Officer, may I watch the TV?"
+6.2 | «А что ж нельзя, боец? Можно. | "Why not, soldier? Sure you can.
+8.6 | Только сразу договоримся — не включать». | Just one condition: don't turn it on."
+== ua_joke_4 | human/stalker_1/talk/campfire_expanded_ua/joke_4 | ce
+0 | Решили как-то учёные провести полевые испытания нового лекарства. | The scientists decided to run a field trial of a new medicine.
+3.8 | Ну и наняли под это дело группу сталкеров. | So they hired a group of stalkers for it.
+6.9 | Проходит несколько дней, один сталкер приходит к профессору и говорит: | A few days later, one of the stalkers comes to the professor and says:
+10.4 | «Скажите, а вы мне что, колёса заменили, нет?» | "Say, did you switch my pills or something?"
+14.4 | Тот очки поправил и сталкеру так осторожно: | The professor adjusts his glasses and asks carefully:
+17.1 | «А почему вы вдруг решили, что препарат был заменён?» | "And what makes you think the drug was replaced?"
+21.3 | А сталкер: «Так это, я когда раньше таблетки в лужу бросал — они тонули, | The stalker: "Well, when I threw the pills in a puddle before, they sank,
+25.8 | а сейчас вдруг плавать начали». | and now all of a sudden they float."
+== ua_joke_5 | human/stalker_1/talk/campfire_expanded_ua/joke_5 | ce
+0 | Один сталкер говорит другому: «А я с собой в поход за артефактами всегда фотографию тёщи беру». | One stalker says to another: "I always take a photo of my mother-in-law when I go out for artefacts."
+6.8 | «Ну а что? Вот ты смотри: холод, грязища, аномалии, мутанты... | "What? Just look: it's cold, there's mud, anomalies, mutants...
+12.2 | А я смотрю на карточку и думаю: как же хорошо, господи!» | And I look at that photo and think: Lord, how good it is out here!"
+== ua_joke_6 | human/stalker_1/talk/campfire_expanded_ua/joke_6 | ce
+0 | Сталкер пришёл на приём к доктору. А тот, значит, его осматривает и всё так приговаривает: | A stalker goes to see a doctor. The doctor examines him and keeps muttering:
+6 | «Чудесно, чудесно...» | "Wonderful, wonderful..."
+7.8 | «Доктор, а что ж там такого чудесного?» — удивляется сталкер. | "Doctor, what's so wonderful about it?" the stalker wonders.
+11.2 | А тот ему: «Чудесно, что не у меня». | And the doctor: "It's wonderful that I don't have it."
+== ua_joke_7 | human/stalker_1/talk/campfire_expanded_ua/joke_7 | ce
+0 | Трое сталкеров делятся опытом. | Three stalkers are sharing their tricks.
+2.2 | Один говорит: «Я себе куртку чёрную достал, так теперь бандиты меня за своего считают и не трогают». | One says: "I got myself a black jacket, so now bandits take me for one of theirs and leave me alone."
+8.8 | Другой такой: «А я свой костюм покрасил так, что издалека на армейский бронежилет смахивает». | The second: "I painted my suit so it looks like army body armor from a distance."
+15.3 | Третий: «А я надел старый рваный комбез, а на спине написал: | The third: "And I put on a torn old suit and wrote on the back:
+19.4 | «Я неудачник. Тронешь — и моя неудача передастся тебе». | 'I'm a loser. Touch me and my bad luck passes to you.'
+23.4 | Так теперь ближе чем на 50 метров вообще никто не подходит». | Now nobody comes within 50 meters of me."
+== ua_joke_8 | human/stalker_1/talk/campfire_expanded_ua/joke_8 | ce
+0 | Пришёл, значит, сталкер к доктору. Доктор осмотрел его и говорит: | So, a stalker goes to a doctor. The doctor examines him and says:
+4.1 | «Это от усталости, это от нервного напряжения, это от депрессии». | "This is for fatigue, this is for nervous strain, this is for depression."
+8.9 | Сталкер ему: «Спасибо, доктор, спасибо. | The stalker: "Thank you, doctor, thank you.
+11.2 | А кроме водки у вас ничего нет?» | But don't you have anything besides vodka?"
+== ua_joke_9 | human/stalker_1/talk/campfire_expanded_ua/joke_9 | ce
+0 | Встречает сталкер своего старого друга, а тот помятый весь, фингал под глазом. | A stalker meets an old friend, all battered, with a black eye.
+5.1 | «Петя, да что ж такое с тобой?» | "Petya, what happened to you?"
+7.1 | «Да ёлки, напали, побили, деньги отобрали». | "Ah, damn, I got jumped, beaten up and robbed."
+10.5 | «Да ты их хотя бы запомнил?» | "Did you at least get a good look at them?"
+12.2 | «А чего её там запоминать, жену-то?» | "Why bother? I know what my wife looks like."
+== ua_joke_10 | human/stalker_1/talk/campfire_expanded_ua/joke_10 | ce
+0 | Один сталкер у другого спрашивает: «А знаешь, какая машина самая сталкерская?» | One stalker asks another: "You know which car is the best one for a stalker?"
+4.7 | «Нет, — говорит тот. — Какая?» | "No," says the other. "Which?"
+6.4 | «Запорожец». — «Почему?» | "A Zaporozhets." - "Why?"
+8.5 | «Да всё просто: надёжная как танк, да ещё и багажник спереди — за хабаром удобно присматривать». | "Simple: it's reliable as a tank, and the trunk's in the front, so you can keep an eye on your loot."
+== ua_joke_11 | human/stalker_1/talk/campfire_expanded_ua/joke_11 | ce
+0 | Пересеклись как-то возле Кордона сталкер и вояка. | A stalker and a soldier run into each other near the Cordon.
+3 | Сталкер солдату: «Куда чешешь?» | The stalker asks: "Where you headed?"
+5.5 | «Ты что, мужик, с дуба рухнул? Это ж военная тайна!» | "Are you out of your mind, man? That's a military secret!"
+8.8 | «Да не кипятись, я ж не знал. | "Easy, I didn't know.
+10.7 | А что ж ты такое тяжёлое несёшь, аж весь взмок?» | What's that heavy thing you're hauling? You're drenched in sweat."
+14.1 | «Да ёлки, взмокнешь тут: патроны бронебойные на склад переть!» | "Damn right I am: I'm hauling armor-piercing rounds to the depot!"
+== ua_joke_12 | human/stalker_1/talk/campfire_expanded_ua/joke_12 | ce
+0 | Заныкал сталкер на дереве хабар. Ну, как-то вечером решил проверить, как там что, всё ли цело. | A stalker stashed his loot in a tree. One evening he decides to check that it's all still there.
+6.7 | И надо же такое: сидит там кто-то, шуршит, ноги босые свисают. | And what do you know: somebody's sitting up there, rustling around, bare feet dangling.
+12 | Сталкер подкрадывается да как цапнет того, что на дереве сидит, между ног! | The stalker sneaks up and grabs the guy in the tree right between the legs!
+16.8 | И сурово так: «Колись, мерзавец, кто такой? Из какой группировки?» Тишина. | And he says sternly: "Talk, you scum, who are you? What faction are you from?" Silence.
+24 | Ну, сталкер ещё сильнее сжал: «Я спрашиваю, кто такой?» А тот опять молчит. | The stalker squeezes harder: "I'm asking you, who are you?" Still not a word.
+29.1 | Ну, рассердился сталкер, сдавил так, что аж прямо по руке потекло: | Now the stalker's angry. He squeezes so hard it runs down his arm:
+33.9 | «Я тебе сейчас вообще всё к чёртовой матери оторву! Отвечай, ну!» | "I'm gonna rip the whole damn lot off! Answer me!"
+39.8 | А сверху такой сиплый, слабый голос: «Контролёр я!» | And from above comes a weak, hoarse voice: "I'm a Controller!"
+44.3 | «А что ж ты молчал, сволочь?» | "Then why didn't you say so, you bastard?"
+46.4 | «Так немой я!» | "Because I'm mute!"
+
+== van_joke_1 | human/stalker_1/talk/jokes/joke_1 | vanilla
+0 | Сидят два сталкера в баре, выпили уже хорошенько и обсуждают всех вокруг. | Two stalkers are sitting in a bar, pretty drunk already, gossiping about everyone.
+5.4 | «Самые ленивые — это военные. Сталкеров на самом Кордоне грабят: | "The laziest of all are the soldiers. They rob stalkers right at the Cordon:
+10 | отобрал хабар и тут же через сто метров продал Сидоровичу». | take the loot and sell it to Sidorovich a hundred meters away."
+14.4 | «Нет, ты не прав. Самые ленивые — это торговцы. | "No, you're wrong. The laziest are the traders.
+18.3 | Я вот знаю одного, так он специально пораньше встаёт, чтобы подольше ни хрена не делать». | I know one who gets up early on purpose, just to do jack shit for longer."
+== van_joke_2 | human/stalker_1/talk/jokes/joke_2 | vanilla
+0 | Один сталкер говорит другому: «А я с собой в поход всегда фотографию тёщи беру». | One stalker says to another: "I always take a photo of my mother-in-law on my trips."
+6.3 | «Зачем?» — «Ну как же: холод, грязища, аномалии, мутанты... | "What for?" - "Well, you know: cold, mud, anomalies, mutants...
+11.6 | А я гляжу на карточку и думаю: господи, хорошо-то как!» | And I look at that photo and think: Lord, how good it is out here!"
+== van_joke_3 | human/stalker_1/talk/jokes/joke_3 | vanilla
+0 | Доктор слушает сталкера, пришедшего на приём, и приговаривает: | A doctor is listening to a stalker's chest and muttering:
+4 | «Хорошо, хорошо...» | "Good, good..."
+7 | «Доктор, а что хорошего-то?» — спрашивает сталкер. | "Doctor, what's so good about it?" asks the stalker.
+9.8 | «Хорошо, что не у меня!» | "It's good that I don't have it!"
+== van_joke_4 | human/stalker_1/talk/jokes/joke_4 | vanilla
+0 | Трое сталкеров делятся советами. | Three stalkers are trading tips.
+2.1 | «Я себе куртку чёрную достал, так теперь бандиты меня за своего принимают и не трогают». | "I got myself a black jacket, so now bandits take me for one of theirs and leave me alone."
+8 | «А я свой костюм покрасил так, что издалека на армейский бронежилет смахивает». | "I painted my suit so it looks like army body armor from a distance."
+12.6 | «А я надел старый рваный комбез, а на спине надпись: «Я неудачник. | "And I put on a torn old suit with a sign on the back: 'I'm a loser.
+17.5 | Тронешь — и моя неудача передастся тебе». | Touch me and my bad luck passes to you.'
+19.8 | Так ближе чем на 50 метров вообще никто не подходит». | Now nobody comes within 50 meters of me."
+== van_joke_5 | human/stalker_1/talk/jokes/joke_5 | vanilla
+0 | Пришёл, значит, сталкер к доктору. Доктор осмотрел его и говорит: | So, a stalker goes to a doctor. The doctor examines him and says:
+4.6 | «Вот это от усталости, это от нервного напряжения, а это от депрессии». | "This is for fatigue, this is for nervous strain, and this is for depression."
+9.9 | «Спасибо, доктор, спасибо. | "Thank you, doctor, thank you.
+11.5 | А у вас, кроме водки, ничего нет?» | But don't you have anything besides vodka?"
+== van_joke_6 | human/stalker_1/talk/jokes/joke_6 | vanilla
+0 | Встречает сталкер своего старого друга, а тот помятый весь, фингал под глазом. | A stalker meets an old friend, all battered, with a black eye.
+5.5 | «Петя, что с тобой?» | "Petya, what happened to you?"
+7.5 | «Да блин, напали, побили, деньги отобрали». | "Ah, damn, I got jumped, beaten up and robbed."
+10.9 | «Ты их запомнил хоть?» | "Did you at least get a good look at them?"
+12.6 | «А чё её запоминать, жену-то?» | "Why bother? I know what my wife looks like."
+== van_joke_7 | human/stalker_1/talk/jokes/joke_7 | vanilla
+0 | Один сталкер у другого спрашивает: «А знаешь, какая машина самая сталкерская?» | One stalker asks another: "You know which car is the best one for a stalker?"
+5.1 | «Нет, — отвечает тот. — Какая?» | "No," the other answers. "Which?"
+7.1 | «Запорожец». — «Почему?» | "A Zaporozhets." - "Why?"
+9.4 | «Да всё просто: надёжная как танк, и багажник спереди — за хабаром удобно присматривать». | "Simple: it's reliable as a tank, and the trunk's in the front, so you can keep an eye on your loot."
+== van_joke_8 | human/stalker_1/talk/jokes/joke_8 | vanilla
+0 | Пересеклись как-то возле Кордона сталкер и вояка. | A stalker and a soldier run into each other near the Cordon.
+3.5 | Сталкер солдату: «Куда чешешь?» | The stalker asks: "Where you headed?"
+6.1 | «Ты чё, мужик, охренел? Это ж военная тайна!» | "Are you nuts, man? That's a military secret!"
+9.4 | «Эй, не горячись, ну не знал. | "Hey, easy, I didn't know.
+11.4 | А что несёшь-то такое тяжёлое, весь запрел?» | What's that heavy thing you're hauling? You're drenched in sweat."
+14 | «Да блин, запреешь тут: патроны эти бронебойные на склад переть!» | "Damn right I am: I'm hauling these armor-piercing rounds to the depot!"
+== van_joke_9 | human/stalker_1/talk/jokes/joke_9 | vanilla
+0 | Заныкал сталкер на дереве хабар. Ну и как-то вечером решил проверить, как там что, всё ли в целости. | A stalker stashed his loot in a tree. One evening he decides to check that it's all still there.
+5.9 | И надо же: сидит кто-то там, шуршит, ноги босые свисают. | And what do you know: somebody's sitting up there, rustling around, bare feet dangling.
+11.1 | И цап того, что на дереве сидит, крепко между ног! | So he grabs the guy in the tree hard, right between the legs!
+14.6 | И строго так: «Колись, сука, кто такой? Из какой группировки?» Тишина. | And he says sternly: "Talk, bitch, who are you? What faction are you from?" Silence.
+20.3 | Ну, сталкер ещё сильнее нажал: «Кто такой, спрашиваю?» А тот опять молчит. | The stalker squeezes harder: "I said, who are you?" Still not a word.
+27 | Ну, рассердился сталкер, сдавил так, что прям по руке потекло: | Now the stalker's angry. He squeezes so hard it runs down his arm:
+32 | «Слышишь, скотина, я сейчас тебе вообще оторву всё! Отвечай, кто такой, быстро!» | "Listen, you animal, I'm gonna rip it all off! Tell me who you are, now!"
+38.7 | А сверху такой сиплый, слабый голос: «Контролёр я...» | And from above comes a weak, hoarse voice: "I'm a Controller..."
+43 | «А какого молчал, сволочь?» | "Then why the hell didn't you say so, you bastard?"
+45.2 | «Так я же немой!» | "Because I'm mute!"
+== van_joke_10 | human/stalker_1/talk/jokes/joke_10 | vanilla
+0 | В общем, Зона, лес, поляна. На пороге старой сторожки сидит кровосос. | So: the Zone, a forest, a clearing. A Bloodsucker sits on the doorstep of an old lodge.
+5.2 | Тихо кругом, погода дивная, в общем, полная идиллия. | It's quiet, the weather's gorgeous, a perfect idyll.
+9.3 | Тут из дома выбегает маленький кровососик — и к папе, тормошить его: | Then a little Bloodsucker runs out of the house to his daddy and starts tugging at him:
+13.6 | «Пап, а покажи сталкеров! Пап, ну покажи сталкеров!» | "Dad, show me the stalkers! Come on, dad, show me the stalkers!"
+18.1 | Тот пошёл в сторожку, выходит — на каждой руке по черепу. | He goes into the lodge and comes out with a skull on each hand.
+21.5 | И начинает, как в кукольном театре. Левый череп так тонко: | And he starts, like in a puppet show. The left skull, in a squeaky voice:
+26.1 | «Семёныч, слушай, как думаешь, тут кровососы есть?» | "Semyonych, listen, you think there are Bloodsuckers around here?"
+30 | Правый так басом: «Ну ты даёшь, Петруха! | The right one, in a deep voice: "You crack me up, Petrukha!
+33.3 | Какие тут нафиг кровососы?» | What the hell would Bloodsuckers be doing here?"
+== van_joke_11 | human/stalker_1/talk/jokes/joke_11 | vanilla
+0 | Разговор на блокпосту на Кордоне. | A conversation at a checkpoint on the Cordon.
+2.4 | «Товарищ прапорщик, а можно телевизор посмотреть?» | "Comrade Warrant Officer, may I watch the TV?"
+5.8 | «А что ж нельзя, боец? Можно. Только уговор — не включать». | "Why not, soldier? Sure you can. Just one condition: don't turn it on."
+== van_joke_12 | human/stalker_1/talk/jokes/joke_12 | vanilla
+0 | Решили как-то учёные провести полевые испытания нового лекарства. | The scientists decided to run a field trial of a new medicine.
+4.1 | Ну и наняли под это дело группу сталкеров. | So they hired a group of stalkers for it.
+7.1 | Проходит несколько дней, один сталкер приходит к профессору и говорит: | A few days later, one of the stalkers comes to the professor and says:
+11.3 | «Слышите, а что, вы мне колёса заменили, да?» | "Hey, you switched my pills, didn't you?"
+14.9 | Тот очочки поправил и ему так осторожно: | The professor adjusts his little glasses and asks carefully:
+17.7 | «А почему вы вдруг решили, что препарат был заменён?» | "And what makes you think the drug was replaced?"
+21.4 | А сталкер: «Так это, я когда раньше таблетки в лужу выкидывал — они тонули, | The stalker: "Well, when I threw the pills in a puddle before, they sank,
+26.4 | а сейчас вдруг плавать начали». | and now all of a sudden they float."
+== van_joke_13 | human/stalker_1/talk/jokes/joke_13 | vanilla
+0 | Привезли как-то одного из чинов в Зону, показать, что да как. | They brought some big shot to the Zone once, to show him around.
+4.1 | Некоторые вещи его удивили, некоторые возмутили, | Some things surprised him, some things outraged him,
+7.5 | а некоторые вещи у него украли. | and some things got stolen from him.

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<!-- NPC Subtitles 0.1.0 by Expand -->
+<string_table>
+	<string id="npcsub_game_language">
+		<text>en</text>
+	</string>
+	<string id="ui_mcm_menu_npcsub">
+		<text>NPC Subtitles</text>
+	</string>
+	<string id="ui_mcm_npcsub_title">
+		<text>NPC Subtitles</text>
+	</string>
+	<string id="ui_mcm_npcsub_credits">
+		<text>NPC Subtitles by Expand. Shows what NPCs say above their heads. This version covers the campfire jokes of one voice set.</text>
+	</string>
+	<string id="ui_mcm_npcsub_enabled">
+		<text>Show subtitles</text>
+	</string>
+	<string id="ui_mcm_npcsub_enabled_desc">
+		<text>Shows the text of a voice line above the NPC who is talking.</text>
+	</string>
+	<string id="ui_mcm_npcsub_max">
+		<text>Subtitles at once</text>
+	</string>
+	<string id="ui_mcm_npcsub_max_desc">
+		<text>How many NPCs can have a subtitle at the same time. The nearest visible NPCs come first.</text>
+	</string>
+	<string id="ui_mcm_npcsub_distance">
+		<text>Distance (m)</text>
+	</string>
+	<string id="ui_mcm_npcsub_distance_desc">
+		<text>Subtitles are shown only for NPCs within this many meters.</text>
+	</string>
+	<string id="ui_mcm_npcsub_font">
+		<text>Text size</text>
+	</string>
+	<string id="ui_mcm_npcsub_font_desc">
+		<text>Size of the subtitle text.</text>
+	</string>
+	<string id="npcsub_font_lst_small">
+		<text>Small</text>
+	</string>
+	<string id="npcsub_font_lst_medium">
+		<text>Medium</text>
+	</string>
+	<string id="npcsub_font_lst_large">
+		<text>Large</text>
+	</string>
+	<string id="ui_mcm_npcsub_lang">
+		<text>Subtitle language</text>
+	</string>
+	<string id="ui_mcm_npcsub_lang_desc">
+		<text>Language of the subtitles. It does not change the voices. A subtitle already on screen changes with its next line.</text>
+	</string>
+	<string id="npcsub_lang_lst_auto">
+		<text>Same as the game</text>
+	</string>
+	<string id="npcsub_lang_lst_en">
+		<text>English</text>
+	</string>
+	<string id="npcsub_lang_lst_ru">
+		<text>Russian</text>
+	</string>
+	<string id="ui_mcm_npcsub_debug">
+		<text>Debug log</text>
+	</string>
+	<string id="ui_mcm_npcsub_debug_desc">
+		<text>Writes the detected voice lines to the game log, marked [NPCSub]. Only for finding problems.</text>
+	</string>
+</string_table>

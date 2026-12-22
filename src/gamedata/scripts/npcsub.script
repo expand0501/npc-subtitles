@@ -1,0 +1,361 @@
+-- NPC Subtitles 0.1.0 by Expand
+-- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
+--
+-- How it works
+--  * on_phrase_callback (modded exes) names each voice line an NPC starts. Lines without a text are ignored.
+--  * Recordings with the same file name differ between voice mods, so a text is used only when the length of the
+--    installed recording matches the one it was written for.
+--  * While somebody with a text is talking: 4 times a second the nearest visible NPCs are chosen (one ray each),
+--    and every frame the shown texts follow the head. Nothing runs when nobody talks. Nothing is saved.
+
+local TAG = "[NPCSub]"
+
+-- Settings (MCM: npcsub_mcm.script reads this table for its defaults)
+defaults = {
+	enabled  = true,
+	max      = 3,        -- subtitles at once
+	distance = 15,       -- m
+	font     = "medium",
+	lang     = "auto",
+	debug    = false,
+}
+MAX_SLOTS = 6            -- upper end of the MCM option "max"
+
+local CHECK_MS     = 250   -- how often visibility is checked
+local GRACE_MS     = 600   -- a text stays this long after the NPC was last visible
+local START_MS     = 500   -- time a line gets to become audible before "stopped talking" counts
+local LENGTH_TOL   = 60    -- ms a recording may differ from the one the text belongs to
+local FILE_COUNT   = 64    -- files per sound prefix the engine looks for (xr_sound: add_sound(path, 64, ...))
+local HEAD_OFFSET  = 0.35  -- m above the head bone
+local WIDTH        = 300   -- text width in 1024x768 units on a 4:3 screen
+local RAY_TARGETS  = 1 + 2 -- collide::rq_target: objects + static geometry
+local SEE_THROUGH  = 0.5   -- static materials (glass, wire mesh) at least this transparent don't hide an NPC
+
+local time_global, game, level, device = time_global, game, level, device
+local sort = table.sort
+
+local cfg = {}
+for k, v in pairs(defaults) do cfg[k] = v end
+local radius_sqr = cfg.distance * cfg.distance
+local lang_suffix = "_en"
+
+local active = {}        -- [npc id] = { rec, start, idx, seen, dist }
+local hud = nil
+local files = {}         -- [path prefix] = numbers of the existing files, in engine order
+local resolved = {}      -- [sound name] = recording or false
+
+local function dbg(fmt, ...)
+	if cfg.debug then printf(TAG .. " " .. fmt, ...) end
+end
+
+----------------------------------------------------------------------------------------------------
+-- Which text belongs to a voice line
+----------------------------------------------------------------------------------------------------
+
+local function sound_files(prefix)
+	local list = files[prefix]
+	if list then return list end
+	list = {}
+	local fs = getFS()
+	if fs:exist("$game_sounds$", prefix .. ".ogg") then list[1] = "" end
+	for i = 0, FILE_COUNT - 1 do
+		if fs:exist("$game_sounds$", prefix .. i .. ".ogg") then list[#list + 1] = tostring(i) end
+	end
+	files[prefix] = list
+	return list
+end
+
+-- The engine reports "<prefix><position + 1>", counted over the files that exist, not the number in the file name.
+function find_recording(sound_name)
+	local known = resolved[sound_name]
+	if known ~= nil then return known end
+
+	local prefix, position = sound_name:lower():match("^(.-)(%d+)$")
+	local group = prefix and npcsub_lines.lines[prefix]
+	if not group then return false end
+
+	resolved[sound_name] = false
+	local number = sound_files(prefix)[tonumber(position)]
+	local variants = number and group[number]
+	if not variants then
+		dbg("no text for %s (file number %s)", sound_name, tostring(number))
+		return false
+	end
+	local length = sound_object(prefix .. number):length()
+	for i = 1, #variants do
+		if math.abs(variants[i].len - length) <= LENGTH_TOL then
+			resolved[sound_name] = variants[i]
+			return variants[i]
+		end
+	end
+	dbg("%s%s is another recording (%s ms)", prefix, number, length)
+	return false
+end
+
+local function on_phrase(sound_name, npc)
+	if not (cfg.enabled and hud and sound_name and npc and IsStalker(npc)) then return end
+	local id = npc:id()
+	active[id] = nil -- a new line replaces the old one
+	local rec = find_recording(sound_name)
+	if rec then
+		active[id] = { rec = rec, start = time_global(), idx = 0 }
+		hud.next_check = 0
+		dbg("%s says %s", npc:name(), rec.id)
+	end
+end
+
+----------------------------------------------------------------------------------------------------
+-- Who is visible
+----------------------------------------------------------------------------------------------------
+
+local function head_position(npc)
+	return npc:bone_position("bip01_head")
+end
+
+local function on_screen(pos)
+	return game.world2ui(pos).x ~= -9999
+end
+
+local function in_sight(npc, head)
+	local from = vector():set(device().cam_pos)
+	local dir = vector():set(head):sub(from)
+	local dist = dir:magnitude()
+	if dist < 0.5 then return true end
+
+	local pick = ray_pick()
+	pick:set_position(from)
+	pick:set_direction(dir:normalize())
+	pick:set_range(dist)
+	pick:set_flags(RAY_TARGETS)
+	pick:set_ignore_object(db.actor)
+	pick:set_ignore_object(npc)
+	if not pick:query() then return true end
+
+	-- shortcut: only the first hit counts, so a wall behind another NPC or behind glass doesn't hide the text;
+	-- repeat the ray past such hits if that is noticeable in game
+	local hit = pick:get_result()
+	if hit.object then return IsStalker(hit.object) or IsMonster(hit.object) end
+	return hit.material_vis_transparency_factor >= SEE_THROUGH
+end
+
+local function nearer(a, b) return a.dist < b.dist end
+
+-- Ends finished lines and returns the entries to show, nearest first.
+local function choose(now)
+	local actor_pos = db.actor:position()
+	local near = {}
+	for id, a in pairs(active) do
+		local npc = level.object_by_id(id)
+		local age = now - a.start
+		if not (npc and npc:alive()) or age > a.rec.len or (age > START_MS and npc:active_sound_count() <= 0) then
+			active[id] = nil
+		else
+			a.id = id
+			a.dist = npc:position():distance_to_sqr(actor_pos)
+			if a.dist <= radius_sqr then near[#near + 1] = a end
+		end
+	end
+	if #near > 1 then sort(near, nearer) end
+
+	local show = {}
+	for i = 1, #near do
+		if #show >= cfg.max then break end
+		local a = near[i]
+		local npc = level.object_by_id(a.id)
+		local head = head_position(npc)
+		if head and on_screen(head) and in_sight(npc, head) then a.seen = now end
+		if a.seen and now - a.seen <= GRACE_MS then show[#show + 1] = a end
+	end
+	return show
+end
+
+----------------------------------------------------------------------------------------------------
+-- HUD
+----------------------------------------------------------------------------------------------------
+
+local FONTS = { small = GetFontLetterica16Russian, medium = GetFontLetterica18Russian, large = GetFontLetterica25 }
+local wnd_pos, wnd_size = vector2(), vector2()
+
+class "npcsub_hud" (CUIScriptWnd)
+
+function npcsub_hud:__init() super()
+	self:SetWndRect(Frect():set(0, 0, 1024, 768))
+	self.width = WIDTH * (1024 / 768) / (device().width / device().height)
+	self.next_check = 0
+	self.slots = {}
+	local xml = CScriptXmlInit()
+	xml:ParseFile("ui_npcsub.xml")
+	for i = 1, MAX_SLOTS do
+		-- the shadow is a black copy one unit lower right, drawn first
+		local slot = { shadow = xml:InitTextWnd("line", self), text = xml:InitTextWnd("line", self) }
+		slot.shadow:SetTextColor(GetARGB(255, 0, 0, 0))
+		slot.text:SetTextColor(GetARGB(255, 240, 235, 215))
+		slot.shadow:Show(false)
+		slot.text:Show(false)
+		self.slots[i] = slot
+	end
+	self:SetFonts()
+end
+
+function npcsub_hud:SetFonts()
+	local font = FONTS[cfg.font]()
+	for _, slot in ipairs(self.slots) do
+		slot.shadow:SetFont(font)
+		slot.text:SetFont(font)
+		slot.string_id = nil -- measure the text again
+	end
+end
+
+function npcsub_hud:ShowSlot(slot, visible)
+	if slot.visible == visible then return end
+	slot.visible = visible
+	slot.shadow:Show(visible)
+	slot.text:Show(visible)
+end
+
+function npcsub_hud:HideAll()
+	for _, slot in ipairs(self.slots) do
+		slot.entry = nil
+		self:ShowSlot(slot, false)
+	end
+	self.shown = false
+end
+
+-- An entry keeps its slot, so texts aren't laid out again when the order changes.
+function npcsub_hud:Assign(show)
+	local wanted = {}
+	for i = 1, #show do wanted[show[i]] = true end
+	for _, slot in ipairs(self.slots) do
+		if slot.entry and wanted[slot.entry] then
+			wanted[slot.entry] = nil
+		else
+			slot.entry = nil
+			self:ShowSlot(slot, false)
+		end
+	end
+	for i = 1, #show do
+		if wanted[show[i]] then
+			for _, slot in ipairs(self.slots) do
+				if not slot.entry then
+					slot.entry = show[i]
+					break
+				end
+			end
+		end
+	end
+	self.shown = #show > 0
+end
+
+function npcsub_hud:SetSlotText(slot, string_id)
+	if slot.string_id == string_id then return end
+	slot.string_id = string_id
+	local text = game.translate_string(string_id)
+	slot.known = text ~= string_id
+	if not slot.known then return end
+	wnd_size:set(self.width, 20)
+	slot.shadow:SetWndSize(wnd_size)
+	slot.text:SetWndSize(wnd_size)
+	slot.shadow:SetText(text)
+	slot.text:SetText(text)
+	slot.shadow:AdjustHeightToText()
+	slot.text:AdjustHeightToText()
+	slot.height = slot.text:GetHeight()
+end
+
+function npcsub_hud:Place(slot, now)
+	local a = slot.entry
+	local npc = active[a.id] == a and level.object_by_id(a.id)
+	local pos = npc and head_position(npc)
+	if not pos then return self:ShowSlot(slot, false) end
+
+	local at, age = a.rec.at, now - a.start
+	while at[a.idx + 1] and at[a.idx + 1] <= age do
+		a.idx = a.idx + 1
+		a.string_id = a.rec.id .. "_" .. a.idx .. lang_suffix
+	end
+	self:SetSlotText(slot, a.string_id)
+
+	pos.y = pos.y + HEAD_OFFSET
+	local ui = game.world2ui(pos)
+	if ui.x == -9999 or not slot.known then return self:ShowSlot(slot, false) end
+
+	-- shortcut: texts of NPCs who stand close together may overlap; stack them if that happens in play
+	local x = clamp(ui.x - self.width / 2, 0, 1024 - self.width)
+	local y = clamp(ui.y - slot.height, 0, 768 - slot.height)
+	wnd_pos:set(x + 1, y + 1)
+	slot.shadow:SetWndPos(wnd_pos)
+	wnd_pos:set(x, y)
+	slot.text:SetWndPos(wnd_pos)
+	self:ShowSlot(slot, true)
+end
+
+-- Called by the engine every frame.
+function npcsub_hud:Update()
+	if not next(active) then
+		if self.shown then self:HideAll() end
+		return
+	end
+	if not (db.actor and db.actor:alive()) then
+		active = {}
+		return
+	end
+	local now = time_global()
+	if now >= self.next_check then
+		self.next_check = now + CHECK_MS
+		if main_hud_shown() then self:Assign(choose(now)) else self:HideAll() end
+	end
+	if not self.shown then return end
+	for i = 1, MAX_SLOTS do
+		local slot = self.slots[i]
+		if slot.entry then self:Place(slot, now) end
+	end
+end
+
+----------------------------------------------------------------------------------------------------
+-- Settings and callbacks
+----------------------------------------------------------------------------------------------------
+
+local function load_settings()
+	for k, def in pairs(defaults) do
+		local v = ui_mcm and ui_mcm.get("npcsub/" .. k)
+		if v == nil then v = def end
+		cfg[k] = v
+	end
+	radius_sqr = cfg.distance * cfg.distance
+	local lang = cfg.lang
+	if lang == "auto" then lang = game.translate_string("npcsub_game_language") end
+	lang_suffix = lang == "ru" and "_ru" or "_en"
+	if not cfg.enabled then active = {} end
+	-- texts on screen change with their next line
+	if hud then hud:SetFonts() end
+end
+
+local function on_gui_change()
+	if hud then hud.next_check = 0 end
+end
+
+local function actor_on_first_update()
+	active = {}
+	load_settings()
+	if not hud then
+		hud = npcsub_hud()
+		get_hud():AddDialogToRender(hud)
+	end
+end
+
+local function actor_on_net_destroy()
+	active = {}
+	if hud then
+		get_hud():RemoveDialogToRender(hud)
+		hud = nil
+	end
+end
+
+function on_game_start()
+	RegisterScriptCallback("on_phrase_callback", on_phrase)
+	RegisterScriptCallback("actor_on_first_update", actor_on_first_update)
+	RegisterScriptCallback("actor_on_net_destroy", actor_on_net_destroy)
+	RegisterScriptCallback("on_option_change", load_settings)
+	RegisterScriptCallback("GUI_on_show", on_gui_change)
+	RegisterScriptCallback("GUI_on_hide", on_gui_change)
+end

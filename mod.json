@@ -1,0 +1,12 @@
+{
+  "name": "NPC Subtitles",
+  "version": "0.1.0",
+  "zip": "NPC_Subtitles_by_Expand_{version}",
+  "versionFiles": [
+    "src/README_EN.txt",
+    "src/README_RU.txt",
+    "src/gamedata/scripts/npcsub.script",
+    "src/gamedata/configs/text/eng/ui_st_npcsub_mcm.xml",
+    "src/gamedata/configs/text/rus/ui_st_npcsub_mcm.xml"
+  ]
+}
