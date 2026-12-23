@@ -1,7 +1,36 @@
 # Changelog
 
+## 0.2.0
+
+- Fixed: the usual fight shouts (backup, detour, attack) had no subtitle.
+- Fixed: most campfire stories and the grenade warnings had no subtitle.
+- Fixed: lines the engine delays (a friend killed or wounded, cover fire) showed before the voice and vanished when it
+  started. The text now waits for the voice.
+- Fixed: a nearer speaker could cut off a subtitle already on screen.
+- Readmes: GAMMA's mercenary voice mods, and no subtitles through a scope or binoculars.
+- Mercenary, military and Duty voices: `killer_1` (135), `killer_3` (159), `military_1` (236), `military_3` (242), `dolg_1` (365), `dolg_3` (389).
+  In total 4278 recordings.
+- Freedom, Clear Sky and ecologist voices: `freedom_1` (411), `freedom_3` (411), `csky_1` (373), `csky_3` (373), `ecolog_1` (352),
+  `ecolog_3` (354). In total 6552 recordings.
+- `build_1` (268), `build_3` (255), Sin voices `greh_1` (296), `greh_3` (309). In total 7680 recordings.
+- `monolith_3` (160), `woman` (184), `story` (147), `zombied_1` (29), `zombied_3` (20). All 29 voice sets, 8220 recordings.
+- Voice sets `stalker_4` (413 recordings), `bandit_1` (334), `bandit_2` (322), `bandit_3` (336), `bandit_4` (322) and the
+  rest of `stalker_1` (284 more: combat, talk, greetings, idle talk).
+- Voice set `stalker_3`: 290 recordings (combat, talk, greetings, idle talk, jokes).
+- MCM "Combat lines" (on): off hides the texts of fight shouts, attack and defence calls and panic.
+- Voice set `stalker_2`: 404 recordings (combat, talk, greetings, idle talk, jokes). English partly from Anomaly
+  Subtitles by AntGlobes and co-authors (GPL-3).
+- License changed from CC BY-NC-SA 4.0 to GNU GPL version 3.
+
+## 0.1.1
+
+- A line already on screen stays until it ends, also if the NPC goes behind an obstacle or out of range. The next
+  line appears only when the NPC is visible and close enough. Offline tests pass. Autotest: all
+  checks pass except one on the PDA, which the screenshot shows to be fine (`docs/history.md`).
+
 ## 0.1.0
 
 - Prototype: subtitles above NPC heads for the campfire jokes and intros of the voice set `stalker_1` (47 recordings,
   English and Russian).
 - MCM: on/off, subtitles at once, distance, text size, language, debug log.
+- Autotest 2026-12-22 (`docs/history.md`): 2 of 6 scenarios pass, 4 fail on test setup or test bugs; rerun pending.

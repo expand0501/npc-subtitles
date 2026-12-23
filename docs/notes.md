@@ -8,6 +8,17 @@
 - Vanilla recordings: unpack `F:\Anomaly\db\sounds\sounds_voices.db0` with `converter.exe -unpack -xdb` (`SETUP.md`) to
   `external\unpacked\sounds_voices`.
 
+### Adding a vanilla voice set
+
+1. `transcribe_batch.py` (header: usage) is done for all sets: `reports/npcsub_stt/files.json` and `stt.jsonl` (2 h GPU; keep
+   them until every set is finished; copy in `D:\Claude Mods\npc-subtitles\npcsub_stt`). It stops while the game runs.
+2. `match_lines.py <set> ...` writes `<set>_reuse.txt` (same recording or same text) and the numbered `<set>_todo.txt`.
+3. Write the answers to `<set>_fix.txt` (format: header of `apply_lines.py`), run `apply_lines.py <set> ...`, then
+   `build_lines.py`. Only then match the next set, so it can reuse the new texts.
+- Sets of one group often share their recordings, re-encoded: `bandit_3` = `bandit_1` and `bandit_4` = `bandit_2` apart
+  from a few files. Whisper then mishears the same words; the `~` hint shows the finished text.
+- Start times inside a Whisper segment are estimated from the number of letters.
+
 ## Findings
 
 - Engine `sound_player.cpp`: the callback name is `<prefix><index + 1>`; the index counts existing files from the bare name,

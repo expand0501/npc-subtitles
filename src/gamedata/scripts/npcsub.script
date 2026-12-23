@@ -1,18 +1,23 @@
--- NPC Subtitles 0.1.0 by Expand
+-- NPC Subtitles 0.2.0 by Expand
 -- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
 --
 -- How it works
 --  * on_phrase_callback (modded exes) names each voice line an NPC starts. Lines without a text are ignored.
 --  * Recordings with the same file name differ between voice mods, so a text is used only when the length of the
 --    installed recording matches the one it was written for.
---  * While somebody with a text is talking: 4 times a second the nearest visible NPCs are chosen (one ray each),
---    and every frame the shown texts follow the head. Nothing runs when nobody talks. Nothing is saved.
+--  * The callback comes when a line is queued; the engine may start it seconds later, so a text waits until its
+--    NPC really makes a sound.
+--  * While somebody with a text is talking: 4 times a second the speakers are chosen (texts already shown, then
+--    the nearest), and every frame the shown texts follow the head. A line starts only if its NPC is in range and
+--    visible (one ray each) and then stays until it ends, also behind an obstacle or out of range. Nothing runs when
+--    nobody talks. Nothing is saved.
 
 local TAG = "[NPCSub]"
 
 -- Settings (MCM: npcsub_mcm.script reads this table for its defaults)
 defaults = {
 	enabled  = true,
+	combat   = true,     -- texts for combat lines (COMBAT)
 	max      = 3,        -- subtitles at once
 	distance = 15,       -- m
 	font     = "medium",
@@ -22,14 +27,17 @@ defaults = {
 MAX_SLOTS = 6            -- upper end of the MCM option "max"
 
 local CHECK_MS     = 250   -- how often visibility is checked
-local GRACE_MS     = 600   -- a text stays this long after the NPC was last visible
 local START_MS     = 500   -- time a line gets to become audible before "stopped talking" counts
+local MAX_WAIT_MS  = 65000 -- longest engine delay before a queued line starts (humming: up to 60 s)
 local LENGTH_TOL   = 60    -- ms a recording may differ from the one the text belongs to
 local FILE_COUNT   = 64    -- files per sound prefix the engine looks for (xr_sound: add_sound(path, 64, ...))
 local HEAD_OFFSET  = 0.35  -- m above the head bone
 local WIDTH        = 300   -- text width in 1024x768 units on a 4:3 screen
 local RAY_TARGETS  = 1 + 2 -- collide::rq_target: objects + static geometry
 local SEE_THROUGH  = 0.5   -- static materials (glass, wire mesh) at least this transparent don't hide an NPC
+
+-- Folders of the recordings that the "combat" option hides
+local COMBAT = { "\\fight\\", "\\alife\\", "\\states\\panic_" }
 
 local time_global, game, level, device = time_global, game, level, device
 local sort = table.sort
@@ -39,7 +47,7 @@ for k, v in pairs(defaults) do cfg[k] = v end
 local radius_sqr = cfg.distance * cfg.distance
 local lang_suffix = "_en"
 
-local active = {}        -- [npc id] = { rec, start, idx, seen, dist }
+local active = {}        -- [npc id] = { rec, queued, start (nil until audible), idx (current line), held (line allowed on screen), shown (has a place), dist }
 local hud = nil
 local files = {}         -- [path prefix] = numbers of the existing files, in engine order
 local resolved = {}      -- [sound name] = recording or false
@@ -65,30 +73,88 @@ local function sound_files(prefix)
 	return list
 end
 
+-- The paths behind a reported prefix. Some engine sounds have a list ("fight\fire\fire_,fight\threat\threat_distant_"),
+-- and only its first path comes with the voice folder.
+local function sound_paths(prefix)
+	local first = prefix:match("^[^,]*")
+	local paths = { first }
+	for item in prefix:gmatch(",([^,]*)") do
+		local _, depth = item:gsub("\\", "")
+		local folder = first:match("^(.-)" .. string.rep("[^\\]*\\", depth) .. "[^\\]*$") or ""
+		paths[#paths + 1] = folder .. item
+	end
+	return paths
+end
+
+-- npcsub_lines splits a file name at all its trailing digits ("story1_part_1" is file "1" of "story1_part_").
+local function split_number(name)
+	return name:match("^(.-)(%d*)$")
+end
+
+local function has_text(paths)
+	for i = 1, #paths do
+		if npcsub_lines.lines[paths[i]] or npcsub_lines.lines[split_number(paths[i])] then return true end
+	end
+	return false
+end
+
+-- The path and file number at a position counted over all files of all paths, in engine order.
+local function file_at(paths, position)
+	for i = 1, #paths do
+		local list = sound_files(paths[i])
+		if position <= #list then return paths[i], list[position] end
+		position = position - #list
+	end
+end
+
 -- The engine reports "<prefix><position + 1>", counted over the files that exist, not the number in the file name.
+-- A prefix may end in a digit itself ("story1_part_1" + "1"), so the longest position with a file wins.
 function find_recording(sound_name)
 	local known = resolved[sound_name]
 	if known ~= nil then return known end
-
-	local prefix, position = sound_name:lower():match("^(.-)(%d+)$")
-	local group = prefix and npcsub_lines.lines[prefix]
-	if not group then return false end
-
 	resolved[sound_name] = false
-	local number = sound_files(prefix)[tonumber(position)]
-	local variants = number and group[number]
+
+	local name = sound_name:lower()
+	local digits = name:match("%d*$")
+	local worth = false -- no file system lookups for sounds we have no text for
+	for n = 1, #digits do
+		if has_text(sound_paths(name:sub(1, -n - 1))) then worth = true break end
+	end
+	if not worth then return false end
+
+	local path, number
+	for n = #digits, 1, -1 do
+		if name:sub(-n, -n) ~= "0" then
+			path, number = file_at(sound_paths(name:sub(1, -n - 1)), tonumber(name:sub(-n)))
+			if path then break end
+		end
+	end
+	local variants
+	if path then
+		local prefix, file_number = split_number(path .. number)
+		local group = npcsub_lines.lines[prefix]
+		variants = group and group[file_number]
+	end
 	if not variants then
-		dbg("no text for %s (file number %s)", sound_name, tostring(number))
+		dbg("no text for %s (file %s%s)", sound_name, tostring(path), tostring(number))
 		return false
 	end
-	local length = sound_object(prefix .. number):length()
+	local length = sound_object(path .. number):length()
 	for i = 1, #variants do
 		if math.abs(variants[i].len - length) <= LENGTH_TOL then
 			resolved[sound_name] = variants[i]
 			return variants[i]
 		end
 	end
-	dbg("%s%s is another recording (%s ms)", prefix, number, length)
+	dbg("%s%s is another recording (%s ms)", path, number, length)
+	return false
+end
+
+local function is_combat(sound_name)
+	local name = sound_name:lower()
+	for i = 1, #COMBAT do
+		if name:find(COMBAT[i], 1, true) then return true end
+	end
 	return false
 end
 
@@ -97,8 +163,8 @@ local function on_phrase(sound_name, npc)
 	local id = npc:id()
 	active[id] = nil -- a new line replaces the old one
 	local rec = find_recording(sound_name)
-	if rec then
-		active[id] = { rec = rec, start = time_global(), idx = 0 }
+	if rec and (cfg.combat or not is_combat(sound_name)) then
+		active[id] = { rec = rec, queued = time_global(), idx = 0 }
 		hud.next_check = 0
 		dbg("%s says %s", npc:name(), rec.id)
 	end
@@ -138,33 +204,70 @@ local function in_sight(npc, head)
 	return hit.material_vis_transparency_factor >= SEE_THROUGH
 end
 
-local function nearer(a, b) return a.dist < b.dist end
+-- Texts already on screen keep their places; the others go to the nearest.
+local function before(a, b)
+	if a.kept ~= b.kept then return a.kept end
+	return a.dist < b.dist
+end
 
--- Ends finished lines and returns the entries to show, nearest first.
+-- Moves an entry to the line its recording has reached.
+local function advance(a, now)
+	local at, age = a.rec.at, now - a.start
+	while at[a.idx + 1] and at[a.idx + 1] <= age do
+		a.idx = a.idx + 1
+		a.string_id = a.rec.id .. "_" .. a.idx .. lang_suffix
+	end
+end
+
+-- Starts the clock of queued lines. Runs also while the HUD is hidden, so a text stays in step with its voice.
+-- shortcut: another sound of the same NPC starts the text early; the engine doesn't say which sound is playing
+local function start_queued(now)
+	for id, a in pairs(active) do
+		if not a.start then
+			local npc = level.object_by_id(id)
+			if not (npc and npc:alive()) or now - a.queued > MAX_WAIT_MS then
+				active[id] = nil
+			elseif npc:active_sound_count(true) > 0 then
+				a.start = now
+			end
+		end
+	end
+end
+
+-- Ends finished lines and returns the entries to show: those on screen first, then the nearest.
 local function choose(now)
 	local actor_pos = db.actor:position()
 	local near = {}
 	for id, a in pairs(active) do
-		local npc = level.object_by_id(id)
-		local age = now - a.start
-		if not (npc and npc:alive()) or age > a.rec.len or (age > START_MS and npc:active_sound_count() <= 0) then
-			active[id] = nil
-		else
-			a.id = id
-			a.dist = npc:position():distance_to_sqr(actor_pos)
-			if a.dist <= radius_sqr then near[#near + 1] = a end
+		if a.start then
+			local npc = level.object_by_id(id)
+			local age = now - a.start
+			if not (npc and npc:alive()) or age > a.rec.len or (age > START_MS and npc:active_sound_count() <= 0) then
+				active[id] = nil
+			else
+				a.id = id
+				a.dist = npc:position():distance_to_sqr(actor_pos)
+				advance(a, now)
+				a.kept, a.shown = a.shown == true, false -- by recording: its next part keeps the place
+				if a.held == a.idx or a.dist <= radius_sqr then near[#near + 1] = a end
+			end
 		end
 	end
-	if #near > 1 then sort(near, nearer) end
+	if #near > 1 then sort(near, before) end
 
 	local show = {}
 	for i = 1, #near do
 		if #show >= cfg.max then break end
 		local a = near[i]
-		local npc = level.object_by_id(a.id)
-		local head = head_position(npc)
-		if head and on_screen(head) and in_sight(npc, head) then a.seen = now end
-		if a.seen and now - a.seen <= GRACE_MS then show[#show + 1] = a end
+		if a.held ~= a.idx then -- a new line: its NPC has to be visible
+			local npc = level.object_by_id(a.id)
+			local head = head_position(npc)
+			if head and on_screen(head) and in_sight(npc, head) then a.held = a.idx end
+		end
+		if a.held == a.idx then
+			a.shown = true
+			show[#show + 1] = a
+		end
 	end
 	return show
 end
@@ -268,10 +371,10 @@ function npcsub_hud:Place(slot, now)
 	local pos = npc and head_position(npc)
 	if not pos then return self:ShowSlot(slot, false) end
 
-	local at, age = a.rec.at, now - a.start
-	while at[a.idx + 1] and at[a.idx + 1] <= age do
-		a.idx = a.idx + 1
-		a.string_id = a.rec.id .. "_" .. a.idx .. lang_suffix
+	advance(a, now)
+	if a.held ~= a.idx then -- the next line started: check the NPC again on the next frame
+		self.next_check = 0
+		return -- the old line stays for that frame, so a visible NPC's lines don't blink
 	end
 	self:SetSlotText(slot, a.string_id)
 
@@ -302,6 +405,7 @@ function npcsub_hud:Update()
 	local now = time_global()
 	if now >= self.next_check then
 		self.next_check = now + CHECK_MS
+		start_queued(now)
 		if main_hud_shown() then self:Assign(choose(now)) else self:HideAll() end
 	end
 	if not self.shown then return end

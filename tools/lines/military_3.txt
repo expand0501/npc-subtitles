@@ -1,0 +1,603 @@
+# NPC Subtitles source text: voice set military_3 (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== alife_attack_attack_begin_1 | human/military_3/alife/attack/attack_begin_1 | vanilla
+0 | Привал окончен! Выдвигаемся! | Break's over! Move out!
+== alife_attack_attack_begin_2 | human/military_3/alife/attack/attack_begin_2 | vanilla
+0 | Проверить снарягу! Выходим! | Check your gear! We're leaving!
+== alife_attack_attack_begin_3 | human/military_3/alife/attack/attack_begin_3 | vanilla
+0 | Группа, стройся! | Squad, fall in!
+== alife_attack_attack_ready_1 | human/military_3/alife/attack/attack_ready_1 | vanilla
+0 | Внимание! Рассредоточиться! | Attention! Spread out!
+== alife_attack_attack_ready_2 | human/military_3/alife/attack/attack_ready_2 | vanilla
+0 | Внимание! Рассыпным строем! | Attention! Open formation!
+== alife_attack_attack_ready_3 | human/military_3/alife/attack/attack_ready_3 | vanilla
+0 | Всем рассредоточиться! | Everybody, spread out!
+== alife_attack_begin_reply_1 | human/military_3/alife/attack/begin_reply_1 | vanilla
+0 | Я с того раза кровищу не отмыл, а тут опять. | I haven't washed off the blood from last time, and here we go again.
+== alife_attack_begin_reply_2 | human/military_3/alife/attack/begin_reply_2 | vanilla
+0 | Запарили, уроды! | I'm sick of you, freaks!
+== alife_attack_begin_reply_3 | human/military_3/alife/attack/begin_reply_3 | vanilla
+0 | Ну всё, я уже злой. | That's it, now I'm angry.
+== alife_attack_begin_reply_4 | human/military_3/alife/attack/begin_reply_4 | vanilla
+0 | Опять в бой, ёлки! | Into battle again, damn it!
+1.96 | Достало! | I'm sick of this!
+== alife_attack_begin_reply_5 | human/military_3/alife/attack/begin_reply_5 | vanilla
+0 | Как же вы запарили! | I'm so sick of you!
+== alife_attack_start_fight_1 | human/military_3/alife/attack/start_fight_1 | vanilla
+0 | Огонь на поражение! | Shoot to kill!
+== alife_attack_start_fight_2 | human/military_3/alife/attack/start_fight_2 | vanilla
+0 | Атаковать! | Attack!
+== alife_attack_start_fight_3 | human/military_3/alife/attack/start_fight_3 | vanilla
+0 | Вперёд! | Forward!
+== alife_counter_attack_check_1 | human/military_3/alife/counter_attack/check_1 | vanilla
+0 | Группа, доложите обстановку. | Squad, report your status.
+== alife_counter_attack_check_2 | human/military_3/alife/counter_attack/check_2 | vanilla
+0 | Группа, отвечайте! Прием! | Squad, answer! Over!
+== alife_counter_attack_check_3 | human/military_3/alife/counter_attack/check_3 | vanilla
+0 | Что за ерунда? Отвечайте, чтоб вас черти драли! | What the hell? Answer me, devil take you!
+== alife_counter_attack_check_4 | human/military_3/alife/counter_attack/check_4 | vanilla
+0 | Так, твою мать! | Oh, goddamn it!
+== alife_counter_attack_counter_attack_begin_1 | human/military_3/alife/counter_attack/counter_attack_begin_1 | vanilla
+0 | Внимание, потеряна связь с группой. Проверьте, что там. | Attention, we've lost contact with the squad. Check what's going on there.
+== alife_counter_attack_counter_attack_begin_2 | human/military_3/alife/counter_attack/counter_attack_begin_2 | vanilla
+0 | Давайте на место и пробейте, что к чему. Группа на связь не выходит. | Get over there and find out what's what. The squad isn't responding.
+== alife_counter_attack_counter_attack_begin_3 | human/military_3/alife/counter_attack/counter_attack_begin_3 | vanilla
+0 | Группе сбор. Задача. Выяснить, почему нет связи. | Squad, assemble. Your task: find out why there's no contact.
+== alife_counter_attack_reply_1 | human/military_3/alife/counter_attack/reply_1 | vanilla
+0 | Есть. Приказ понял. | Yes, sir. Order understood.
+== alife_counter_attack_reply_2 | human/military_3/alife/counter_attack/reply_2 | vanilla
+0 | Так точно. Выдвигаемся. | Yes, sir. Moving out.
+== alife_counter_attack_reply_3 | human/military_3/alife/counter_attack/reply_3 | vanilla
+0 | Есть. Отправляю поисковую группу. | Yes, sir. Sending a search party.
+== alife_patrol_run_1 | human/military_3/alife/patrol/run_1 | vanilla
+0 | Бегом марш! | On the double!
+== alife_patrol_sneak_1 | human/military_3/alife/patrol/sneak_1 | vanilla
+0 | Отставить разговоры! | Cut the chatter!
+== alife_patrol_walk_1 | human/military_3/alife/patrol/walk_1 | vanilla
+0 | Шагом! Не отставать! | At a walk! Keep up!
+== fight_attack_attack_1 | human/military_3/fight/attack/attack_1 | vanilla
+0 | Огонь! | Fire!
+== fight_attack_attack_2 | human/military_3/fight/attack/attack_2 | vanilla
+0 | Круши! | Crush them!
+== fight_attack_attack_many_1 | human/military_3/fight/attack/attack_many_1 | vanilla
+0 | Бей их! | Hit them!
+== fight_attack_attack_many_2 | human/military_3/fight/attack/attack_many_2 | vanilla
+0 | По отморозкам — огонь! | At the scumbags, fire!
+== fight_attack_attack_many_3 | human/military_3/fight/attack/attack_many_3 | vanilla
+0 | Вали отморозков! | Kill the scumbags!
+== fight_attack_attack_many_4 | human/military_3/fight/attack/attack_many_4 | vanilla
+0 | Всех до единого! | Down to the last man!
+== fight_attack_attack_many_5 | human/military_3/fight/attack/attack_many_5 | vanilla
+0 | Порвём их! | We'll tear them apart!
+== fight_attack_attack_many_6 | human/military_3/fight/attack/attack_many_6 | vanilla
+0 | Вали гондурасов! | Waste those clowns!
+== fight_attack_attack_one_1 | human/military_3/fight/attack/attack_one_1 | vanilla
+0 | Бей отморозка! | Get the scumbag!
+== fight_attack_attack_one_2 | human/military_3/fight/attack/attack_one_2 | vanilla
+0 | Пристрелим его! | Let's shoot him!
+== fight_attack_attack_one_3 | human/military_3/fight/attack/attack_one_3 | vanilla
+0 | Вали его! | Get him!
+== fight_attack_attack_one_4 | human/military_3/fight/attack/attack_one_4 | vanilla
+0 | Порвём его! | We'll tear him apart!
+== fight_attack_attack_one_5 | human/military_3/fight/attack/attack_one_5 | vanilla
+0 | Не пройдешь, сволочь! | You won't get past, bastard!
+== fight_attack_script_attack_1 | human/military_3/fight/attack/script_attack_1 | vanilla
+0 | Огонь! | Fire!
+== fight_attack_script_attack_2 | human/military_3/fight/attack/script_attack_2 | vanilla
+0 | Круши! | Crush them!
+== fight_attack_script_attack_3 | human/military_3/fight/attack/script_attack_3 | vanilla
+0 | Бей их! | Hit them!
+== fight_attack_script_attack_4 | human/military_3/fight/attack/script_attack_4 | vanilla
+0 | По отморозкам — огонь! | At the scumbags, fire!
+== fight_attack_script_attack_5 | human/military_3/fight/attack/script_attack_5 | vanilla
+0 | Вали отморозков! | Kill the scumbags!
+== fight_attack_script_attack_6 | human/military_3/fight/attack/script_attack_6 | vanilla
+0 | Всех до единого! | Down to the last man!
+== fight_attack_script_attack_7 | human/military_3/fight/attack/script_attack_7 | vanilla
+0 | Порвём их! | We'll tear them apart!
+== fight_attack_script_attack_8 | human/military_3/fight/attack/script_attack_8 | vanilla
+0 | Вали гондурасов! | Waste those clowns!
+== fight_attack_script_attack_9 | human/military_3/fight/attack/script_attack_9 | vanilla
+0 | Так тебе! Получил? | There! Got it?
+== fight_attack_script_attack_10 | human/military_3/fight/attack/script_attack_10 | vanilla
+0 | Влепил скотине! | Got the bastard!
+== fight_attack_script_attack_11 | human/military_3/fight/attack/script_attack_11 | vanilla
+0 | НА ТЕБЕ, НА! | Here, take that!
+== fight_attack_script_attack_12 | human/military_3/fight/attack/script_attack_12 | vanilla
+0 | Получай! | Take that!
+== fight_attack_script_attack_13 | human/military_3/fight/attack/script_attack_13 | vanilla
+0 | На, получи! | Here, take that!
+== fight_attack_script_attack_14 | human/military_3/fight/attack/script_attack_14 | vanilla
+0 | Вот тебе! | Here you go!
+== fight_attack_script_attack_15 | human/military_3/fight/attack/script_attack_15 | vanilla
+0 | Получай, скотина! | Take that, you bastard!
+== fight_backup_backup_1 | human/military_3/fight/backup/backup_1 | vanilla
+0 | НА ТЕБЕ, НА! | Here, take that!
+== fight_backup_backup_2 | human/military_3/fight/backup/backup_2 | vanilla
+0 | Получай! | Take that!
+== fight_backup_backup_3 | human/military_3/fight/backup/backup_3 | vanilla
+0 | На, получи! | Here, take that!
+== fight_backup_backup_4 | human/military_3/fight/backup/backup_4 | vanilla
+0 | Вот тебе! | Here you go!
+== fight_backup_backup_5 | human/military_3/fight/backup/backup_5 | vanilla
+0 | Получай, скотина! | Take that, you bastard!
+== fight_cover_fire_cover_fire_1 | human/military_3/fight/cover_fire/cover_fire_1 | vanilla
+0 | Давай, я его держу! | Go on, I've got him pinned!
+== fight_cover_fire_cover_fire_2 | human/military_3/fight/cover_fire/cover_fire_2 | vanilla
+0 | Двигай, я прикрываю! | Move, I'm covering you!
+== fight_cover_fire_cover_fire_3 | human/military_3/fight/cover_fire/cover_fire_3 | vanilla
+0 | Прикрываю! | Covering!
+== fight_cover_fire_cover_fire_4 | human/military_3/fight/cover_fire/cover_fire_4 | vanilla
+0 | Держу его! | I've got him pinned!
+== fight_cover_fire_cover_fire_5 | human/military_3/fight/cover_fire/cover_fire_5 | vanilla
+0 | Добро, я прикрою! | All right, I'll cover you!
+== fight_cover_fire_cover_fire_6 | human/military_3/fight/cover_fire/cover_fire_6 | vanilla
+0 | Вперед! Прижму, не высунется! | Forward! I'll pin him, he won't stick his head out!
+== fight_cover_fire_cover_fire_7 | human/military_3/fight/cover_fire/cover_fire_7 | vanilla
+0 | Я прижал его! Вперед! | I've pinned him down! Forward!
+== fight_detour_detour_1 | human/military_3/fight/detour/detour_1 | vanilla
+0 | Я пошел! Прикрывай! | I'm going! Cover me!
+== fight_detour_detour_2 | human/military_3/fight/detour/detour_2 | vanilla
+0 | Прикрой, сейчас я этого гада сделаю! | Cover me, I'll get that bastard now!
+== fight_detour_detour_3 | human/military_3/fight/detour/detour_3 | vanilla
+0 | Прикрой! Завалим его! | Cover me! We'll take him down!
+== fight_detour_detour_4 | human/military_3/fight/detour/detour_4 | vanilla
+0 | Вали его, если высунется! | Take him down if he sticks his head out!
+== fight_detour_detour_5 | human/military_3/fight/detour/detour_5 | vanilla
+0 | Прикрой меня! | Cover me!
+== fight_detour_detour_6 | human/military_3/fight/detour/detour_6 | vanilla
+0 | Прикрой меня, прикрой! | Cover me, cover me!
+== fight_enemy_enemy_1 | human/military_3/fight/enemy/enemy_1 | vanilla
+0 | В ружьё! | To arms!
+== fight_enemy_enemy_2 | human/military_3/fight/enemy/enemy_2 | vanilla
+0 | Оружие к бою! | Weapons ready!
+== fight_enemy_enemy_3 | human/military_3/fight/enemy/enemy_3 | vanilla
+0 | К бою! | Battle stations!
+== fight_enemy_enemy_4 | human/military_3/fight/enemy/enemy_4 | vanilla
+0 | Внимание, противник! | Attention, enemy!
+== fight_enemy_enemy_5 | human/military_3/fight/enemy/enemy_5 | vanilla
+0 | Тревога! | Alarm!
+== fight_enemy_down_enemy_down_1 | human/military_3/fight/enemy_down/enemy_down_1 | vanilla
+0 | Свалил! Свалил одного! | Dropped him! Dropped one!
+== fight_enemy_down_enemy_down_2 | human/military_3/fight/enemy_down/enemy_down_2 | vanilla
+0 | Я его прищутил! | I nailed him!
+== fight_enemy_down_enemy_down_3 | human/military_3/fight/enemy_down/enemy_down_3 | vanilla
+0 | А-а-а! Скушал мой подарочек! | Haha! He swallowed my little gift!
+== fight_enemy_down_enemy_down_4 | human/military_3/fight/enemy_down/enemy_down_4 | vanilla
+0 | Скопытился, гад! | He's kicked the bucket, the bastard!
+== fight_enemy_hit_enemy_hit_1 | human/military_3/fight/enemy_hit/enemy_hit_1 | vanilla
+0 | Залепил ему! | Got him one!
+== fight_enemy_hit_enemy_hit_2 | human/military_3/fight/enemy_hit/enemy_hit_2 | vanilla
+0 | Есть! Зацепил гада! | Yes! I hit the bastard!
+== fight_enemy_hit_enemy_hit_3 | human/military_3/fight/enemy_hit/enemy_hit_3 | vanilla
+0 | Так ему! | Serves him right!
+== fight_enemy_hit_enemy_hit_4 | human/military_3/fight/enemy_hit/enemy_hit_4 | vanilla
+0 | Так тебе! Получил? | There! Got it?
+== fight_enemy_hit_enemy_hit_5 | human/military_3/fight/enemy_hit/enemy_hit_5 | vanilla
+0 | Влепил скотине! | Got the bastard!
+== fight_fire_fire_1 | human/military_3/fight/fire/fire_1 | vanilla
+0 | НА ТЕБЕ, НА! | Here, take that!
+== fight_fire_fire_2 | human/military_3/fight/fire/fire_2 | vanilla
+0 | Получай! | Take that!
+== fight_fire_fire_3 | human/military_3/fight/fire/fire_3 | vanilla
+0 | На, получи! | Here, take that!
+== fight_fire_fire_4 | human/military_3/fight/fire/fire_4 | vanilla
+0 | Вот тебе! | Here you go!
+== fight_fire_fire_5 | human/military_3/fight/fire/fire_5 | vanilla
+0 | Получай, скотина! | Take that, you bastard!
+== fight_friend_hitted_hit_friend_1 | human/military_3/fight/friend_hitted/hit_friend_1 | vanilla
+0 | У нас трёхсотый! | We've got a man wounded!
+== fight_friend_hitted_hit_friend_2 | human/military_3/fight/friend_hitted/hit_friend_2 | vanilla
+0 | Командир трёхсотый! | The commander's wounded!
+== fight_friend_hitted_hit_friend_3 | human/military_3/fight/friend_hitted/hit_friend_3 | vanilla
+0 | У нас раненый! | We've got a man wounded!
+== fight_friend_hitted_hit_friend_4 | human/military_3/fight/friend_hitted/hit_friend_4 | vanilla
+0 | Есть раненый! | Man wounded!
+== fight_friendly_fire_friendly_fire_1 | human/military_3/fight/friendly_fire/friendly_fire_1 | vanilla
+0 | Я свой, какого чёрта? | I'm on your side, what the hell?
+== fight_friendly_fire_friendly_fire_2 | human/military_3/fight/friendly_fire/friendly_fire_2 | vanilla
+0 | Слышь ты, снайпер хренов! | Hey you, damn sniper!
+== fight_friendly_fire_friendly_fire_3 | human/military_3/fight/friendly_fire/friendly_fire_3 | vanilla
+0 | Ты что, я ж свой! | What are you doing, I'm on your side!
+== fight_friendly_fire_friendly_fire_4 | human/military_3/fight/friendly_fire/friendly_fire_4 | vanilla
+0 | Дурак, я свой! | You fool, I'm on your side!
+== fight_friendly_fire_friendly_fire_5 | human/military_3/fight/friendly_fire/friendly_fire_5 | vanilla
+0 | Не бей по своим! | Don't shoot your own!
+== fight_grenade_grenade_1 | human/military_3/fight/grenade/grenade_1 | vanilla
+0 | Граната! | Grenade!
+== fight_grenade_grenade_2 | human/military_3/fight/grenade/grenade_2 | vanilla
+0 | Ложись, граната! | Get down, grenade!
+== fight_grenade_grenade_3 | human/military_3/fight/grenade/grenade_3 | vanilla
+0 | Берегись, граната! | Look out, grenade!
+== fight_grenade_grenade_ready_1 | human/military_3/fight/grenade/grenade_ready_1 | vanilla
+0 | Нажри гранату! | Eat a grenade!
+== fight_grenade_grenade_ready_2 | human/military_3/fight/grenade/grenade_ready_2 | vanilla
+0 | На гранату! | Have a grenade!
+== fight_grenade_grenade_ready_3 | human/military_3/fight/grenade/grenade_ready_3 | vanilla
+0 | От гранаты не увернёшься! | You can't dodge a grenade!
+== fight_grenade_grenade_ready_4 | human/military_3/fight/grenade/grenade_ready_4 | vanilla
+0 | Лови гранату, урод! | Catch a grenade, freak!
+== fight_grenade_grenade_ready_5 | human/military_3/fight/grenade/grenade_ready_5 | vanilla
+0 | Лови гранату, гад! | Catch a grenade, bastard!
+== fight_grenade_grenade_ready_6 | human/military_3/fight/grenade/grenade_ready_6 | vanilla
+0 | Кушай гранату, родной! | Have a grenade, my dear!
+== fight_grenade_grenade_ready_7 | human/military_3/fight/grenade/grenade_ready_7 | vanilla
+0 | А на-ка гранату, гад! | Here's a grenade for you, bastard!
+== fight_post_combat_wait_relax_1 | human/military_3/fight/post_combat_wait/relax_1 | vanilla
+0 | Вольно! Разойдись! | At ease! Dismissed!
+== fight_post_combat_wait_relax_2 | human/military_3/fight/post_combat_wait/relax_2 | vanilla
+0 | Отбой! | Stand down!
+== fight_post_combat_wait_relax_3 | human/military_3/fight/post_combat_wait/relax_3 | vanilla
+0 | Личному составу отдыхать! | All personnel, rest!
+== fight_post_combat_wait_wait_1 | human/military_3/fight/post_combat_wait/wait_1 | vanilla
+0 | Не спать, осмотреться! | Stay awake, look around!
+== fight_post_combat_wait_wait_2 | human/military_3/fight/post_combat_wait/wait_2 | vanilla
+0 | Не расслабляться! | Don't relax!
+== fight_post_combat_wait_wait_3 | human/military_3/fight/post_combat_wait/wait_3 | vanilla
+0 | Держать сектора! | Watch your sectors!
+== fight_post_combat_wait_wait_4 | human/military_3/fight/post_combat_wait/wait_4 | vanilla
+0 | Оставаться на местах! | Stay in your positions!
+== fight_post_combat_wait_wait_5 | human/military_3/fight/post_combat_wait/wait_5 | vanilla
+0 | Команды разойтись не было! | Nobody gave the order to dismiss!
+== fight_searching_enemy_enemy_lost_1 | human/military_3/fight/searching_enemy/enemy_lost_1 | vanilla
+0 | Да никуда он не денется! | He's not going anywhere!
+== fight_searching_enemy_enemy_lost_2 | human/military_3/fight/searching_enemy/enemy_lost_2 | vanilla
+0 | Нету его! Куда же он двинуть мог? | He's gone! Where could he have moved to?
+== fight_searching_enemy_enemy_lost_3 | human/military_3/fight/searching_enemy/enemy_lost_3 | vanilla
+0 | Так, этого еще не хватало. Неужели ушел? | That's all we needed. Did he really get away?
+== fight_searching_enemy_enemy_lost_4 | human/military_3/fight/searching_enemy/enemy_lost_4 | vanilla
+0 | Оба-на! Ха! Был противник и нету! | Whoa! Ha! There was an enemy, and now there isn't!
+== fight_searching_enemy_enemy_lost_5 | human/military_3/fight/searching_enemy/enemy_lost_5 | vanilla
+0 | Где ж ты, скотина такая, залёг? | Where are you lying low, you swine?
+== fight_searching_enemy_enemy_lost_6 | human/military_3/fight/searching_enemy/enemy_lost_6 | vanilla
+0 | Черт! Он, может, уйти успел, пока мы телились. | Damn! Maybe he managed to get away while we were dawdling.
+== fight_searching_enemy_search_1 | human/military_3/fight/searching_enemy/search_1 | vanilla
+0 | Бросай оружие и выходи! По-хорошему! | Drop your weapon and come out! While I'm asking nicely!
+== fight_searching_enemy_search_2 | human/military_3/fight/searching_enemy/search_2 | vanilla
+0 | Никуда ты от нас не денешься! | You won't get away from us!
+== fight_searching_enemy_search_3 | human/military_3/fight/searching_enemy/search_3 | vanilla
+0 | Эй, ты, выходи по-доброму, а то костей не соберешь! | Hey, you, come out nicely, or you'll be picking up your bones!
+== fight_searching_enemy_search_4 | human/military_3/fight/searching_enemy/search_4 | vanilla
+0 | Прячешься? Ничего, сейчас вылетишь как ошпаренный! | Hiding? Never mind, you'll come flying out like you've been scalded!
+== fight_searching_enemy_search_5 | human/military_3/fight/searching_enemy/search_5 | vanilla
+0 | Дурила! Ты лучше не нарывайся. | You fool! Better not ask for trouble.
+2.74 | Выходи сам с поднятыми руками. | Come out by yourself with your hands up.
+== fight_threat_threat_close_1 | human/military_3/fight/threat/threat_close_1 | vanilla
+0 | Убью! | I'll kill you!
+== fight_threat_threat_close_2 | human/military_3/fight/threat/threat_close_2 | vanilla
+0 | Тебе конец! | You're finished!
+== fight_threat_threat_close_3 | human/military_3/fight/threat/threat_close_3 | vanilla
+0 | Всё, ты труп! | That's it, you're a corpse!
+== fight_threat_threat_close_4 | human/military_3/fight/threat/threat_close_4 | vanilla
+0 | Пристрелю! | I'll shoot you!
+== fight_threat_threat_close_5 | human/military_3/fight/threat/threat_close_5 | vanilla
+0 | Не уйдешь! | You won't get away!
+== fight_threat_threat_close_6 | human/military_3/fight/threat/threat_close_6 | vanilla
+0 | Ты приплыл! | You've had it!
+== fight_threat_threat_distant_1 | human/military_3/fight/threat/threat_distant_1 | vanilla
+0 | Я тебя сейчас на тот свет отправлю, сечёшь? | I'm going to send you to the next world, get it?
+== fight_threat_threat_distant_2 | human/military_3/fight/threat/threat_distant_2 | vanilla
+0 | Ты учти, я тебя скоро кончу. | Mind you, I'll finish you soon.
+== fight_threat_threat_distant_3 | human/military_3/fight/threat/threat_distant_3 | vanilla
+0 | Пристрелю тебя, гад! Как собаку пристрелю! | I'll shoot you, bastard! I'll shoot you like a dog!
+== fight_threat_threat_distant_4 | human/military_3/fight/threat/threat_distant_4 | vanilla
+0 | Ты у меня с дыркой в голове валяться будешь! | You'll be lying there with a hole in your head!
+== fight_threat_threat_distant_5 | human/military_3/fight/threat/threat_distant_5 | vanilla
+0 | Не уйдешь отсюда, скотина, ты понял? | You won't leave this place, swine, got it?
+2.46 | Все, приплыл! | That's it, you've had it!
+== fight_threat_threat_distant_6 | human/military_3/fight/threat/threat_distant_6 | vanilla
+0 | Я тебя уделаю, слышишь? | I'll get you, you hear me?
+== fight_tolls_tolls_1 | human/military_3/fight/tolls/tolls_1 | vanilla
+0 | У нас убитый! | We've got a man dead!
+== fight_tolls_tolls_2 | human/military_3/fight/tolls/tolls_2 | vanilla
+0 | У нас двухсотый! | We've got a KIA!
+== fight_tolls_tolls_3 | human/military_3/fight/tolls/tolls_3 | vanilla
+0 | Есть двухсотый! | One KIA!
+== fight_tolls_tolls_4 | human/military_3/fight/tolls/tolls_4 | vanilla
+0 | Есть убитые! | We've got men dead!
+== help_wounded_kill_wounded_1 | human/military_3/help/wounded/kill_wounded_1 | vanilla
+0 | Ну вот против кого ты попер? Зачем? | Look who you went up against! What for?
+== help_wounded_kill_wounded_2 | human/military_3/help/wounded/kill_wounded_2 | vanilla
+0 | Ха-ха! И что же мне с тобой, неликвид, делать? | Ha-ha! And what am I supposed to do with you, reject?
+== help_wounded_kill_wounded_3 | human/military_3/help/wounded/kill_wounded_3 | vanilla
+0 | Что, допрыгался? | What, your luck ran out?
+== help_wounded_kill_wounded_4 | human/military_3/help/wounded/kill_wounded_4 | vanilla
+0 | Слышь ты, а пулю зубами поймать слабо? | Hey, bet you can't catch a bullet with your teeth?
+== help_wounded_kill_wounded_5 | human/military_3/help/wounded/kill_wounded_5 | vanilla
+0 | Получи и распишись! | Sign here for delivery!
+== help_wounded_medkit_1 | human/military_3/help/wounded/medkit_1 | vanilla
+0 | Что уж, извелся весь тут? Это ты зря. Мы своих раненых не бросаем. | What, worried yourself sick here? No need. We don't abandon our wounded.
+== help_wounded_medkit_2 | human/military_3/help/wounded/medkit_2 | vanilla
+0 | Тихо, тихо. Чего ты, ей-богу. | Easy, easy. Come on now, really.
+2.46 | Сейчас будем тебя латать. | We'll patch you up.
+== help_wounded_medkit_3 | human/military_3/help/wounded/medkit_3 | vanilla
+0 | Зацепило, да? Ну ничего, и хуже бывает. Сейчас помогу. | Got hit, huh? It's okay, it could be worse. I'll help you.
+== help_wounded_heavy_help_1 | human/military_3/help/wounded_heavy/help_1 | vanilla
+0 | Не могу. Братишки, не могу больше. | I can't. Brothers, I can't take it anymore.
+== help_wounded_heavy_help_3 | human/military_3/help/wounded_heavy/help_3 | vanilla
+0 | Ух, мать! | Oh, mother!
+2.62 | Ну надо же! | Would you look at that!
+== help_wounded_heavy_help_4 | human/military_3/help/wounded_heavy/help_4 | vanilla
+0 | Ребята! | Guys!
+2.72 | Ребята! | Guys!
+== help_wounded_thanx_thanx_1 | human/military_3/help/wounded_thanx/thanx_1 | vanilla
+0 | Спасибо. | Thanks.
+== help_wounded_thanx_thanx_2 | human/military_3/help/wounded_thanx/thanx_2 | vanilla
+0 | Спасибо, вытащил. | Thanks, you pulled me through.
+== help_wounded_thanx_thanx_3 | human/military_3/help/wounded_thanx/thanx_3 | vanilla
+0 | Выручил, друг. Спасибо тебе. | You saved me, friend. Thank you.
+== reactions_story_laughter_1 | human/military_3/reactions/story/laughter_1 | vanilla
+0 | Ха-ха-ха. | Ha-ha-ha.
+== reactions_story_laughter_2 | human/military_3/reactions/story/laughter_2 | vanilla
+0 | Ну ты даёшь! | That was a good one!
+== reactions_story_laughter_4 | human/military_3/reactions/story/laughter_4 | vanilla
+0 | Ну ты вообще | You're something else!
+== states_idle_idle_1 | human/military_3/states/idle/idle_1 | vanilla
+0 | Достало. Как меня все достало. | Fed up. I'm so fed up with everything.
+== states_idle_idle_2 | human/military_3/states/idle/idle_2 | vanilla
+0 | Аномалии, мать их! | Anomalies, damn them!
+2.66 | Вот это самое страшное точно. | They're the scariest thing, that's for sure.
+6.04 | Как того сталкера... | Like that stalker...
+7.76 | Как его зажарило! | How he got fried!
+10.32 | А другого по деревьям раскидало. | And another one got scattered over the trees.
+12.96 | Кусками. | In pieces.
+14.92 | Не дай бог. | God forbid.
+16.56 | Лучше на пулю нарваться. | I'd rather catch a bullet.
+== states_idle_idle_3 | human/military_3/states/idle/idle_3 | vanilla
+0 | Вытяну. | I'll pull through.
+1.52 | Зубами удержусь, а вытяну. | I'll hang on by my teeth, but I'll pull through.
+4.8 | Главное, с катушек не слететь, а то всё коту под хвост. | The main thing is not to go off the rails, or it'll all be for nothing.
+== states_idle_idle_4 | human/military_3/states/idle/idle_4 | vanilla
+0 | Лучше б я тот труп не видел. | I wish I'd never seen that body.
+3.14 | Как его тварь разделала! | What that beast did to him!
+7.04 | Что в Зоне творится! | The things that go on in the Zone!
+10.1 | Рассказать бы кому, так не положено. | I'd love to tell someone, but it's not allowed.
+== states_idle_idle_5 | human/military_3/states/idle/idle_5 | vanilla
+0 | Говорят, эти твари по ночам стали на патрули нападать. | They say these creatures have started attacking patrols at night.
+3.46 | Главное, днём между собой грызутся, а ночью собираются в стаи и нас кончают. | In the daytime they fight each other, and at night they gather in packs and finish us off.
+== states_idle_idle_6 | human/military_3/states/idle/idle_6 | vanilla
+0 | За собой тут следить всё время надо. | You have to watch yourself all the time here.
+2.58 | И за другими тоже присматривать. | And keep an eye on the others too.
+4.94 | Аномалии, твари эти поганые... | Anomalies, those filthy beasts...
+8.06 | Крышу рвёт только так. | You lose your mind just like that.
+10.28 | Видали уже. | We've seen it happen.
+== states_idle_idle_7 | human/military_3/states/idle/idle_7 | vanilla
+0 | Я так чувствую, с пяток килограммов я уже тут того. | I can feel I've already lost about five kilos here.
+== states_idle_idle_8 | human/military_3/states/idle/idle_8 | vanilla
+0 | Дичи нормальной в этой долбаной Зоне нет ни хрена. | There's no decent game in this goddamn Zone.
+3.72 | Погано. | Lousy.
+5.44 | Погано. | Lousy.
+== states_idle_idle_9 | human/military_3/states/idle/idle_9 | vanilla
+0 | Эх, мяска бы копченого сейчас. | Eh, some smoked meat would be nice now.
+== states_idle_idle_10 | human/military_3/states/idle/idle_10 | vanilla
+0 | Навернуть бы сейчас гречки с тушенкой. | I'd love to wolf down some buckwheat with stewed meat now.
+3.26 | Да, это я бы на раз. | Yeah, I'd finish it in one go.
+== states_idle_idle_11 | human/military_3/states/idle/idle_11 | vanilla
+0 | Эх, скукотища зеленая. | Eh, I'm bored to death.
+2.63 | Какое тут всё одинаково хреновое. | Everything here is equally shitty.
+== states_idle_idle_12 | human/military_3/states/idle/idle_12 | vanilla
+0 | Эх, и когда ж нас отсюда заберут-то? | Eh, when are they going to get us out of here?
+== states_idle_idle_13 | human/military_3/states/idle/idle_13 | vanilla
+0 | Ничего. Я им так просто не дамся. | It's all right. I won't make it easy for them.
+== states_idle_idle_14 | human/military_3/states/idle/idle_14 | vanilla
+0 | Вот, накачивали нас штабные, накачивали: нет, мол, ничего хуже сталкеров. Ага... | The staff officers kept drilling it into us: there's nothing worse than stalkers. Yeah, right...
+== states_idle_idle_15 | human/military_3/states/idle/idle_15 | vanilla
+0 | Прорвёмся, куда мы денемся. | We'll break through, what else can we do.
+2.98 | Хрен этим тварям, а не наши шкуры. | Those beasts get squat, not our hides.
+5.7 | Лишь бы автомат не клинил, да патронов хватило. | As long as my rifle doesn't jam and there's enough ammo.
+8.94 | А так прорвёмся. | Otherwise, we'll break through.
+== states_idle_idle_20 | human/military_3/states/idle/idle_20 | vanilla
+0 | А интересное кино получается. | This is turning into an interesting movie.
+2.9 | Контракт на два года, так? | A two-year contract, right?
+5.04 | Выслуга премиальная, то-сё. | Service bonus, this and that.
+7.86 | Только не помню я никого, кто эти два года до упора... | Only I don't remember anyone who served those two years to the end...
+11.48 | Ёп! Неужто вляпался? | Shit! Did I really walk into this?
+== states_idle_idle_21 | human/military_3/states/idle/idle_21 | vanilla
+0 | Контракт этот сволочь задрал уже. | I'm sick of this bastard contract.
+2.92 | Пашешь как молодой с последнего призыва. | You slave away like a fresh recruit.
+== states_idle_idle_22 | human/military_3/states/idle/idle_22 | vanilla
+0 | Прут и прут. С двух сторон прут. | They keep coming and coming. From both sides.
+3.2 | Снаружи сталкеры ломятся, а изнутри твари одни чего стоят! | Stalkers push in from outside, and from inside, those beasts alone are bad enough!
+== states_idle_idle_23 | human/military_3/states/idle/idle_23 | vanilla
+0 | Так ведь и без толку все. | And it's all pointless anyway.
+1.72 | Ну, стоим. Ну, вроде как, перекрываем. | So we stand here. We sort of block the way.
+4.88 | А сталкеров всё равно полная Зона. | And the Zone's still full of stalkers.
+7.9 | Откуда только такая куча идиотов берется? | Where do so many idiots come from?
+== states_idle_idle_24 | human/military_3/states/idle/idle_24 | vanilla
+0 | Где опять эти жиртресты со снабжения застряли? Сами, небось, сытые, а мы третий день без горячего. | Where are those fatsos from supply stuck again? They're well fed for sure, and we've had no hot meal for three days.
+== states_loot_loot_bad_1 | human/military_3/states/loot/loot_bad_1 | vanilla
+0 | Хоть бы что-то толковое. | If only there was something useful.
+== states_loot_loot_bad_2 | human/military_3/states/loot/loot_bad_2 | vanilla
+0 | А у этого с трофеями глухо, как в танке. | No luck with trophies on this one, none at all.
+== states_loot_loot_bad_3 | human/military_3/states/loot/loot_bad_3 | vanilla
+0 | М-да. Без выигрыша. | Hm, yeah. No prize.
+== states_loot_loot_begin_1 | human/military_3/states/loot/loot_begin_1 | vanilla
+0 | Сейчас глянем насчет трофеев. | Let's see about trophies.
+== states_loot_loot_begin_2 | human/military_3/states/loot/loot_begin_2 | vanilla
+0 | Интересно, что у этого за пазухой. | I wonder what this one's got under his coat.
+== states_loot_loot_begin_3 | human/military_3/states/loot/loot_begin_3 | vanilla
+0 | Так-так, сейчас глянем. | Well, well, let's see.
+== states_loot_loot_good_1 | human/military_3/states/loot/loot_good_1 | vanilla
+0 | О, это нам пригодится. | Oh, we can use this.
+== states_loot_loot_good_2 | human/military_3/states/loot/loot_good_2 | vanilla
+0 | А ничего, полезная штука. | Not bad, a useful thing.
+== states_loot_loot_good_3 | human/military_3/states/loot/loot_good_3 | vanilla
+0 | Да тут прямо коптёрка! | It's a whole storeroom in here!
+== states_meet_meet_hello_1 | human/military_3/states/meet/meet_hello_1 | vanilla
+0 | Здоров! | Hi there!
+== states_meet_meet_hello_2 | human/military_3/states/meet/meet_hello_2 | vanilla
+0 | Чего тебе? | What do you want?
+== states_meet_meet_hello_3 | human/military_3/states/meet/meet_hello_3 | vanilla
+0 | Ну, я слушаю. | Well, I'm listening.
+== states_meet_meet_hide_weapon_1 | human/military_3/states/meet/meet_hide_weapon_1 | vanilla
+0 | Оружие опусти. | Lower your weapon.
+== states_meet_meet_hide_weapon_2 | human/military_3/states/meet/meet_hide_weapon_2 | vanilla
+0 | Оружие за спину! | Sling your weapon!
+== states_meet_meet_hide_weapon_3 | human/military_3/states/meet/meet_hide_weapon_3 | vanilla
+0 | Спрячь оружие! | Put your weapon away!
+== states_meet_meet_use_no_default_1 | human/military_3/states/meet/meet_use_no_default_1 | vanilla
+0 | У меня нет времени болтать. | I don't have time to chat.
+== states_meet_meet_use_no_default_2 | human/military_3/states/meet/meet_use_no_default_2 | vanilla
+0 | Ничем помочь не могу. | I can't help you.
+== states_meet_meet_use_no_default_3 | human/military_3/states/meet/meet_use_no_default_3 | vanilla
+0 | Оставь меня в покое. | Leave me alone.
+== states_meet_meet_use_no_fight_1 | human/military_3/states/meet/meet_use_no_fight_1 | vanilla
+0 | После поговорим! | We'll talk later!
+== states_meet_meet_use_no_fight_2 | human/military_3/states/meet/meet_use_no_fight_2 | vanilla
+0 | Разговорчики! | Cut the chatter!
+== states_meet_meet_use_no_fight_3 | human/military_3/states/meet/meet_use_no_fight_3 | vanilla
+0 | Нашел время болтать! | Great time for a chat!
+== states_meet_meet_use_no_talk_leader_1 | human/military_3/states/meet/meet_use_no_talk_leader_1 | vanilla
+0 | Сходил бы ты лучше к командиру. | You'd better go to the commander.
+== states_meet_meet_use_no_talk_leader_2 | human/military_3/states/meet/meet_use_no_talk_leader_2 | vanilla
+0 | С вопросами к командиру. | Take your questions to the commander.
+== states_meet_meet_use_no_talk_leader_3 | human/military_3/states/meet/meet_use_no_talk_leader_3 | vanilla
+0 | Мое дело стрелять, а насчет поговорить — это к командиру. | My job is shooting, for talking go to the commander.
+== states_meet_meet_use_no_weapon_1 | human/military_3/states/meet/meet_use_no_weapon_1 | vanilla
+0 | Хочешь говорить — спрячь оружие. | If you want to talk, put your weapon away.
+== states_meet_meet_use_no_weapon_2 | human/military_3/states/meet/meet_use_no_weapon_2 | vanilla
+0 | Разговор будет, как ствол уберешь. | We'll talk when you put the gun away.
+== states_meet_meet_use_no_weapon_3 | human/military_3/states/meet/meet_use_no_weapon_3 | vanilla
+0 | Оружие опусти, тогда поговорим. | Lower your weapon, then we'll talk.
+== states_panic_human_panic_human_1 | human/military_3/states/panic_human/panic_human_1 | vanilla
+0 | Эй, сталкер, не стреляй! | Hey, stalker, don't shoot!
+== states_panic_human_panic_human_2 | human/military_3/states/panic_human/panic_human_2 | vanilla
+0 | Не стреляй в меня! | Don't shoot at me!
+== states_panic_human_panic_human_3 | human/military_3/states/panic_human/panic_human_3 | vanilla
+0 | Мужик! Мужик! | Man! Man!
+== states_panic_human_panic_human_4 | human/military_3/states/panic_human/panic_human_4 | vanilla
+0 | Сталкер, перестань! | Stalker, stop it!
+== states_panic_human_panic_human_5 | human/military_3/states/panic_human/panic_human_5 | vanilla
+0 | Ты чего, сталкер? | What are you doing, stalker?
+== states_panic_human_panic_human_6 | human/military_3/states/panic_human/panic_human_6 | vanilla
+0 | Всё, хватит! | That's it, enough!
+== states_panic_monster_panic_monster_1 | human/military_3/states/panic_monster/panic_monster_1 | vanilla
+0 | А-а-а! Убейте это! Убейте! | Aaah! Kill it! Kill it!
+== states_panic_monster_panic_monster_2 | human/military_3/states/panic_monster/panic_monster_2 | vanilla
+0 | Отвали! Отвали! | Get off! Get off!
+== states_panic_monster_panic_monster_3 | human/military_3/states/panic_monster/panic_monster_3 | vanilla
+0 | Ах, тварь поганая! | Ah, you filthy beast!
+== states_panic_monster_panic_monster_4 | human/military_3/states/panic_monster/panic_monster_4 | vanilla
+0 | Дрянь! Скотина! | Scum! Beast!
+== talk_intros_intro_joke_1 | human/military_3/talk/intros/intro_joke_1 | vanilla
+0 | Был у нас во взводе один, так тот как отмочит! | There was this guy in our platoon, the things he'd come up with!
+3.2 | Вот, например. | For example:
+== talk_intros_intro_joke_2 | human/military_3/talk/intros/intro_joke_2 | vanilla
+0 | Короче, анекдот цивильный. | Anyway, here's a civilian joke.
+== talk_intros_intro_joke_3 | human/military_3/talk/intros/intro_joke_3 | vanilla
+0 | Короче, слушайте. | Anyway, listen.
+== talk_intros_intro_joke_4 | human/military_3/talk/intros/intro_joke_4 | vanilla
+0 | А вот что мне как-то рассказали. | Here's what somebody once told me.
+== talk_intros_intro_music_1 | human/military_3/talk/intros/intro_music_1 | vanilla
+0 | Да, а не сбацать ли чего-нибудь? | Hmm, should I play something?
+== talk_intros_intro_music_2 | human/military_3/talk/intros/intro_music_2 | vanilla
+0 | Эх, скучновато. | Eh, it's a bit boring.
+2.9 | Сейчас сбацаю что-нибудь. | I'll play something now.
+== talk_intros_intro_music_3 | human/military_3/talk/intros/intro_music_3 | vanilla
+0 | Сыграть что-нибудь, что ли? | Maybe I should play something?
+== talk_intros_intro_music_4 | human/military_3/talk/intros/intro_music_4 | vanilla
+0 | Чего бы такого сыграть? | What should I play?
+1.84 | А, вот, пожалуй. | Ah, this one, I guess.
+== talk_intros_intro_music_5 | human/military_3/talk/intros/intro_music_5 | vanilla
+0 | О, народ, зацените. | Hey, everyone, check this out.
+== talk_intros_intro_music_6 | human/military_3/talk/intros/intro_music_6 | vanilla
+0 | Мужики, музыкальная пауза типа. | Guys, it's, like, a music break.
+== talk_jokes_joke_1 | human/military_3/talk/jokes/joke_1 | vanilla
+0 | В военном городке к генералу приходит жена капитана и говорит: | In a garrison town, a captain's wife comes to the general and says:
+3.54 | «Товарищ генерал, я нашла в кармане у мужа лифчик. | "Comrade General, I found a bra in my husband's pocket.
+7.8 | Ну, как мне быть? | What should I do?"
+9.22 | «Давайте мне, я сам разберусь». | "Give it to me, I'll handle it myself."
+11.3 | Вечером генерал возвращается домой. | In the evening the general comes home.
+13.84 | Забытый в кармане лифчик находит жена. | His wife finds the bra he forgot in his pocket.
+16.6 | «Дорогой, ты такой шутник! А я всё думаю, где я его оставила?» | "Darling, you're such a joker! And I kept wondering where I'd left it!"
+== talk_jokes_joke_2 | human/military_3/talk/jokes/joke_2 | vanilla
+0 | Значит, двое рядовых решили подколоть прапора. | So, two privates decide to tease a warrant officer.
+3.7 | «Товарищ прапорщик, а вот что тяжелее: килограмм ваты или килограмм железа?» | "Comrade Warrant Officer, what's heavier: a kilo of cotton wool or a kilo of iron?"
+9.68 | «Ну, конечно, килограмм железа», — говорит прапорщик. | "A kilo of iron, of course," says the warrant officer.
+13.54 | «А вот и неправильно, одинаково!» | "Wrong, they're the same!"
+17.5 | «А я вот сейчас дам тебе по голове сначала килограммом ваты, | "Then I'll hit you on the head first with a kilo of cotton wool,
+21.18 | а потом килограммом железа, а там посмотрим!» | and then with a kilo of iron, and we'll see!"
+== talk_jokes_joke_3 | human/military_3/talk/jokes/joke_3 | vanilla
+0 | Генерал поучает штабных: | A general lectures his staff officers:
+1.66 | «И запомните: очень часто после проверки боем оказывается, что надёжный тыл на самом деле является беззащитной жопой!» | "Remember: when tested in battle, a secure rear very often turns out to be an unprotected ass!"
+== talk_jokes_joke_4 | human/military_3/talk/jokes/joke_4 | vanilla
+0 | Поймали, значит, старого сталкера и допрашивают: | So, they caught an old stalker and are questioning him:
+3.3 | «Люди говорят, у вас автомат есть». | "People say you've got a rifle."
+6.44 | «Брешут люди». | "People lie."
+8.34 | «Люди говорят, у вас пулемёты есть». | "People say you've got machine guns."
+11.54 | «Брешут люди». | "People lie."
+13.6 | «Люди говорят, у вас танки есть». | "People say you've got tanks."
+16.1 | «А вот чего нет, того нет!» | "No, those we really don't have!"
+== talk_jokes_joke_5 | human/military_3/talk/jokes/joke_5 | vanilla
+0 | Столкнулись как-то в небе наш и американский спутники. | Once our satellite and an American one collided in the sky.
+4.12 | Американцы врут, что их спутник был не шпионским, | The Americans lie that theirs wasn't a spy satellite,
+7.36 | а наши врут, что наш спутник был неуправляемым. | and ours lie that our satellite was out of control.
+== talk_jokes_joke_6 | human/military_3/talk/jokes/joke_6 | vanilla
+0 | Прибывает как-то на Кордон к блокпосту генерал | A general arrives at the checkpoint at the Cordon
+2.55 | и спрашивает у одного из срочников: | and asks one of the conscripts:
+4.34 | «Ну, сынок, как служба?» | "Well, son, how's the service?"
+6.34 | «Ничего, товарищ генерал, привыкаю». | "Not bad, Comrade General, I'm getting used to it."
+8.76 | «Представь, солдат, ведь ты теперь защищаешь людей от Зоны! | "Just think, soldier, you're now protecting people from the Zone!
+12.78 | Как сюда попал? По собственному желанию?» | How did you get here? Did you volunteer?"
+15.86 | «Ну, я согласен, что людей надо от Зоны беречь». | "Well, I agree that people should be protected from the Zone."
+18.88 | Генерал улыбается: | The general smiles:
+20.11 | «Какой сознательный солдат попался!» | "What a responsible soldier!"
+22.44 | «А то! | "You bet!
+23.62 | Я и военкому сто раз говорил: | I told the recruiter a hundred times too:
+25.9 | нечего мне в Зоне делать! | I've got no business in the Zone!
+27.61 | А он, сука...» | But he, that bitch..."
+== talk_jokes_joke_7 | human/military_3/talk/jokes/joke_7 | vanilla
+0 | Проходит как-то прапор медкомиссию. | A warrant officer is having his medical.
+2.44 | Врач-глазник ему: | The eye doctor says:
+3.84 | «Левый глаз закрой. | "Close your left eye.
+5.2 | Какие буквы видишь?» | What letters do you see?"
+6.84 | Прапор молчит. | The warrant officer says nothing.
+8.4 | Ему опять: | Again:
+9.26 | «Левый глаз, говорю, закрой. | "Close your left eye, I said.
+11.14 | Какие буквы?» | What letters?"
+12.24 | Прапор молчит. | The warrant officer says nothing.
+13.88 | Доктор не врубается: | The doctor doesn't get it:
+14.96 | «Ты что, вообще слепой?» | "Are you completely blind?"
+16.76 | «Не, доктор, не слепой. | "No, doctor, I'm not blind.
+19.08 | Эти самые вижу чётко. | I see those things clearly.
+20.54 | Только не помню, как называются». | I just don't remember what they're called."
+== talk_jokes_joke_8 | human/military_3/talk/jokes/joke_8 | vanilla
+0 | Дрючит, короче, командир блокпоста срочника по уставу караульной службы: | So, a checkpoint commander is drilling a conscript on guard duty:
+4.18 | «Слушай сюда, Иванов! | "Listen here, Ivanov!
+5.98 | Стоишь ты, значит, на посту ночью. | You're standing guard at night.
+8.24 | Вдруг видишь, к тебе что-то тёмное подползает. | Suddenly you see something dark crawling towards you.
+11.58 | Твои действия! | What do you do?"
+12.88 | «Так это... вас, товарищ командир, домой отнесу». | "Well... I'll carry you home, Comrade Commander."
+== talk_jokes_joke_9 | human/military_3/talk/jokes/joke_9 | vanilla
+0 | Говорит как-то генерал рядовому: | A general says to a private:
+2.73 | «Я так вижу, рядовой, ты что-то охрененно умный!» | "I see you're awfully damn smart, Private!"
+6.56 | Тот такой: «Кто, я? Ну так не я же!» | And he goes: "Who, me? No, not me!"
+== talk_jokes_joke_10 | human/military_3/talk/jokes/joke_10 | vanilla
+0 | Приехал, значит, новый полкан на часть. | So, a new colonel arrives at the unit.
+2.38 | То да сё, перекур, он с офицерами в курилку, ну и там анекдот рассказал. | This and that, a smoke break, he goes to the smoking area with the officers and tells a joke.
+7.18 | Все смеются, а один летёха нет. | Everyone laughs, except one lieutenant.
+10.7 | Он ему и говорит: «Слышь, лейтенант, всем смешно, а тебе нет?» | He says: "Hey, Lieutenant, everyone finds it funny, and you don't?"
+15.38 | «Так я не из вашей части, товарищ полковник». | "I'm not from your unit, Comrade Colonel."
+== talk_jokes_joke_11 | human/military_3/talk/jokes/joke_11 | vanilla
+0 | Салабон в вещёвке жалуется: | A greenhorn complains at the clothing store:
+1.64 | «Товарищ прапорщик, а чё мне фигню какую-то выдали? | "Comrade Warrant Officer, why did they give me this junk?
+4.44 | Штаны до колен, рубаха болтается, | Trousers to the knees, the shirt hangs loose,
+6.52 | а рукава короткие, берцы вон сами слетают. | the sleeves are short, and the boots fall off.
+9.2 | Я тут в зеркало посмотрелся. | I looked at myself in the mirror
+11.52 | и страшно стало!» | and got scared!"
+12.68 | А прапор ему: | And the warrant officer:
+13.8 | «Всё путём, солдат, всё как надо! | "It's all fine, soldier, all as it should be!
+16.48 | Запомни, мы должны внушать врагу что? | Remember, what must we inspire in the enemy?
+19.82 | Правильно, страх!» | That's right, fear!"
+== talk_jokes_joke_12 | human/military_3/talk/jokes/joke_12 | vanilla
+0 | Пришёл вертолётчик на медкомиссию. | A helicopter pilot comes for his medical.
+2 | Ну, раздели его, осматривают, потом начали расспрашивать, а он, значит, отвечает: | They undress and examine him, then they start asking questions, and he answers:
+6.7 | «Рост — 190, вес — 102, спирометрия... | "Height 190, weight 102, spirometry...
+10.66 | А это чё за фигня?» | What the hell is that?"
+12.3 | «Ну, выдуваешь ты сколько?» | "Well, how much do you blow?"
+14.24 | «Да литр-два». | "About a litre or two."
+15.62 | «Странно, маловато что-то. | "Strange, that's not much.
+17.36 | Да и в карточке написано четыре». | And your file says four."
+19.54 | «Так это... Четыре — только по праздникам!» | "Well... Four is only on holidays!"

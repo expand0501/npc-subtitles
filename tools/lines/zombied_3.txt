@@ -1,0 +1,48 @@
+# NPC Subtitles source text: voice set zombied_3 (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== fight_attack_attack_2 | human/zombied_3/fight/attack/attack_2 | vanilla
+0 | УРА! | Hurrah!
+== fight_attack_attack_7 | human/zombied_3/fight/attack/attack_7 | vanilla
+0 | Мальцы, вперёд! | Lads, forward!
+== fight_attack_script_attack_2 | human/zombied_3/fight/attack/script_attack_2 | vanilla
+0 | УРА! | Hurrah!
+== fight_attack_script_attack_7 | human/zombied_3/fight/attack/script_attack_7 | vanilla
+0 | Мальцы, вперёд! | Lads, forward!
+== states_idle_idle_4 | human/zombied_3/states/idle/idle_4 | vanilla
+0 | Болит, болит, болит. | It hurts, it hurts, it hurts.
+== states_idle_idle_5 | human/zombied_3/states/idle/idle_5 | vanilla
+0 | Дед, а мы скоро вернёмся. | Grandpa, we'll be back soon.
+2.41 | И не переживай, Медведик, ладно? | And don't you worry, little bear, okay?
+== states_idle_idle_7 | human/zombied_3/states/idle/idle_7 | vanilla
+0 | Вышли, доченька, в ночь. | We went out into the night, sweetheart.
+2.34 | Эх, прости, скоро папа вернётся. | Ah, forgive me, daddy will be back soon.
+== states_idle_idle_8 | human/zombied_3/states/idle/idle_8 | vanilla
+0 | Доченька, какая большая стала, скоро папа вернется. | Sweetheart, how big you've got, daddy will be back soon.
+== states_idle_idle_9 | human/zombied_3/states/idle/idle_9 | vanilla
+0 | Ой, блин, не надо, блин, не надо, блин. | Oh, damn, don't, damn, don't, damn.
+== states_idle_idle_11 | human/zombied_3/states/idle/idle_11 | vanilla
+0 | Зона, зона, стой! | Zone, Zone, stop!
+== states_idle_idle_12 | human/zombied_3/states/idle/idle_12 | vanilla
+0 | Болит, болит, болит. | It hurts, it hurts, it hurts.
+== states_idle_idle_13 | human/zombied_3/states/idle/idle_13 | vanilla
+0 | Скоро я знаю, где была я и дома. | Soon, I know, where I was, and I'm home.
+== states_idle_idle_14 | human/zombied_3/states/idle/idle_14 | vanilla
+0 | Ищи артефакты, ищи артефакты, ищи артефакты побольше. | Find artefacts, find artefacts, find more artefacts.
+== states_idle_idle_15 | human/zombied_3/states/idle/idle_15 | vanilla
+0 | А ночи как светятся, э-э-э, э-э-э, красиво, как солнце, э-э-э, только холодно. | And how the nights glow, uh, uh, beautiful, like the sun, uh, uh, only cold.
+== states_idle_idle_16 | human/zombied_3/states/idle/idle_16 | vanilla
+0 | Ещё немного, и домой. | Just a bit more, and home.
+5.36 | Вот только найти дорогу. | If only I could find the way.
+== states_idle_idle_17 | human/zombied_3/states/idle/idle_17 | vanilla
+0 | Любит, а не любит. | Loves me, loves me not.
+4.7 | Любит, а не любит. | Loves me, loves me not.
+== states_rising_rising_1 | human/zombied_3/states/rising/rising_1 | vanilla
+0 | Давай, давай! | Go, go!
+== states_rising_rising_2 | human/zombied_3/states/rising/rising_2 | vanilla
+0 | Вставай! Вставай! | Get up! Get up!
+== states_rising_rising_3 | human/zombied_3/states/rising/rising_3 | vanilla
+0 | Вставай! Вставай! | Get up! Get up!
+== states_rising_rising_4 | human/zombied_3/states/rising/rising_4 | vanilla
+0 | Пойдем. Пойдем. | Let's go. Let's go.

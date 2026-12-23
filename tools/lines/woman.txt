@@ -1,0 +1,380 @@
+# NPC Subtitles source text: voice set woman (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== fight_attack_attack_1 | human/woman/fight/attack/attack_1 | vanilla
+0 | УРА! | Hurrah!
+== fight_attack_attack_4 | human/woman/fight/attack/attack_4 | vanilla
+0 | За мной! | Follow me!
+== fight_attack_attack_5 | human/woman/fight/attack/attack_5 | vanilla
+0 | Сюда! | Over here!
+== fight_attack_attack_many_1 | human/woman/fight/attack/attack_many_1 | vanilla
+0 | А вот они! | And there they are!
+== fight_attack_attack_many_2 | human/woman/fight/attack/attack_many_2 | vanilla
+0 | Надо зарядить! | Time to reload!
+== fight_attack_attack_many_3 | human/woman/fight/attack/attack_many_3 | vanilla
+0 | Они явно направляются сюда. | They're clearly heading this way.
+== fight_attack_attack_many_4 | human/woman/fight/attack/attack_many_4 | vanilla
+0 | Пошли, пошли! | Go, go!
+== fight_attack_attack_many_5 | human/woman/fight/attack/attack_many_5 | vanilla
+0 | А вот и остальные пожаловали. | And here come the rest.
+== fight_attack_attack_one_1 | human/woman/fight/attack/attack_one_1 | vanilla
+0 | Вот он! | There he is!
+== fight_attack_attack_one_2 | human/woman/fight/attack/attack_one_2 | vanilla
+0 | «Пошли повеселимся!» | "Let's have some fun!"
+== fight_attack_attack_one_3 | human/woman/fight/attack/attack_one_3 | vanilla
+0 | Действуем! | Let's get to it!
+== fight_attack_attack_one_4 | human/woman/fight/attack/attack_one_4 | vanilla
+0 | Пошли. | Let's go.
+== fight_attack_attack_one_5 | human/woman/fight/attack/attack_one_5 | vanilla
+0 | За мной! | Follow me!
+== fight_backup_backup_1 | human/woman/fight/backup/backup_1 | vanilla
+0 | Вот. | There.
+== fight_backup_backup_2 | human/woman/fight/backup/backup_2 | vanilla
+0 | Вот так! | That's it!
+== fight_backup_backup_3 | human/woman/fight/backup/backup_3 | vanilla
+0 | Возьми это. | Take this.
+== fight_backup_backup_4 | human/woman/fight/backup/backup_4 | vanilla
+0 | Вот так! | That's it!
+== fight_cover_fire_cover_fire_1 | human/woman/fight/cover_fire/cover_fire_1 | vanilla
+0 | Иди вперёд, друг. | Go ahead, friend.
+== fight_cover_fire_cover_fire_2 | human/woman/fight/cover_fire/cover_fire_2 | vanilla
+0 | Я останусь и буду держать оборону. | I'll stay and hold the line.
+== fight_cover_fire_cover_fire_3 | human/woman/fight/cover_fire/cover_fire_3 | vanilla
+0 | Готов? | Ready?
+1 | Вперёд! | Forward!
+== fight_cover_fire_cover_fire_4 | human/woman/fight/cover_fire/cover_fire_4 | vanilla
+0 | Давай, быстрее! | Go, faster!
+== fight_cover_fire_cover_fire_5 | human/woman/fight/cover_fire/cover_fire_5 | vanilla
+0 | «Я остаюсь здесь, а вы идите». | "I'm staying here, you go."
+== fight_cover_fire_cover_fire_6 | human/woman/fight/cover_fire/cover_fire_6 | vanilla
+0 | Вперёд! | Forward!
+== fight_cover_fire_cover_fire_7 | human/woman/fight/cover_fire/cover_fire_7 | vanilla
+0 | Я останусь и буду держать оборону. | I'll stay and hold the line.
+== fight_cover_fire_cover_fire_8 | human/woman/fight/cover_fire/cover_fire_8 | vanilla
+0 | Быстрее! | Faster!
+== fight_detour_detour_1 | human/woman/fight/detour/detour_1 | vanilla
+0 | Прикрой! | Cover me!
+== fight_detour_detour_2 | human/woman/fight/detour/detour_2 | vanilla
+0 | Прикрой! | Cover me!
+== fight_detour_detour_3 | human/woman/fight/detour/detour_3 | vanilla
+0 | Прикрой! | Cover me!
+== fight_detour_detour_4 | human/woman/fight/detour/detour_4 | vanilla
+0 | Я перезаряжу, прикрой меня. | I'll reload, cover me.
+== fight_detour_detour_5 | human/woman/fight/detour/detour_5 | vanilla
+0 | Я перезаряжу, прикрой меня! | I'll reload, cover me!
+== fight_detour_detour_6 | human/woman/fight/detour/detour_6 | vanilla
+0 | Я перезаряжу, прикрой меня! | I'll reload, cover me!
+== fight_enemy_enemy_1 | human/woman/fight/enemy/enemy_1 | vanilla
+0 | Берегись! | Look out!
+== fight_enemy_enemy_2 | human/woman/fight/enemy/enemy_2 | vanilla
+0 | Берегись! | Look out!
+== fight_enemy_enemy_3 | human/woman/fight/enemy/enemy_3 | vanilla
+0 | Сзади! | Behind!
+== fight_enemy_enemy_4 | human/woman/fight/enemy/enemy_4 | vanilla
+0 | Сзади! | Behind!
+== fight_enemy_enemy_5 | human/woman/fight/enemy/enemy_5 | vanilla
+0 | Спасайся! | Save yourself!
+== fight_enemy_enemy_6 | human/woman/fight/enemy/enemy_6 | vanilla
+0 | Спасайся! | Save yourself!
+== fight_enemy_enemy_7 | human/woman/fight/enemy/enemy_7 | vanilla
+0 | Чёрт! | Damn!
+== fight_enemy_enemy_8 | human/woman/fight/enemy/enemy_8 | vanilla
+0 | Что происходит? | What's going on?
+== fight_enemy_enemy_9 | human/woman/fight/enemy/enemy_9 | vanilla
+0 | Что случилось? | What happened?
+== fight_enemy_down_enemy_down_1 | human/woman/fight/enemy_down/enemy_down_1 | vanilla
+0 | Один готов! | One down!
+== fight_enemy_down_enemy_down_2 | human/woman/fight/enemy_down/enemy_down_2 | vanilla
+0 | Один готов! | One down!
+== fight_enemy_down_enemy_down_3 | human/woman/fight/enemy_down/enemy_down_3 | vanilla
+0 | Ха, готово! | Ha, done!
+== fight_enemy_down_enemy_down_4 | human/woman/fight/enemy_down/enemy_down_4 | vanilla
+0 | Ха, готово! | Ha, done!
+== fight_enemy_down_enemy_down_5 | human/woman/fight/enemy_down/enemy_down_5 | vanilla
+0 | Он мертв! | He's dead!
+== fight_enemy_down_enemy_down_6 | human/woman/fight/enemy_down/enemy_down_6 | vanilla
+0 | Какая нелепая смерть! | What a ridiculous death!
+== fight_enemy_hit_enemy_hit_1 | human/woman/fight/enemy_hit/enemy_hit_1 | vanilla
+0 | Да. | Yes...
+== fight_enemy_hit_enemy_hit_2 | human/woman/fight/enemy_hit/enemy_hit_2 | vanilla
+0 | Ха, готово! | Ha, done!
+== fight_enemy_hit_enemy_hit_3 | human/woman/fight/enemy_hit/enemy_hit_3 | vanilla
+0 | Отлично поймал! | Nice catch!
+== fight_enemy_hit_enemy_hit_4 | human/woman/fight/enemy_hit/enemy_hit_4 | vanilla
+0 | Ха, готово! | Ha, done!
+== fight_enemy_hit_enemy_hit_5 | human/woman/fight/enemy_hit/enemy_hit_5 | vanilla
+0 | Да. | Yes...
+== fight_enemy_hit_enemy_hit_6 | human/woman/fight/enemy_hit/enemy_hit_6 | vanilla
+0 | Ха, готово! | Ha, done!
+== fight_fire_fire_1 | human/woman/fight/fire/fire_1 | vanilla
+0 | Вот. | There.
+== fight_fire_fire_2 | human/woman/fight/fire/fire_2 | vanilla
+0 | Вот так! | That's it!
+== fight_fire_fire_3 | human/woman/fight/fire/fire_3 | vanilla
+0 | Возьми это. | Take this.
+== fight_fire_fire_4 | human/woman/fight/fire/fire_4 | vanilla
+0 | Вот так! | That's it!
+== fight_friend_hitted_hit_friend_1 | human/woman/fight/friend_hitted/hit_friend_1 | vanilla
+0 | О, нет! | Oh, no!
+== fight_friend_hitted_hit_friend_2 | human/woman/fight/friend_hitted/hit_friend_2 | vanilla
+0 | О боже! | Oh God!
+== fight_friend_hitted_hit_friend_3 | human/woman/fight/friend_hitted/hit_friend_3 | vanilla
+0 | О, нет! | Oh, no!
+== fight_friendly_fire_friendly_fire_1 | human/woman/fight/friendly_fire/friendly_fire_1 | vanilla
+0 | Осторожно! | Careful!
+== fight_friendly_fire_friendly_fire_2 | human/woman/fight/friendly_fire/friendly_fire_2 | vanilla
+0 | Осторожно! | Careful!
+== fight_friendly_fire_friendly_fire_3 | human/woman/fight/friendly_fire/friendly_fire_3 | vanilla
+0 | Осторожно! | Careful!
+== fight_friendly_fire_friendly_fire_4 | human/woman/fight/friendly_fire/friendly_fire_4 | vanilla
+0 | Осторожно! | Careful!
+== fight_grenade_grenade_1 | human/woman/fight/grenade/grenade_1 | vanilla
+0 | Берегись! | Look out!
+== fight_grenade_grenade_2 | human/woman/fight/grenade/grenade_2 | vanilla
+0 | В укрытие! | Take cover!
+== fight_grenade_grenade_3 | human/woman/fight/grenade/grenade_3 | vanilla
+0 | Ложись! | Get down!
+== fight_grenade_grenade_4 | human/woman/fight/grenade/grenade_4 | vanilla
+0 | Бегите! | Run!
+== fight_searching_enemy_enemy_lost_1 | human/woman/fight/searching_enemy/enemy_lost_1 | vanilla
+0 | Чёрт! | Damn!
+== fight_searching_enemy_enemy_lost_2 | human/woman/fight/searching_enemy/enemy_lost_2 | vanilla
+0 | Туда! | That way!
+== fight_searching_enemy_enemy_lost_3 | human/woman/fight/searching_enemy/enemy_lost_3 | vanilla
+0 | Туда! | That way!
+== fight_searching_enemy_enemy_lost_4 | human/woman/fight/searching_enemy/enemy_lost_4 | vanilla
+0 | Это хреново. | This is crap.
+== fight_searching_enemy_enemy_lost_5 | human/woman/fight/searching_enemy/enemy_lost_5 | vanilla
+0 | Не может быть! | It can't be!
+== fight_searching_enemy_enemy_lost_6 | human/woman/fight/searching_enemy/enemy_lost_6 | vanilla
+0 | Интересно, куда это он? | I wonder where he's going?
+== fight_searching_enemy_search_1 | human/woman/fight/searching_enemy/search_1 | vanilla
+0 | «Он должен быть здесь!» | "He must be here!"
+== fight_searching_enemy_search_2 | human/woman/fight/searching_enemy/search_2 | vanilla
+0 | Он здесь! | He's here!
+== fight_searching_enemy_search_3 | human/woman/fight/searching_enemy/search_3 | vanilla
+0 | Эй, смотри, что он там оставил. | Hey, look what he left there.
+== fight_searching_enemy_search_4 | human/woman/fight/searching_enemy/search_4 | vanilla
+0 | Вот он! | There he is!
+== fight_searching_enemy_search_5 | human/woman/fight/searching_enemy/search_5 | vanilla
+0 | — Он там! | He's over there!
+== fight_searching_enemy_search_6 | human/woman/fight/searching_enemy/search_6 | vanilla
+0 | Вон он! | There he is!
+== fight_threat_threat_close_1 | human/woman/fight/threat/threat_close_1 | vanilla
+0 | Я тебя убью! | I'll kill you!
+== fight_threat_threat_close_2 | human/woman/fight/threat/threat_close_2 | vanilla
+0 | Стоять! | Freeze!
+== fight_threat_threat_close_3 | human/woman/fight/threat/threat_close_3 | vanilla
+0 | Ага. | Yeah.
+0.84 | Давай, подходи. | Come on, come closer.
+== fight_threat_threat_close_5 | human/woman/fight/threat/threat_close_5 | vanilla
+0 | Я тебя убью! | I'll kill you!
+== fight_threat_threat_distant_1 | human/woman/fight/threat/threat_distant_1 | vanilla
+0 | Стоять! | Freeze!
+== fight_threat_threat_distant_2 | human/woman/fight/threat/threat_distant_2 | vanilla
+0 | Я тебя убью! | I'll kill you!
+== fight_threat_threat_distant_3 | human/woman/fight/threat/threat_distant_3 | vanilla
+0 | Напишу тебе на надгробии. | I'll write it on your headstone.
+1.44 | Какая нелепая смерть. | What a ridiculous death.
+== fight_threat_threat_distant_4 | human/woman/fight/threat/threat_distant_4 | vanilla
+0 | Он мертв. | He's dead.
+0.74 | Я позабочусь об этом. | I'll take care of it.
+== fight_threat_threat_distant_5 | human/woman/fight/threat/threat_distant_5 | vanilla
+0 | Похороним его здесь? | Shall we bury him here?
+== fight_tolls_tolls_1 | human/woman/fight/tolls/tolls_1 | vanilla
+0 | Нас обстреливают! | We're being shot at!
+== fight_tolls_tolls_2 | human/woman/fight/tolls/tolls_2 | vanilla
+0 | Нет! Нееет! | No! Nooo!
+== fight_tolls_tolls_3 | human/woman/fight/tolls/tolls_3 | vanilla
+0 | Нет. | No.
+== fight_tolls_tolls_4 | human/woman/fight/tolls/tolls_4 | vanilla
+0 | Нас обстреливают! | We're being shot at!
+== help_wounded_kill_wounded_1 | human/woman/help/wounded/kill_wounded_1 | vanilla
+0 | Последнее желание есть? | Any last wish?
+== help_wounded_kill_wounded_2 | human/woman/help/wounded/kill_wounded_2 | vanilla
+0 | Я даже не скажу тебе заткнуться. | I won't even tell you to shut up.
+== help_wounded_kill_wounded_3 | human/woman/help/wounded/kill_wounded_3 | vanilla
+0 | Конец последней надежде. | The end of the last hope.
+== help_wounded_medkit_1 | human/woman/help/wounded/medkit_1 | vanilla
+0 | Возьми аптечку. | Take a medkit.
+== help_wounded_medkit_2 | human/woman/help/wounded/medkit_2 | vanilla
+0 | Вот, держи аптечку. | Here, take a medkit.
+== help_wounded_medkit_3 | human/woman/help/wounded/medkit_3 | vanilla
+0 | На вот, подлечись. | Here, patch yourself up.
+== help_wounded_heavy_help_3 | human/woman/help/wounded_heavy/help_3 | vanilla
+0 | Больно! | It hurts!
+== help_wounded_heavy_help_5 | human/woman/help/wounded_heavy/help_5 | vanilla
+0 | На помощь! | Help!
+== help_wounded_heavy_help_7 | human/woman/help/wounded_heavy/help_7 | vanilla
+0 | Пожалуйста! | Please!
+== help_wounded_heavy_help_9 | human/woman/help/wounded_heavy/help_9 | vanilla
+0 | Больно! | It hurts!
+== help_wounded_heavy_help_12 | human/woman/help/wounded_heavy/help_12 | vanilla
+0 | Помоги мне! | Help me!
+== help_wounded_thanx_thanx_1 | human/woman/help/wounded_thanx/thanx_1 | vanilla
+0 | Окей, всё будет в порядке. | Okay, everything will be fine.
+== help_wounded_thanx_thanx_2 | human/woman/help/wounded_thanx/thanx_2 | vanilla
+0 | Окей. | Okay.
+== help_wounded_thanx_thanx_3 | human/woman/help/wounded_thanx/thanx_3 | vanilla
+0 | А-а-а... Ладно. | Ah... All right.
+== help_wounded_thanx_thanx_4 | human/woman/help/wounded_thanx/thanx_4 | vanilla
+0 | Окей. | Okay.
+== reactions_box_box_1 | human/woman/reactions/box/box_1 | vanilla
+0 | Ты взял это у меня. | You took that from me.
+== reactions_box_box_2 | human/woman/reactions/box/box_2 | vanilla
+0 | Чёрт бы меня побрал, я не верю! | Damn me, I don't believe it!
+== reactions_box_box_3 | human/woman/reactions/box/box_3 | vanilla
+0 | Брутально. | Brutal.
+== reactions_joke_reaction_joke_1 | human/woman/reactions/joke/reaction_joke_1 | vanilla
+0 | Хоть раз у тебя были свежие мысли? | Have you ever had a fresh idea?
+== reactions_joke_reaction_joke_2 | human/woman/reactions/joke/reaction_joke_2 | vanilla
+0 | Ну ты и пошлый тип. | You're such a vulgar type.
+== reactions_joke_reaction_joke_3 | human/woman/reactions/joke/reaction_joke_3 | vanilla
+0 | Да что с тебя еще возьмешь? | What else can one expect from you?
+== reactions_joke_reaction_joke_4 | human/woman/reactions/joke/reaction_joke_4 | vanilla
+0 | Дам один совет. Никому этого не говори. | A word of advice. Don't tell that to anyone.
+== reactions_joke_reaction_joke_5 | human/woman/reactions/joke/reaction_joke_5 | vanilla
+0 | Это на тебя похоже. | That's just like you.
+== reactions_joke_reaction_joke_6 | human/woman/reactions/joke/reaction_joke_6 | vanilla
+0 | Понятно. | I see.
+== reactions_music_reaction_music_1 | human/woman/reactions/music/reaction_music_1 | vanilla
+0 | Ну и ну. | Well, well.
+== reactions_music_reaction_music_4 | human/woman/reactions/music/reaction_music_4 | vanilla
+0 | Потрясающе! | Amazing!
+== reactions_music_reaction_music_5 | human/woman/reactions/music/reaction_music_5 | vanilla
+0 | Классно. | Cool.
+== reactions_music_reaction_music_6 | human/woman/reactions/music/reaction_music_6 | vanilla
+0 | Мило. | Sweet.
+== reactions_music_reaction_music_7 | human/woman/reactions/music/reaction_music_7 | vanilla
+0 | Мило. | Sweet.
+== reactions_music_reaction_music_8 | human/woman/reactions/music/reaction_music_8 | vanilla
+0 | Ты голубей распугаешь. | You'll scare off the pigeons.
+== reactions_music_reaction_music_9 | human/woman/reactions/music/reaction_music_9 | vanilla
+0 | Не могу припомнить, когда я в последний раз... | I can't remember the last time I...
+2.82 | Впрочем, неважно. | Anyway, never mind.
+== reactions_story_laughter_1 | human/woman/reactions/story/laughter_1 | vanilla
+0 | Ага. | Aha.
+== reactions_story_laughter_2 | human/woman/reactions/story/laughter_2 | vanilla
+0 | Отлично! | Excellent!
+== reactions_story_laughter_6 | human/woman/reactions/story/laughter_6 | vanilla
+0 | Класс! | Great!
+== states_idle_idle_1 | human/woman/states/idle/idle_1 | vanilla
+0 | Я уже ничего не чувствую. | I don't feel anything any more.
+== states_idle_idle_2 | human/woman/states/idle/idle_2 | vanilla
+0 | Когда всё это кончится, тогда ты... | When all this is over, then you...
+2.1 | Да зачем мечтать? | Oh, why dream?
+== states_idle_idle_3 | human/woman/states/idle/idle_3 | vanilla
+0 | Иногда мне снится сыр. | Sometimes I dream about cheese.
+== states_idle_idle_4 | human/woman/states/idle/idle_4 | vanilla
+0 | Когда все кончится, найду себе парня. | When it's all over, I'll find myself a boyfriend.
+== states_idle_idle_5 | human/woman/states/idle/idle_5 | vanilla
+0 | Вот бы начать все сначала. | If only I could start all over again.
+== states_idle_idle_6 | human/woman/states/idle/idle_6 | vanilla
+0 | Никак не пойму, как вам так долго удалось выжить? | I can't understand how you've managed to survive so long.
+== states_idle_idle_7 | human/woman/states/idle/idle_7 | vanilla
+0 | Умираю от голода! | I'm starving to death!
+== states_idle_idle_8 | human/woman/states/idle/idle_8 | vanilla
+0 | Сама не знаю, зачем я с вами связалась. | I don't know why I got mixed up with you.
+== states_idle_idle_9 | human/woman/states/idle/idle_9 | vanilla
+0 | Что-то, к чему я так и не привыкла. | Something I never got used to.
+== states_idle_idle_10 | human/woman/states/idle/idle_10 | vanilla
+0 | Я голодная, как собака. | I'm as hungry as a dog.
+== states_idle_idle_11 | human/woman/states/idle/idle_11 | vanilla
+0 | Я съела что-то не то. | I ate something that didn't agree with me.
+== states_idle_idle_12 | human/woman/states/idle/idle_12 | vanilla
+0 | Мне сдаётся, что всё идёт только хуже и хуже. | It seems to me things are only getting worse and worse.
+== states_idle_idle_13 | human/woman/states/idle/idle_13 | vanilla
+0 | Не помню, когда я в последний раз принимала душ. | I can't remember the last time I took a shower.
+3.12 | Когда-нибудь это будет просто дурной сон. | One day this will just be a bad dream.
+== states_idle_idle_14 | human/woman/states/idle/idle_14 | vanilla
+0 | Я уже не мечтаю. | I don't dream any more.
+== states_idle_idle_15 | human/woman/states/idle/idle_15 | vanilla
+0 | Не могу избавиться от этого мотива. | I can't get this tune out of my head.
+== states_idle_idle_17 | human/woman/states/idle/idle_17 | vanilla
+0 | Брось таращиться на меня. | Stop staring at me.
+== states_panic_human_panic_human_1 | human/woman/states/panic_human/panic_human_1 | vanilla
+0 | Не стреляйте! | Don't shoot!
+== states_panic_human_panic_human_2 | human/woman/states/panic_human/panic_human_2 | vanilla
+0 | Не надо! | Don't!
+== states_panic_human_panic_human_3 | human/woman/states/panic_human/panic_human_3 | vanilla
+0 | Не трогайте меня! | Don't touch me!
+== states_panic_human_panic_human_4 | human/woman/states/panic_human/panic_human_4 | vanilla
+0 | Чего ты хочешь? | What do you want?
+== states_panic_human_panic_human_5 | human/woman/states/panic_human/panic_human_5 | vanilla
+0 | Хватит! | Enough!
+== states_panic_monster_panic_monster_4 | human/woman/states/panic_monster/panic_monster_4 | vanilla
+0 | Нет! Нееет! | No! Nooo!
+== states_panic_monster_panic_monster_5 | human/woman/states/panic_monster/panic_monster_5 | vanilla
+0 | Нет. | No.
+== states_panic_monster_panic_monster_6 | human/woman/states/panic_monster/panic_monster_6 | vanilla
+0 | Нет. | No.
+== states_panic_monster_panic_monster_7 | human/woman/states/panic_monster/panic_monster_7 | vanilla
+0 | А, нет! | Ah, no!
+== talk_intros_intro_music_1 | human/woman/talk/intros/intro_music_1 | vanilla
+0 | Не могу избавиться от этого мотива. | I can't get this tune out of my head.
+== talk_use_abuse_1 | human/woman/talk/use/abuse_1 | vanilla
+0 | Вали отсюда к черту! | Get the hell out of here!
+== talk_use_abuse_2 | human/woman/talk/use/abuse_2 | vanilla
+0 | Это ерунда! | That's nonsense!
+== talk_use_abuse_3 | human/woman/talk/use/abuse_3 | vanilla
+0 | Вали отсюда к черту! | Get the hell out of here!
+== talk_use_no_default_1 | human/woman/talk/use/no_default_1 | vanilla
+0 | Сыта по горло твоим бормотанием. | I've had it up to here with your mumbling.
+== talk_use_no_default_2 | human/woman/talk/use/no_default_2 | vanilla
+0 | Не поняла. Что-что? | I didn't get that. What?
+== talk_use_no_default_3 | human/woman/talk/use/no_default_3 | vanilla
+0 | Мне это принять на свой счёт? | Should I take that personally?
+== talk_use_no_default_4 | human/woman/talk/use/no_default_4 | vanilla
+0 | Говори понятнее. | Speak more clearly.
+== talk_use_no_default_5 | human/woman/talk/use/no_default_5 | vanilla
+0 | Зачем продолжать? | Why go on?
+== talk_use_no_fight_1 | human/woman/talk/use/no_fight_1 | vanilla
+0 | Не видишь, я занята. | Can't you see I'm busy.
+== talk_use_no_fight_2 | human/woman/talk/use/no_fight_2 | vanilla
+0 | Извини. | Sorry.
+== talk_use_no_fight_3 | human/woman/talk/use/no_fight_3 | vanilla
+0 | С дороги! | Out of the way!
+== talk_use_no_fight_4 | human/woman/talk/use/no_fight_4 | vanilla
+0 | Лучше заряди! | You'd better reload!
+== talk_use_no_fight_5 | human/woman/talk/use/no_fight_5 | vanilla
+0 | «Какой смысл?» | "What's the point?"
+== talk_use_no_fight_6 | human/woman/talk/use/no_fight_6 | vanilla
+0 | Не видишь, я занята. | Can't you see I'm busy.
+== talk_use_no_weapon_1 | human/woman/talk/use/no_weapon_1 | vanilla
+0 | Ну, и что теперь? | Well, and what now?
+== talk_use_no_weapon_2 | human/woman/talk/use/no_weapon_2 | vanilla
+0 | Эй, поосторожнее! | Hey, careful!
+== talk_use_no_weapon_3 | human/woman/talk/use/no_weapon_3 | vanilla
+0 | Смотри, что делаешь. | Watch what you're doing.
+== talk_use_no_weapon_4 | human/woman/talk/use/no_weapon_4 | vanilla
+0 | Что это? | What's that?
+1.36 | Подожди, опусти это назад. | Wait, put it back down.
+== talk_use_no_weapon_5 | human/woman/talk/use/no_weapon_5 | vanilla
+0 | Чем же я это заслужила? | What did I do to deserve this?
+== talk_use_no_weapon_6 | human/woman/talk/use/no_weapon_6 | vanilla
+0 | Хватит, ты меня убьёшь. | Stop it, you'll kill me.
+== talk_use_no_weapon_7 | human/woman/talk/use/no_weapon_7 | vanilla
+0 | Прекрати! | Stop it!
+== threat_back_off_backoff_1 | human/woman/threat/back_off/backoff_1 | vanilla
+0 | Кого-нибудь ждём? | Are we waiting for someone?
+== threat_back_off_backoff_2 | human/woman/threat/back_off/backoff_2 | vanilla
+0 | Проходи. | Move along.
+== threat_back_off_backoff_3 | human/woman/threat/back_off/backoff_3 | vanilla
+0 | Ты ко мне? | Are you here to see me?
+== threat_back_off_backoff_4 | human/woman/threat/back_off/backoff_4 | vanilla
+0 | «Отойди!» | "Step back!"
+== threat_back_off_backoff_5 | human/woman/threat/back_off/backoff_5 | vanilla
+0 | Вон туда и смотри под ноги. | Over there, and watch your step.
+== threat_back_off_backoff_7 | human/woman/threat/back_off/backoff_7 | vanilla
+0 | Дай-ка я пройду. | Let me get past.
+== threat_drop_weapon_dropweapon_1 | human/woman/threat/drop_weapon/dropweapon_1 | vanilla
+0 | «Эээ, аккуратней!» | "Hey, careful!"
+== threat_drop_weapon_dropweapon_2 | human/woman/threat/drop_weapon/dropweapon_2 | vanilla
+0 | Осторожно! | Careful!
+== threat_drop_weapon_dropweapon_3 | human/woman/threat/drop_weapon/dropweapon_3 | vanilla
+0 | Поаккуратнее! | Careful there!
+== threat_drop_weapon_dropweapon_4 | human/woman/threat/drop_weapon/dropweapon_4 | vanilla
+0 | Эй, а ну брось! | Hey, drop it!
+== threat_drop_weapon_dropweapon_5 | human/woman/threat/drop_weapon/dropweapon_5 | vanilla
+0 | Брось таращиться на меня. | Stop staring at me.

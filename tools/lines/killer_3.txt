@@ -1,0 +1,363 @@
+# NPC Subtitles source text: voice set killer_3 (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== fight_attack_attack_1 | human/killer_3/fight/attack/attack_1 | vanilla
+0 | Пошли. | Let's go.
+== fight_attack_attack_2 | human/killer_3/fight/attack/attack_2 | vanilla
+0 | Вперёд! | Forward!
+== fight_attack_attack_3 | human/killer_3/fight/attack/attack_3 | vanilla
+0 | Мочи их! | Waste them!
+== fight_attack_attack_4 | human/killer_3/fight/attack/attack_4 | vanilla
+0 | С дороги! | Out of the way!
+== fight_attack_attack_5 | human/killer_3/fight/attack/attack_5 | vanilla
+0 | Вали козлов! | Waste the bastards!
+== fight_attack_attack_6 | human/killer_3/fight/attack/attack_6 | vanilla
+0 | Топчи! | Trample them!
+== fight_attack_attack_7 | human/killer_3/fight/attack/attack_7 | vanilla
+0 | Порвать сволочей! | Tear the bastards apart!
+== fight_attack_attack_8 | human/killer_3/fight/attack/attack_8 | vanilla
+0 | Ну, поехали, парни! | Well, off we go, lads!
+== fight_attack_script_attack_1 | human/killer_3/fight/attack/script_attack_1 | vanilla
+0 | Мочи их! | Waste them!
+== fight_attack_script_attack_2 | human/killer_3/fight/attack/script_attack_2 | vanilla
+0 | С дороги! | Out of the way!
+== fight_attack_script_attack_3 | human/killer_3/fight/attack/script_attack_3 | vanilla
+0 | Вали козлов! | Waste the bastards!
+== fight_attack_script_attack_4 | human/killer_3/fight/attack/script_attack_4 | vanilla
+0 | Топчи! | Trample them!
+== fight_attack_script_attack_5 | human/killer_3/fight/attack/script_attack_5 | vanilla
+0 | Порвать сволочей! | Tear the bastards apart!
+== fight_attack_script_attack_6 | human/killer_3/fight/attack/script_attack_6 | vanilla
+0 | Ну, поехали, парни! | Well, off we go, lads!
+== fight_attack_script_attack_7 | human/killer_3/fight/attack/script_attack_7 | vanilla
+0 | А ну давай, давай! | Come on, come on!
+== fight_attack_script_attack_8 | human/killer_3/fight/attack/script_attack_8 | vanilla
+0 | А хрен тебе! | Screw you!
+== fight_attack_script_attack_9 | human/killer_3/fight/attack/script_attack_9 | vanilla
+0 | Эх, подтягиваемся! | Hey, move up!
+== fight_attack_script_attack_10 | human/killer_3/fight/attack/script_attack_10 | vanilla
+0 | ЕСТЬ! | Got one!
+== fight_attack_script_attack_11 | human/killer_3/fight/attack/script_attack_11 | vanilla
+0 | Веселей, веселей, шевелись! | Look lively, lively, move it!
+== fight_attack_script_attack_12 | human/killer_3/fight/attack/script_attack_12 | vanilla
+0 | Не подставляться! | Don't expose yourselves!
+== fight_attack_script_attack_13 | human/killer_3/fight/attack/script_attack_13 | vanilla
+0 | Работаем! | Let's get to work!
+== fight_backup_backup_1 | human/killer_3/fight/backup/backup_1 | vanilla
+0 | Откатываемся! | Fall back!
+== fight_backup_backup_2 | human/killer_3/fight/backup/backup_2 | vanilla
+0 | Отходим! | Pull back!
+== fight_backup_backup_3 | human/killer_3/fight/backup/backup_3 | vanilla
+0 | Все назад! | Everybody back!
+== fight_backup_backup_4 | human/killer_3/fight/backup/backup_4 | vanilla
+0 | Назад! | Back!
+== fight_cover_fire_cover_fire_1 | human/killer_3/fight/cover_fire/cover_fire_1 | vanilla
+0 | Прикрываю! | Covering!
+== fight_cover_fire_cover_fire_2 | human/killer_3/fight/cover_fire/cover_fire_2 | vanilla
+0 | А ну давай, давай! | Come on, come on!
+== fight_cover_fire_cover_fire_3 | human/killer_3/fight/cover_fire/cover_fire_3 | vanilla
+0 | А хрен тебе! | Screw you!
+== fight_cover_fire_cover_fire_4 | human/killer_3/fight/cover_fire/cover_fire_4 | vanilla
+0 | Эх, подтягиваемся! | Hey, move up!
+== fight_cover_fire_cover_fire_5 | human/killer_3/fight/cover_fire/cover_fire_5 | vanilla
+0 | ЕСТЬ! | Got one!
+== fight_cover_fire_cover_fire_6 | human/killer_3/fight/cover_fire/cover_fire_6 | vanilla
+0 | По вспышкам бей! | Aim at the muzzle flashes!
+== fight_detour_detour_1 | human/killer_3/fight/detour/detour_1 | vanilla
+0 | Двинулись. | Let's move.
+== fight_detour_detour_2 | human/killer_3/fight/detour/detour_2 | vanilla
+0 | Внимательно! | Stay alert!
+== fight_detour_detour_3 | human/killer_3/fight/detour/detour_3 | vanilla
+0 | Не отрываться! | Don't fall behind!
+== fight_detour_detour_4 | human/killer_3/fight/detour/detour_4 | vanilla
+0 | Не торопиться! | Take it slow!
+== fight_detour_detour_5 | human/killer_3/fight/detour/detour_5 | vanilla
+0 | Осторожнее! | Careful!
+== fight_detour_detour_6 | human/killer_3/fight/detour/detour_6 | vanilla
+0 | Пошли, пошли! | Go, go!
+== fight_detour_detour_7 | human/killer_3/fight/detour/detour_7 | vanilla
+0 | Обходим! | Go around!
+== fight_detour_detour_8 | human/killer_3/fight/detour/detour_8 | vanilla
+0 | Не стоим на месте, не стоим! | Don't stand still, don't stand still!
+== fight_detour_detour_9 | human/killer_3/fight/detour/detour_9 | vanilla
+0 | Не подставляться! | Don't expose yourselves!
+== fight_detour_detour_10 | human/killer_3/fight/detour/detour_10 | vanilla
+0 | Веселей, веселей, шевелись! | Look lively, lively, move it!
+== fight_enemy_enemy_1 | human/killer_3/fight/enemy/enemy_1 | vanilla
+0 | За работу! | To work!
+== fight_enemy_enemy_2 | human/killer_3/fight/enemy/enemy_2 | vanilla
+0 | Пора за работу! | Time to get to work!
+== fight_enemy_enemy_3 | human/killer_3/fight/enemy/enemy_3 | vanilla
+0 | Внимание, противник! | Attention, enemy!
+== fight_enemy_enemy_4 | human/killer_3/fight/enemy/enemy_4 | vanilla
+0 | Противник! | Enemy!
+== fight_enemy_enemy_5 | human/killer_3/fight/enemy/enemy_5 | vanilla
+0 | Враг на горизонте! | Enemy on the horizon!
+== fight_enemy_enemy_6 | human/killer_3/fight/enemy/enemy_6 | vanilla
+0 | По местам! | To your positions!
+== fight_enemy_enemy_7 | human/killer_3/fight/enemy/enemy_7 | vanilla
+0 | Работаем! | Let's get to work!
+== fight_enemy_enemy_8 | human/killer_3/fight/enemy/enemy_8 | vanilla
+0 | Сталкер! | Stalker!
+== fight_enemy_enemy_9 | human/killer_3/fight/enemy/enemy_9 | vanilla
+0 | Вижу сталкера! | I see a stalker!
+== fight_enemy_enemy_10 | human/killer_3/fight/enemy/enemy_10 | vanilla
+0 | Внимание, здесь сталкеры! | Attention, there are stalkers here!
+== fight_enemy_enemy_11 | human/killer_3/fight/enemy/enemy_11 | vanilla
+0 | Оружие с предохранителя! | Safeties off!
+== fight_friend_hitted_hit_friend_1 | human/killer_3/fight/friend_hitted/hit_friend_1 | vanilla
+0 | Есть раненый! | Man wounded!
+== fight_friend_hitted_hit_friend_2 | human/killer_3/fight/friend_hitted/hit_friend_2 | vanilla
+0 | Внимание! У нас раненый! | Attention! We've got a man wounded!
+== fight_friendly_fire_friendly_fire_2 | human/killer_3/fight/friendly_fire/friendly_fire_2 | vanilla
+0 | Урою. | I'll bury you.
+0.9 | Понял? | Got it?
+== fight_friendly_fire_friendly_fire_3 | human/killer_3/fight/friendly_fire/friendly_fire_3 | vanilla
+0 | Ты меня разозлил. | You've made me angry.
+== fight_friendly_fire_friendly_fire_4 | human/killer_3/fight/friendly_fire/friendly_fire_4 | vanilla
+0 | Чего с убогого возьмешь? | What can you expect from a halfwit?
+== fight_friendly_fire_friendly_fire_5 | human/killer_3/fight/friendly_fire/friendly_fire_5 | vanilla
+0 | С головой проблемы! | Something wrong with your head!
+== fight_friendly_grenade_friendly_grenade_1 | human/killer_3/fight/friendly_grenade/friendly_grenade_1 | vanilla
+0 | Ты чё, ухуел? | Are you fucking nuts?
+== fight_friendly_grenade_friendly_grenade_2 | human/killer_3/fight/friendly_grenade/friendly_grenade_2 | vanilla
+0 | Совсем плохой, да? | You're really not well, are you?
+== fight_friendly_grenade_friendly_grenade_3 | human/killer_3/fight/friendly_grenade/friendly_grenade_3 | vanilla
+0 | Ты ублюдок, ты чё творишь? | You bastard, what are you doing?
+== fight_friendly_grenade_friendly_grenade_4 | human/killer_3/fight/friendly_grenade/friendly_grenade_4 | vanilla
+0 | Говнюк! | Shithead!
+== fight_grenade_grenade_1 | human/killer_3/fight/grenade/grenade_1 | vanilla
+0 | Все на землю! | Everybody down!
+== fight_grenade_grenade_2 | human/killer_3/fight/grenade/grenade_2 | vanilla
+0 | Граната, ложись! | Grenade, get down!
+== fight_grenade_grenade_3 | human/killer_3/fight/grenade/grenade_3 | vanilla
+0 | Граната! | Grenade!
+== fight_searching_enemy_enemy_lost_1 | human/killer_3/fight/searching_enemy/enemy_lost_1 | vanilla
+0 | Выходи! | Come out!
+== fight_searching_enemy_enemy_lost_2 | human/killer_3/fight/searching_enemy/enemy_lost_2 | vanilla
+0 | Покажись, гость! | Show yourself, guest!
+== fight_searching_enemy_enemy_lost_3 | human/killer_3/fight/searching_enemy/enemy_lost_3 | vanilla
+0 | Эй, ты там! Сейчас начнем стрелять! | Hey, you there! We're about to start shooting!
+== fight_searching_enemy_enemy_lost_4 | human/killer_3/fight/searching_enemy/enemy_lost_4 | vanilla
+0 | Выходи, я тебя слышал. | Come out, I heard you.
+== fight_searching_enemy_enemy_lost_5 | human/killer_3/fight/searching_enemy/enemy_lost_5 | vanilla
+0 | Притихли. Слушаем. | Quiet, everyone. Listen.
+== fight_searching_enemy_enemy_lost_6 | human/killer_3/fight/searching_enemy/enemy_lost_6 | vanilla
+0 | Тишина. | Silence.
+== fight_searching_enemy_search_1 | human/killer_3/fight/searching_enemy/search_1 | vanilla
+0 | Он где-то здесь. | He's around here somewhere.
+== fight_searching_enemy_search_2 | human/killer_3/fight/searching_enemy/search_2 | vanilla
+0 | Смотрим внимательней. | Look more carefully.
+== fight_searching_enemy_search_3 | human/killer_3/fight/searching_enemy/search_3 | vanilla
+0 | Сталкер, выходи! | Stalker, come out!
+== fight_searching_enemy_search_4 | human/killer_3/fight/searching_enemy/search_4 | vanilla
+0 | Сталкер! Лучше покажись, а то... | Stalker! Better show yourself, or else...
+== fight_searching_enemy_search_5 | human/killer_3/fight/searching_enemy/search_5 | vanilla
+0 | Сталкер! Не прячься, все равно найдем! | Stalker! Don't hide, we'll find you anyway!
+== fight_searching_enemy_search_6 | human/killer_3/fight/searching_enemy/search_6 | vanilla
+0 | Тише, ищем. | Quiet, keep looking.
+== fight_searching_enemy_search_7 | human/killer_3/fight/searching_enemy/search_7 | vanilla
+0 | Осторожнее всем! Кого зацепят на себе тащить не буду, ясно? | Careful, everyone! If you get hit, I'm not carrying you, clear?
+== fight_searching_enemy_search_8 | human/killer_3/fight/searching_enemy/search_8 | vanilla
+0 | Я ему башку снесу, пусть только высунется. | I'll blow his head off, just let him peek out.
+== fight_searching_enemy_search_9 | human/killer_3/fight/searching_enemy/search_9 | vanilla
+0 | Нужно найти его, и поскорее! | We have to find him, and fast!
+== fight_searching_enemy_search_10 | human/killer_3/fight/searching_enemy/search_10 | vanilla
+0 | Не задерживаемся, не задерживаемся! | Don't linger, don't linger!
+== fight_searching_enemy_search_11 | human/killer_3/fight/searching_enemy/search_11 | vanilla
+0 | Ну быстро, быстро! Нам еще через ползоны пилить! | Come on, quick, quick! We still have half the Zone to cross!
+== fight_searching_enemy_search_12 | human/killer_3/fight/searching_enemy/search_12 | vanilla
+0 | Допрыгался ты, парень! | Your luck's run out, boy!
+== fight_searching_enemy_search_13 | human/killer_3/fight/searching_enemy/search_13 | vanilla
+0 | Где же он укрылся? | Where is he hiding?
+== fight_searching_enemy_search_14 | human/killer_3/fight/searching_enemy/search_14 | vanilla
+0 | Он от нас не оторвался. | He hasn't lost us.
+== fight_searching_enemy_search_15 | human/killer_3/fight/searching_enemy/search_15 | vanilla
+0 | Найду гада, пристрелю на месте! | When I find the bastard, I'll shoot him on the spot!
+== fight_tolls_tolls_1 | human/killer_3/fight/tolls/tolls_1 | vanilla
+0 | Так, тут нашего завалили. | Right, they got one of ours here.
+== fight_tolls_tolls_2 | human/killer_3/fight/tolls/tolls_2 | vanilla
+0 | Разделывают нас! | They're cutting us to pieces!
+== fight_tolls_tolls_3 | human/killer_3/fight/tolls/tolls_3 | vanilla
+0 | Нас валят! | They're killing us!
+== fight_tolls_tolls_4 | human/killer_3/fight/tolls/tolls_4 | vanilla
+0 | Есть потери! | We have casualties!
+== fight_tolls_tolls_5 | human/killer_3/fight/tolls/tolls_5 | vanilla
+0 | У нас убитые. | We've got men dead.
+== help_wounded_kill_wounded_1 | human/killer_3/help/wounded/kill_wounded_1 | vanilla
+0 | А жить-то всем охота, а, жертва аборта? | Everybody wants to live, eh, you miscarriage?
+== help_wounded_kill_wounded_2 | human/killer_3/help/wounded/kill_wounded_2 | vanilla
+0 | На кой хрен ты мне сдался? | What the hell do I need you for?
+== help_wounded_kill_wounded_3 | human/killer_3/help/wounded/kill_wounded_3 | vanilla
+0 | Поцелуй меня в жопу, красавец! | Kiss my ass, handsome!
+== help_wounded_kill_wounded_4 | human/killer_3/help/wounded/kill_wounded_4 | vanilla
+0 | А смысл тебе жить, ну? | What's the point of you living, huh?
+== help_wounded_kill_wounded_5 | human/killer_3/help/wounded/kill_wounded_5 | vanilla
+0 | Прах, блин, к праху! | Ashes to damn ashes!
+== help_wounded_medkit_1 | human/killer_3/help/wounded/medkit_1 | vanilla
+0 | Ну и какого хрена скулить, а? Ну зацепило. | What the hell are you whining for? So you got hit.
+3.72 | Починю я тебя, починю. | I'll fix you up, I'll fix you up.
+== help_wounded_medkit_2 | human/killer_3/help/wounded/medkit_2 | vanilla
+0 | Да спокойно ты! От царапин не дохнут! Сейчас помогу. | Easy now! Nobody dies from a scratch! I'll help you.
+== help_wounded_medkit_3 | human/killer_3/help/wounded/medkit_3 | vanilla
+0 | Ты мужик вообще или баба? | Are you a man or a girl?
+2.28 | Чё сопли распустил? | What are you snivelling for?
+3.94 | Уж залатаю как-нибудь. | I'll patch you up somehow.
+== help_wounded_heavy_help_1 | human/killer_3/help/wounded_heavy/help_1 | vanilla
+0 | Вот попал так попал. | Now I'm really in for it.
+== help_wounded_heavy_help_2 | human/killer_3/help/wounded_heavy/help_2 | vanilla
+0 | Ох, загнусь, как пить дать загнусь! | Oh, I'm going to croak, I'm sure to croak!
+== help_wounded_heavy_help_3 | human/killer_3/help/wounded_heavy/help_3 | vanilla
+0 | О, ёпт, вот это попал. | Oh, fuck, now I'm in for it.
+3.4 | Ммм, по самые помидоры попал. | Mmm, I'm in it right up to my balls.
+== help_wounded_thanx_thanx_1 | human/killer_3/help/wounded_thanx/thanx_1 | vanilla
+0 | Так, кости вроде целые. | Okay, the bones seem to be intact.
+== help_wounded_thanx_thanx_2 | human/killer_3/help/wounded_thanx/thanx_2 | vanilla
+0 | Вовремя ты, а то я бы тут и кончился. | You're just in time, or I'd have been finished.
+== help_wounded_thanx_thanx_3 | human/killer_3/help/wounded_thanx/thanx_3 | vanilla
+0 | Спасибо. Спас мою шкуру. | Thanks. You saved my hide.
+== reactions_joke_reaction_joke_1 | human/killer_3/reactions/joke/reaction_joke_1 | vanilla
+0 | Та это старый. | Oh, that's an old one.
+== reactions_joke_reaction_joke_2 | human/killer_3/reactions/joke/reaction_joke_2 | vanilla
+0 | Не смешно. | Not funny.
+== reactions_joke_reaction_joke_3 | human/killer_3/reactions/joke/reaction_joke_3 | vanilla
+0 | А я не понял. | I didn't get it.
+== reactions_joke_reaction_joke_4 | human/killer_3/reactions/joke/reaction_joke_4 | vanilla
+0 | В смысле? | What do you mean?
+== reactions_joke_reaction_joke_5 | human/killer_3/reactions/joke/reaction_joke_5 | vanilla
+0 | А, да, помню. | Ah, yes, I remember.
+== reactions_joke_reaction_joke_8 | human/killer_3/reactions/joke/reaction_joke_8 | vanilla
+0 | Да. Смешно сказал. | Yeah. That was funny.
+== reactions_music_reaction_music_1 | human/killer_3/reactions/music/reaction_music_1 | vanilla
+0 | Душевно. | Soulful.
+== reactions_music_reaction_music_2 | human/killer_3/reactions/music/reaction_music_2 | vanilla
+0 | А еще что-то можешь? | Can you play anything else?
+== reactions_music_reaction_music_3 | human/killer_3/reactions/music/reaction_music_3 | vanilla
+0 | Ничего так. | Not bad.
+== reactions_music_reaction_music_4 | human/killer_3/reactions/music/reaction_music_4 | vanilla
+0 | Прикольно. | Cool.
+== reactions_music_reaction_music_5 | human/killer_3/reactions/music/reaction_music_5 | vanilla
+0 | Молодец! | Well done!
+== reactions_music_reaction_music_6 | human/killer_3/reactions/music/reaction_music_6 | vanilla
+0 | Эх, спасибо. | Eh, thanks.
+== reactions_music_reaction_music_7 | human/killer_3/reactions/music/reaction_music_7 | vanilla
+0 | Клёво сбацал. | That was cool.
+== reactions_music_reaction_music_8 | human/killer_3/reactions/music/reaction_music_8 | vanilla
+0 | Ничё так слабал. | Not bad playing.
+== reactions_music_reaction_music_9 | human/killer_3/reactions/music/reaction_music_9 | vanilla
+0 | Не кисло. | Not too shabby.
+== states_idle_idle_1 | human/killer_3/states/idle/idle_1 | vanilla
+0 | Ммм, сейчас бы шашлычок, да с зеленью, да под хорошее вино. | Mmm, a kebab would be nice now, with some greens and good wine.
+== states_idle_idle_3 | human/killer_3/states/idle/idle_3 | vanilla
+0 | Сейчас, сейчас, ещё немного — и море, солнце, яхта, коньяк, тёлки за десять баксов. | Soon, soon, a little more, and it's the sea, the sun, a yacht, cognac, girls for ten bucks.
+== states_idle_idle_4 | human/killer_3/states/idle/idle_4 | vanilla
+0 | Да, темнота бывает враг, бывает лучший друг. | Yes, darkness can be an enemy, and it can be your best friend.
+== states_idle_idle_5 | human/killer_3/states/idle/idle_5 | vanilla
+0 | Так, что там у меня еще съедобного осталось? | So, what have I got left to eat?
+3.78 | Или перебиться пока? | Or should I hold out for now?
+== states_idle_idle_6 | human/killer_3/states/idle/idle_6 | vanilla
+0 | Вот интересно, сколько у меня в заначке скопилось? | I wonder how much I've got saved up in my stash.
+3.58 | Что-то не пересчитывал давно. | Haven't counted it in a while.
+== states_idle_idle_11 | human/killer_3/states/idle/idle_11 | vanilla
+0 | Достала! Ух и достала ж ты меня, Зона! По гроб достала! | I'm sick of you! Oh, I'm so sick of you, Zone! Sick to death!
+6.56 | Было бы где отсидеться. Так негде. Никого надёжного. Ни тут, ни там. | If only there was a place to lie low. There isn't. Nobody I can rely on. Not here, not there.
+13.98 | Вот ведь судьба какая долбанная! | What a lousy damn fate!
+== states_idle_idle_12 | human/killer_3/states/idle/idle_12 | vanilla
+0 | Нет, правильно я всё сделал. Ещё любая скотина будет в моих вещах копаться! | No, I did the right thing. As if I'd let any swine rummage through my things!
+== states_idle_idle_13 | human/killer_3/states/idle/idle_13 | vanilla
+0 | Не тот нынче подъём. Раньше, бывало, за один рейд нехило подняться можно было. | The money's not what it was. You used to be able to make a nice pile in a single raid.
+7.13 | Сейчас уже не то. И с заказами хорошими в последнее время хреново. | It's not the same now. And good contracts are damn hard to find lately.
+== states_loot_loot_bad_1 | human/killer_3/states/loot/loot_bad_1 | vanilla
+0 | Да. Ну, спи спокойно, нищеброд. | Yeah. Well, rest in peace, pauper.
+== states_loot_loot_bad_2 | human/killer_3/states/loot/loot_bad_2 | vanilla
+0 | Всё с тобой ясно. Можно было и время не тратить. | I see how it is with you. I could've saved my time.
+== states_loot_loot_bad_3 | human/killer_3/states/loot/loot_bad_3 | vanilla
+0 | Ну, этому точно терять было нечего. | Well, this one really had nothing to lose.
+== states_loot_loot_begin_1 | human/killer_3/states/loot/loot_begin_1 | vanilla
+0 | А ну-ка глянем! | Let's have a look!
+== states_loot_loot_begin_2 | human/killer_3/states/loot/loot_begin_2 | vanilla
+0 | Так, жмурик, к осмотру! | Right, stiff, time for your inspection!
+== states_loot_loot_begin_3 | human/killer_3/states/loot/loot_begin_3 | vanilla
+0 | Так, уважаемый, чем мы там богаты? | So, my good man, what riches have we got here?
+== states_loot_loot_good_1 | human/killer_3/states/loot/loot_good_1 | vanilla
+0 | Отлично! Вот всегда бы так! | Great! I wish it was always like this!
+== states_loot_loot_good_2 | human/killer_3/states/loot/loot_good_2 | vanilla
+0 | А, ну вот это все нам очень даже пригодится. | Ah, now all this will come in very handy.
+== states_loot_loot_good_3 | human/killer_3/states/loot/loot_good_3 | vanilla
+0 | Вот спасибо, так спасибо, покойничек. | Now that's what I call a favour, dead man. Thanks.
+== states_meet_meet_hide_weapon_1 | human/killer_3/states/meet/meet_hide_weapon_1 | vanilla
+0 | Ты пушку-то спрячь. | Put that gun away.
+== states_meet_meet_use_no_talk_leader_1 | human/killer_3/states/meet/meet_use_no_talk_leader_1 | vanilla
+0 | Если что, к командиру, с ним беседуй. | If you need anything, talk to the commander.
+== states_meet_meet_use_no_talk_leader_2 | human/killer_3/states/meet/meet_use_no_talk_leader_2 | vanilla
+0 | Да неохота мне болтать, иди с командиром говори. | I don't feel like chatting, go talk to the commander.
+== talk_intros_intro_joke_1 | human/killer_3/talk/intros/intro_joke_1 | vanilla
+0 | О, анекдот вспомнил. | Oh, I remembered a joke.
+== talk_intros_intro_joke_2 | human/killer_3/talk/intros/intro_joke_2 | vanilla
+0 | Ну, короче, анекдот. | Well, anyway, a joke.
+== talk_intros_intro_joke_3 | human/killer_3/talk/intros/intro_joke_3 | vanilla
+0 | А кстати, слышали? | By the way, have you heard this one?
+== talk_intros_intro_joke_4 | human/killer_3/talk/intros/intro_joke_4 | vanilla
+0 | Анекдот. | A joke.
+== talk_intros_intro_joke_5 | human/killer_3/talk/intros/intro_joke_5 | vanilla
+0 | А вот в тему. | Here's one that fits.
+== talk_intros_intro_music_1 | human/killer_3/talk/intros/intro_music_1 | vanilla
+0 | Да, а не сбацать ли чего-нибудь? | Hmm, should I play something?
+== talk_intros_intro_music_2 | human/killer_3/talk/intros/intro_music_2 | vanilla
+0 | Эх, скучновато. | Eh, it's a bit boring.
+2.9 | Сейчас сбацаю что-нибудь. | I'll play something now.
+== talk_intros_intro_music_3 | human/killer_3/talk/intros/intro_music_3 | vanilla
+0 | Сыграть что-нибудь, что ли? | Maybe I should play something?
+== talk_intros_intro_music_4 | human/killer_3/talk/intros/intro_music_4 | vanilla
+0 | Чего бы такого сыграть? | What should I play?
+1.82 | А, вот, пожалуй. | Ah, this one, I guess.
+== talk_intros_intro_music_5 | human/killer_3/talk/intros/intro_music_5 | vanilla
+0 | О, народ, зацените. | Hey, everyone, check this out.
+== talk_intros_intro_music_6 | human/killer_3/talk/intros/intro_music_6 | vanilla
+0 | Мужики, музыкальная пауза типа. | Guys, it's, like, a music break.
+== talk_intros_intro_music_7 | human/killer_3/talk/intros/intro_music_7 | vanilla
+0 | Короче, слушайте нашу старенькую. | Anyway, here's an oldie of ours.
+== talk_jokes_joke_1 | human/killer_3/talk/jokes/joke_1 | vanilla
+0 | Новый русский приходит к сталкеру и говорит: | A nouveau riche gangster comes to a stalker and says:
+2.46 | «Слушай, чувак, мне нужен артефакт «Золотая рыбка». | "Listen, dude, I need a Goldfish artefact.
+5.38 | У всех пацанов есть, а я один как бомж хожу». | All the boys have one, and I'm the only one walking around like a bum."
+9.04 | «Так он же радиоактивный!» | "But it's radioactive!"
+11.22 | «Радиоактивный, радиопассивный, какая хрен разница? | "Radioactive, radiopassive, what the hell's the difference?
+14.16 | Я ж его не в трусы положу, я его на цепочке носить буду!» | I won't put it in my pants, I'll wear it on a chain!"
+== talk_jokes_joke_2 | human/killer_3/talk/jokes/joke_2 | vanilla
+0 | Встречаются два сталкера. | Two stalkers meet.
+1.84 | «Ты помнишь Васю-сталкера, который хотел лётчиком стать?» | "Remember Vasya the stalker, who wanted to be a pilot?"
+4.76 | «Да, а шо с ним?» | "Yeah, what about him?"
+5.88 | «Он попал в аномалию «Трамплин». | "He stepped into a Springboard anomaly."
+7.62 | «Да ты шо? | "No way!
+8.68 | И?» | And?"
+10 | «Ха, сбылась его мечта: он полетел!» | "Ha, his dream came true: he flew!"
+== talk_jokes_joke_3 | human/killer_3/talk/jokes/joke_3 | vanilla
+0 | Сидят два сталкера на берегу озера, один другому: | Two stalkers are sitting on the shore of a lake. One says to the other:
+3.06 | «И почему говорят, что радиация сильно влияет на человека? | "Why do they say radiation affects people so much?
+6.32 | Я вот уже пять лет как в Зоне, но никаких изменений не заметил. | I've been in the Zone for five years and haven't noticed any changes.
+9.66 | А ты? | How about you?"
+10.86 | «Да я тоже. Только чешуя чешется в последнее время чаще обычного». | "Me neither. Only my scales itch more than usual lately."
+== talk_jokes_joke_4 | human/killer_3/talk/jokes/joke_4 | vanilla
+0 | Один сталкер другому: | One stalker says to another:
+1.52 | «На днях к «Долгу» заходил на огонёк». | "I dropped by Duty's place the other day."
+3.48 | «И шо?» | "And?"
+4.2 | «И остался должен. | "And I ended up in debt.
+5.96 | А потом зашёл к «Свободе». | Then I dropped by Freedom's."
+7.74 | «И что?» | "And?"
+8.94 | «И стал свободен!» | "And I was free!"
+== talk_jokes_joke_5 | human/killer_3/talk/jokes/joke_5 | vanilla
+0 | «Доктор, не могу спать. Мне снится сон, будто я нахожусь запертым в саркофаге с кучей монстров, | "Doctor, I can't sleep. I keep dreaming I'm locked in the Sarcophagus with a horde of monsters,
+5.65 | и они разрывают меня на кусочки», — жалуется сталкер. | and they're tearing me to pieces," a stalker complains.
+8.7 | «Это тебя контролёр предупреждает. Послушай моего совета, обязательно бутылку ему занеси. | "That's a Controller warning you. Take my advice and be sure to bring him a bottle.
+15.24 | Ведь для скольких сталкеров этот сон в явь превратился! А почему? На бутылку пожлобились!» | That dream came true for so many stalkers! And why? They were too stingy to bring a bottle!"
+21.74 | «А вот за доктора спасибо, не ожидал», — отвечает контролёр-бухарь. | "Thanks for calling me doctor, I didn't expect that," replies the boozy Controller.
+== talk_jokes_joke_6 | human/killer_3/talk/jokes/joke_6 | vanilla
+0 | Объявление: «Завтра организуется поход в Зону для охоты на монстров и поиска артефактов. | Notice: "Tomorrow there will be a trip into the Zone to hunt monsters and look for artefacts.
+6.34 | Сбор всех сталкеров, любителей этого дела, назначен на 9 утра. | All stalkers who are partial to it are to gather at 9 a.m.
+11.12 | «Этого дела» брать с собой по две бутылки». | Bring two bottles of "it" each."
+== talk_jokes_joke_7 | human/killer_3/talk/jokes/joke_7 | vanilla
+0 | В Зоне появилась новая аномалия — сталкер непьющий. | A new anomaly has appeared in the Zone: the teetotal stalker.
+3.48 | Отличительная особенность: не употребляет спиртное. | Distinguishing feature: doesn't drink alcohol.
+7.18 | Способ обнаружения: идти на усиленное пищание счётчика Гейгера. | How to find it: follow the loud beeping of the Geiger counter.

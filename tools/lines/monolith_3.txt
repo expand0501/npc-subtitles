@@ -1,0 +1,330 @@
+# NPC Subtitles source text: voice set monolith_3 (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== fight_attack_attack_1 | human/monolith_3/fight/attack/attack_1 | vanilla
+0 | Защитим Монолит! | Protect the Monolith!
+== fight_attack_attack_2 | human/monolith_3/fight/attack/attack_2 | vanilla
+0 | За Монолит! | For the Monolith!
+== fight_attack_attack_3 | human/monolith_3/fight/attack/attack_3 | vanilla
+0 | Веду бой с противником. | Engaging the enemy.
+== fight_attack_attack_4 | human/monolith_3/fight/attack/attack_4 | vanilla
+0 | Враг в зоне видимости. Веду бой. | Enemy in sight. Engaging.
+== fight_attack_attack_5 | human/monolith_3/fight/attack/attack_5 | vanilla
+0 | Вперёд! | Forward!
+== fight_attack_attack_6 | human/monolith_3/fight/attack/attack_6 | vanilla
+0 | Противник, ликвидировать! | Enemy, eliminate!
+== fight_attack_attack_7 | human/monolith_3/fight/attack/attack_7 | vanilla
+0 | Искореним врагов Монолита! | We will eradicate the enemies of the Monolith!
+== fight_attack_attack_8 | human/monolith_3/fight/attack/attack_8 | vanilla
+0 | Вперёд, братья! | Forward, brothers!
+== fight_attack_attack_many_1 | human/monolith_3/fight/attack/attack_many_1 | vanilla
+0 | Враги Монолита! Ликвидировать! | Enemies of the Monolith! Eliminate!
+== fight_attack_attack_many_2 | human/monolith_3/fight/attack/attack_many_2 | vanilla
+0 | Искореним их, братья! | We will eradicate them, brothers!
+== fight_attack_attack_many_3 | human/monolith_3/fight/attack/attack_many_3 | vanilla
+0 | Враги! Провожу ликвидацию! | Enemies! Carrying out elimination!
+== fight_attack_attack_many_4 | human/monolith_3/fight/attack/attack_many_4 | vanilla
+0 | Противники! Веду бой! | Hostiles! Engaging!
+== fight_attack_attack_many_5 | human/monolith_3/fight/attack/attack_many_5 | vanilla
+0 | Противники в зоне эффективного огня. | Hostiles in effective range.
+== fight_attack_attack_many_6 | human/monolith_3/fight/attack/attack_many_6 | vanilla
+0 | Уничтожайте врагов! | Destroy the enemies!
+== fight_attack_attack_many_7 | human/monolith_3/fight/attack/attack_many_7 | vanilla
+0 | Убивайте врагов! | Kill the enemies!
+== fight_attack_attack_many_8 | human/monolith_3/fight/attack/attack_many_8 | vanilla
+0 | Братья, убивайте их! | Brothers, kill them!
+== fight_attack_attack_one_1 | human/monolith_3/fight/attack/attack_one_1 | vanilla
+0 | Враг Монолита! Искореняем! | An enemy of the Monolith! Eradicating!
+== fight_attack_attack_one_2 | human/monolith_3/fight/attack/attack_one_2 | vanilla
+0 | Вражеская единица в зоне поражения. | Hostile unit within the kill zone.
+== fight_attack_attack_one_3 | human/monolith_3/fight/attack/attack_one_3 | vanilla
+0 | Уничтожаю его! | Destroying him!
+== fight_attack_script_attack_1 | human/monolith_3/fight/attack/script_attack_1 | vanilla
+0 | Защитим Монолит! | Protect the Monolith!
+== fight_attack_script_attack_2 | human/monolith_3/fight/attack/script_attack_2 | vanilla
+0 | За Монолит! | For the Monolith!
+== fight_attack_script_attack_3 | human/monolith_3/fight/attack/script_attack_3 | vanilla
+0 | Веду бой с противником. | Engaging the enemy.
+== fight_attack_script_attack_4 | human/monolith_3/fight/attack/script_attack_4 | vanilla
+0 | Враг в зоне видимости. Веду бой. | Enemy in sight. Engaging.
+== fight_attack_script_attack_5 | human/monolith_3/fight/attack/script_attack_5 | vanilla
+0 | Вперёд! | Forward!
+== fight_attack_script_attack_6 | human/monolith_3/fight/attack/script_attack_6 | vanilla
+0 | Противник, ликвидировать! | Enemy, eliminate!
+== fight_attack_script_attack_7 | human/monolith_3/fight/attack/script_attack_7 | vanilla
+0 | Искореним врагов Монолита! | We will eradicate the enemies of the Monolith!
+== fight_attack_script_attack_8 | human/monolith_3/fight/attack/script_attack_8 | vanilla
+0 | Вперёд, братья! | Forward, brothers!
+== fight_attack_script_attack_9 | human/monolith_3/fight/attack/script_attack_9 | vanilla
+0 | Враги Монолита! Ликвидировать! | Enemies of the Monolith! Eliminate!
+== fight_attack_script_attack_10 | human/monolith_3/fight/attack/script_attack_10 | vanilla
+0 | Искореним их, братья! | We will eradicate them, brothers!
+== fight_attack_script_attack_11 | human/monolith_3/fight/attack/script_attack_11 | vanilla
+0 | Враги! Провожу ликвидацию! | Enemies! Carrying out elimination!
+== fight_attack_script_attack_12 | human/monolith_3/fight/attack/script_attack_12 | vanilla
+0 | Противники! Веду бой! | Hostiles! Engaging!
+== fight_attack_script_attack_13 | human/monolith_3/fight/attack/script_attack_13 | vanilla
+0 | Противники в зоне эффективного огня. | Hostiles in effective range.
+== fight_attack_script_attack_14 | human/monolith_3/fight/attack/script_attack_14 | vanilla
+0 | Уничтожайте врагов! | Destroy the enemies!
+== fight_attack_script_attack_15 | human/monolith_3/fight/attack/script_attack_15 | vanilla
+0 | Убивайте врагов! | Kill the enemies!
+== fight_attack_script_attack_16 | human/monolith_3/fight/attack/script_attack_16 | vanilla
+0 | Братья, убивайте их! | Brothers, kill them!
+== fight_attack_script_attack_17 | human/monolith_3/fight/attack/script_attack_17 | vanilla
+0 | Враг Монолита! Искореняем! | An enemy of the Monolith! Eradicating!
+== fight_attack_script_attack_18 | human/monolith_3/fight/attack/script_attack_18 | vanilla
+0 | Вражеская единица в зоне поражения. | Hostile unit within the kill zone.
+== fight_attack_script_attack_19 | human/monolith_3/fight/attack/script_attack_19 | vanilla
+0 | Уничтожаю его! | Destroying him!
+== fight_attack_script_attack_20 | human/monolith_3/fight/attack/script_attack_20 | vanilla
+0 | Враг убит. | Enemy dead.
+== fight_attack_script_attack_21 | human/monolith_3/fight/attack/script_attack_21 | vanilla
+0 | Я убил его! | I killed him!
+== fight_attack_script_attack_22 | human/monolith_3/fight/attack/script_attack_22 | vanilla
+0 | Искоренен. | Eradicated.
+== fight_attack_script_attack_23 | human/monolith_3/fight/attack/script_attack_23 | vanilla
+0 | Враг Монолита убит! | The enemy of the Monolith is dead!
+== fight_attack_script_attack_24 | human/monolith_3/fight/attack/script_attack_24 | vanilla
+0 | Цель поражена. | Target hit.
+== fight_backup_backup_1 | human/monolith_3/fight/backup/backup_1 | vanilla
+0 | Ты будешь ликвидирован! | You will be eliminated!
+== fight_backup_backup_2 | human/monolith_3/fight/backup/backup_2 | vanilla
+0 | Не уйдешь, враг Монолита! | You will not escape, enemy of the Monolith!
+== fight_backup_backup_3 | human/monolith_3/fight/backup/backup_3 | vanilla
+0 | Умирай! | Die!
+== fight_backup_backup_4 | human/monolith_3/fight/backup/backup_4 | vanilla
+0 | Искоренить! | Eradicate!
+== fight_backup_backup_5 | human/monolith_3/fight/backup/backup_5 | vanilla
+0 | Ты не коснешься Монолита! | You shall not touch the Monolith!
+== fight_backup_backup_6 | human/monolith_3/fight/backup/backup_6 | vanilla
+0 | Получай, слепец! | Take that, blind one!
+== fight_cover_fire_cover_fire_1 | human/monolith_3/fight/cover_fire/cover_fire_1 | vanilla
+0 | Прикрываю! | Covering!
+== fight_cover_fire_cover_fire_2 | human/monolith_3/fight/cover_fire/cover_fire_2 | vanilla
+0 | Я буду следить за врагом! | I will watch the enemy!
+== fight_cover_fire_cover_fire_3 | human/monolith_3/fight/cover_fire/cover_fire_3 | vanilla
+0 | Иди! Я буду защищать! | Go! I will protect you!
+== fight_cover_fire_cover_fire_4 | human/monolith_3/fight/cover_fire/cover_fire_4 | vanilla
+0 | Иди! Я наготове! | Go! I am ready!
+== fight_cover_fire_cover_fire_5 | human/monolith_3/fight/cover_fire/cover_fire_5 | vanilla
+0 | Я буду прикрывать! | I will cover!
+== fight_detour_detour_1 | human/monolith_3/fight/detour/detour_1 | vanilla
+0 | Обхожу противника! Прикройте! | Going around the enemy! Cover me!
+== fight_detour_detour_2 | human/monolith_3/fight/detour/detour_2 | vanilla
+0 | Маневрирую! Обеспечьте безопасность! | Manoeuvring! Secure me!
+== fight_detour_detour_3 | human/monolith_3/fight/detour/detour_3 | vanilla
+0 | Я зайду с другой стороны! Прикройте! | I will come from the other side! Cover me!
+== fight_detour_detour_4 | human/monolith_3/fight/detour/detour_4 | vanilla
+0 | Я обойду его! Прошу помощи! | I will get around him! I need help!
+== fight_detour_detour_5 | human/monolith_3/fight/detour/detour_5 | vanilla
+0 | Я обойду его и уничтожу! Нужно прикрытие! | I will get around him and destroy him! I need cover!
+== fight_detour_detour_6 | human/monolith_3/fight/detour/detour_6 | vanilla
+0 | Братья, я обойду его! Помогите мне! | Brothers, I will get around him! Help me!
+== fight_enemy_enemy_1 | human/monolith_3/fight/enemy/enemy_1 | vanilla
+0 | Противник! | Enemy!
+== fight_enemy_enemy_2 | human/monolith_3/fight/enemy/enemy_2 | vanilla
+0 | Обнаружен противник! | Enemy detected!
+== fight_enemy_enemy_3 | human/monolith_3/fight/enemy/enemy_3 | vanilla
+0 | Внимание, противник! | Attention, enemy!
+== fight_enemy_enemy_4 | human/monolith_3/fight/enemy/enemy_4 | vanilla
+0 | Братья, здесь враг! | Brothers, the enemy is here!
+== fight_enemy_enemy_5 | human/monolith_3/fight/enemy/enemy_5 | vanilla
+0 | Вижу врага! | I see the enemy!
+== fight_enemy_enemy_6 | human/monolith_3/fight/enemy/enemy_6 | vanilla
+0 | Братья! Враг Монолита! | Brothers! An enemy of the Monolith!
+== fight_enemy_enemy_7 | human/monolith_3/fight/enemy/enemy_7 | vanilla
+0 | Братья, внимание! Противник! | Brothers, attention! Enemy!
+== fight_enemy_down_enemy_down_1 | human/monolith_3/fight/enemy_down/enemy_down_1 | vanilla
+0 | Враг убит. | Enemy dead.
+== fight_enemy_down_enemy_down_2 | human/monolith_3/fight/enemy_down/enemy_down_2 | vanilla
+0 | Я убил его! | I killed him!
+== fight_enemy_down_enemy_down_3 | human/monolith_3/fight/enemy_down/enemy_down_3 | vanilla
+0 | Искоренен. | Eradicated.
+== fight_enemy_down_enemy_down_4 | human/monolith_3/fight/enemy_down/enemy_down_4 | vanilla
+0 | Враг Монолита убит! | The enemy of the Monolith is dead!
+== fight_enemy_down_enemy_down_5 | human/monolith_3/fight/enemy_down/enemy_down_5 | vanilla
+0 | Цель поражена. | Target hit.
+== fight_enemy_hit_enemy_hit_1 | human/monolith_3/fight/enemy_hit/enemy_hit_1 | vanilla
+0 | Враг ранен! | Enemy wounded!
+== fight_enemy_hit_enemy_hit_2 | human/monolith_3/fight/enemy_hit/enemy_hit_2 | vanilla
+0 | Я ранил его! | I wounded him!
+== fight_enemy_hit_enemy_hit_3 | human/monolith_3/fight/enemy_hit/enemy_hit_3 | vanilla
+0 | Я попал в него! | I hit him!
+== fight_enemy_hit_enemy_hit_4 | human/monolith_3/fight/enemy_hit/enemy_hit_4 | vanilla
+0 | Враг Монолита ранен! | An enemy of the Monolith is wounded!
+== fight_enemy_hit_enemy_hit_5 | human/monolith_3/fight/enemy_hit/enemy_hit_5 | vanilla
+0 | Я ранил противника! | I wounded the enemy!
+== fight_fire_fire_1 | human/monolith_3/fight/fire/fire_1 | vanilla
+0 | Ты будешь ликвидирован! | You will be eliminated!
+== fight_fire_fire_2 | human/monolith_3/fight/fire/fire_2 | vanilla
+0 | Не уйдешь, враг Монолита! | You will not escape, enemy of the Monolith!
+== fight_fire_fire_3 | human/monolith_3/fight/fire/fire_3 | vanilla
+0 | Умирай! | Die!
+== fight_fire_fire_4 | human/monolith_3/fight/fire/fire_4 | vanilla
+0 | Искоренить! | Eradicate!
+== fight_fire_fire_5 | human/monolith_3/fight/fire/fire_5 | vanilla
+0 | Ты не коснешься Монолита! | You shall not touch the Monolith!
+== fight_fire_fire_6 | human/monolith_3/fight/fire/fire_6 | vanilla
+0 | Получай, слепец! | Take that, blind one!
+== fight_friend_hitted_hit_friend_1 | human/monolith_3/fight/friend_hitted/hit_friend_1 | vanilla
+0 | Есть раненый! | Man wounded!
+== fight_friend_hitted_hit_friend_2 | human/monolith_3/fight/friend_hitted/hit_friend_2 | vanilla
+0 | Наш брат ранен! | Our brother is wounded!
+== fight_friend_hitted_hit_friend_3 | human/monolith_3/fight/friend_hitted/hit_friend_3 | vanilla
+0 | Ранен слуга Монолита! | A servant of the Monolith is wounded!
+== fight_grenade_grenade_1 | human/monolith_3/fight/grenade/grenade_1 | vanilla
+0 | Граната! | Grenade!
+== fight_grenade_grenade_2 | human/monolith_3/fight/grenade/grenade_2 | vanilla
+0 | Граната! | Grenade!
+== fight_grenade_grenade_3 | human/monolith_3/fight/grenade/grenade_3 | vanilla
+0 | Внимание, граната! | Attention, grenade!
+== fight_grenade_grenade_4 | human/monolith_3/fight/grenade/grenade_4 | vanilla
+0 | Братья, граната! | Brothers, grenade!
+== fight_grenade_grenade_5 | human/monolith_3/fight/grenade/grenade_5 | vanilla
+0 | Осторожней с гранатой! | Careful with that grenade!
+== fight_grenade_grenade_ready_1 | human/monolith_3/fight/grenade/grenade_ready_1 | vanilla
+0 | Лови, враг Монолита! | Catch, enemy of the Monolith!
+== fight_grenade_grenade_ready_2 | human/monolith_3/fight/grenade/grenade_ready_2 | vanilla
+0 | Лови гранату! | Catch a grenade!
+== fight_grenade_grenade_ready_3 | human/monolith_3/fight/grenade/grenade_ready_3 | vanilla
+0 | Лови гранату, враг Монолита! | Catch a grenade, enemy of the Monolith!
+== fight_grenade_grenade_ready_4 | human/monolith_3/fight/grenade/grenade_ready_4 | vanilla
+0 | Тебе граната, враг! | A grenade for you, enemy!
+== fight_grenade_grenade_ready_5 | human/monolith_3/fight/grenade/grenade_ready_5 | vanilla
+0 | Получай гранату! | Get a grenade!
+== fight_grenade_grenade_ready_6 | human/monolith_3/fight/grenade/grenade_ready_6 | vanilla
+0 | Вот тебе гранату! | Here's a grenade for you!
+== fight_grenade_grenade_ready_7 | human/monolith_3/fight/grenade/grenade_ready_7 | vanilla
+0 | Получай, враг! | Take that, enemy!
+== fight_searching_enemy_enemy_lost_1 | human/monolith_3/fight/searching_enemy/enemy_lost_1 | vanilla
+0 | Противник! Его нужно найти! | The enemy! We must find him!
+== fight_searching_enemy_enemy_lost_2 | human/monolith_3/fight/searching_enemy/enemy_lost_2 | vanilla
+0 | Враг Монолита! Его нужно найти! | An enemy of the Monolith! He must be found!
+== fight_searching_enemy_enemy_lost_3 | human/monolith_3/fight/searching_enemy/enemy_lost_3 | vanilla
+0 | Врага не наблюдаю! Разыскать! | I do not see the enemy! Seek him out!
+== fight_searching_enemy_enemy_lost_4 | human/monolith_3/fight/searching_enemy/enemy_lost_4 | vanilla
+0 | Он сменил позицию! Ищите, братья! | He has changed position! Search, brothers!
+== fight_searching_enemy_enemy_lost_5 | human/monolith_3/fight/searching_enemy/enemy_lost_5 | vanilla
+0 | Враг не обнаружен. Продолжаю поиск. | Enemy not detected. Continuing the search.
+== fight_searching_enemy_enemy_lost_6 | human/monolith_3/fight/searching_enemy/enemy_lost_6 | vanilla
+0 | Враг рядом! Обнаружить и искоренить! | The enemy is near! Find and eradicate!
+== fight_searching_enemy_search_1 | human/monolith_3/fight/searching_enemy/search_1 | vanilla
+0 | Уничтожим его, братья! | Let us destroy him, brothers!
+== fight_searching_enemy_search_2 | human/monolith_3/fight/searching_enemy/search_2 | vanilla
+0 | Убьем его, братья! | Let us kill him, brothers!
+== fight_searching_enemy_search_3 | human/monolith_3/fight/searching_enemy/search_3 | vanilla
+0 | Вперед! Убьем его! | Forward! Let us kill him!
+== fight_searching_enemy_search_4 | human/monolith_3/fight/searching_enemy/search_4 | vanilla
+0 | Нужно уничтожить его! | He must be destroyed!
+== fight_searching_enemy_search_5 | human/monolith_3/fight/searching_enemy/search_5 | vanilla
+0 | Ликвидируем его! | We will eliminate him!
+== fight_searching_enemy_search_6 | human/monolith_3/fight/searching_enemy/search_6 | vanilla
+0 | Искореним врага, братья! | Let us eradicate the enemy, brothers!
+== fight_threat_threat_close_1 | human/monolith_3/fight/threat/threat_close_1 | vanilla
+0 | Не уйдешь! | You won't get away!
+== fight_threat_threat_close_2 | human/monolith_3/fight/threat/threat_close_2 | vanilla
+0 | Тебе не скрыться, червь! | You cannot hide, worm!
+== fight_threat_threat_close_3 | human/monolith_3/fight/threat/threat_close_3 | vanilla
+0 | Сейчас ты будешь уничтожен! | Now you will be destroyed!
+== fight_threat_threat_close_4 | human/monolith_3/fight/threat/threat_close_4 | vanilla
+0 | Ты не скроешься от слуг Монолита! | You cannot hide from the servants of the Monolith!
+== fight_threat_threat_distant_1 | human/monolith_3/fight/threat/threat_distant_1 | vanilla
+0 | Слуга Монолита уничтожит тебя! | A servant of the Monolith will destroy you!
+== fight_threat_threat_distant_2 | human/monolith_3/fight/threat/threat_distant_2 | vanilla
+0 | Скоро Монолит покарает тебя! | Soon the Monolith will punish you!
+== fight_threat_threat_distant_3 | human/monolith_3/fight/threat/threat_distant_3 | vanilla
+0 | Червь, ты будешь растоптан! | Worm, you will be trampled!
+== fight_threat_threat_distant_4 | human/monolith_3/fight/threat/threat_distant_4 | vanilla
+0 | Скоро ты умрешь, враг Монолита! | Soon you will die, enemy of the Monolith!
+== fight_tolls_tolls_1 | human/monolith_3/fight/tolls/tolls_1 | vanilla
+0 | Наш брат покинул нас! | Our brother has left us!
+== fight_tolls_tolls_2 | human/monolith_3/fight/tolls/tolls_2 | vanilla
+0 | Братья, один из нас погиб! | Brothers, one of us has fallen!
+== fight_tolls_tolls_3 | human/monolith_3/fight/tolls/tolls_3 | vanilla
+0 | Нас стало меньше, братья! | We are fewer now, brothers!
+== fight_tolls_tolls_4 | human/monolith_3/fight/tolls/tolls_4 | vanilla
+0 | Слуга Монолита погиб! | A servant of the Monolith has fallen!
+== help_wounded_kill_wounded_1 | human/monolith_3/help/wounded/kill_wounded_1 | vanilla
+0 | Умирай! | Die!
+== help_wounded_kill_wounded_2 | human/monolith_3/help/wounded/kill_wounded_2 | vanilla
+0 | Ты не осквернишь, Монолит! | You shall not defile the Monolith!
+== help_wounded_kill_wounded_3 | human/monolith_3/help/wounded/kill_wounded_3 | vanilla
+0 | Искореняю врага Монолита. | Eradicating an enemy of the Monolith.
+== help_wounded_kill_wounded_4 | human/monolith_3/help/wounded/kill_wounded_4 | vanilla
+0 | Подлежит ликвидации. | Subject to elimination.
+== help_wounded_heavy_help_1 | human/monolith_3/help/wounded_heavy/help_1 | vanilla
+0 | Монолит. | Monolith.
+== help_wounded_heavy_help_2 | human/monolith_3/help/wounded_heavy/help_2 | vanilla
+0 | Монолит. | Monolith.
+== help_wounded_heavy_help_4 | human/monolith_3/help/wounded_heavy/help_4 | vanilla
+0 | Братья! | Brothers!
+== help_wounded_heavy_help_5 | human/monolith_3/help/wounded_heavy/help_5 | vanilla
+0 | БРАТЬЯ! | Brothers!
+== help_wounded_heavy_help_6 | human/monolith_3/help/wounded_heavy/help_6 | vanilla
+0 | Братья, я не могу двигаться! | Brothers, I can't move!
+== states_idle_idle_1 | human/monolith_3/states/idle/idle_1 | vanilla
+0 | И придет день, и воссияет вновь Монолит во славе своей. | And the day will come, and the Monolith will shine again in its glory.
+== states_idle_idle_2 | human/monolith_3/states/idle/idle_2 | vanilla
+0 | Что я... здесь... | What am I... here...
+3.28 | Нет, Монолит, великий Монолит, где ты? | No, Monolith, great Monolith, where are you?
+== states_idle_idle_3 | human/monolith_3/states/idle/idle_3 | vanilla
+0 | Монолит. Он ушел от нас. | Monolith. He has left us.
+== states_idle_idle_4 | human/monolith_3/states/idle/idle_4 | vanilla
+0 | А вчера вода с неба. Мокро. Холодно. Мне холодно. | And yesterday, water from the sky. Wet. Cold. I am cold.
+== states_idle_idle_5 | human/monolith_3/states/idle/idle_5 | vanilla
+0 | Но пришел тогда первый от Монолита и сказал, вразумитесь, но не слушали они. | But then came the first one from the Monolith and said: see reason, yet they did not listen.
+== states_idle_idle_6 | human/monolith_3/states/idle/idle_6 | vanilla
+0 | Монолит! Монолит! Вернись к покинутым детям своим! | Monolith! Monolith! Return to your abandoned children!
+== states_idle_idle_7 | human/monolith_3/states/idle/idle_7 | vanilla
+0 | И в тот день, когда будет признан достойный, Монолит вернется. | And on the day when the worthy one is recognised, the Monolith will return.
+== states_idle_idle_8 | human/monolith_3/states/idle/idle_8 | vanilla
+0 | Мне нужно... нужно вспомнить... | I need... I need to remember...
+3.9 | Монолит, помоги мне! | Monolith, help me!
+== states_idle_idle_9 | human/monolith_3/states/idle/idle_9 | vanilla
+0 | Не оставляй меня, Монолит. | Do not leave me, Monolith.
+2.5 | Не оставляй нас, твоих детей. | Do not leave us, your children.
+== states_idle_idle_10 | human/monolith_3/states/idle/idle_10 | vanilla
+0 | Монолит это свет и знание, знание и свет, он вернется, вернется. | The Monolith is light and knowledge, knowledge and light, he will return, he will return.
+== states_idle_idle_11 | human/monolith_3/states/idle/idle_11 | vanilla
+0 | Придет время, избранные спасутся. Монолит даст им совершенство. | The time will come, the chosen will be saved. The Monolith will give them perfection.
+== states_idle_idle_12 | human/monolith_3/states/idle/idle_12 | vanilla
+0 | Никому не верь, кроме Монолита и братьев твоих. Никому. | Trust no one but the Monolith and your brothers. No one.
+== states_idle_idle_13 | human/monolith_3/states/idle/idle_13 | vanilla
+0 | Враги близко. Такова воля Монолита. | Enemies are near. Such is the will of the Monolith.
+== states_idle_idle_14 | human/monolith_3/states/idle/idle_14 | vanilla
+0 | Мы знаем, что они хотят, но мы выполним свое предназначение, мы защитим Монолит, он вернется и возрадуется, он возрадуется, мы возрадуемся. | We know what they want, but we will fulfil our purpose, we will protect the Monolith, he will return and rejoice, he will rejoice, we will rejoice.
+== states_idle_idle_15 | human/monolith_3/states/idle/idle_15 | vanilla
+0 | Они думали застать нас врасплох, но Великий Монолит дал нам силу, открыл нам глаза. | They thought to catch us unawares, but the Great Monolith gave us strength and opened our eyes.
+== states_idle_idle_16 | human/monolith_3/states/idle/idle_16 | vanilla
+0 | Монолит, почему ты оставил нас? | Monolith, why have you left us?
+3.06 | Мы плачем. Мы ждем. | We weep. We wait.
+== states_idle_idle_17 | human/monolith_3/states/idle/idle_17 | vanilla
+0 | Монолит, твои дети ждут тебя, твою мудрость, твою силу, твой свет. | Monolith, your children await you, your wisdom, your strength, your light.
+== states_idle_idle_18 | human/monolith_3/states/idle/idle_18 | vanilla
+0 | Мы сильны твоей волей, Монолит. | We are strong by your will, Monolith.
+2.76 | Ты направил нас. | You guided us.
+4.4 | Ты дал нам видеть и знать, почему мы не слышим твой голос. | You gave us sight and knowledge, why do we not hear your voice.
+== states_idle_idle_19 | human/monolith_3/states/idle/idle_19 | vanilla
+0 | Монолит. | Monolith.
+== states_idle_idle_20 | human/monolith_3/states/idle/idle_20 | vanilla
+0 | Монолит. Великий Монолит. | Monolith. Great Monolith.
+== states_loot_loot_bad_1 | human/monolith_3/states/loot/loot_bad_1 | vanilla
+0 | Здесь нет ничего для слуг Монолита. | There is nothing here for the servants of the Monolith.
+== states_loot_loot_bad_2 | human/monolith_3/states/loot/loot_bad_2 | vanilla
+0 | Монолит ничего не обрел здесь. | The Monolith has gained nothing here.
+== states_loot_loot_bad_3 | human/monolith_3/states/loot/loot_bad_3 | vanilla
+0 | Здесь нет пользы для Монолита. | There is no use for the Monolith here.
+== states_loot_loot_begin_1 | human/monolith_3/states/loot/loot_begin_1 | vanilla
+0 | Снаряжение. Живым слугам Монолита. | Gear. For the living servants of the Monolith.
+== states_loot_loot_begin_2 | human/monolith_3/states/loot/loot_begin_2 | vanilla
+0 | Ушедшим непотребно, возьмет остающийся. | The departed have no need of it, he who remains shall take it.
+== states_loot_loot_begin_3 | human/monolith_3/states/loot/loot_begin_3 | vanilla
+0 | «Предел не всякой вещи близок», — сказал Монолит. | "Not every thing's limit is near," said the Monolith.
+== states_loot_loot_good_1 | human/monolith_3/states/loot/loot_good_1 | vanilla
+0 | Все для блага Монолита. | All for the good of the Monolith.
+== states_loot_loot_good_2 | human/monolith_3/states/loot/loot_good_2 | vanilla
+0 | Для Монолита. | For the Monolith.
+== states_loot_loot_good_3 | human/monolith_3/states/loot/loot_good_3 | vanilla
+0 | Да укрепится этим Монолит. | May the Monolith be strengthened by this.

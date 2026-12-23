@@ -1,0 +1,938 @@
+# NPC Subtitles source text: voice set ecolog_1 (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== alife_attack_actor_in_battle_1 | human/ecolog_1/alife/attack/actor_in_battle_1 | vanilla
+0 | Конец вам, гады! | You're finished, you bastards!
+== alife_attack_actor_in_battle_2 | human/ecolog_1/alife/attack/actor_in_battle_2 | vanilla
+0 | Бей, сволочей! | Beat the bastards!
+== alife_attack_actor_in_battle_3 | human/ecolog_1/alife/attack/actor_in_battle_3 | vanilla
+0 | Кладём их всех! | Let's put them all down!
+== alife_attack_attack_begin_1 | human/ecolog_1/alife/attack/attack_begin_1 | vanilla
+0 | Все готовы? Выходим! | Everybody ready! Let's go!
+== alife_attack_attack_begin_2 | human/ecolog_1/alife/attack/attack_begin_2 | vanilla
+0 | Давай, мужики, идти пора! | Come on, men, it's time to go!
+== alife_attack_attack_begin_3 | human/ecolog_1/alife/attack/attack_begin_3 | vanilla
+0 | Собираемся! Шевелись, шевелись, ну! | Gather round! Move it, move it, come on!
+== alife_attack_attack_ready_1 | human/ecolog_1/alife/attack/attack_ready_1 | vanilla
+0 | Ребята, разбились по одному! | Guys, spread out, one by one!
+== alife_attack_attack_ready_2 | human/ecolog_1/alife/attack/attack_ready_2 | vanilla
+0 | Мужики, быстро разбежались из кучи! | Guys, quick, don't bunch up!
+== alife_attack_attack_ready_3 | human/ecolog_1/alife/attack/attack_ready_3 | vanilla
+0 | Рассыпались, мужики! Скоренько, скоренько! | Scatter, men, hurry up, hurry up!
+== alife_attack_begin_reply_1 | human/ecolog_1/alife/attack/begin_reply_1 | vanilla
+0 | Только я подремать собрался. | And I was just about to take a nap.
+== alife_attack_begin_reply_2 | human/ecolog_1/alife/attack/begin_reply_2 | vanilla
+0 | Ну что такое? Опять? | What is it now? Again?
+== alife_attack_begin_reply_3 | human/ecolog_1/alife/attack/begin_reply_3 | vanilla
+0 | Ах, и что я маленьким не сдох? | Ah, why didn't I just die as a baby?
+== alife_attack_begin_reply_4 | human/ecolog_1/alife/attack/begin_reply_4 | vanilla
+0 | Ну дайте же вы времени поесть, а? | Just give me time to eat, will you?
+== alife_attack_begin_reply_5 | human/ecolog_1/alife/attack/begin_reply_5 | vanilla
+0 | Эх, и ведь говорили мне, не ходи в зону. Запарили уже эти тревоги. | Eh, they did tell me not to go to the Zone. Sick of these alarms.
+== alife_attack_end_fight_1 | human/ecolog_1/alife/attack/end_fight_1 | vanilla
+0 | Что мы их, уже того? А я только разошелся. | What, we got them already? I was only warming up.
+== alife_attack_end_fight_2 | human/ecolog_1/alife/attack/end_fight_2 | vanilla
+0 | А здорово мы им наваляли, а! | Oh, we really gave them a thrashing!
+== alife_attack_end_fight_3 | human/ecolog_1/alife/attack/end_fight_3 | vanilla
+0 | Мужики, мы лучшие, как мы им, а? | Guys, we're the best! Did we give it to them or what?
+== alife_attack_found_enemy_1 | human/ecolog_1/alife/attack/found_enemy_1 | vanilla
+0 | Намечается пострелять. Кто с нами? | Looks like there'll be some shooting. Who's with us?
+== alife_attack_found_enemy_2 | human/ecolog_1/alife/attack/found_enemy_2 | vanilla
+0 | Видим врага. Ну, сейчас начнётся. | Enemy spotted. Here we go.
+== alife_attack_found_enemy_3 | human/ecolog_1/alife/attack/found_enemy_3 | vanilla
+0 | Видим врага. Готовимся к бою. | Enemy spotted. Get ready to fight.
+== alife_attack_prepare_attack_1 | human/ecolog_1/alife/attack/prepare_attack_1 | vanilla
+0 | Все запомнили? Огонь по моей команде! | Everybody got it? Fire on my command!
+== alife_attack_prepare_attack_2 | human/ecolog_1/alife/attack/prepare_attack_2 | vanilla
+0 | Приготовиться! Огонь по сигналу! | Get ready! Fire on the signal!
+== alife_attack_prepare_attack_3 | human/ecolog_1/alife/attack/prepare_attack_3 | vanilla
+0 | Без самодеятельности! Ждём сигнала! | No freelancing! Wait for the signal!
+== alife_attack_see_counter_1 | human/ecolog_1/alife/attack/see_counter_1 | vanilla
+0 | Вижу! Вон они! | I see them!
+== alife_attack_see_counter_2 | human/ecolog_1/alife/attack/see_counter_2 | vanilla
+0 | Ага, набежали, значит. | Yeah, they're here, aren't they?
+== alife_attack_see_counter_3 | human/ecolog_1/alife/attack/see_counter_3 | vanilla
+0 | Вот, вот! Я их вижу! | There, there! I see them!
+== alife_attack_smart_captured_1 | human/ecolog_1/alife/attack/smart_captured_1 | vanilla
+0 | Есть! Мы взяли точку! | We got it! We got the spot!
+== alife_attack_smart_captured_2 | human/ecolog_1/alife/attack/smart_captured_2 | vanilla
+0 | Точка захвачена! | The point has been captured!
+== alife_attack_smart_captured_3 | human/ecolog_1/alife/attack/smart_captured_3 | vanilla
+0 | Всё в ажуре, точка захвачена! | It's all right, the point is secured!
+== alife_attack_start_fight_1 | human/ecolog_1/alife/attack/start_fight_1 | vanilla
+0 | Вперёд! Вали их! | Let's go! Get them!
+== alife_attack_start_fight_2 | human/ecolog_1/alife/attack/start_fight_2 | vanilla
+0 | Бей! | Fight!
+== alife_attack_start_fight_3 | human/ecolog_1/alife/attack/start_fight_3 | vanilla
+0 | Огонь! Огонь! | Fire! Fire!
+== alife_attack_wait_again_1 | human/ecolog_1/alife/attack/wait_again_1 | vanilla
+0 | Мужик, ты о нас не забыл? | Man, you haven't forgotten about us?
+== alife_attack_wait_again_2 | human/ecolog_1/alife/attack/wait_again_2 | vanilla
+0 | Ты куда пропал? Давай уже отмашку! | Where the hell are you? Just give me the go-ahead!
+== alife_attack_wait_again_3 | human/ecolog_1/alife/attack/wait_again_3 | vanilla
+0 | Дорогой, мы всё ещё здесь! Ждём твоей команды! | Sweetheart, we're still here! Waiting for your command!
+== alife_attack_wait_counter_1 | human/ecolog_1/alife/attack/wait_counter_1 | vanilla
+0 | Так просто всё не закончится, точно говорю. Ещё припрутся. | It's not gonna end that easily, I'm telling you, they're gonna come back.
+== alife_attack_wait_counter_2 | human/ecolog_1/alife/attack/wait_counter_2 | vanilla
+0 | Смотрите в оба. Они могут появиться в любую минуту. | Keep your eyes open, they could show up any minute.
+== alife_attack_wait_counter_3 | human/ecolog_1/alife/attack/wait_counter_3 | vanilla
+0 | Может, и не будет никого. А только оружие проверьте на всякий пожарный. | There may not be anyone, but just check your guns just in case.
+== alife_attack_wait_signal_1 | human/ecolog_1/alife/attack/wait_signal_1 | vanilla
+0 | Дружище, ждём твоего сигнала атаковать! | Mate, we're waiting for your signal to attack!
+== alife_attack_wait_signal_2 | human/ecolog_1/alife/attack/wait_signal_2 | vanilla
+0 | У нас всё готово. Ждём, когда скомандуешь. | We're all set! Waiting for your command!
+== alife_attack_wait_signal_3 | human/ecolog_1/alife/attack/wait_signal_3 | vanilla
+0 | Все на позициях! Ждём твоего сигнала! | Everyone in position! Waiting for your signal!
+== alife_attack_we_spotted_1 | human/ecolog_1/alife/attack/we_spotted_1 | vanilla
+0 | Опа! Фигня! Нас видят! | Whoa! Bollocks, they can see us!
+== alife_attack_we_spotted_2 | human/ecolog_1/alife/attack/we_spotted_2 | vanilla
+0 | Всё, можем больше не прятаться. | Okay, we don't have to hide anymore.
+== alife_attack_we_spotted_3 | human/ecolog_1/alife/attack/we_spotted_3 | vanilla
+0 | Блин, мужики, нас заметили! | Damn, guys, they've spotted us!
+== alife_counter_attack_check_1 | human/ecolog_1/alife/counter_attack/check_1 | vanilla
+0 | Мужики, прием! | Men, come in!
+== alife_counter_attack_check_2 | human/ecolog_1/alife/counter_attack/check_2 | vanilla
+0 | Мужики, прием! Оглохли что ли? | Guys, come in! Are you deaf?
+== alife_counter_attack_check_3 | human/ecolog_1/alife/counter_attack/check_3 | vanilla
+0 | Там есть кто живой? Отвечайте! | Is anyone alive out there? Answer me!
+== alife_counter_attack_check_4 | human/ecolog_1/alife/counter_attack/check_4 | vanilla
+0 | Мужики, вы нас слышите? Эй! | Guys, can you hear us? Hey!
+== alife_counter_attack_counter_attack_begin_1 | human/ecolog_1/alife/counter_attack/counter_attack_begin_1 | vanilla
+0 | Там наши мужики не отвечают. Вы гляньте, может им помощь нужна? | Our guys over there aren't answering. Take a look, maybe they need help.
+== alife_counter_attack_counter_attack_begin_2 | human/ecolog_1/alife/counter_attack/counter_attack_begin_2 | vanilla
+0 | Не можем установить связь. Надо глянуть, что с мужиками стряслось. | We can't make contact. Let's see what happened to the men.
+== alife_counter_attack_counter_attack_begin_3 | human/ecolog_1/alife/counter_attack/counter_attack_begin_3 | vanilla
+0 | Ребята наши где-то потерялись. Готовьте отряд на поиски. | Our boys have gone missing somewhere. Get a search party ready.
+== alife_counter_attack_reply_1 | human/ecolog_1/alife/counter_attack/reply_1 | vanilla
+0 | Добро. Сходим, посмотрим. | All right. We'll go and have a look.
+== alife_counter_attack_reply_2 | human/ecolog_1/alife/counter_attack/reply_2 | vanilla
+0 | Принял, сделаем. | Got it, will do.
+== alife_counter_attack_reply_3 | human/ecolog_1/alife/counter_attack/reply_3 | vanilla
+0 | Ох и неохота чесать куда-то. Добро, пробежимся, конечно. | Ugh, really don't feel like trekking anywhere. Fine, we'll run over, of course.
+== alife_defence_actor_come_1 | human/ecolog_1/alife/defence/actor_come_1 | vanilla
+0 | Здорово! Ну теперь мы им всыплем. | Great! Now we'll give it to them.
+== alife_defence_actor_come_2 | human/ecolog_1/alife/defence/actor_come_2 | vanilla
+0 | Привет, мужик. Всё, теперь, думаю, отобьёмся. | Hey, man. Now I reckon we'll hold them off.
+== alife_defence_actor_come_3 | human/ecolog_1/alife/defence/actor_come_3 | vanilla
+0 | Спасибо, что пришел. | Thanks for coming.
+1.52 | Ох, мы им сейчас вломим! | Oh, we're going to let them have it!
+== alife_defence_actor_help_1 | human/ecolog_1/alife/defence/actor_help_1 | vanilla
+0 | Вот это выручил! При случае забеги к нам на базу. Отблагодарим, как полагается. | Now that's what I call help! Drop by our base some time. We'll thank you properly.
+== alife_defence_actor_help_2 | human/ecolog_1/alife/defence/actor_help_2 | vanilla
+0 | Спасибо, мужик. Загляни на нашу базу. Там тебе награда достойная найдется. | Thanks, man. Drop in at our base. There's a fine reward waiting for you.
+== alife_defence_actor_help_3 | human/ecolog_1/alife/defence/actor_help_3 | vanilla
+0 | Большое тебе человеческое спасибо! | A huge human thank you!
+2.76 | Будешь где неподалеку, милости просим на нашу базу! | If you're ever nearby, you're welcome at our base!
+== alife_defence_end_defence_1 | human/ecolog_1/alife/defence/end_defence_1 | vanilla
+0 | А вот нехрен лезть, куда не приглашают. | Don't fuck around where you're not invited.
+== alife_defence_end_defence_2 | human/ecolog_1/alife/defence/end_defence_2 | vanilla
+0 | Отбились, слава тебе, Господи. | Fought them off, thank God.
+== alife_defence_end_defence_3 | human/ecolog_1/alife/defence/end_defence_3 | vanilla
+0 | Дурачьё, нас так просто не возьмёшь. Болт вам, ржавый! | Idiots, you can't take us that easy. Screw you!
+== alife_defence_request_help_vs_bandit_1 | human/ecolog_1/alife/defence/request_help_vs_bandit_1 | vanilla
+0 | Нас бандюки прессуют! Мужик, помоги! | Bandits are pressing us! Man, help!
+== alife_defence_request_help_vs_csky_1 | human/ecolog_1/alife/defence/request_help_vs_csky_1 | vanilla
+0 | У нас война с чистым небом. Помоги, за нами не заржавеет. | We're at war with Clear Sky. Help us, we won't forget it.
+== alife_defence_request_help_vs_dolg_1 | human/ecolog_1/alife/defence/request_help_vs_dolg_1 | vanilla
+0 | Долговцы совсем офонарели. Подсоби, а то перестреляют нас. | Duty have gone completely nuts. Lend a hand or they'll shoot us all.
+== alife_defence_request_help_vs_freedom_1 | human/ecolog_1/alife/defence/request_help_vs_freedom_1 | vanilla
+0 | Сталкер, нас свобода обижает. | Stalker, Freedom's picking on us.
+3.26 | Присоединяйся, дадим им звезды. | Join in, let's give them hell.
+== alife_defence_request_help_vs_military_1 | human/ecolog_1/alife/defence/request_help_vs_military_1 | vanilla
+0 | На помощь! Вояки нашего брата Сталкера бьют! | Help! The army's beating up our brother stalkers!
+== alife_defence_request_help_vs_mutant_1 | human/ecolog_1/alife/defence/request_help_vs_mutant_1 | vanilla
+0 | Дружище, выручай! Тут монстров с ума сойти! | Buddy, help! There's an insane number of monsters here!
+== alife_defence_request_help_vs_zombied_1 | human/ecolog_1/alife/defence/request_help_vs_zombied_1 | vanilla
+0 | Мужик, тут зомбаков туево куча! Помоги! | Man, there's a shitload of zombies here! Help!
+== alife_defence_wait_help_1 | human/ecolog_1/alife/defence/wait_help_1 | vanilla
+0 | Наших валят! Ты где? | They're killing our guys! Where are you?
+== alife_defence_wait_help_2 | human/ecolog_1/alife/defence/wait_help_2 | vanilla
+0 | Одни мы не продержимся. Быстрее! | We can't hold out alone! Hurry up!
+== alife_defence_wait_help_3 | human/ecolog_1/alife/defence/wait_help_3 | vanilla
+0 | Помоги нам, а то будет поздно. | Help us, or it'll be too late!
+== alife_patrol_run_1 | human/ecolog_1/alife/patrol/run_1 | vanilla
+0 | Рванули! | Let's go!
+== alife_patrol_sneak_1 | human/ecolog_1/alife/patrol/sneak_1 | vanilla
+0 | Всем тихо, на цыпочках! | Everybody be quiet, on your tiptoes!
+== alife_patrol_walk_1 | human/ecolog_1/alife/patrol/walk_1 | vanilla
+0 | Не бежим, не бежим! | Don't run, don't run!
+== fight_attack_attack_1 | human/ecolog_1/fight/attack/attack_1 | vanilla
+0 | УРА! | Hurrah!
+== fight_attack_attack_2 | human/ecolog_1/fight/attack/attack_2 | vanilla
+0 | Бей! Бей! | Hit them! Hit them!
+== fight_attack_attack_3 | human/ecolog_1/fight/attack/attack_3 | vanilla
+0 | Держите меня семеро! | Hold me back, seven of you!
+== fight_attack_attack_many_1 | human/ecolog_1/fight/attack/attack_many_1 | vanilla
+0 | Прикончим их! | Let's finish them off!
+== fight_attack_attack_many_2 | human/ecolog_1/fight/attack/attack_many_2 | vanilla
+0 | Мочи гадов! | Waste the bastards!
+== fight_attack_attack_many_3 | human/ecolog_1/fight/attack/attack_many_3 | vanilla
+0 | Вали подонков! | Kill the scumbags!
+== fight_attack_attack_many_4 | human/ecolog_1/fight/attack/attack_many_4 | vanilla
+0 | Порвём их! | We'll tear them apart!
+== fight_attack_attack_one_1 | human/ecolog_1/fight/attack/attack_one_1 | vanilla
+0 | Порвём его! | We'll tear him apart!
+== fight_attack_attack_one_2 | human/ecolog_1/fight/attack/attack_one_2 | vanilla
+0 | Прикончим его! | Let's finish him off!
+== fight_attack_attack_one_3 | human/ecolog_1/fight/attack/attack_one_3 | vanilla
+0 | Вали его! | Get him!
+== fight_attack_attack_one_4 | human/ecolog_1/fight/attack/attack_one_4 | vanilla
+0 | Мочи его! | Waste him!
+== fight_attack_attack_one_5 | human/ecolog_1/fight/attack/attack_one_5 | vanilla
+0 | Причешем его! | Let's comb him out!
+== fight_backup_backup_1 | human/ecolog_1/fight/backup/backup_1 | vanilla
+0 | Получай, сволочь! | Take that, you bastard!
+== fight_backup_backup_2 | human/ecolog_1/fight/backup/backup_2 | vanilla
+0 | Получи! Получи! | Take that! Take that!
+== fight_backup_backup_3 | human/ecolog_1/fight/backup/backup_3 | vanilla
+0 | Лови, скотина! | Catch, you beast!
+== fight_backup_backup_4 | human/ecolog_1/fight/backup/backup_4 | vanilla
+0 | Лови пулю, гад! | Catch a bullet, you bastard!
+== fight_backup_backup_5 | human/ecolog_1/fight/backup/backup_5 | vanilla
+0 | НА ТЕБЕ, НА! | Here, take that!
+== fight_backup_backup_6 | human/ecolog_1/fight/backup/backup_6 | vanilla
+0 | На тебе! | Take that!
+== fight_cover_fire_cover_fire_1 | human/ecolog_1/fight/cover_fire/cover_fire_1 | vanilla
+0 | Прикрываю! | Covering!
+== fight_cover_fire_cover_fire_2 | human/ecolog_1/fight/cover_fire/cover_fire_2 | vanilla
+0 | Спокойно! Я его держу! | Easy! I've got him pinned!
+== fight_cover_fire_cover_fire_3 | human/ecolog_1/fight/cover_fire/cover_fire_3 | vanilla
+0 | Я прикрываю, давай быстрее! | I'm covering you, move faster!
+== fight_cover_fire_cover_fire_4 | human/ecolog_1/fight/cover_fire/cover_fire_4 | vanilla
+0 | Двигай, пока я его держу! | Move while I've got him pinned!
+== fight_cover_fire_cover_fire_5 | human/ecolog_1/fight/cover_fire/cover_fire_5 | vanilla
+0 | Не боись, прикрываю! | Don't worry, I've got you covered!
+== fight_cover_fire_cover_fire_6 | human/ecolog_1/fight/cover_fire/cover_fire_6 | vanilla
+0 | Хорошо! Прикрою! | All right! I'll cover!
+== fight_cover_fire_cover_fire_7 | human/ecolog_1/fight/cover_fire/cover_fire_7 | vanilla
+0 | Договорились! Я прикрою! | Agreed! I'll cover you!
+== fight_detour_detour_1 | human/ecolog_1/fight/detour/detour_1 | vanilla
+0 | Прикрой меня! | Cover me!
+== fight_detour_detour_2 | human/ecolog_1/fight/detour/detour_2 | vanilla
+0 | Прикрой! Прикрой меня! | Cover! Cover me!
+== fight_detour_detour_3 | human/ecolog_1/fight/detour/detour_3 | vanilla
+0 | Я пошёл! Помоги огнём! | I'm going! Help me with covering fire!
+== fight_detour_detour_4 | human/ecolog_1/fight/detour/detour_4 | vanilla
+0 | Прижми его к земле! Не давай высунуться! | Pin him to the ground! Don't let him stick his head out!
+== fight_detour_detour_5 | human/ecolog_1/fight/detour/detour_5 | vanilla
+0 | Прикрой меня! | Cover me!
+== fight_enemy_enemy_1 | human/ecolog_1/fight/enemy/enemy_1 | vanilla
+0 | Враг! | Enemy!
+== fight_enemy_enemy_2 | human/ecolog_1/fight/enemy/enemy_2 | vanilla
+0 | На нас напали! | We're under attack!
+== fight_enemy_enemy_3 | human/ecolog_1/fight/enemy/enemy_3 | vanilla
+0 | Вижу врага! | I see the enemy!
+== fight_enemy_enemy_4 | human/ecolog_1/fight/enemy/enemy_4 | vanilla
+0 | Здесь враг! | Enemy here!
+== fight_enemy_enemy_5 | human/ecolog_1/fight/enemy/enemy_5 | vanilla
+0 | К оружию! | To arms!
+== fight_enemy_enemy_6 | human/ecolog_1/fight/enemy/enemy_6 | vanilla
+0 | Это чужой! | It's a stranger!
+== fight_enemy_enemy_7 | human/ecolog_1/fight/enemy/enemy_7 | vanilla
+0 | Здесь чужой! | There's a stranger here!
+== fight_enemy_enemy_8 | human/ecolog_1/fight/enemy/enemy_8 | vanilla
+0 | Берегись, враг! | Watch out, enemy!
+== fight_enemy_down_enemy_down_1 | human/ecolog_1/fight/enemy_down/enemy_down_1 | vanilla
+0 | Он упал! Упал! | He fell! He fell!
+== fight_enemy_down_enemy_down_2 | human/ecolog_1/fight/enemy_down/enemy_down_2 | vanilla
+0 | Я его свалил! | I took him down!
+== fight_enemy_down_enemy_down_3 | human/ecolog_1/fight/enemy_down/enemy_down_3 | vanilla
+0 | Подавился, зараза! | Choke on it, you pest!
+== fight_enemy_down_enemy_down_4 | human/ecolog_1/fight/enemy_down/enemy_down_4 | vanilla
+0 | Упал, гад! | Down you go, bastard!
+== fight_enemy_down_enemy_down_5 | human/ecolog_1/fight/enemy_down/enemy_down_5 | vanilla
+0 | Готов, сволочь! | Done for, the bastard!
+== fight_enemy_down_enemy_down_6 | human/ecolog_1/fight/enemy_down/enemy_down_6 | vanilla
+0 | Так тебе, будешь знать! | Serves you right, that'll teach you!
+== fight_enemy_hit_enemy_hit_1 | human/ecolog_1/fight/enemy_hit/enemy_hit_1 | vanilla
+0 | Я его подранил! | I've wounded him!
+== fight_enemy_hit_enemy_hit_2 | human/ecolog_1/fight/enemy_hit/enemy_hit_2 | vanilla
+0 | Зацепил гада! | Hit the bastard!
+== fight_enemy_hit_enemy_hit_3 | human/ecolog_1/fight/enemy_hit/enemy_hit_3 | vanilla
+0 | На, получай! | Here! Take that!
+== fight_enemy_hit_enemy_hit_4 | human/ecolog_1/fight/enemy_hit/enemy_hit_4 | vanilla
+0 | Ага, напоролся! | Aha, you ran into it!
+== fight_enemy_hit_enemy_hit_5 | human/ecolog_1/fight/enemy_hit/enemy_hit_5 | vanilla
+0 | Я попал в него! | I hit him!
+== fight_fire_fire_1 | human/ecolog_1/fight/fire/fire_1 | vanilla
+0 | Получай, сволочь! | Take that, you bastard!
+== fight_fire_fire_2 | human/ecolog_1/fight/fire/fire_2 | vanilla
+0 | Получи! Получи! | Take that! Take that!
+== fight_fire_fire_3 | human/ecolog_1/fight/fire/fire_3 | vanilla
+0 | Лови, скотина! | Catch, you beast!
+== fight_fire_fire_4 | human/ecolog_1/fight/fire/fire_4 | vanilla
+0 | Лови пулю, гад! | Catch a bullet, you bastard!
+== fight_fire_fire_5 | human/ecolog_1/fight/fire/fire_5 | vanilla
+0 | НА ТЕБЕ, НА! | Here, take that!
+== fight_fire_fire_6 | human/ecolog_1/fight/fire/fire_6 | vanilla
+0 | На тебе! | Take that!
+== fight_friend_hitted_hit_friend_1 | human/ecolog_1/fight/friend_hitted/hit_friend_1 | vanilla
+0 | Нашего зацепило! | One of ours is hit!
+== fight_friend_hitted_hit_friend_2 | human/ecolog_1/fight/friend_hitted/hit_friend_2 | vanilla
+0 | Нашего ранило! | One of ours is wounded!
+== fight_friend_hitted_hit_friend_3 | human/ecolog_1/fight/friend_hitted/hit_friend_3 | vanilla
+0 | У нас раненый! | We've got a man wounded!
+== fight_friendly_fire_friendly_fire_1 | human/ecolog_1/fight/friendly_fire/friendly_fire_1 | vanilla
+0 | Ты чего по своим бьешь? | Why are you hitting your own?
+== fight_friendly_fire_friendly_fire_2 | human/ecolog_1/fight/friendly_fire/friendly_fire_2 | vanilla
+0 | По своим не бей! | Don't shoot your own!
+== fight_friendly_fire_friendly_fire_3 | human/ecolog_1/fight/friendly_fire/friendly_fire_3 | vanilla
+0 | Я же свой, ты меня ранил! | I'm on your side, you wounded me!
+== fight_friendly_fire_friendly_fire_4 | human/ecolog_1/fight/friendly_fire/friendly_fire_4 | vanilla
+0 | Смотри, куда стреляешь! | Watch where you're shooting!
+== fight_friendly_fire_friendly_fire_5 | human/ecolog_1/fight/friendly_fire/friendly_fire_5 | vanilla
+0 | Эй, ты! В своих стреляешь! | Hey, you! You're shooting your own!
+== fight_grenade_grenade_1 | human/ecolog_1/fight/grenade/grenade_1 | vanilla
+0 | Граната! Поберегись! | Grenade! Look out!
+== fight_grenade_grenade_2 | human/ecolog_1/fight/grenade/grenade_2 | vanilla
+0 | Граната! | Grenade!
+== fight_grenade_grenade_3 | human/ecolog_1/fight/grenade/grenade_3 | vanilla
+0 | Граната! | Grenade!
+== fight_grenade_grenade_4 | human/ecolog_1/fight/grenade/grenade_4 | vanilla
+0 | Граната! | Grenade!
+== fight_grenade_grenade_5 | human/ecolog_1/fight/grenade/grenade_5 | vanilla
+0 | Ложись, граната! | Get down, grenade!
+== fight_grenade_grenade_ready_1 | human/ecolog_1/fight/grenade/grenade_ready_1 | vanilla
+0 | Получай гранату! | Get a grenade!
+== fight_grenade_grenade_ready_2 | human/ecolog_1/fight/grenade/grenade_ready_2 | vanilla
+0 | Вот тебе гранату! | Here's a grenade for you!
+== fight_grenade_grenade_ready_3 | human/ecolog_1/fight/grenade/grenade_ready_3 | vanilla
+0 | Наш тебе лимонку. | A little lemon from us.
+== fight_grenade_grenade_ready_4 | human/ecolog_1/fight/grenade/grenade_ready_4 | vanilla
+0 | Кушай гранату, гад! | Eat a grenade, you bastard!
+== fight_grenade_grenade_ready_5 | human/ecolog_1/fight/grenade/grenade_ready_5 | vanilla
+0 | Я ж тебя гранатой! | I'll grenade you, I will!
+== fight_grenade_grenade_ready_6 | human/ecolog_1/fight/grenade/grenade_ready_6 | vanilla
+0 | Лови, гостинчик! | Here's a little something for you!
+== fight_grenade_grenade_ready_7 | human/ecolog_1/fight/grenade/grenade_ready_7 | vanilla
+0 | И гранату на десерт. | And a grenade for dessert!
+== fight_post_combat_wait_relax_1 | human/ecolog_1/fight/post_combat_wait/relax_1 | vanilla
+0 | Всем спасибо, все свободны. | Thank you, everyone, you're all dismissed!
+== fight_post_combat_wait_relax_2 | human/ecolog_1/fight/post_combat_wait/relax_2 | vanilla
+0 | Можно передохнуть маленько. | We can take a little break.
+== fight_post_combat_wait_relax_3 | human/ecolog_1/fight/post_combat_wait/relax_3 | vanilla
+0 | Всё, мужики, отбой! | All right, men, stand down!
+== fight_post_combat_wait_wait_1 | human/ecolog_1/fight/post_combat_wait/wait_1 | vanilla
+0 | Возможно, ещё не всё. | Maybe it's not over yet.
+== fight_post_combat_wait_wait_2 | human/ecolog_1/fight/post_combat_wait/wait_2 | vanilla
+0 | Тихо! Еще немного подождем. | Quiet! We'll wait a little longer!
+== fight_post_combat_wait_wait_3 | human/ecolog_1/fight/post_combat_wait/wait_3 | vanilla
+0 | Мужики, не расслабляемся! | Guys, don't relax!
+== fight_post_combat_wait_wait_4 | human/ecolog_1/fight/post_combat_wait/wait_4 | vanilla
+0 | Не расходиться, ждём! | Stay together! We're waiting!
+== fight_post_combat_wait_wait_5 | human/ecolog_1/fight/post_combat_wait/wait_5 | vanilla
+0 | Ну что, подождём ещё? Для гарантии. | Well, let's wait a little longer, just to be sure.
+== fight_searching_enemy_enemy_lost_1 | human/ecolog_1/fight/searching_enemy/enemy_lost_1 | vanilla
+0 | Найдем его и прикончим на месте! | We'll find him and finish him on the spot!
+== fight_searching_enemy_enemy_lost_2 | human/ecolog_1/fight/searching_enemy/enemy_lost_2 | vanilla
+0 | Никто не видел, куда он делся. | Nobody saw where he went.
+== fight_searching_enemy_enemy_lost_3 | human/ecolog_1/fight/searching_enemy/enemy_lost_3 | vanilla
+0 | Где же он спрятался? | So where's he hiding?
+== fight_searching_enemy_enemy_lost_4 | human/ecolog_1/fight/searching_enemy/enemy_lost_4 | vanilla
+0 | Фига себе, где же он? Только что тут был. | Wow, where is he? He was just here.
+== fight_searching_enemy_enemy_lost_5 | human/ecolog_1/fight/searching_enemy/enemy_lost_5 | vanilla
+0 | Нету его здесь! Ушел! | He's not here! He got away!
+2.12 | А если подмогу приведет? | And what if he brings help?
+== fight_searching_enemy_enemy_lost_6 | human/ecolog_1/fight/searching_enemy/enemy_lost_6 | vanilla
+0 | Во, блин! Мужики, надо его найти побыстрей! | Damn! Guys, we have to find him fast!
+== fight_searching_enemy_search_1 | human/ecolog_1/fight/searching_enemy/search_1 | vanilla
+0 | Что, спрятался, гад? Страшно? | What, hiding, you bastard? Scared?
+== fight_searching_enemy_search_2 | human/ecolog_1/fight/searching_enemy/search_2 | vanilla
+0 | Он тут, я знаю! | He's here, I know it!
+1.74 | Прикончим эту скотину! | Let's finish off that swine!
+== fight_searching_enemy_search_3 | human/ecolog_1/fight/searching_enemy/search_3 | vanilla
+0 | Мужик, мы тебя сейчас уделаем! | Man, we're going to wipe you out!
+== fight_searching_enemy_search_4 | human/ecolog_1/fight/searching_enemy/search_4 | vanilla
+0 | Вон там! Сейчас завалим! | Over there! We'll drop him now!
+== fight_searching_enemy_search_5 | human/ecolog_1/fight/searching_enemy/search_5 | vanilla
+0 | Вот мы тебя, гад, сейчас! | Now we've got you, you bastard!
+== fight_searching_enemy_search_6 | human/ecolog_1/fight/searching_enemy/search_6 | vanilla
+0 | ДОСТАНЕМ ТЕБЯ! ПО-ЛЮБОМУ ДОСТАНЕМ! | We'll get you! One way or another, we'll get you!
+== fight_searching_enemy_search_7 | human/ecolog_1/fight/searching_enemy/search_7 | vanilla
+0 | Эй ты, слышь! Мы знаем, где ты! | Hey you, listen! We know where you are!
+2.84 | Выходи по-хорошему! | Come out quietly!
+== fight_threat_threat_close_1 | human/ecolog_1/fight/threat/threat_close_1 | vanilla
+0 | А, попался! | Ah, gotcha!
+== fight_threat_threat_close_2 | human/ecolog_1/fight/threat/threat_close_2 | vanilla
+0 | Всё, тебе хана! | That's it, you're done for!
+== fight_threat_threat_close_3 | human/ecolog_1/fight/threat/threat_close_3 | vanilla
+0 | Я убью тебя, убью! | I'll kill you, I'll kill you!
+== fight_threat_threat_close_4 | human/ecolog_1/fight/threat/threat_close_4 | vanilla
+0 | Тебе крышка! | You're dead!
+== fight_threat_threat_distant_1 | human/ecolog_1/fight/threat/threat_distant_1 | vanilla
+0 | Сейчас я до тебя доберусь! | Now I'll get to you!
+== fight_threat_threat_distant_2 | human/ecolog_1/fight/threat/threat_distant_2 | vanilla
+0 | Ты от меня не уйдешь! | You won't get away from me!
+== fight_threat_threat_distant_3 | human/ecolog_1/fight/threat/threat_distant_3 | vanilla
+0 | Не уйдешь от меня, понял? | You won't get away from me, got it?
+== fight_threat_threat_distant_4 | human/ecolog_1/fight/threat/threat_distant_4 | vanilla
+0 | Я достану тебя, слышишь? | I'll get you, you hear?
+== fight_tolls_tolls_1 | human/ecolog_1/fight/tolls/tolls_1 | vanilla
+0 | Мужики, нашего убили! | Guys, they've killed one of ours!
+== fight_tolls_tolls_2 | human/ecolog_1/fight/tolls/tolls_2 | vanilla
+0 | Чёрт! Нас валят! | Damn! They're cutting us down!
+== fight_tolls_tolls_3 | human/ecolog_1/fight/tolls/tolls_3 | vanilla
+0 | Наших бьют! | They're hitting our guys!
+== fight_tolls_tolls_4 | human/ecolog_1/fight/tolls/tolls_4 | vanilla
+0 | Эй, тут нашего убили! | Hey, one of ours got killed here!
+== help_wounded_kill_wounded_1 | human/ecolog_1/help/wounded/kill_wounded_1 | vanilla
+0 | Что, не сладко пришлось, да? | What, had a rough time, eh?
+== help_wounded_kill_wounded_2 | human/ecolog_1/help/wounded/kill_wounded_2 | vanilla
+0 | На тебе лекарство, урод! | Here's your medicine, you freak!
+== help_wounded_kill_wounded_3 | human/ecolog_1/help/wounded/kill_wounded_3 | vanilla
+0 | На, жри, сволочь! | Here, eat this, scum!
+== help_wounded_medkit_1 | human/ecolog_1/help/wounded/medkit_1 | vanilla
+0 | Сейчас, сейчас, минутку! | Now, now, just a moment!
+== help_wounded_medkit_2 | human/ecolog_1/help/wounded/medkit_2 | vanilla
+0 | Чёрт, куда я аптечку сунул? | Damn, where did I stick the medkit?
+== help_wounded_medkit_3 | human/ecolog_1/help/wounded/medkit_3 | vanilla
+0 | Ты потерпи, я тебя мигом на ноги поставлю. | Hang on, I'll have you back on your feet in a jiffy.
+== help_wounded_heavy_help_1 | human/ecolog_1/help/wounded_heavy/help_1 | vanilla
+0 | Спасите! | Save me!
+== help_wounded_heavy_help_2 | human/ecolog_1/help/wounded_heavy/help_2 | vanilla
+0 | АПТЕЧКУ КТО-НИБУДЬ! | A medkit, somebody!
+== help_wounded_heavy_help_3 | human/ecolog_1/help/wounded_heavy/help_3 | vanilla
+0 | Я ранен! Я ранен! | I'm wounded! I'm wounded!
+== help_wounded_heavy_help_4 | human/ecolog_1/help/wounded_heavy/help_4 | vanilla
+0 | Помогите! | Help!
+1.8 | Люди, помогите! | People, help!
+== help_wounded_heavy_help_11 | human/ecolog_1/help/wounded_heavy/help_11 | vanilla
+0 | Мужик! Помоги! | Man! Help!
+== help_wounded_heavy_help_12 | human/ecolog_1/help/wounded_heavy/help_12 | vanilla
+0 | Помоги, брат! | Help me, brother!
+== help_wounded_heavy_help_13 | human/ecolog_1/help/wounded_heavy/help_13 | vanilla
+0 | Дай аптечку! Пожалуйста! | Give me a medkit! Please!
+== help_wounded_thanx_thanx_1 | human/ecolog_1/help/wounded_thanx/thanx_1 | vanilla
+0 | Спасибо огромное. | Thank you very much.
+== help_wounded_thanx_thanx_2 | human/ecolog_1/help/wounded_thanx/thanx_2 | vanilla
+0 | Спасибо тебе, мужик. | Thank you, man.
+== help_wounded_thanx_thanx_3 | human/ecolog_1/help/wounded_thanx/thanx_3 | vanilla
+0 | Век не забуду, мужик. Спасибо. | I'll never forget it, man. Thanks.
+== help_wounded_thanx_thanx_4 | human/ecolog_1/help/wounded_thanx/thanx_4 | vanilla
+0 | Ну, это... с меня причитается. | Well, er... I owe you one.
+== reactions_box_box_1 | human/ecolog_1/reactions/box/box_1 | vanilla
+0 | Ворюга! Ворюга! | Thief! Thief!
+== reactions_box_box_2 | human/ecolog_1/reactions/box/box_2 | vanilla
+0 | Мочи вора! | Waste the thief!
+== reactions_box_box_3 | human/ecolog_1/reactions/box/box_3 | vanilla
+0 | Тут вор, бери его! | There's a thief here, get him!
+== reactions_joke_reaction_joke_1 | human/ecolog_1/reactions/joke/reaction_joke_1 | vanilla
+0 | Фуфло! | Rubbish!
+== reactions_joke_reaction_joke_2 | human/ecolog_1/reactions/joke/reaction_joke_2 | vanilla
+0 | Ой, а посмешнее, ничего в запасе нет. | Haven't you got anything funnier?
+== reactions_joke_reaction_joke_3 | human/ecolog_1/reactions/joke/reaction_joke_3 | vanilla
+0 | Хорош уже комик! | Enough already, you comedian!
+== reactions_music_reaction_music_1 | human/ecolog_1/reactions/music/reaction_music_1 | vanilla
+0 | Да, это в точку. | Yeah, spot on.
+== reactions_music_reaction_music_2 | human/ecolog_1/reactions/music/reaction_music_2 | vanilla
+0 | Классно играешь. | You play great.
+== reactions_music_reaction_music_3 | human/ecolog_1/reactions/music/reaction_music_3 | vanilla
+0 | Здорово! | Great!
+== reactions_music_reaction_music_4 | human/ecolog_1/reactions/music/reaction_music_4 | vanilla
+0 | Душевно. | Soulful.
+== reactions_music_reaction_music_5 | human/ecolog_1/reactions/music/reaction_music_5 | vanilla
+0 | Классно, правда? | Cool, isn't it?
+== reactions_music_reaction_music_6 | human/ecolog_1/reactions/music/reaction_music_6 | vanilla
+0 | Как-то не цепляет. | Somehow it doesn't grab me.
+1.72 | Подушевнее бы. | Something more soulful would be good.
+== reactions_music_reaction_music_7 | human/ecolog_1/reactions/music/reaction_music_7 | vanilla
+0 | Завязывай, ладно? Надоело. | Wrap it up, okay? I'm sick of it.
+== reactions_music_reaction_music_8 | human/ecolog_1/reactions/music/reaction_music_8 | vanilla
+0 | Хватит уже инструмент ломать, если не умеешь. | Stop torturing the instrument if you can't play.
+== reactions_story_laughter_1 | human/ecolog_1/reactions/story/laughter_1 | vanilla
+0 | Ха-ха-ха. | Ha-ha-ha.
+== reactions_story_laughter_2 | human/ecolog_1/reactions/story/laughter_2 | vanilla
+0 | Ну ты вообще | You're something else!
+== states_idle_idle_1 | human/ecolog_1/states/idle/idle_1 | vanilla
+0 | И почему среди сталкеров совсем нету женщин? | And why are there no women among the stalkers at all?
+4 | Это ж только представить. | Just imagine it.
+6.3 | Амазонки. | Amazons.
+== states_idle_idle_2 | human/ecolog_1/states/idle/idle_2 | vanilla
+0 | Что-то устал я. | I'm kind of tired.
+1.84 | Не так много времени прошло, а выложился уже. | Not much time has passed, and I'm already spent.
+4.98 | Как-то все приелось. | Everything's sort of gone stale.
+== states_idle_idle_3 | human/ecolog_1/states/idle/idle_3 | vanilla
+0 | А вообще-то тут интересно. Здорово даже. | It's actually interesting here. Even great.
+3.7 | Не так, чтобы прям золотое дно. Ну, так это, времени побольше надо. | Not exactly a gold mine. Well, you need more time.
+8.58 | Времени, сноровки опять же. | Time, and the knack, too.
+11.3 | Вот наберусь опыта. Будут и башли, как у людей. Сто пудов. | Once I get some experience, I'll have cash like everyone else. A hundred percent.
+== states_idle_idle_4 | human/ecolog_1/states/idle/idle_4 | vanilla
+0 | Сальца бы хорошего сейчас, с черным хлебушком свежим, с чесночком. | Some good salo would hit the spot now, with fresh black bread and a bit of garlic.
+== states_idle_idle_5 | human/ecolog_1/states/idle/idle_5 | vanilla
+0 | Ёлки-палки, знать бы раньше, что столько таскать на себе придётся. | Good grief, if I'd known earlier how much I'd have to lug around.
+5.68 | Патроны, еда. Да, весит всё это дело дофига. | Ammo, food. Yeah, it all weighs a ton.
+== states_idle_idle_6 | human/ecolog_1/states/idle/idle_6 | vanilla
+0 | Черт, в голове не укладывается. | Damn, I can't get my head round it.
+2.98 | Ведь никто за пределами зоны толком не знает, что здесь происходит. | Nobody outside the Zone really knows what's going on here.
+7.54 | Заговор какой-то, что ли? | Is it some kind of conspiracy?
+== states_idle_idle_7 | human/ecolog_1/states/idle/idle_7 | vanilla
+0 | Ну почему тут люди стреляют в людей? Тут и так выжить трудно, а они еще без конца собачатся. | Why do people shoot people here? It's hard enough to survive, and they're forever at each other's throats.
+== states_idle_idle_8 | human/ecolog_1/states/idle/idle_8 | vanilla
+0 | Жрать как хочется. | I'm so hungry.
+2.22 | И почему тут никто рыгаловки дешёвые не выстроил? | And why hasn't anyone built some cheap greasy spoon here?
+5.46 | От клиентов отбоя бы не было. | They'd be swamped with customers.
+== states_idle_idle_9 | human/ecolog_1/states/idle/idle_9 | vanilla
+0 | Да уж, хорошо там, где нас нет. | Yeah, the grass is greener where we aren't.
+3.8 | И какого черта меня сюда понесло? | And what the hell brought me here?
+6.4 | Лучше бы дома сидел, первопроходец. | Should have stayed home, pioneer.
+== states_idle_idle_10 | human/ecolog_1/states/idle/idle_10 | vanilla
+0 | Вот черт! И чем это я думал, что фотоаппарат не взял, хоть бы мыльницу какую? | Damn! What was I thinking not bringing a camera, even a cheap point-and-shoot?
+== states_idle_idle_11 | human/ecolog_1/states/idle/idle_11 | vanilla
+0 | Да, кишки скоро в узел завяжутся от местной жратвы. | My guts will soon tie themselves in a knot from the local grub.
+5.02 | Вот это грустно. | Now that's sad.
+== states_idle_idle_12 | human/ecolog_1/states/idle/idle_12 | vanilla
+0 | Ну, надо ж было так ладонь рассадить. | Well, I had to go and gash my palm like that.
+2.8 | На завтра наверняка разболится. | It'll surely hurt tomorrow.
+== states_idle_idle_13 | human/ecolog_1/states/idle/idle_13 | vanilla
+0 | Опять эта сволочь меня с патронами кинула. | That swine stiffed me on the ammo again.
+2.76 | Вот гад! | What a bastard!
+== states_idle_idle_14 | human/ecolog_1/states/idle/idle_14 | vanilla
+0 | И потянула же меня сюда. | And what on earth dragged me here.
+== states_idle_idle_15 | human/ecolog_1/states/idle/idle_15 | vanilla
+0 | А то взять и послать эту зону к такой-то матери. | Or I could just send this Zone to hell.
+3.58 | Загнешься тут не за комариный чих, и слова доброго никто не скажет. | You can croak here for next to nothing, and nobody will say a kind word.
+== states_idle_idle_16 | human/ecolog_1/states/idle/idle_16 | vanilla
+0 | Однако тут народ звереет с дикой скоростью. | People here go feral incredibly fast.
+3.92 | Нет, встречаются, конечно, и не психи, но как посмотришь на кой-кого, мороз по коже. | No, there are some who aren't psychos, of course, but when you look at certain ones, it gives you the creeps.
+== states_meet_meet_hello_1 | human/ecolog_1/states/meet/meet_hello_1 | vanilla
+0 | Ну, что расскажешь? | What do you say?
+== states_meet_meet_hello_2 | human/ecolog_1/states/meet/meet_hello_2 | vanilla
+0 | Слушаю тебя! | I'm listening to you!
+== states_meet_meet_hello_3 | human/ecolog_1/states/meet/meet_hello_3 | vanilla
+0 | Ну рассказывай давай! | Tell me about it!
+== states_meet_meet_hello_4 | human/ecolog_1/states/meet/meet_hello_4 | vanilla
+0 | Ну, привет! | Well, hello there!
+== states_meet_meet_hello_5 | human/ecolog_1/states/meet/meet_hello_5 | vanilla
+0 | Привет, брат! Что скажешь? | Hi, brother! What's up?
+== states_meet_meet_hello_6 | human/ecolog_1/states/meet/meet_hello_6 | vanilla
+0 | Здорово, дружище! | Hi there, buddy!
+== states_meet_meet_hide_weapon_1 | human/ecolog_1/states/meet/meet_hide_weapon_1 | vanilla
+0 | Нафиг ствол! | Lose the gun!
+== states_meet_meet_hide_weapon_2 | human/ecolog_1/states/meet/meet_hide_weapon_2 | vanilla
+0 | Ты пукалкой-то не размахивай. | Don't wave that popgun around.
+== states_meet_meet_hide_weapon_3 | human/ecolog_1/states/meet/meet_hide_weapon_3 | vanilla
+0 | Оружие спрячь. | Hide your weapon!
+== states_meet_meet_hide_weapon_4 | human/ecolog_1/states/meet/meet_hide_weapon_4 | vanilla
+0 | Хочешь поговорить? Убери оружие. | Want to talk? Put your weapon away.
+== states_meet_meet_hide_weapon_5 | human/ecolog_1/states/meet/meet_hide_weapon_5 | vanilla
+0 | Я нервный. Не держи меня на мушке. | I'm jumpy. Don't keep me in your sights.
+== states_meet_meet_hide_weapon_6 | human/ecolog_1/states/meet/meet_hide_weapon_6 | vanilla
+0 | Э, нет, так не пойдёт. Давай без оружия. | Uh-uh, that won't do. No weapons.
+== states_meet_meet_stop_1 | human/ecolog_1/states/meet/meet_stop_1 | vanilla
+0 | Тяжело с немым договориться, однако. | Hard to reach a deal with a mute, though.
+== states_meet_meet_stop_2 | human/ecolog_1/states/meet/meet_stop_2 | vanilla
+0 | Научишься говорить, подваливай. | When you learn to talk, come on over.
+== states_meet_meet_stop_3 | human/ecolog_1/states/meet/meet_stop_3 | vanilla
+0 | Иди-ка ты помолчи с кем-нибудь другим. | Go be quiet with someone else.
+== states_meet_meet_stop_4 | human/ecolog_1/states/meet/meet_stop_4 | vanilla
+0 | Да, вот и поговорили. | Yeah, great chat.
+== states_meet_meet_stop_5 | human/ecolog_1/states/meet/meet_stop_5 | vanilla
+0 | Что, в молчанку будем играть? | What, are we gonna play silent treatment?
+== states_meet_meet_stop_6 | human/ecolog_1/states/meet/meet_stop_6 | vanilla
+0 | Тебе чего надо? Нет, стоит, молчит. | What do you want? No, just stands there, silent.
+== states_meet_meet_use_no_default_1 | human/ecolog_1/states/meet/meet_use_no_default_1 | vanilla
+0 | Ни о чем мне сейчас трепаться, понимаешь? | I've got nothing to chat about right now, you know?
+== states_meet_meet_use_no_default_2 | human/ecolog_1/states/meet/meet_use_no_default_2 | vanilla
+0 | Прости, разговора не будет. | Sorry, there won't be any talking.
+== states_meet_meet_use_no_default_3 | human/ecolog_1/states/meet/meet_use_no_default_3 | vanilla
+0 | Мужик, ну не могу я с тобой разговаривать, понимаешь? | Man, I just can't talk to you, you know?
+== states_meet_meet_use_no_default_4 | human/ecolog_1/states/meet/meet_use_no_default_4 | vanilla
+0 | Не приставай с разговорами, добром прошу. | Don't pester me with talk, I'm asking nicely.
+== states_meet_meet_use_no_default_5 | human/ecolog_1/states/meet/meet_use_no_default_5 | vanilla
+0 | Отстань со своими разговорами! | Leave me alone with your talking!
+== states_meet_meet_use_no_fight_1 | human/ecolog_1/states/meet/meet_use_no_fight_1 | vanilla
+0 | У тебя голова на плечах есть? | Have you got a head on your shoulders?
+2.34 | Нашел время! | Great time you picked!
+== states_meet_meet_use_no_fight_2 | human/ecolog_1/states/meet/meet_use_no_fight_2 | vanilla
+0 | Какие разговоры? Прячься, идиот! | What talking? Hide, you idiot!
+== states_meet_meet_use_no_fight_3 | human/ecolog_1/states/meet/meet_use_no_fight_3 | vanilla
+0 | Потом! Все потом! | Later! Everything later!
+== states_meet_meet_use_no_fight_4 | human/ecolog_1/states/meet/meet_use_no_fight_4 | vanilla
+0 | Сейчас! Ты очумел, что ли? | Now? Are you out of your mind?
+== states_meet_meet_use_no_weapon_1 | human/ecolog_1/states/meet/meet_use_no_weapon_1 | vanilla
+0 | Не люблю я говорить под прицелом, мужик. | Come on, man, if we're gonna talk, let's do it in a friendly, unarmed manner.
+== states_meet_meet_use_no_weapon_2 | human/ecolog_1/states/meet/meet_use_no_weapon_2 | vanilla
+0 | Эй, ты пушкой-то не маши. Для разговора она не нужна. | Hey, don't use that gun, you don't need it to talk!
+== states_meet_meet_use_no_weapon_3 | human/ecolog_1/states/meet/meet_use_no_weapon_3 | vanilla
+0 | Как спрячешь ствол, будет разговор. | That's not how we're gonna have this conversation. Put the gun away.
+== states_meet_meet_use_no_weapon_4 | human/ecolog_1/states/meet/meet_use_no_weapon_4 | vanilla
+0 | Ты что, ствол вообще из рук не выпускаешь? | What, you never let go of the gun?
+== states_meet_meet_use_no_weapon_5 | human/ecolog_1/states/meet/meet_use_no_weapon_5 | vanilla
+0 | С Пушкой какой разговор? Спрячь от греха. | What talk with a gun out? Put it away, just in case.
+== states_meet_meet_use_no_weapon_6 | human/ecolog_1/states/meet/meet_use_no_weapon_6 | vanilla
+0 | Ты сперва пушку спрячь. | Put your gun away first.
+== states_meet_meet_use_no_weapon_7 | human/ecolog_1/states/meet/meet_use_no_weapon_7 | vanilla
+0 | Убирай ствол, мужик, а то разговора не будет. | Put the gun away, man, or there'll be no talk.
+== states_meet_meet_use_no_weapon_8 | human/ecolog_1/states/meet/meet_use_no_weapon_8 | vanilla
+0 | Мужик, сначала оружие спрячь. | Man, put the weapon away first.
+== states_meet_meet_wait_1 | human/ecolog_1/states/meet/meet_wait_1 | vanilla
+0 | Слушай, у меня дел по горло. Говори давай! | Look, I'm up to my neck in work. Out with it!
+== states_meet_meet_wait_2 | human/ecolog_1/states/meet/meet_wait_2 | vanilla
+0 | Застеснялся, что ли? | Feeling shy, are you?
+== states_meet_meet_wait_3 | human/ecolog_1/states/meet/meet_wait_3 | vanilla
+0 | Да ты не стесняйся, говори. | Don't be shy, speak up!
+== states_meet_meet_wait_4 | human/ecolog_1/states/meet/meet_wait_4 | vanilla
+0 | Ты по делу, если? Так говори, не тупи. | If you have something to say, say it, don't be stupid!
+== states_meet_meet_wait_5 | human/ecolog_1/states/meet/meet_wait_5 | vanilla
+0 | Так, короче, ты долго ещё молчать будешь? | So, anyway, how long are you gonna keep your mouth shut?
+== states_meet_meet_wait_6 | human/ecolog_1/states/meet/meet_wait_6 | vanilla
+0 | Не спи, замерзнешь! | Don't sleep, you'll freeze!
+== states_meet_meet_wait_7 | human/ecolog_1/states/meet/meet_wait_7 | vanilla
+0 | Да говори уже! | Just say the word!
+== states_meet_meet_wait_8 | human/ecolog_1/states/meet/meet_wait_8 | vanilla
+0 | Ну давай уже, не телься! | Come on, come on, don't squirm!
+== states_meet_meet_wait_9 | human/ecolog_1/states/meet/meet_wait_9 | vanilla
+0 | Я не понял, ты хотел, что нет? | I don't get it. Did you mean you didn't?
+== states_meet_meet_wait_10 | human/ecolog_1/states/meet/meet_wait_10 | vanilla
+0 | Я что, за тебя говорить должен? | Do I have to speak for you?
+== states_panic_human_panic_human_1 | human/ecolog_1/states/panic_human/panic_human_1 | vanilla
+0 | Не стреляйте! | Don't shoot!
+== states_panic_human_panic_human_2 | human/ecolog_1/states/panic_human/panic_human_2 | vanilla
+0 | Ай, не стреляйте, пожалуйста, не стреляйте! | Ow, don't shoot, please don't shoot!
+== states_panic_human_panic_human_3 | human/ecolog_1/states/panic_human/panic_human_3 | vanilla
+0 | Не убивайте меня, пожалуйста! | Don't kill me, please!
+== states_panic_human_panic_human_4 | human/ecolog_1/states/panic_human/panic_human_4 | vanilla
+0 | Не надо! Не стреляй! | Don't! Don't shoot!
+== states_panic_human_panic_human_5 | human/ecolog_1/states/panic_human/panic_human_5 | vanilla
+0 | Не надо! Я сдаюсь! | Don't! I surrender!
+== states_panic_monster_panic_monster_1 | human/ecolog_1/states/panic_monster/panic_monster_1 | vanilla
+0 | Отцепись, гад! | Let go of me, you bastard!
+== states_panic_monster_panic_monster_2 | human/ecolog_1/states/panic_monster/panic_monster_2 | vanilla
+0 | Уберите его от меня! | Get it off me!
+== states_panic_monster_panic_monster_3 | human/ecolog_1/states/panic_monster/panic_monster_3 | vanilla
+0 | ОТСТАНЬ! ААА! ОТСТАНЬ! | Get off! Aaah! Get off!
+== states_panic_monster_panic_monster_4 | human/ecolog_1/states/panic_monster/panic_monster_4 | vanilla
+0 | Отстань! Отстань от меня! | Get off! Get off me!
+== states_panic_monster_panic_monster_5 | human/ecolog_1/states/panic_monster/panic_monster_5 | vanilla
+0 | Помогите, люди! | Help me, people!
+== talk_intros_intro_joke_1 | human/ecolog_1/talk/intros/intro_joke_1 | vanilla
+0 | Ну, теперь я расскажу. | Well, now I'll tell one.
+== talk_intros_intro_joke_2 | human/ecolog_1/talk/intros/intro_joke_2 | vanilla
+0 | А вот чего я однажды слышал. | Here's something I once heard.
+== talk_intros_intro_joke_3 | human/ecolog_1/talk/intros/intro_joke_3 | vanilla
+0 | Короче, анекдот. | Anyway, a joke.
+== talk_intros_intro_joke_4 | human/ecolog_1/talk/intros/intro_joke_4 | vanilla
+0 | Так, рукой махну, все смеются, ясно? | So when I wave my hand, everybody laughs, clear?
+== talk_intros_intro_joke_5 | human/ecolog_1/talk/intros/intro_joke_5 | vanilla
+0 | Ну, немного не в тему, но вспомнил вот. | Well, it's a bit off topic, but I just remembered.
+== talk_intros_intro_music_1 | human/ecolog_1/talk/intros/intro_music_1 | vanilla
+0 | Так, музыкальная пауза. | Right, music break.
+== talk_intros_intro_music_2 | human/ecolog_1/talk/intros/intro_music_2 | vanilla
+0 | Ну, сейчас я выдам. | Well, now I'll give you one.
+== talk_intros_intro_music_3 | human/ecolog_1/talk/intros/intro_music_3 | vanilla
+0 | Чего погрустнели-то? | Why so glum?
+== talk_intros_intro_music_4 | human/ecolog_1/talk/intros/intro_music_4 | vanilla
+0 | Нет, без музыки тут грустно. | No, it's sad here without music.
+== talk_jokes_joke_1 | human/ecolog_1/talk/jokes/joke_1 | vanilla
+0 | Приходит новый русский к сталкеру и говорит. | A new Russian comes to a stalker and says:
+2.64 | Эээ, слушаешь ты, мне артефакт нужен. | Er, listen, you, I need an artefact.
+6.26 | Золотая рыбка называется. | It's called the Goldfish.
+8.7 | Хочу, как все братаны, на шею шуб носить, так. | I want to wear it on my neck, like all my bros.
+12.52 | Эй, так ведь он радиоактивный? | Hey, but isn't it radioactive?
+14.6 | Слышь, ты чё мне мозги паришь? | Listen, why are you messing with my head?
+17.8 | Радиоактивный, радиопассивный. | Radioactive, radiopassive.
+19.98 | Я ж его не в трусы засунул. | I'm not going to stick it in my underpants.
+== talk_jokes_joke_2 | human/ecolog_1/talk/jokes/joke_2 | vanilla
+0 | Встречаются два сталкера. | Two stalkers meet.
+1.82 | Помнишь Васю, ну того, который еще хотел летчиком стать? | Remember Vasya, the one who wanted to be a pilot?
+5.16 | Ну и че? | So what?
+6.22 | Да он вчера в трамплин попал. | Well, yesterday he stepped into a springboard.
+8.36 | Ну попал, и че? | So he did, and?
+9.78 | Да ничего, сбылась у человека мечта. | Nothing, the man's dream came true.
+12.94 | Полетел. | He flew.
+== talk_jokes_joke_3 | human/ecolog_1/talk/jokes/joke_3 | vanilla
+0 | Сидят на берегу озера два сталкера. | Two stalkers are sitting on the shore of a lake.
+2.38 | Первый говорит, брешут все по поводу радиации. | The first says: it's all nonsense about radiation.
+5.62 | Я тут уже фиг знает сколько сижу и хоть бы хны. | I've been sitting here God knows how long and nothing.
+8.94 | А второй ему, точно-точно врут собаки. | The other says: sure, those dogs are lying.
+11.82 | Хотя вот с хвоста почему-то шерсть облизать стала. | Although for some reason I've started licking the fur off my tail.
+14.68 | Врачу что ли показаться? | Should I see a doctor, maybe?
+== talk_jokes_joke_4 | human/ecolog_1/talk/jokes/joke_4 | vanilla
+0 | Встречаются как-то два сталкера. | Two stalkers meet one day.
+2.08 | Ну, один другому и говорит. | And one says to the other:
+4.06 | На днях к долгу заходил на огонёк. | The other day I dropped by Duty for a visit.
+6.34 | Ну и? И остался должен. | And? And I was left in their debt.
+9.04 | А потом зашёл к свободе. | And then I went to Freedom.
+11.06 | И чё? И стал свободен. | So? And I became free.
+== talk_jokes_joke_5 | human/ecolog_1/talk/jokes/joke_5 | vanilla
+0 | Студент на экзамене. | A student at an exam.
+1.64 | «Профессор, понимаете, я не могу сдать математику, | "Professor, you see, I can't pass maths
+4.56 | потому что в последнее время совсем не сплю. | because I haven't been sleeping at all lately.
+6.8 | Только глаза закрою, сразу такой кошмар снится, | As soon as I close my eyes, I have this nightmare
+10 | будто меня на заброшенной атомной станции | that I'm at an abandoned nuclear plant,
+12.46 | окружают страшные мутанты и вот-вот разорвут на кусочки». | surrounded by horrible mutants about to tear me to pieces."
+17.54 | А профессор ему, значит, и говорит. | And the professor says to him:
+19.96 | «Окончив институт с теперешними знаниями, молодой человек, | "If you graduate with what you know now, young man,
+23.94 | наверняка подались бы в сталкеры, | you'd surely go off to be a stalker,
+26.18 | а там и до кошмара ваших недалеко. | and then your nightmare wouldn't be far off.
+28.04 | Ну, у меня есть верное средство. Переэкзаменовку по математике вы так и не сдали, а следовательно будете отчислены и пойдете служить. И никаких монстров. Ну, кроме разве что дедов. | Well, I have a sure remedy. You never passed your maths resit, so you'll be expelled and go into the army. No monsters at all. Except maybe the senior conscripts."
+== talk_jokes_joke_6 | human/ecolog_1/talk/jokes/joke_6 | vanilla
+0 | Висит на стене бара объявление. | There's a notice on the wall of the bar.
+2.7 | По поводу празднования Дня Сталкера организуется выход в глубину зоны для охоты на монстров и поиска артефактов. | To celebrate Stalker's Day, a trip into the depths of the Zone is being organised to hunt monsters and search for artefacts.
+10.34 | Сбор всех сталкеров, любителей этого дела, назначен на 6.30. | All stalkers who love this kind of thing are to gather at 6.30.
+15 | Этого дела брать с собой по 2 литра. | Bring 2 litres of this kind of thing each.
+== talk_jokes_joke_7 | human/ecolog_1/talk/jokes/joke_7 | vanilla
+0 | Перехватили, значит, военные у блокпоста новичка-сталкера и давай парить. | So the soldiers at a checkpoint grab a rookie stalker and start grilling him.
+4.92 | С какой целью вы в нетрезвом виде пытались проникнуть на территорию зоны, | For what purpose did you try to enter the Zone while drunk,
+10.28 | имея при себе незарегистрированное охотничье ружье и патроны к нему? | carrying an unregistered hunting rifle and ammunition for it?
+15.6 | А он, значит, похмельный, голова как бочка, все задолбала и говорит им. | And he, hungover, head like a barrel, sick of it all, tells them:
+20.3 | Пьяный. Конечно, пьяный. | Drunk. Of course I was drunk.
+22.26 | Да если б я трезвый был, я б за пять километров вас, уроды, обошел. | If I'd been sober, I'd have gone five kilometres round you, you freaks.
+== talk_jokes_joke_8 | human/ecolog_1/talk/jokes/joke_8 | vanilla
+0 | Заблудился солдат в зоне ночью, идет и кричит. | A soldier got lost in the Zone at night, walking and shouting.
+3.02 | Ребята, товарищ капитан, ну хоть кто-нибудь. | Guys, Comrade Captain, somebody, anybody.
+7.44 | Тут, глядь, огоньки в кустах горят, вроде как глаза. | Then, look, lights are glowing in the bushes, like eyes.
+10.66 | Ну, он, короче, заткнулся сразу, а из кустов голос нечеловеческий. | Well, he shuts up at once, and an inhuman voice comes from the bushes.
+14.84 | Зачем среди ночи шумишь? | Why are you making noise in the middle of the night?
+17.48 | Солдат с перепугу в штаны напустил, но отвечает. | The soldier wets his pants with fright, but answers:
+21.6 | Извините, я тут это, заблудился как бы. | Excuse me, I, er, sort of got lost.
+24.96 | Вот кричу, думаю, может, товарищи услышат. | So I'm shouting, I thought maybe my comrades would hear.
+28.22 | А тот в кустах тащится. | And the one in the bushes is loving it.
+30.68 | Нет, товарищи не услышат, а вот я услышал. | No, your comrades won't hear, but I did.
+35.7 | Только тебе от этого какая польза, ужин ты мой. | Only what good will that do you, my dinner.
+== talk_jokes_joke_9 | human/ecolog_1/talk/jokes/joke_9 | vanilla
+0 | Поймали как-то долговцы, свободовца Растамана. | The Duty men once caught Rastaman, a Freedom guy.
+2.98 | Решили, что надо его потрясти, где чего у свободы спрятано. | They decided to shake him down about where Freedom hides things.
+7.24 | А он, значит, ни в какую не колется, пока не приперло его покурить. | But he wouldn't spill a thing until he was desperate for a smoke.
+11.46 | Дайте, говорит, пыхнуть, я вам все выложу. | Let me have a puff, he says, and I'll tell you everything.
+14.7 | Ну, долговцы вернули ему запас. | So the Duty men gave him back his stash.
+16.68 | Он косяк забил, раскурил, сидит, кайфует. | He rolled a joint, lit up and sat there enjoying himself.
+21.4 | Ну, спрашивают, где? | So they ask: where?
+23.08 | А он в непонятках. | And he's puzzled.
+24.88 | Так это, ребята, вы чего, сами не видите? | Guys, can't you see for yourselves?
+27.5 | У вас артефакты прямо под ногами валяются. | You've got artefacts lying right at your feet.
+32.06 | О, блин, а теперь и небо пошло в алмазах. | Oh, damn, and now the sky's full of diamonds.
+36.78 | Офигеть! | Wow!
+== talk_jokes_joke_10 | human/ecolog_1/talk/jokes/joke_10 | vanilla
+0 | Оставил бывалый сталкер свою машину в кустах. | A seasoned stalker left his car in the bushes.
+2.76 | Только уходить, видит, рядышком с ней уже кровосос ошивается. | He's about to walk off when he sees a Bloodsucker hanging around it.
+6.14 | Ну, сталкер ему и говорит, валил бы ты отсюда, пока цел. | The stalker says to it: you'd better clear off while you're in one piece.
+9.08 | А тот обиделся, сто лет, мол, мне твоя машина не нужна. | It takes offence: like I need your car.
+12.74 | А сталкер ему отвечает, машина, может, и не нужна, блин, | And the stalker answers: you may not need the car, damn it,
+17.14 | а вот похабщину нацарапать на ней, это вы мастера. | but scratching something rude on it, that's your speciality.
+== talk_jokes_joke_11 | human/ecolog_1/talk/jokes/joke_11 | vanilla
+0 | Как-то пропал один долговец. | One day a Duty man went missing.
+1.64 | Должен был прийти с утра, а нету. | He was due back in the morning, and he wasn't.
+3.76 | Ждут его товарищи, беспокоятся. | His comrades wait and worry.
+5.8 | В конце концов прибегает. | At last he comes running.
+7.5 | Ну, остальные к нему. | The others go up to him.
+8.96 | Че случилось-то? Ты куда пропал? | What happened? Where did you disappear to?
+11.14 | А он им, да тут это, значит, решил я с утра тварей в окрестностях немного помочить. | And he says: well, I decided to waste a few creatures around here this morning.
+16.26 | Как обычно, перемочил два десятка кровососов, | As usual, I wasted a couple of dozen Bloodsuckers,
+19.42 | пяток бюреров, три стаи слепых псов извел под корень. | half a dozen Burers, wiped out three packs of blind dogs.
+23.34 | А зомби так и вообще не считал. | I didn't even count the zombies.
+25.04 | Ну, это понятно. А что случилось-то? | Well, that's understandable. So what happened?
+28.26 | Да вот захожу я в палатку. | Well, I go into the tent
+30 | Гляжу, а там такой крутой, что даже мне с ним не справиться | and see such a tough guy there that even I can't handle him.
+33.98 | Забыл, что зеркало у входа | I forgot there's a mirror by the entrance.
+36.74 | Ну, в общем, обделался я со страху | Well, anyway, I crapped myself with fear.
+== talk_jokes_joke_12 | human/ecolog_1/talk/jokes/joke_12 | vanilla
+0 | Свалился как-то на баре кирпич с трубы, ну и кого-то зашиб. | At the bar a brick once fell off the chimney and hit somebody.
+3.74 | Народ переживает, сочувствует, надо же, как не повезло мужику, кирпичом по голове. | People are upset and sympathetic: what rotten luck for the guy, a brick on the head.
+9.92 | А потом присмотрелись, еханы-бабай, это ж зомби. | Then they took a closer look: holy cow, it's a zombie.
+13.7 | Как от шока отошли, еще больше переживать начали. | Once they got over the shock, they got even more upset.
+16.6 | О, это ж надо же, зомби развелось, уже и на баре кирпичу упасть негде. | Oh, imagine, so many zombies that a brick can't even fall at the bar without hitting one.
+== talk_jokes_joke_13 | human/ecolog_1/talk/jokes/joke_13 | vanilla
+0 | Стукнулись крепко, значит, в зоне две Нивы. | So two Nivas crash hard in the Zone.
+3.5 | Из одной четверо сталкеров вывалили, и из другой столько же. | Four stalkers pile out of one, and as many out of the other.
+7.2 | Слово за слово, мордобой пошел, потом пальба началась. | One word led to another, a fistfight broke out, then shooting.
+11.72 | А в кустах у дороги сидит контролер и радуется. | And a Controller sits in the bushes by the road, delighted.
+15.84 | Классное я местечко выбрал. | I picked a great spot.
+18.3 | И поляну тут удобно с друзьями накрыть. | Nice place to lay a spread with friends.
+21.1 | Вот только шашлык приготовится, так мы и сядем. | Once the kebabs are done, we'll sit down.
+== talk_jokes_joke_14 | human/ecolog_1/talk/jokes/joke_14 | vanilla
+0 | Подъезжают как-то к бару два сталкера. | Two stalkers drive up to a bar.
+2.16 | Один на навороченной Тойоте, другой на раздолбанном таком Ниваке. | One in a tricked-out Toyota, the other in a beat-up old Niva.
+6.24 | Ну, крутой выходит из тачки и видит, тот, что на Ниве приехал, | The cool guy gets out of his car and sees the Niva driver
+9.32 | дверь никак закрыть не может. | struggling to shut his door.
+10.9 | Ну, он ему, значит, и говорит, мужик, ты чё уродуешься? | So he says: man, why are you struggling?
+13.9 | Кого тут бояться? Район спокойный, я тачку вообще никогда не закрываю. | Who's there to be afraid of? It's a quiet area, I never lock my car at all.
+18.78 | А тот ему отвечает, да я вот тоже не закрывал, | And he replies: well, I didn't either,
+21.66 | так вчера, блин, бюреры залезли и все сидушки заблевали. | and yesterday, damn it, Burers got in and puked all over the seats.
+== talk_jokes_joke_15 | human/ecolog_1/talk/jokes/joke_15 | vanilla
+0 | Учит, значит, контролер слепого пса всяким штукам. | So a Controller is teaching a blind dog all sorts of tricks.
+3.5 | На задних лапах там ходить мертвым притворяться. | Walking on its hind legs, playing dead.
+6.74 | Дело туговато идет, а рядом зомби стоит и прикалывается. | It's not going well, and a zombie stands nearby having a laugh.
+10.76 | Ничего у тебя не выйдет, фигней страдаешь. | You'll get nowhere, you're wasting your time.
+13.94 | А контролер ему пальцем так погрозил и отвечает. | The Controller wags a finger at him and answers:
+17.74 | Слышь, сталкер, заткнись, да? | Listen, stalker, shut up, will you?
+19.62 | Ты мне тапочки приносить тоже не сразу научился. | You didn't learn to fetch me my slippers right away either.
+== talk_jokes_joke_16 | human/ecolog_1/talk/jokes/joke_16 | vanilla
+0 | В хлам пьяный сталкер в три часа ночи возвращается домой. | A dead-drunk stalker comes home at three in the morning.
+4.2 | Ну, а жена, значит, со сковородкой поджидает. | And his wife is waiting for him with a frying pan.
+7.16 | Сталкер на карачках полз в квартиру, достал гайку, метнул в сторону туалета, повтыкал, пополз туда. | The stalker crawled into the flat on all fours, took out a bolt, threw it toward the toilet, looked a while and crawled there.
+14.64 | Жена это дело молча так наблюдает. | His wife watches all this in silence.
+16.96 | Сталкер проблевался, выполз из туалета, достал гайку, метнул в сторону спальни, повтыкал, пополз. | The stalker threw up, crawled out of the toilet, took out a bolt, threw it toward the bedroom, looked a while and crawled on.
+24.84 | Тут жена его со всей дурь и сковородкой по голове хрясь. | Then his wife whacks him on the head with the pan with all her might.
+29.7 | Сталкер раз, отрубился | The stalker blacks out.
+31.64 | Потом в сознание пришел | Then he comes to,
+34.13 | Карту достал, вместо новой аномалии отмечает и бормочет | takes out his map, marks a new anomaly and mutters:
+38.3 | Вот это фартануло, так фартануло | what a stroke of luck, what a stroke of luck.
+== talk_jokes_joke_17 | human/ecolog_1/talk/jokes/joke_17 | vanilla
+0 | Пробираются, значит, по улицам Припяти двое сталкеров. | So two stalkers are making their way through the streets of Pripyat.
+3.4 | Один опытный, другой новичок. | One is seasoned, the other a rookie.
+5.54 | Ну, новичок постоянно сверяется с картой. | The rookie keeps checking the map.
+7.76 | Бывалый только ухмыляется. | The old hand just smirks.
+9.8 | Тут на одном из перекрестков бывалый как хлопнет себя по лбу. | Then at one of the crossroads the old hand slaps his forehead.
+13.78 | Вырвал у новичка карту, глянул. | He snatched the map from the rookie and had a look.
+15.72 | Точно! А ну, салага, давай вон к тому дому проберемся. | Exactly! Come on, greenhorn, let's get over to that building.
+19.78 | Пробрались. | They got there.
+20.9 | Бывалый. | The old hand says:
+21.44 | Теперь давай в этот парадняк. | now into that entrance.
+23.42 | Зашли, поднялись по лестнице. | They went in and up the stairs.
+25.1 | Бывалый говорит. | The old hand says:
+26.22 | Стоп! Ломай эту дверь. | Stop! Break down this door.
+27.68 | Новичок с разбегу выносит дверь | The rookie takes a run-up and knocks the door out.
+30.26 | Бывалый, давай в кухню, ломай вытяжку | The old hand: into the kitchen, rip out the vent hood.
+32.9 | Новичок, значит, пытается отодрать решетку от стены | So the rookie tries to tear the grille off the wall.
+35.86 | Пыхтит и спрашивает так с уважением | He's puffing and asks respectfully:
+38.44 | Слышь, а че хоть за артефакт такой, что сам не смог унести? | Hey, what kind of artefact is it, that you couldn't carry it off yourself?
+43.14 | А бывалый ему, какой нахрен артефакт? | And the old hand says: what damn artefact?
+46.46 | Я до аварии в этой квартире жил | I lived in this flat before the accident,
+48.54 | В вентиляции водку от жены прятал | and I hid vodka from my wife in the vent.
+50.98 | Давай, ломай быстрее | Come on, break it faster!
+== talk_jokes_joke_18 | human/ecolog_1/talk/jokes/joke_18 | vanilla
+0 | Летит, значит, Нива со сталкерами по зоне, аномалии обходит на бешеной скорости, встречных монстров на бампер принимает, | So a Niva full of stalkers is flying through the Zone, dodging anomalies at breakneck speed, taking monsters on the bumper,
+8.38 | влетает на блокпост, проходит его, чуть не столкнувшись с БТРом, и уносится по дороге прочь от зоны. | it bursts into a checkpoint, goes through it, nearly hits an APC and shoots off down the road away from the Zone.
+15.66 | Пассажиры в полной прострации, а водила спокойно так одной рукой вертит баранку, | The passengers are in total shock, while the driver calmly turns the wheel with one hand,
+21.36 | в другой держит бутылку пива и время от времени из горла отхлебывает. | holds a bottle of beer in the other and takes a swig from time to time.
+26.24 | Тут один сталкер малость очухался. | Then one stalker comes round a bit.
+28.68 | Ну ты даешь, говорит, ты где так водить научился? | Wow, he says, where did you learn to drive like that?
+31.88 | А водила смеется. | And the driver laughs.
+33.5 | Ха, это че? Вот я раньше в Киеве на маршрутке работал. | Ha, that's nothing! I used to drive a minibus taxi in Kyiv.
+== talk_jokes_joke_19 | human/ecolog_1/talk/jokes/joke_19 | vanilla
+0 | Как-то один мажор присытился своей халявной жизнью. | Once a rich kid got bored with his easy life.
+4.23 | Захотелось ему экстрима. | He wanted something extreme.
+6.04 | Затарился он, значит, самым навороченным броником, | So he got himself the fanciest body armour,
+9.6 | волыну наикрутейшую купил, | bought a top-notch rifle,
+11.81 | навешал на нее все, что только можно, | hung everything possible on it,
+14.86 | гайки вообще у ювелира заказал, платиновые. | and even ordered bolts from a jeweller, platinum ones.
+18.32 | В общем, запаковался по полной. | In short, he was kitted out to the max.
+21.2 | Ну, и отправился в зону. | So he set off for the Zone.
+23 | В наглую проехал через блокпост, | Drove brazenly through the checkpoint,
+25.07 | часовому на ходу пачку баксов кинул, | tossed the sentry a wad of dollars on the way,
+27.4 | едет, значит, по зоне, | and so he's driving through the Zone,
+29.02 | Хеннесси из горла хлещет, | swigging Hennessy from the bottle,
+31.14 | колонки какую-то попсу шпарит. | his speakers blasting some pop,
+33.22 | В общем, как обычно, чувствует себя хозяином жизни | in short, feeling like the master of life, as usual.
+36.5 | А тут вдруг, опа, хриплый голос в мозгу | And then suddenly, a hoarse voice in his head:
+40.4 | Слышь, пацан, закурить есть? | Hey, kid, got a smoke?
+== talk_jokes_joke_20 | human/ecolog_1/talk/jokes/joke_20 | vanilla
+0 | Учит, значит, опытный сталкер новичка, как оно в зоне жить. | An experienced stalker is teaching a rookie how to live in the Zone,
+3.28 | Как что делать, чтобы в неприятные ситуации не влипнуть. | what to do so you don't get into nasty situations.
+8 | Молодой спрашивает. | The young one asks:
+9.48 | А представьте такое дело. | Imagine this.
+11.2 | Вот идем мы с вами по зоне. | We're walking through the Zone,
+13.02 | И тут со всех сторон монстры. | and there are monsters on all sides,
+15.04 | Все, какие только есть. | every kind there is.
+16.08 | А у нас только один патрон на двоих. | And we have just one bullet between us.
+18.62 | У вас в стволе. | In your barrel.
+20.19 | Вы как тогда поступите? | What would you do then?
+21.36 | Сами застрелитесь, а меня на растерзание оставите? | Shoot yourself and leave me to be torn apart?
+24.48 | Или меня застрелите, а сами как-то выкручиваться будете? | Or shoot me and somehow get out of it yourself?
+28.18 | Старый сталкер, не раздумывая. | The old stalker, without a second thought:
+30 | Говно вопрос! Тебя, конечно, за то, что накаркал! | No brainer! You, of course, for jinxing us!
+== talk_jokes_joke_21 | human/ecolog_1/talk/jokes/joke_21 | vanilla
+0 | Заползает пьяный сталкер в бар на карачках, поворачивает к стене и начинает ползти вверх. | A drunk stalker crawls into the bar on all fours, turns to the wall and starts crawling up it.
+5.96 | Перелазит на потолок, потом по другой стене сползает к стойке. | He moves onto the ceiling, then slides down the other wall to the counter.
+10.73 | Заказывает бутылку водки, выпивает, достает из рюкзака артефакт, закусывает. | He orders a bottle of vodka, drinks it, takes an artefact out of his backpack and eats it as a chaser.
+18.46 | После этого разворачивается и выползает из бара. | Then he turns around and crawls out of the bar.
+22 | Один сталкер обалдел, ну и говорит другому, ты видал? | One stalker is stunned and says to another: did you see that?
+26.14 | А тот ему, а-а-а, закусил, падла. | And he says: yeah, ate it as a chaser, the swine.
+29.08 | Не те уже времена, раньше порядочный сталкер артефактом занюхивал. | Times have changed. A decent stalker used to just sniff his artefact.
+== talk_jokes_joke_22 | human/ecolog_1/talk/jokes/joke_22 | vanilla
+0 | Приползает, значит, сталкер поздно ночью домой в дрова пьяный. | So a stalker crawls home late at night, completely plastered.
+5.74 | Жена: опять с девками в кабаках пил? | His wife: drinking with girls in bars again?
+9.04 | Да чё ты, какие девки? Патруль около зоны замёл, | What are you on about, what girls? A patrol near the Zone grabbed me,
+12.44 | на блокпосту три часа шмонали, еле упросил, чтобы отпустили. | searched me at the checkpoint for three hours, I barely talked them into letting me go.
+16.96 | И ты, значит, сразу водяры от радости нажрался, сволочь? | So you got straight onto the vodka out of joy, you swine?
+20.2 | Да какой нажрался? Я же радиацию выводил, не домой же тащить. | Plastered? I was flushing out the radiation, I couldn't bring it home.
+25.36 | Ну ладно, а засосы на шее? | All right, and the hickeys on your neck?
+27.34 | Это все кровосос. Выскочил из-за угла, а у меня с собой один пистолет, еле ноги унес. | That's all the Bloodsucker. It jumped out from around a corner, and all I had was a pistol, I barely got away.
+33.36 | Жена его как треснет по голове сковородкой. | His wife cracks him on the head with the frying pan.
+35.94 | Ах ты, сволочь, в следующий раз своего кровососа встретишь, передай, такая помада уже не в моде. | You swine, next time you meet your Bloodsucker, tell it that lipstick's gone out of fashion.
+== talk_jokes_joke_23 | human/ecolog_1/talk/jokes/joke_23 | vanilla
+0 | Пошли однажды два новичка в зону. | Two rookies once went into the Zone.
+2.9 | Не успели и пары шагов сделать, глядь, на них кровосос напал. | They'd barely taken a couple of steps when a Bloodsucker attacked them.
+7.4 | Новички, ясное дело, оружие с перепугу побросали и как рванут в разные стороны. | The rookies, naturally, dropped their guns in fright and bolted in different directions.
+12.64 | Кровосос одного выбрал, за ним погнался. | The Bloodsucker picked one and chased him.
+15.36 | Тот на дерево, а кровосос за ним. | He went up a tree, and the Bloodsucker went after him.
+17.88 | Второй новичок возвращается, хватает ствол и давай, значит, в кровососа стрелять. | The other rookie comes back, grabs a gun and starts shooting at the Bloodsucker.
+23.16 | Бах! У кровососа правое яйцо в сторону. | Bang! Off flies the Bloodsucker's right ball.
+26.06 | Тварь, значит, от боли ревет, но по дереву дальше лезет. | The beast roars with pain but keeps climbing.
+29.64 | Тот снова бах, левое яйцо в сторону. | He fires again, bang, off flies the left ball.
+32.74 | У кровососа кровища хлещет, | Blood's gushing from the Bloodsucker,
+35.04 | но он все равно вверх лезет, только еще злее стал. | but it keeps climbing, only angrier.
+38.16 | Бах, кровососу отрывает к черту последнюю причиндалину, | Bang, the Bloodsucker loses its very last bit of tackle,
+43.04 | но он все равно не останавливается. | but it still doesn't stop.
+45.22 | Тут первый новичок с верхушки дерева как закричит напарнику: | Then the first rookie yells to his partner from the top of the tree:
+49.72 | В голову, в голову ему стреляй, придурок! | The head, shoot it in the head, you idiot!
+52.94 | Он же меня не трахать лезет! | It's not climbing up here to screw me!
+== talk_use_abuse_1 | human/ecolog_1/talk/use/abuse_1 | vanilla
+0 | Ух ты, достал! | Ugh, you're getting on my nerves!
+== talk_use_abuse_2 | human/ecolog_1/talk/use/abuse_2 | vanilla
+0 | Слышь, ты задолбал уже! | Listen, you're really getting on my nerves!
+== talk_use_abuse_3 | human/ecolog_1/talk/use/abuse_3 | vanilla
+0 | Ты отстанешь когда-нибудь? | Are you ever going to leave me alone?
+== talk_use_no_default_1 | human/ecolog_1/talk/use/no_default_1 | vanilla
+0 | Ни о чем мне сейчас трепаться, понимаешь? | I've got nothing to chat about right now, you know?
+== talk_use_no_default_2 | human/ecolog_1/talk/use/no_default_2 | vanilla
+0 | Прости, разговора не будет. | Sorry, there won't be any talking.
+== talk_use_no_default_3 | human/ecolog_1/talk/use/no_default_3 | vanilla
+0 | Мужик, ну не могу я с тобой разговаривать, понимаешь? | Man, I just can't talk to you, you know?
+== talk_use_no_default_4 | human/ecolog_1/talk/use/no_default_4 | vanilla
+0 | Не приставай с разговорами, добром прошу. | Don't pester me with talk, I'm asking nicely.
+== talk_use_no_default_5 | human/ecolog_1/talk/use/no_default_5 | vanilla
+0 | Отстань со своими разговорами! | Leave me alone with your talking!
+== talk_use_no_fight_1 | human/ecolog_1/talk/use/no_fight_1 | vanilla
+0 | У тебя голова на плечах есть? | Have you got a head on your shoulders?
+2.34 | Нашел время! | Great time you picked!
+== talk_use_no_fight_2 | human/ecolog_1/talk/use/no_fight_2 | vanilla
+0 | Какие разговоры? Прячься, идиот! | What talking? Hide, you idiot!
+== talk_use_no_fight_3 | human/ecolog_1/talk/use/no_fight_3 | vanilla
+0 | Потом! Все потом! | Later! Everything later!
+== talk_use_no_fight_4 | human/ecolog_1/talk/use/no_fight_4 | vanilla
+0 | Сейчас! Ты очумел, что ли? | Now? Are you out of your mind?
+== talk_use_no_sleep_1 | human/ecolog_1/talk/use/no_sleep_1 | vanilla
+0 | Ты это... | You, er...
+5.52 | Чё тебе? | What do you want?
+== talk_use_no_sleep_2 | human/ecolog_1/talk/use/no_sleep_2 | vanilla
+0 | Эй, не ты! Черт твоей бабушке! | Hey, not you! Damn your granny!
+== talk_use_no_sleep_3 | human/ecolog_1/talk/use/no_sleep_3 | vanilla
+0 | Да что? | What is it?
+3.74 | Небо, что ли, упало? | Has the sky fallen or something?
+== talk_use_no_weapon_1 | human/ecolog_1/talk/use/no_weapon_1 | vanilla
+0 | Ты сперва пушку спрячь. | Put your gun away first.
+== talk_use_no_weapon_2 | human/ecolog_1/talk/use/no_weapon_2 | vanilla
+0 | Мужик, сначала оружие спрячь. | Man, put the weapon away first.
+== talk_use_no_weapon_3 | human/ecolog_1/talk/use/no_weapon_3 | vanilla
+0 | Хочешь поговорить? Убери оружие. | Want to talk? Put your weapon away.
+== talk_use_no_weapon_4 | human/ecolog_1/talk/use/no_weapon_4 | vanilla
+0 | Убирай ствол, мужик, а то разговора не будет. | Put the gun away, man, or there'll be no talk.
+== talk_use_no_weapon_5 | human/ecolog_1/talk/use/no_weapon_5 | vanilla
+0 | Я нервный. Не держи меня на мушке. | I'm jumpy. Don't keep me in your sights.
+== talk_use_no_weapon_6 | human/ecolog_1/talk/use/no_weapon_6 | vanilla
+0 | Э, нет, так не пойдёт. Давай без оружия. | Uh-uh, that won't do. No weapons.
+== threat_back_off_backoff_1 | human/ecolog_1/threat/back_off/backoff_1 | vanilla
+0 | Мужик, ты проходи, проходи. | Man, move along, move along.
+== threat_back_off_backoff_2 | human/ecolog_1/threat/back_off/backoff_2 | vanilla
+0 | Мужик, вали отсюда! | Man, get out of here!
+== threat_back_off_backoff_3 | human/ecolog_1/threat/back_off/backoff_3 | vanilla
+0 | Сгинь мужик! | Get lost, man!
+== threat_back_off_backoff_4 | human/ecolog_1/threat/back_off/backoff_4 | vanilla
+0 | Уйди, тебе здесь не место. | Go away, you don't belong here.
+== threat_back_off_backoff_5 | human/ecolog_1/threat/back_off/backoff_5 | vanilla
+0 | Прошу, уйди по-хорошему. | I'm asking you, leave while I'm being nice.
+== threat_back_off_backoff_6 | human/ecolog_1/threat/back_off/backoff_6 | vanilla
+0 | Уйди, мужик. | Leave, man.
+== threat_drop_weapon_dropweapon_1 | human/ecolog_1/threat/drop_weapon/dropweapon_1 | vanilla
+0 | Так, убери оружие. | Right, put the weapon away.
+== threat_drop_weapon_dropweapon_2 | human/ecolog_1/threat/drop_weapon/dropweapon_2 | vanilla
+0 | Убирай оружие. | Put that weapon away.
+== threat_drop_weapon_dropweapon_3 | human/ecolog_1/threat/drop_weapon/dropweapon_3 | vanilla
+0 | А ну убирай оружие быстро! | Put that weapon away, quickly!
+== threat_drop_weapon_dropweapon_4 | human/ecolog_1/threat/drop_weapon/dropweapon_4 | vanilla
+0 | Оружие опусти. | Lower your weapon.
+== threat_drop_weapon_dropweapon_5 | human/ecolog_1/threat/drop_weapon/dropweapon_5 | vanilla
+0 | Оружие убрал. Убрал, ясно? | I've put the weapon away. Put it away, clear?

@@ -1,0 +1,512 @@
+# NPC Subtitles source text: voice set story (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== reactions_action_right_1 | human/story/reactions/action_right_1 | vanilla
+0 | Правильно. | Right.
+== reactions_action_right_2 | human/story/reactions/action_right_2 | vanilla
+0 | Молодец! | Well done!
+== reactions_action_right_3 | human/story/reactions/action_right_3 | vanilla
+0 | Так и надо. | That's the way.
+== reactions_action_right_4 | human/story/reactions/action_right_4 | vanilla
+0 | Логично. | Logical.
+== reactions_action_right_5 | human/story/reactions/action_right_5 | vanilla
+0 | Всё правильно, чувак. | That's all right, dude.
+== reactions_action_wrong_1 | human/story/reactions/action_wrong_1 | vanilla
+0 | Напрасно. | Shouldn't have.
+== reactions_action_wrong_2 | human/story/reactions/action_wrong_2 | vanilla
+0 | Не надо было. | You shouldn't have done it.
+== reactions_action_wrong_3 | human/story/reactions/action_wrong_3 | vanilla
+0 | Ну это уже зря. | Now that was a bad move.
+== reactions_action_wrong_4 | human/story/reactions/action_wrong_4 | vanilla
+0 | Не стоило так. | Wasn't worth doing that.
+== reactions_advice_sceptic_1 | human/story/reactions/advice_sceptic_1 | vanilla
+0 | Хорош тебе солобонов шугать. | Quit scaring the rookies.
+== reactions_advice_sceptic_2 | human/story/reactions/advice_sceptic_2 | vanilla
+0 | Хе-хе-хе, совсем салаг зашугаешь. | Heh-heh, you'll scare the greenhorns stiff.
+== reactions_advice_sceptic_3 | human/story/reactions/advice_sceptic_3 | vanilla
+0 | Да ладно! Всех новичков распугаешь. | Come on! You'll scare off all the rookies.
+== reactions_advice_sceptic_4 | human/story/reactions/advice_sceptic_4 | vanilla
+0 | Хватит уже новичков стращать. | Enough scaring the newcomers.
+== reactions_advice_support_1 | human/story/reactions/advice_support_1 | vanilla
+0 | Всё правильно. | That's right.
+== reactions_advice_support_2 | human/story/reactions/advice_support_2 | vanilla
+0 | Правильно говорит, мужик. | He's right, man.
+== reactions_advice_support_3 | human/story/reactions/advice_support_3 | vanilla
+0 | В натуре, чувак дело говорит. | No kidding, the dude's talking sense.
+== reactions_advice_support_4 | human/story/reactions/advice_support_4 | vanilla
+0 | Да, и опыт, | Yes, and experience,
+2.48 | сын ошибок трудных. | the son of hard mistakes.
+== reactions_belief_story_1 | human/story/reactions/belief_story_1 | vanilla
+0 | Бывает. | It happens.
+== reactions_belief_story_2 | human/story/reactions/belief_story_2 | vanilla
+0 | Да, все может быть. | Yeah, anything's possible.
+== reactions_belief_story_3 | human/story/reactions/belief_story_3 | vanilla
+0 | Чего только не бывает. | The things that happen.
+== reactions_belief_story_4 | human/story/reactions/belief_story_4 | vanilla
+0 | Да всякое бывает. | All sorts of things happen.
+== reactions_continue_1 | human/story/reactions/continue_1 | vanilla
+0 | Ну и чего? | And so what?
+== reactions_continue_2 | human/story/reactions/continue_2 | vanilla
+0 | А дальше-то что? | And what happened next?
+== reactions_continue_3 | human/story/reactions/continue_3 | vanilla
+0 | Ну? | Well?
+== reactions_continue_4 | human/story/reactions/continue_4 | vanilla
+0 | Ну и? | And?
+== reactions_continue_5 | human/story/reactions/continue_5 | vanilla
+0 | И. | And?
+== reactions_continue_6 | human/story/reactions/continue_6 | vanilla
+0 | И шо? | So what?
+== reactions_cool_info_1 | human/story/reactions/cool_info_1 | vanilla
+0 | Ух ты! | Wow!
+== reactions_cool_info_2 | human/story/reactions/cool_info_2 | vanilla
+0 | Нифига себе! | No way!
+== reactions_cool_info_3 | human/story/reactions/cool_info_3 | vanilla
+0 | Ну ни хрена себе! | Well, holy shit!
+== reactions_cool_info_4 | human/story/reactions/cool_info_4 | vanilla
+0 | Вот это да! | Now that's something!
+== reactions_cool_info_5 | human/story/reactions/cool_info_5 | vanilla
+0 | Офигеть! | Unbelievable!
+== reactions_cool_info_6 | human/story/reactions/cool_info_6 | vanilla
+0 | Класс! | Great!
+== reactions_cool_info_7 | human/story/reactions/cool_info_7 | vanilla
+0 | Круто! | Cool!
+== reactions_cool_teller_1 | human/story/reactions/cool_teller_1 | vanilla
+0 | Ну ты даёшь! | That was a good one!
+== reactions_cool_teller_2 | human/story/reactions/cool_teller_2 | vanilla
+0 | Молодец! | Well done!
+== reactions_cool_teller_3 | human/story/reactions/cool_teller_3 | vanilla
+0 | Ну ты крут, чувак. | You're awesome, dude.
+== reactions_cool_teller_4 | human/story/reactions/cool_teller_4 | vanilla
+0 | Круто! | Cool!
+== reactions_disbelief_1 | human/story/reactions/disbelief_1 | vanilla
+0 | Да не гони! | Stop making stuff up!
+== reactions_disbelief_2 | human/story/reactions/disbelief_2 | vanilla
+0 | Ты бред какой-то несешь. | You're talking nonsense.
+== reactions_disbelief_3 | human/story/reactions/disbelief_3 | vanilla
+0 | Чё с перепою не бывает? | The things a hangover does to you.
+== reactions_disbelief_4 | human/story/reactions/disbelief_4 | vanilla
+0 | Что-то не верится. | Somehow I don't believe it.
+== reactions_disbelief_5 | human/story/reactions/disbelief_5 | vanilla
+0 | На пьяный бред похоже. | Sounds like drunken raving.
+== reactions_disbelief_story_1 | human/story/reactions/disbelief_story_1 | vanilla
+0 | Фигня всё это. | It's all rubbish.
+== reactions_disbelief_story_2 | human/story/reactions/disbelief_story_2 | vanilla
+0 | Гонево | Bull.
+== reactions_disbelief_story_3 | human/story/reactions/disbelief_story_3 | vanilla
+0 | Ага, как же. | Yeah, right.
+== reactions_disbelief_story_4 | human/story/reactions/disbelief_story_4 | vanilla
+0 | Что-то не верится. | Somehow I don't believe it.
+== reactions_disbelief_story_5 | human/story/reactions/disbelief_story_5 | vanilla
+0 | Ну вот еще. | Oh, come off it.
+== reactions_disbelief_story_6 | human/story/reactions/disbelief_story_6 | vanilla
+0 | Сказки | Fairy tales.
+== reactions_disbelief_story_7 | human/story/reactions/disbelief_story_7 | vanilla
+0 | Брехня | Lies.
+== reactions_disbelief_story_8 | human/story/reactions/disbelief_story_8 | vanilla
+0 | Ну и чушь. | What nonsense.
+== reactions_disbelief_story_9 | human/story/reactions/disbelief_story_9 | vanilla
+0 | На пьяный бред похоже. | Sounds like drunken raving.
+== reactions_disbelief_story_10 | human/story/reactions/disbelief_story_10 | vanilla
+0 | Не верю. | I don't believe it.
+== reactions_disbelief_story_11 | human/story/reactions/disbelief_story_11 | vanilla
+0 | Это бред какой-то. | This is some kind of nonsense.
+== reactions_disbelief_teller_1 | human/story/reactions/disbelief_teller_1 | vanilla
+0 | Да ты гонишь! | You're making it up!
+== reactions_disbelief_teller_2 | human/story/reactions/disbelief_teller_2 | vanilla
+0 | Не может быть! | It can't be!
+== reactions_disbelief_teller_3 | human/story/reactions/disbelief_teller_3 | vanilla
+0 | Кончай заливать! | Quit fibbing!
+== reactions_disbelief_teller_4 | human/story/reactions/disbelief_teller_4 | vanilla
+0 | Да ладно тебе! | Oh, come on!
+== reactions_disbelief_teller_5 | human/story/reactions/disbelief_teller_5 | vanilla
+0 | ВРИ БОЛЬШЕ | Lie some more.
+== reactions_disbelief_teller_6 | human/story/reactions/disbelief_teller_6 | vanilla
+0 | Кончай лапшу вешать. | Quit stringing us along.
+== reactions_disbelief_teller_7 | human/story/reactions/disbelief_teller_7 | vanilla
+0 | Хватит мозги пудрить. | Stop messing with our heads.
+== reactions_disbelief_teller_8 | human/story/reactions/disbelief_teller_8 | vanilla
+0 | Звиздеж! | Total bull!
+== reactions_disbelief_teller_9 | human/story/reactions/disbelief_teller_9 | vanilla
+0 | — Иди ты в баню. | Get lost.
+== reactions_disbelief_teller_10 | human/story/reactions/disbelief_teller_10 | vanilla
+0 | Да не гони! | Stop making stuff up!
+== reactions_disbelief_teller_11 | human/story/reactions/disbelief_teller_11 | vanilla
+0 | Чё с перепою не бывает? | The things a hangover does to you.
+== reactions_doubt_1 | human/story/reactions/doubt_1 | vanilla
+0 | Ох, сомневаюсь я. | Oh, I doubt it.
+== reactions_doubt_2 | human/story/reactions/doubt_2 | vanilla
+0 | Что-то не верится. | Somehow I don't believe it.
+== reactions_doubt_3 | human/story/reactions/doubt_3 | vanilla
+0 | Не знаю, не верится. | I don't know, hard to believe.
+== reactions_doubt_4 | human/story/reactions/doubt_4 | vanilla
+0 | Да ну! | No way!
+== reactions_fear_1 | human/story/reactions/fear_1 | vanilla
+0 | Чур меня. | God forbid.
+== reactions_fear_2 | human/story/reactions/fear_2 | vanilla
+0 | Тьфу-тьфу-тьфу. | Touch wood.
+== reactions_final_happy_1 | human/story/reactions/final_happy_1 | vanilla
+0 | Вот уж повезло, так повезло. | Now that's what I call lucky.
+== reactions_final_happy_2 | human/story/reactions/final_happy_2 | vanilla
+0 | Все хорошо, что хорошо кончается. | All's well that ends well.
+== reactions_final_happy_3 | human/story/reactions/final_happy_3 | vanilla
+0 | Вот ведь подфартило. | Now that's a stroke of luck.
+== reactions_final_happy_4 | human/story/reactions/final_happy_4 | vanilla
+0 | Повезло. | Lucky.
+== reactions_final_happy_5 | human/story/reactions/final_happy_5 | vanilla
+0 | Везёт же некоторым. | Some people have all the luck.
+== reactions_final_tragic_1 | human/story/reactions/final_tragic_1 | vanilla
+0 | Да, не повезло. | Yeah, no luck.
+== reactions_final_tragic_2 | human/story/reactions/final_tragic_2 | vanilla
+0 | Вот блин! | Oh, crap!
+== reactions_final_tragic_3 | human/story/reactions/final_tragic_3 | vanilla
+0 | Горе-то какое! | What a tragedy!
+== reactions_final_tragic_4 | human/story/reactions/final_tragic_4 | vanilla
+0 | Беда, одним словом. | What a shame, in a word.
+== reactions_final_tragic_6 | human/story/reactions/final_tragic_6 | vanilla
+0 | Все мы тут сдохнем. | We're all going to die here.
+== reactions_old_story_1 | human/story/reactions/old_story_1 | vanilla
+0 | А, слышал уже. | Ah, heard it already.
+== reactions_old_story_2 | human/story/reactions/old_story_2 | vanilla
+0 | Слышал. | Heard it.
+== reactions_uncertain_1 | human/story/reactions/uncertain_1 | vanilla
+0 | Хрен его знает. | Who the hell knows.
+== reactions_uncertain_2 | human/story/reactions/uncertain_2 | vanilla
+0 | Чёрт разберёт! | The devil only knows!
+== reactions_uncertain_3 | human/story/reactions/uncertain_3 | vanilla
+0 | Один Аллах ведает. | Only Allah knows.
+== reactions_wonder_1 | human/story/reactions/wonder_1 | vanilla
+0 | Ну ни хрена себе! | Well, holy shit!
+== reactions_wonder_2 | human/story/reactions/wonder_2 | vanilla
+0 | Я офигею! | I'm blown away!
+== reactions_wonder_3 | human/story/reactions/wonder_3 | vanilla
+0 | Нифига себе! | No way!
+== reactions_wonder_4 | human/story/reactions/wonder_4 | vanilla
+0 | Да не может быть! | No way, it can't be!
+== reactions_wonder_5 | human/story/reactions/wonder_5 | vanilla
+0 | Быть такого не может! | That just can't be!
+== reactions_wonder_6 | human/story/reactions/wonder_6 | vanilla
+0 | Да ну! | No way!
+== reactions_wonder_7 | human/story/reactions/wonder_7 | vanilla
+0 | Да ты че? | You're kidding?
+== reactions_yes_1 | human/story/reactions/yes_1 | vanilla
+0 | Точно! | Right on target!
+== reactions_yes_2 | human/story/reactions/yes_2 | vanilla
+0 | Что да, то да. | Can't argue with that.
+== reactions_yes_3 | human/story/reactions/yes_3 | vanilla
+0 | Верно. | True.
+== reactions_yes_4 | human/story/reactions/yes_4 | vanilla
+0 | Ага. | Aha.
+== reactions_yes_5 | human/story/reactions/yes_5 | vanilla
+0 | Угу. | Uh-huh.
+== reactions_yes_6 | human/story/reactions/yes_6 | vanilla
+0 | Да уж... | Yeah, right...
+== reactions_yes_7 | human/story/reactions/yes_7 | vanilla
+0 | Да. | Yes...
+== reactions_yes_8 | human/story/reactions/yes_8 | vanilla
+0 | Это точно. | That's for sure.
+== reactions_yes_9 | human/story/reactions/yes_9 | vanilla
+0 | Ага. | Aha.
+== story1_part_0 | human/story/story1_part_0 | vanilla
+0 | Кстати, слышали? Говорят, что все, что происходит в зоне, имеет неземное происхождение. | By the way, heard this? They say everything that happens in the Zone has an alien origin.
+5.74 | Типа эксперимент инопланетян над людьми. | Like an alien experiment on people.
+8.84 | Мол, эти твари готовят плацдарм для вторжения. | As if those creatures are preparing a staging ground for an invasion.
+11.54 | И разрабатывают планы здесь, в зоне. | And working out their plans here, in the Zone.
+14.44 | Как на полигоне. | Like at a test site.
+== story1_part_1 | human/story/story1_part_1 | vanilla
+0 | Говорят, например, что артефакты — это бомбы, которые в один прекрасный момент сдетонируют. | They say, for example, that artefacts are bombs that will all go off one fine day.
+4.98 | А так как их растащили по лабораториям, то будет уничтожена куча научных ресурсов Земли. | And since they've been dragged off to laboratories, a heap of Earth's science resources will be destroyed.
+== story1_part_2 | human/story/story1_part_2 | vanilla
+0 | Можно в это, конечно, не верить, но кто знает. | You needn't believe it, of course, but who knows.
+3.5 | Может, тот, кто за радар ходил, и может сказать. | Maybe someone who went past the Radar could tell.
+6.1 | Но кто реально видел в здоровом уме сталкеров, оттуда вернувшихся? | But who has actually seen stalkers come back from there in their right mind?
+10.04 | Мычат что-то, слюни пускают. | They just mumble something and drool.
+== story1_part_3 | human/story/story1_part_3 | vanilla
+0 | Вот и лезут мысли подобные. | That's why thoughts like that creep in.
+2.26 | Я вот думаю, может эти уродцы инопланетные | I think maybe those alien freaks
+4.3 | на месте радара поставили поле какое-то своё защитное, | set up some protective field of their own where the Radar is,
+7.7 | которое стирает мозги, как наждак. | which wipes your brain like sandpaper.
+11.28 | А? | Eh?
+== story2_part_0 | human/story/story2_part_0 | vanilla
+0 | Чуваки, а кто-то слышал о каких-то особо засекреченных лабораториях глубоко в зоне? | Dudes, has anyone heard of some top secret labs deep in the Zone?
+6.2 | Говорят, до сих пор работают. | They say they're still working.
+== story2_part_1 | human/story/story2_part_1 | vanilla
+0 | Как там смогли выжить люди после взрыва неизвестно, без припасов, энергии. | Nobody knows how people could survive there after the blast, without supplies or power.
+5.2 | И возникает вопрос, а люди ли там работают? | And that raises the question: are they people working there at all?
+8.52 | Или может точно инопланетная хрень там сидит? | Or maybe it really is some alien crap sitting there?
+== story2_part_2 | human/story/story2_part_2 | vanilla
+0 | Я тут с типком общался. | I was talking to this guy.
+2 | Говорит, сам лаборатории не видел. | Says he never saw the labs himself.
+4.6 | Но как-то словил он странные переговоры по рации на Янтаре. | But once he picked up strange radio chatter at Yantar.
+8.38 | В них о какой-то лаборатории речь шла. | It was about some laboratory.
+11.16 | А один чувак ему клялся, что видел какую-то полупрозрачную фигуру в скафандре типа сталкеровского, | And one dude swore to him he'd seen a half-transparent figure in a suit like a stalker's,
+16.96 | но более навороченного, и эта фигура ему сказала, чтобы валил отсюда прочь. | only fancier, and the figure told him to get the hell out.
+22.22 | Мол, не мешай, мы тут работаем. | Like, don't get in the way, we're working here.
+== story2_part_3 | human/story/story2_part_3 | vanilla
+0 | Ну, парень пересрал, понятное дело. | Well, the guy crapped himself, naturally.
+2.46 | Он такого в глаза раньше не видел. | He'd never seen anything like it before.
+4.62 | Правда, он утверждал, что было это на радаре. | Though he claimed it was at the Radar.
+6.94 | Ну, вы понимаете. | Well, you understand.
+== story2_part_4 | human/story/story2_part_4 | vanilla
+0 | Так что вряд ли правда, конечно. | So it's hardly true, of course.
+2.26 | Но я вот думаю, что если в момент, когда зона рванула, | But I think, what if, when the Zone blew,
+6.9 | а что если она этих людей перевела в какие-то энергетические сущности? | what if it turned those people into some kind of energy beings?
+11.8 | Типа новые люди? | Like a new kind of people?
+13.7 | А? | Eh?
+== story3_part_0 | human/story/story3_part_0 | vanilla
+0 | Слыхали о проводнике? | Heard about the Guide?
+1.76 | Он, мол, самый первый из сталкеров в зону ходить начал. | They say he was the first stalker to start going into the Zone.
+5.44 | И вроде может провести практически в любую точку зоны. | And supposedly he can take you to almost any spot in the Zone.
+== story3_part_1 | human/story/story3_part_1 | vanilla
+0 | Другое дело, что найти его очень проблематично. | The thing is, he's very hard to find.
+3.5 | Да и соглашается, говорят, он провести далеко не всех. | And they say he doesn't agree to take just anyone.
+6.6 | Денег берет немало. | He charges a lot.
+8.26 | Но если нашел его и договорился, то будь уверен, он тебя доставит в нужную точку зоны. | But if you find him and make a deal, be sure he'll get you where you need to go.
+12.96 | Вот с ним бы потрещать. | Now that's who I'd like a chat with.
+15.12 | Он-то видел, что там, за радаром. | He's seen what's out there beyond the Radar.
+== story4_part_0 | human/story/story4_part_0 | vanilla
+0 | А слышали легенду о тёмном сталкере? | Have you heard the legend of the Dark Stalker?
+2.46 | А? | Eh?
+3.46 | Блин. | Damn.
+4.9 | Боюсь её рассказывать. | I'm afraid to tell it.
+6.42 | Мне её рассказал один ветеран под большим секретом. | A veteran told it to me in great secrecy.
+9.48 | Но через день он бесследно исчез. | And a day later he vanished without a trace.
+== story4_part_1 | human/story/story4_part_1 | vanilla
+0 | Может быть и я, если расскажу ее. | Maybe if I tell it,
+2.46 | Завтра погибну. | I'll die tomorrow too.
+4.14 | Нет, чуваки, не буду. | No, dudes, I won't.
+== story5_part_0 | human/story/story5_part_0 | vanilla
+0 | Слышали? Глубоко в зоне спать нельзя. | Heard this? Deep in the Zone you mustn't sleep.
+2.88 | Случаются такие кошмары, что можно и не проснуться. | You get nightmares so bad you might not wake up.
+5.9 | Кто-то от разрыва сердца во сне коней двинет, а кто и просто крышей поедет. | One guy kicks the bucket in his sleep from a burst heart, another just goes off his head.
+== story5_part_1 | human/story/story5_part_1 | vanilla
+0 | Но, говорят, если приспичит, поспать значит, | But they say if you really have to sleep,
+3.2 | то на голову надо надеть шлем с сеткой из тонкой проволоки, и все обойдется. | you put on a helmet with a mesh of thin wire, and you'll be fine.
+== story5_part_2 | human/story/story5_part_2 | vanilla
+0 | Кстати, говорят, военные сталкеры в таких шлемах ходят. | By the way, they say the military stalkers wear helmets like that.
+3.44 | Какие-то токосъемники на них приделаны. | With some kind of current collectors fixed on them.
+== story6_part_0 | human/story/story6_part_0 | vanilla
+0 | Кстати, вот было. | By the way, this happened once.
+== story6_part_1 | human/story/story6_part_1 | vanilla
+0 | Подходим мы к границе зоны. | We're coming up to the edge of the Zone.
+1.8 | Я заранее вынимаю кусачки и направляюсь к проволочному забору. | I get my wire cutters out ahead of time and head for the wire fence.
+5.18 | Тут Василь посмотрел на меня так лукаво и говорит. | Then Vasyl gives me a sly look and says:
+8.48 | Спорим, я сделаю проход в заграждении за 7 действий. | Bet I can make a gap in the fence in 7 moves.
+== story6_part_2 | human/story/story6_part_2 | vanilla
+0 | Ну, я сходу врубаюсь, отвечаю, а я за шесть, а я за пять, за четыре, за одно. | Well, I catch on at once and answer: I can do it in six, and I in five, in four, in one.
+5.08 | Нифига себе, думаю, как это он собирается осуществить? | No way, I think, how is he going to pull that off?
+8 | Ну, говорю, давай, действуй. | So I say, go ahead, do it.
+10.1 | А этот крендель спокойно так снимает с пояса гранату и шлеп ее под забор. | And the joker calmly takes a grenade off his belt and plonks it under the fence.
+== story6_part_3 | human/story/story6_part_3 | vanilla
+0 | Я такой успел крикнуть, не надо, и шлёп носом в грязь. | I just managed to shout "Don't!" and flopped face down in the mud.
+3.18 | Василий, шлёп рядом со мной. | Vasily flopped down next to me.
+5 | Ну шо, бабах. | And then, kaboom.
+6.4 | Нас так не слабо усыпало землёй и грязью. | We got well and truly showered with earth and mud.
+8.92 | Над головой табличка эта пролетела, не приближаться опасно. | That sign flew over our heads: "Danger, do not approach".
+== story6_part_4 | human/story/story6_part_4 | vanilla
+0 | В общем, хватаю Василия за ремень, бежим. | Anyway, I grab Vasily by the belt and we run.
+2.16 | Ну, сами же понимаете, из блокпоста куча народу сейчас прибежит с автоматами. | You know, a whole crowd with rifles is about to come running from the checkpoint.
+7.08 | Рванули мы через дырищу в заборе, полем в ближайшие рощи. | We dashed through the huge hole in the fence and across the field to the nearest groves.
+11.44 | Добежались, в яме завалились. | Got there and flopped into a pit.
+13.84 | Дышим, слушаем. | We lie there breathing, listening.
+== story6_part_5 | human/story/story6_part_5 | vanilla
+0 | Ну и те из пулемётов по нам, естественно. | And of course they're at us with machine guns.
+2.64 | Сверху всякая шелуха сыпется, щепки, шишки. | All sorts of bits rain down from above, splinters, pine cones.
+5.5 | Ну, сами понимаете, да? | Well, you get the picture, right?
+7.34 | Вот. | So.
+7.88 | Ну тут-то я Василию говорю. | And then I say to Vasily:
+9.76 | Спорим, я тебе морду набью с первого раза. | Bet I can smash your face in at the first try.
+== story7_part_0 | human/story/story7_part_0 | vanilla
+0 | Недавно смотрю, вмятина в земле характерная. | Recently I see a telltale dent in the ground.
+4 | Ну, на трамплин похоже. | Looks like a springboard.
+== story7_part_1 | human/story/story7_part_1 | vanilla
+0 | Ну, наверняка бросаю болт и охреневаю. | So to make sure, I toss a bolt, and I'm stunned.
+2.54 | Болт, блин, нафиг пролетает, и хоть бы хны. | The damn bolt sails straight through, nothing happens.
+5.08 | Ну, думаю, глюк, перепил спиртяги, пока по зоне шастал. | Well, I think, I'm seeing things, too much booze while roaming the Zone.
+9.38 | Так ведь визуально все понимаешь, ну, все как трамплин. | But to look at, you know, it's just like a springboard.
+13.66 | И тебе грунт светлее, и на кромке приплюснут. | The soil's lighter, and flattened at the edge.
+16.94 | Ветерком оттуда тянет, листики летают по спирали. | There's a breeze coming from it, leaves flying in a spiral.
+== story7_part_2 | human/story/story7_part_2 | vanilla
+0 | Так, значит, присел, взял камушек с земли и кинул его навесиком. | So I crouched, picked up a pebble and lobbed it.
+2.84 | Ну, думаю, ща рванет. | Now it'll blow, I think.
+4.3 | Так нет. | But no.
+6.08 | Камушек спокойно упал на грунт, как будто бы там нет никакой аномалии. | The pebble just dropped on the ground, as if there were no anomaly.
+8.94 | Упал и все тут. | Dropped, and that was that.
+11.22 | Ну, и я враз вспотел. | And I broke out in a sweat.
+13.56 | Чуйка подсказывает, что это особняк. | My gut tells me this one's something special.
+15.88 | На корточках тихонько подползаю. | I creep up slowly on my haunches.
+18.72 | Подкидываю камушки. | Tossing pebbles.
+20.26 | Рефлекс, мать его. | Damn reflex.
+== story7_part_3 | human/story/story7_part_3 | vanilla
+0 | Подполз, не поверите, вплотную. | Crept right up to it, you won't believe it.
+2.4 | Взмок, как мышь в комбезе. | Soaked like a mouse in my suit.
+4.58 | Камушки, которые покидывал, | The pebbles I'd thrown
+6.32 | лежат аккурат в плеши. | lie right in the bald patch.
+8.2 | Но моя сталкерская нутро говорит, | But my stalker's gut says
+9.66 | сваливать надо. | clear off.
+11.16 | А я нет. | And I don't.
+12.08 | Особняк. | Something special.
+12.88 | Надо разобраться. | Got to figure it out.
+== story7_part_4 | human/story/story7_part_4 | vanilla
+0 | Значит, волыну на колени положил и усраться, блин, тяну руку в трамплин к одному из камушков. | So I put my gun across my knees and, scared shitless, reach into the springboard for one of the pebbles.
+5.38 | Прикиньте, а? | Imagine that, eh?
+== story7_part_5 | human/story/story7_part_5 | vanilla
+0 | Взял, камушек как камушек, и вот тут-то, значит, и сработало. | I took it, a pebble like any pebble, and right then it went off.
+== story7_part_6 | human/story/story7_part_6 | vanilla
+0 | Но меня откинуло метров на пять. | But it threw me about five metres.
+1.72 | Зря, конечно, камешек трогал. | Shouldn't have touched that pebble, of course.
+3.92 | Падла заработала. | The bastard started working.
+5.52 | Еще пока летел, видел, как камни в пыли разодрало. | While still flying I saw the stones torn to dust.
+8.26 | Стукнулся, отключился. | Hit the ground, blacked out.
+9.98 | Но камень я этот с тех пор с собой тягаю. | But I've been lugging that stone around ever since.
+13.26 | Вот так. | So there.
+== story8_part_0 | human/story/story8_part_0 | vanilla
+0 | «Слышали?» | "Heard?"
+1.32 | Группа Лианова вернулась. | Lianov's group is back.
+== story8_part_1 | human/story/story8_part_1 | vanilla
+0 | Луговой умер от кровоизлияния в мозг, остальные в реанимации. | Lugovoi died of a brain haemorrhage, the rest are in intensive care.
+3.78 | Хреново, в общем. | Bad business, all in all.
+== story8_part_2 | human/story/story8_part_2 | vanilla
+0 | Степанюк под капельницей, успели вывести. | Stepanyuk's on a drip, they got him out in time.
+3.18 | Федин тот контужен. | Fedin's concussed.
+5.16 | Если бы, кстати, не он, похоронили бы всех. | If not for him, by the way, they'd all be buried.
+7.54 | А ведь даже выброса не было. | And there wasn't even an emission.
+9.82 | Тянули контейнер с артефактами, сейчас у Тихоныча. | They were hauling a container of artefacts, Tikhonych has it now.
+13.64 | Его группа физиков проверяет его на приборах. | His team of physicists is checking it on their instruments.
+16.52 | Предварительно говорят, что это обломок аномалии. | Preliminary word is that it's a fragment of an anomaly.
+18.9 | Чего-то типа инкапсулированное в какое-то торсионное поле. | Something sort of encapsulated in a torsion field.
+24.24 | Плотнее урана где-то в два раза, говорят. | About twice as dense as uranium, they say.
+25.92 | Плюс какая-то пульсация артефакта на уровне псифона. | Plus the artefact pulses at psi-field level.
+31.16 | Свойства, естественно, непонятны. | Its properties are a mystery, naturally.
+33.64 | Тихоныч молчит, как партизан. | Tikhonych is keeping mum like a partisan.
+36.46 | Пульсация, мать ее. | Pulsation, damn it.
+39.16 | Да. | Yeah.
+== story9_part_0 | human/story/story9_part_0 | vanilla
+0 | Полтора года назад один сталкер, Костя Федорич, может помните, наткнулся на артефакт. | A year and a half ago a stalker, Kostya Fedorich, you may remember him, came across an artefact.
+5.94 | Щебенка, как щебенка. | Looked like a bit of gravel.
+7.76 | Но он его не выкинул, чуйка такая у него была. | But he didn't throw it away, he had a hunch.
+10.7 | Таскал зону с собой, как талисман в нагрудном кармане. | Carried the Zone around with him, like a talisman in his breast pocket.
+== story9_part_1 | human/story/story9_part_1 | vanilla
+0 | Парни, которые вместе с ним ходили, говорят, что зона его любила. | The guys who went out with him say the Zone loved him.
+3.06 | Пускала далеко. | It let him go a long way.
+4.6 | Но как потом оказалось, не очень. | But as it turned out, not that much.
+7.2 | На радаре и он пропал. | He vanished too, at the Radar.
+== story9_part_2 | human/story/story9_part_2 | vanilla
+0 | Вот интересно, а кто теперь артефакт подобрал? | I wonder who picked up the artefact now?
+2.74 | Хрен его знает. | Who the hell knows.
+== story10_part_0 | human/story/story10_part_0 | vanilla
+0 | Запомните, духи. | Remember this, greenhorns.
+1.78 | Шорох там или движняк стремный тебя не колышет. | Some rustle or dodgy movement is none of your concern.
+4.96 | Спокойно высаживаешь рожок по сектору обстрела. | You calmly empty a magazine across your field of fire.
+7.9 | Лупи по кустам и деревьям. | Blast the bushes and trees.
+9.82 | Рожок отстреляешь и падаешь за укрытие на спину. | Once the magazine's empty, drop on your back behind cover.
+12.58 | Контролер цепляет, если видит тебя, и то ему нужно время сосредоточиться на жертве. | A Controller only hooks you if he sees you, and even then he needs time to focus on his victim.
+17.8 | Пока загораешь на спинке, перещелкиваешься на спарку и ставишь калаш на короткие очереди. | While you're lying on your back, flip to the taped spare mag and set your AK to short bursts.
+23.24 | Досылаешь патрон, считаешь за трех и рывком. | Chamber a round, count to three and dash.
+25.14 | И рывком валишь оттуда. | Dash the hell out of there.
+28.02 | Впитывайте инфу, солобоны. | Soak it up, rookies.
+30 | Будете как я, доживете до дембеля. | Be like me and you'll live to be discharged.
+== story11_part_0 | human/story/story11_part_0 | vanilla
+0 | Шел, короче, в одной избушке, мне сказали, есть клевое место, клевые артефакты, вроде бы нычка чья-то. | So I was going, I'd been told there's a great spot in a certain hut, great artefacts, someone's stash apparently.
+== story11_part_1 | human/story/story11_part_1 | vanilla
+0 | Подхожу, значит. | So I get there.
+1.5 | Толканул я дверцу. | I give the door a push.
+3.46 | Закрыто. | Shut.
+5.42 | Что такое? | What's this?
+6.58 | Еще раз. Опять закрыто. | Again. Shut again.
+9.22 | Я, значит, ее стерву открываю, а она стерва сама закрывается. | I open the bitch, and the bitch shuts itself.
+14.54 | Понял я, что в дверь меня кто-то не пущает. | I realise someone's not letting me through the door.
+17.92 | Ну, что ж, полез в окошко. | Oh well, I climbed in the window.
+20.52 | Внутри отдышался, поправился чуть. | Got my breath back inside, had a little pick-me-up.
+22.26 | Пошел смотреть, кто это с дверью баловал. | Went to see who'd been fooling with the door.
+25.44 | А там комната большая. | And there's a big room.
+26.74 | Вдоль стол стоит, длинный такой, как шоссе. | There's a table along it, long as a highway.
+30.84 | А у стола стул стоит, высокий такой, как башня. | And by the table a chair, tall as a tower.
+35.92 | И тут кто-то зашептал у меня в башке, аж эхо пошло. | Then someone starts whispering in my head, so it echoes.
+41.28 | Ты кто, спрашивает? | Who are you, it asks?
+== story11_part_2 | human/story/story11_part_2 | vanilla
+0 | Я говорю, Ваня, я тутошний, меня тут каждая собака знает. | I say: Vanya, I'm from round here, every dog knows me.
+4.56 | Тут снова зашептала. | It whispers again.
+6.76 | Ты, говорит, Ваня, зачем по зоне шаришь? | Why, Vanya, it says, are you poking about the Zone?
+8.74 | Зачем в окошко залез? | Why did you climb in the window?
+10.7 | А я-то не растерялся, говорю. | I kept my head and said:
+12.94 | Так это ж, зашел водички попить, смотрю, никого нет, вот и залез. | Well, I came for a drink of water, saw nobody about, so I climbed in.
+== story11_part_3 | human/story/story11_part_3 | vanilla
+0 | Оно мне говорит, ах, водички? Нет у Вани здесь водички. | It says: oh, water? Vanya has no water here.
+4.76 | Да и не нужна она тебе больше. | And you won't be needing it any more.
+8.02 | Ну, блин, я тут говорю, как, ну, если нет водички, ну, так я пошел. | Well, damn, I say, if there's no water, I'll be off then.
+12.64 | Тут я попробовал свалить оттуда по-быстрому. | I tried to slip out of there quick.
+15.48 | Тут все одно, или тварь какая тутошняя со мной заговорила, | Either way, whether it's some local creature talking to me
+18.6 | или белая горячка, а пора из зоны сматывать. | or the DTs, it's time to get out of the Zone.
+== story11_part_4 | human/story/story11_part_4 | vanilla
+0 | А оно говорит, ты погоди, Ваня, останься, дело к тебе есть. | But it says: wait, Vanya, stay, I've business with you.
+4.44 | А у меня ноги к полу приросли, не подвинуть. | And my feet are rooted to the floor, can't move them.
+7.46 | А оно говорит мне, что-то с твоей башкой не так, я тебя почти не чувствую. | It says: something's wrong with your head, I can hardly sense you.
+13.28 | Чего это, спрашиваю, меня надо чувствовать, не надо меня чувствовать. | What's that, I ask, why sense me, no need to sense me.
+17.1 | Это опять, то-то и оно, что надо. | It says again: that's just it, there is.
+20.72 | Я таких, как ты, за 200 метров чую, а тебя вот только перед самой дверью, да и то, | I smell your sort from 200 metres off, but you only right at the door, and even then
+25.86 | только после того, как ты ломиться начал. | only after you started barging in.
+27.22 | У тебя что, новое специальное оборудование какое есть? | Have you got some new special equipment?
+30.98 | Какое у меня оборудование? | What equipment would I have?
+32.74 | Говорю, нет у тебя ничего. | I say, I've got nothing.
+33.9 | Фонарик вот, да, двустволка старая. | Just a torch here, and an old double-barrel.
+36 | Вот и все оборудование. | That's all the equipment there is.
+37.88 | У меня, гражданин начальник, ничего такого сроду не бывало. | Never had anything like that in my life, officer.
+== story11_part_5 | human/story/story11_part_5 | vanilla
+0 | Оно говорит, ты мне не ври, Ваня, я тебя насквозь вижу, не доводи до греха. | It says: don't lie to me, Vanya, I see right through you, don't push me.
+6.28 | Я говорю, да ей богу, нету, ну хоть обыщи. | I say: honest to God I haven't, search me if you like.
+9.46 | Оно зашептало, а вот это можно. | It whispers: now that can be done.
+12.54 | Тут-то у меня телогрейка зашевелилась, все, что в карманах было, выползать начало само по себе. | Then my padded jacket starts stirring, and everything in the pockets crawls out by itself.
+== story11_part_6 | human/story/story11_part_6 | vanilla
+0 | И главное, чекушка заветная туда же. | And worst of all, my precious little bottle too.
+2.66 | Ну, думаю, гады, не, родное вам не отдам. | Oh no, you swine, I think, you're not getting that.
+6.18 | Да как тут целый день топать, я ж не доживу. | How am I to tramp all day without it, I won't live.
+9.3 | Вцепился я в бутылку, как дите. | I clung to the bottle like a child.
+11.06 | Мое это добро, гражданин начальник. | That's my property, officer.
+13.68 | А бутылку-ка кто-то держит. | But someone's holding the bottle.
+15.72 | И не отдает, тянет вверх. | Won't let go, pulling it up.
+17.36 | Ну, думаю, падлы, не видать вам моего самогона. | Right, you bastards, you'll not get my moonshine.
+21.18 | Потянул бутылку к себе, зубами пробку вынул, начал пить. | I pulled the bottle to me, drew the cork with my teeth and started drinking.
+== story11_part_7 | human/story/story11_part_7 | vanilla
+0 | Три глотка еле сделал, не идет. | Barely managed three swallows, it won't go down.
+2.06 | Горло как тисками сдавило. | My throat's squeezed as in a vice.
+4.06 | Перед глазами круги уже. | Already seeing rings.
+6.42 | Так вот, ну, значит, глотнул я еще раз пять, наверное, через силу. | Anyway, I forced down maybe five more gulps.
+11.66 | Кинул им бутылку. | Threw them the bottle.
+12.7 | Подавитесь, падлы. | Choke on it, you bastards.
+14.54 | Тут-то меня отпустило. | That's when it let me go.
+17.7 | И вот это говорит. | And then the thing says:
+19.66 | Ты куда это делся, Ваня? | Where have you got to, Vanya?
+21.68 | Ты куда пропал? | Where did you vanish to?
+23.42 | Хе, никуда я, гражданин начальник, не пропал, говорю. | Heh, I haven't vanished anywhere, officer, I say.
+26.98 | А сам потихонечку отползаю. | And all the while I'm creeping away.
+30 | А оно опять. | And it goes again:
+31.6 | Ты не дури, Ваня. | Don't play the fool, Vanya.
+33.02 | Поймаю, хуже будет. | If I catch you, it'll be worse.
+34.82 | Тут-то я и сообразил. | That's when it clicked.
+36.66 | Хотя первачок уже по мозгам дал неплохо. | Though the moonshine had hit my head pretty well.
+39.32 | Потеряла меня тварь из виду. | The creature had lost sight of me.
+41.52 | Текать надо. | Time to run.
+42.96 | Кое-как поднялся на ноги. | Somehow got to my feet.
+44.08 | Все качается, как балкер в девять баллов. | Everything's rocking like a freighter in a force nine gale.
+47.34 | Подхожу я, значит, к окошку. | So I get to the window.
+48.54 | Лезу назад. | Climb back out.
+49.76 | В комнате гвозди летают. | Nails are flying round the room.
+51.96 | Вещи мои из карманов, которые... | The things from my pockets...
+54.62 | Кирпичи сверху падают. | Bricks are falling from above.
+56.54 | И шепчет проклятый мне вслед. | And the damned thing whispers after me:
+57.88 | Я тебя, Ваня, все равно достану. | I'll get you anyway, Vanya.
+60.54 | Достану. | I'll get you.
+== story11_part_8 | human/story/story11_part_8 | vanilla
+0 | Так вот, выскочил я, значит, из окна и ходу. | So I jumped out the window and ran for it.
+4.06 | Вещи, ружье, все там осталось. | My things, the gun, all left behind.
+6.46 | Как я пьяный из зоны выбрался, бог весть. | How I got out of the Zone drunk, God knows.
+8.94 | Но теперь я туда не ногой. | But I'm not setting foot there again.
+10.58 | В тот райончик. | Not in that area.
+11.82 | Сдохну, а не пойду. | I'd die before I'd go.
+13.36 | Я вот думаю, может, лучше к ученым. | I'm thinking maybe I'm better off with the scientists.
+16.26 | Давно сторожем звали. | They've wanted me as a watchman for ages.
+18.48 | Ружье, фуфайка. | Gun, padded jacket.
+20.54 | Все вещи пропали, куда же я так? | All my stuff's gone, where can I go like this?
+22.54 | Сука. | Damn it.
+24.74 | Вот такое со мной приключилось. | That's what happened to me.

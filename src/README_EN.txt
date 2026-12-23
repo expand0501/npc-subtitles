@@ -1,11 +1,24 @@
-NPC Subtitles 0.1.0 by Expand (prototype)
+NPC Subtitles 0.2.0 by Expand (prototype)
 
 Shows what NPCs say as text above their heads, in English or Russian.
-This version covers the campfire jokes, joke intros and song intros of one voice set, stalker_1: the base Anomaly
-recordings and those of Campfire Expanded (Ukrainian ones are shown in translation). Other voices have no text yet.
-A subtitle is hidden when the NPC is off screen, behind a wall, too far away or stops talking.
+This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,
+Clear Sky, ecologists, Sin, Monolith, zombies, women, the campfire storytellers and the build_1, 3 sets. They have
+text for the spoken lines (combat, talk, greetings, idle talk, jokes, stories); stalker_1 also for the jokes of
+Campfire Expanded (Ukrainian ones are shown in translation). Screams, coughs, laughter and music have no text.
+Mercenaries: GAMMA's voice mods ("G.A.M.M.A. Better Mercs Voices", "Better Merc voicelines - YankeeGolf") replace
+most of their recordings, and there are no texts for the new ones yet, so in GAMMA mercenaries rarely get a subtitle.
+Other voice mods can do the same for other factions.
+Many lines contain strong language, most of all the bandits'.
+A line appears only when the NPC is visible and close enough. Once shown, it stays until it ends, also if the NPC
+goes behind a wall or walks away; the next line waits until you can see the NPC again. A nearer speaker does not
+take the place of a subtitle already on screen.
+No subtitles while the HUD is hidden, which includes aiming through a scope or binoculars.
 
 Install: MO2, any priority. Needs the modded exes (GAMMA ships them).
 Disable "Anomaly Subtitles" by AntGlobes if you use it (off by default in GAMMA), or you see two subtitles.
 Settings: MCM > NPC Subtitles.
 Mid-playthrough: safe to add and remove, nothing is saved.
+
+Part of the English text of the loner voices is from Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3),
+with many lines corrected or replaced.
+License: GNU GPL version 3 (LICENSE.txt). Copyright (c) 2026 Expand.

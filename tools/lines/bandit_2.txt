@@ -1,0 +1,772 @@
+# NPC Subtitles source text: voice set bandit_2 (UTF-8). Format: see stalker_1.txt.
+# Russian: our transcription. English: ours, partly reused from our other files, which include text from
+# Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3).
+
+== alife_attack_actor_in_battle_1 | human/bandit_2/alife/attack/actor_in_battle_1 | vanilla
+0 | Хватайте маслины, суки! | Eat lead, bitches!
+== alife_attack_actor_in_battle_2 | human/bandit_2/alife/attack/actor_in_battle_2 | vanilla
+0 | Вали козлов! | Waste the bastards!
+== alife_attack_actor_in_battle_3 | human/bandit_2/alife/attack/actor_in_battle_3 | vanilla
+0 | Пацаны, щеми фраеров! | Boys, squeeze the suckers!
+== alife_attack_attack_begin_1 | human/bandit_2/alife/attack/attack_begin_1 | vanilla
+0 | Подорвались, за мной! | Get up, follow me!
+== alife_attack_attack_begin_2 | human/bandit_2/alife/attack/attack_begin_2 | vanilla
+0 | Ну чё, рванули, пацаны? | Well, shall we go, boys?
+== alife_attack_attack_begin_3 | human/bandit_2/alife/attack/attack_begin_3 | vanilla
+0 | Пора на дело, свети волыны! | Time for business, get your guns out!
+== alife_attack_attack_ready_1 | human/bandit_2/alife/attack/attack_ready_1 | vanilla
+0 | Не трёмся кодлом, не трёмся! | Don't bunch up, don't bunch up!
+== alife_attack_attack_ready_2 | human/bandit_2/alife/attack/attack_ready_2 | vanilla
+0 | Ну чё, метнулись, пацаны? | Well, off we go, boys?
+== alife_attack_attack_ready_3 | human/bandit_2/alife/attack/attack_ready_3 | vanilla
+0 | Не толпись, не толпись! Разбежались, быренько! | Don't crowd together! Spread out, quick!
+== alife_attack_begin_reply_1 | human/bandit_2/alife/attack/begin_reply_1 | vanilla
+0 | Не, ну в натуре задолбали! | Man, I'm really sick of them!
+== alife_attack_begin_reply_2 | human/bandit_2/alife/attack/begin_reply_2 | vanilla
+0 | Не, ну чё за ботва, только похавать собрался. | What the hell, I was just about to eat.
+== alife_attack_begin_reply_3 | human/bandit_2/alife/attack/begin_reply_3 | vanilla
+0 | Бля, да кто там опять припёрся? | Fuck, who's showed up this time?
+== alife_attack_begin_reply_4 | human/bandit_2/alife/attack/begin_reply_4 | vanilla
+0 | Ща всех порешу! | I'll slaughter them all!
+== alife_attack_begin_reply_5 | human/bandit_2/alife/attack/begin_reply_5 | vanilla
+0 | Это чё, такой прикол, типа, да? | Is this some kind of joke, or what?
+== alife_attack_end_fight_1 | human/bandit_2/alife/attack/end_fight_1 | vanilla
+0 | Отымели их, как петушар, в натуре! | We put them down like roosters, for real!
+== alife_attack_end_fight_2 | human/bandit_2/alife/attack/end_fight_2 | vanilla
+0 | Лохи в ауте, шмонай лопатники, пацаны! | The suckers are out cold, go through their wallets, boys!
+== alife_attack_end_fight_3 | human/bandit_2/alife/attack/end_fight_3 | vanilla
+0 | Пустили быков на фарш. | Turned those bulls into mince!
+== alife_attack_found_enemy_1 | human/bandit_2/alife/attack/found_enemy_1 | vanilla
+0 | Пидоры нарисовались, вали! | The pricks have shown up, take them down!
+== alife_attack_found_enemy_2 | human/bandit_2/alife/attack/found_enemy_2 | vanilla
+0 | Фраера подвалили! Пацаны, кому охота пошмалять, ходи сюда! | Suckers have rolled in! Boys, whoever feels like shooting, come here!
+== alife_attack_found_enemy_3 | human/bandit_2/alife/attack/found_enemy_3 | vanilla
+0 | Пацаны, айда с нами оленей щемить! | Boys, come with us, let's squeeze some morons!
+== alife_attack_prepare_attack_1 | human/bandit_2/alife/attack/prepare_attack_1 | vanilla
+0 | Так, нах, скажу прыгать — прыгнули, скажу шмалять — шмаляйте. | Right, if I say jump, you jump. If I say shoot, you shoot.
+4.1 | Усекли? | Got it?
+== alife_attack_prepare_attack_2 | human/bandit_2/alife/attack/prepare_attack_2 | vanilla
+0 | Как маякну, валим козлов нафиг. | When I give the sign, we waste the bastards.
+2.9 | Все обсосали? | Everybody clear?
+== alife_attack_prepare_attack_3 | human/bandit_2/alife/attack/prepare_attack_3 | vanilla
+0 | Начинаем херачить, когда сам скажу. | We start blasting when I say so.
+== alife_attack_see_counter_1 | human/bandit_2/alife/attack/see_counter_1 | vanilla
+0 | Опа! Вот они, фраера! | Whoa! There they are, the suckers!
+== alife_attack_see_counter_2 | human/bandit_2/alife/attack/see_counter_2 | vanilla
+0 | Пацаны, фраера подвалили! | Boys, the suckers have rolled in!
+== alife_attack_see_counter_3 | human/bandit_2/alife/attack/see_counter_3 | vanilla
+0 | Чики-пики, припёрлись, чтоб вас! | Well, well, they've turned up, damn them!
+== alife_attack_smart_captured_1 | human/bandit_2/alife/attack/smart_captured_1 | vanilla
+0 | Всё, пацаны, точка наша! | That's it, boys, the place is ours!
+== alife_attack_smart_captured_2 | human/bandit_2/alife/attack/smart_captured_2 | vanilla
+0 | Кончили фраеров! Теперь это наша территория! | We finished the suckers! This is our territory now!
+== alife_attack_smart_captured_3 | human/bandit_2/alife/attack/smart_captured_3 | vanilla
+0 | Завалили лосей! Точка наша! | We dropped the lumps! The place is ours!
+== alife_attack_start_fight_1 | human/bandit_2/alife/attack/start_fight_1 | vanilla
+0 | Херачь их! | Blast them!
+== alife_attack_start_fight_2 | human/bandit_2/alife/attack/start_fight_2 | vanilla
+0 | Всё, понеслась! | That's it, here we go!
+== alife_attack_start_fight_3 | human/bandit_2/alife/attack/start_fight_3 | vanilla
+0 | Вали сучар! | Kill the bitches!
+== alife_attack_wait_again_1 | human/bandit_2/alife/attack/wait_again_1 | vanilla
+0 | Не тормози, брателло. Мы тут уже, блин, запарились. | Don't drag it out, bro. We're getting sick of this here.
+== alife_attack_wait_again_2 | human/bandit_2/alife/attack/wait_again_2 | vanilla
+0 | Слышишь, мы запарились уже ждать! Сигналь давай! | Hey, we're tired of waiting! Give the signal already!
+== alife_attack_wait_again_3 | human/bandit_2/alife/attack/wait_again_3 | vanilla
+0 | Слышишь, ты чё там, притих? Командуй! Пацаны ждать устали. | Hey, why so quiet over there? Give the order! The boys are tired of waiting.
+== alife_attack_wait_counter_1 | human/bandit_2/alife/attack/wait_counter_1 | vanilla
+0 | Буркалы на темечко, зырить в оба, ща набегут! | Eyes wide open, keep a sharp lookout, they'll be here any moment!
+== alife_attack_wait_counter_2 | human/bandit_2/alife/attack/wait_counter_2 | vanilla
+0 | Рано пить боржоми. Сейчас снова повалят. | Too early to relax. They'll be coming again.
+== alife_attack_wait_counter_3 | human/bandit_2/alife/attack/wait_counter_3 | vanilla
+0 | Все на стрёме, и нехер лыбу давить рано! | Everybody on guard, and wipe those grins off, it's too early!
+== alife_attack_wait_signal_1 | human/bandit_2/alife/attack/wait_signal_1 | vanilla
+0 | Все в ажуре, все на месте, ждём твоей отмашки. | Everything's fine, everyone's in place, waiting for your signal.
+== alife_attack_wait_signal_2 | human/bandit_2/alife/attack/wait_signal_2 | vanilla
+0 | Мы на месте. Расчехлишься, изобрази сигнал. | We're in place. When you're ready, give us a signal.
+== alife_attack_wait_signal_3 | human/bandit_2/alife/attack/wait_signal_3 | vanilla
+0 | Ну, мы, типа, уже тута. | Well, we're, like, here already.
+1.74 | Маякуй, братело. | Give us a sign, bro.
+== alife_attack_we_spotted_1 | human/bandit_2/alife/attack/we_spotted_1 | vanilla
+0 | Атас, пацаны, нас срисовали! | Watch out, boys, they've spotted us!
+== alife_attack_we_spotted_2 | human/bandit_2/alife/attack/we_spotted_2 | vanilla
+0 | Бля, заход потихо не прокатил! | Fuck, sneaking in didn't work!
+== alife_attack_we_spotted_3 | human/bandit_2/alife/attack/we_spotted_3 | vanilla
+0 | Шухер, нас запалили! | Look out, they've made us!
+== alife_counter_attack_check_1 | human/bandit_2/alife/counter_attack/check_1 | vanilla
+0 | Слышишь, пацаны, это мы. | Hey, boys, it's us.
+== alife_counter_attack_check_2 | human/bandit_2/alife/counter_attack/check_2 | vanilla
+0 | Пацаны, вы поссать ушли или что? | Boys, did you go for a piss or what?
+== alife_counter_attack_check_3 | human/bandit_2/alife/counter_attack/check_3 | vanilla
+0 | Эй, я не понял, трубу вообще возьмут или как? | Hey, I don't get it, is anybody going to pick up?
+== alife_counter_attack_check_4 | human/bandit_2/alife/counter_attack/check_4 | vanilla
+0 | Алло, пацаны, мы тут в непонятках, вы где вообще? | Hello, boys, we're confused here, where are you at all?
+== alife_counter_attack_counter_attack_begin_1 | human/bandit_2/alife/counter_attack/counter_attack_begin_1 | vanilla
+0 | Чё-то непонятки нарисовались, надо пробить, чё там у пацанов. | Something's fishy, we have to find out what's up with the boys.
+== alife_counter_attack_counter_attack_begin_2 | human/bandit_2/alife/counter_attack/counter_attack_begin_2 | vanilla
+0 | Короче, фигня какая-то у пацанов, смотайтесь позырить, чё там. | Look, the boys have some trouble, go and see what's up there.
+== alife_counter_attack_counter_attack_begin_3 | human/bandit_2/alife/counter_attack/counter_attack_begin_3 | vanilla
+0 | Пацаны, блин, шифруются. | The boys are lying low, damn it.
+1.92 | Надо, короче, метнуться на место, позырить, что там и как. | So we need to run over there and see what's what.
+== alife_counter_attack_reply_1 | human/bandit_2/alife/counter_attack/reply_1 | vanilla
+0 | Говно вопрос, сейчас пробьем! | No problem, we'll find out!
+== alife_counter_attack_reply_2 | human/bandit_2/alife/counter_attack/reply_2 | vanilla
+0 | Не хипишуй, бугор, ща метнёмся. | Don't fuss, boss, we'll run over.
+== alife_counter_attack_reply_3 | human/bandit_2/alife/counter_attack/reply_3 | vanilla
+0 | Замётано, уже выруливаем. | Deal, we're on our way.
+== alife_defence_actor_come_1 | human/bandit_2/alife/defence/actor_come_1 | vanilla
+0 | Мы, короче, это, рады видеть, ага. | We're, like, glad to see you, yeah.
+== alife_defence_actor_come_2 | human/bandit_2/alife/defence/actor_come_2 | vanilla
+0 | Здоров! Ну чё, дадим козлам просраться? | Hi there! Well, shall we make those bastards shit themselves?
+== alife_defence_actor_come_3 | human/bandit_2/alife/defence/actor_come_3 | vanilla
+0 | О, ещё пацан! Ну, ща пойдёт реальная пьянка. | Oh, another one! Now the party's really going to start.
+== alife_defence_actor_help_1 | human/bandit_2/alife/defence/actor_help_1 | vanilla
+0 | Бля, таких сложняков я вообще не припомню. | Fuck, I don't remember it ever being this rough.
+3.38 | С нас причитается, так ты это зафиксируй и на огонёк забредай. | We owe you one, so remember that and drop by our fire.
+== alife_defence_actor_help_2 | human/bandit_2/alife/defence/actor_help_2 | vanilla
+0 | А, вот это пацан! Реально, реально выручил! | Ah, now that's a real one! You really, really helped us out!
+3.1 | Короче, за нами не заржавеет. | Anyway, we won't forget it.
+4.8 | Ты, главное, на базу нашу подрули при случае. | Just drop by our base when you get the chance.
+== alife_defence_actor_help_3 | human/bandit_2/alife/defence/actor_help_3 | vanilla
+0 | Я думал, трындец, пора кони двигать, а нифига, не обломилось им! | I thought that was it, time to kick the bucket. But no way, they got nothing!
+5.32 | Слышь, ты б заваливал к нам, нальем до краев. | Hey, come over to our place, we'll fill your glass to the brim.
+== alife_defence_end_defence_1 | human/bandit_2/alife/defence/end_defence_1 | vanilla
+0 | Пришли и всосали! | They came and they sucked it!
+== alife_defence_end_defence_2 | human/bandit_2/alife/defence/end_defence_2 | vanilla
+0 | Ха-ха! Валите, валите нах, терпилы! | Ha-ha! Run, run the hell away, losers!
+== alife_defence_end_defence_3 | human/bandit_2/alife/defence/end_defence_3 | vanilla
+0 | Вот так вам! Опять сунетесь? | There you go! Coming back for more?
+2.26 | Еще раз отымеем! | We'll screw you again!
+== alife_defence_request_help_vs_csky_1 | human/bandit_2/alife/defence/request_help_vs_csky_1 | vanilla
+0 | Слышь, мужик, помоги от педрил этих чистоплюйских отмудохаться! | Hey, man, help us beat off these prissy assholes!
+== alife_defence_request_help_vs_dolg_1 | human/bandit_2/alife/defence/request_help_vs_dolg_1 | vanilla
+0 | Пацан, выручай! Гондурасы из Долга приклеились не по-детски! | Help us out, man! Those clowns from Duty have really latched on to us!
+== alife_defence_request_help_vs_freedom_1 | human/bandit_2/alife/defence/request_help_vs_freedom_1 | vanilla
+0 | Кореш, насущно! Растаманы загнобили, выручай! | Mate, it's urgent! The Rastas are crushing us, help!
+== alife_defence_request_help_vs_military_1 | human/bandit_2/alife/defence/request_help_vs_military_1 | vanilla
+0 | Братело, выручай! Вертухаи мочат! | Bro, help us! The screws are killing us!
+== alife_defence_request_help_vs_mutant_1 | human/bandit_2/alife/defence/request_help_vs_mutant_1 | vanilla
+0 | Братан, тут тварей стрёмных трётся, шо звездец, помоги, а? | Bro, there's a hell of a lot of nasty beasts around here, help us, eh?
+== alife_defence_request_help_vs_stalker_1 | human/bandit_2/alife/defence/request_help_vs_stalker_1 | vanilla
+0 | Братело, подсоби, лохи наседают! | Bro, give us a hand, the suckers are pressing us!
+== alife_defence_request_help_vs_zombied_1 | human/bandit_2/alife/defence/request_help_vs_zombied_1 | vanilla
+0 | Эй, кореш, дуй быстро к нам! Тут мертвяки пацанов колбасят! | Hey, mate, get over here fast! Dead men are thrashing the boys!
+== alife_defence_wait_help_1 | human/bandit_2/alife/defence/wait_help_1 | vanilla
+0 | Нас тут крепят не по-детски! | They're really pounding us here!
+1.84 | Давай, покажи, что ты реальный пацан! | Come on, show us you're a real one!
+== alife_defence_wait_help_2 | human/bandit_2/alife/defence/wait_help_2 | vanilla
+0 | Мы сейчас загнёмся, братан! Чеши к нам! | We're about to croak here, bro! Get over here!
+== alife_defence_wait_help_3 | human/bandit_2/alife/defence/wait_help_3 | vanilla
+0 | Где ты вообще увяз? Нас тут сейчас кончат! | Where the hell are you stuck? They're about to finish us!
+== alife_patrol_run_1 | human/bandit_2/alife/patrol/run_1 | vanilla
+0 | Подорвали, пацаны! | Get going, boys!
+== alife_patrol_sneak_1 | human/bandit_2/alife/patrol/sneak_1 | vanilla
+0 | Ша! На цирлах! | Hush! On tiptoe!
+== alife_patrol_walk_1 | human/bandit_2/alife/patrol/walk_1 | vanilla
+0 | Ходи медленнее, харэ бегать! | Walk slower, stop running!
+== fight_attack_attack_1 | human/bandit_2/fight/attack/attack_1 | vanilla
+0 | Херачь их, пацаны! | Blast them, boys!
+== fight_attack_attack_2 | human/bandit_2/fight/attack/attack_2 | vanilla
+0 | Вали петухов! | Kill the punks!
+== fight_attack_attack_3 | human/bandit_2/fight/attack/attack_3 | vanilla
+0 | Выноси бычье! | Take out the lumps!
+== fight_attack_attack_4 | human/bandit_2/fight/attack/attack_4 | vanilla
+0 | Кранты вам всем! | You're all dead!
+== fight_attack_attack_5 | human/bandit_2/fight/attack/attack_5 | vanilla
+0 | Урвём нахрен! | We'll tear you the hell apart!
+== fight_attack_attack_6 | human/bandit_2/fight/attack/attack_6 | vanilla
+0 | Закопаем вас, сучар! | We'll bury you, bitches!
+== fight_attack_attack_7 | human/bandit_2/fight/attack/attack_7 | vanilla
+0 | Вали козлов! | Kill the bastards!
+== fight_attack_attack_8 | human/bandit_2/fight/attack/attack_8 | vanilla
+0 | Алга! Вали гадов! | Forward! Kill the bastards!
+== fight_attack_attack_9 | human/bandit_2/fight/attack/attack_9 | vanilla
+0 | Амбец вам, падлы! | You're done for, scumbags!
+== fight_attack_attack_10 | human/bandit_2/fight/attack/attack_10 | vanilla
+0 | Ща мы вам, уроды недоделанные! | We'll show you now, you half-baked freaks!
+== fight_attack_attack_11 | human/bandit_2/fight/attack/attack_11 | vanilla
+0 | А, суки! | Ah, bitches!
+== fight_attack_script_attack_1 | human/bandit_2/fight/attack/script_attack_1 | vanilla
+0 | Херачь их, пацаны! | Blast them, boys!
+== fight_attack_script_attack_2 | human/bandit_2/fight/attack/script_attack_2 | vanilla
+0 | Вали петухов! | Kill the punks!
+== fight_attack_script_attack_3 | human/bandit_2/fight/attack/script_attack_3 | vanilla
+0 | Выноси бычье! | Take out the lumps!
+== fight_attack_script_attack_4 | human/bandit_2/fight/attack/script_attack_4 | vanilla
+0 | Кранты вам всем! | You're all dead!
+== fight_attack_script_attack_5 | human/bandit_2/fight/attack/script_attack_5 | vanilla
+0 | Урвём нахрен! | We'll tear you the hell apart!
+== fight_attack_script_attack_6 | human/bandit_2/fight/attack/script_attack_6 | vanilla
+0 | Закопаем вас, сучар! | We'll bury you, bitches!
+== fight_attack_script_attack_7 | human/bandit_2/fight/attack/script_attack_7 | vanilla
+0 | Вали козлов! | Kill the bastards!
+== fight_attack_script_attack_8 | human/bandit_2/fight/attack/script_attack_8 | vanilla
+0 | Алга! Вали гадов! | Forward! Kill the bastards!
+== fight_attack_script_attack_9 | human/bandit_2/fight/attack/script_attack_9 | vanilla
+0 | Амбец вам, падлы! | You're done for, scumbags!
+== fight_attack_script_attack_10 | human/bandit_2/fight/attack/script_attack_10 | vanilla
+0 | Получи, сука! | Take that, bitch!
+== fight_attack_script_attack_11 | human/bandit_2/fight/attack/script_attack_11 | vanilla
+0 | На тебе! | Take that!
+== fight_attack_script_attack_12 | human/bandit_2/fight/attack/script_attack_12 | vanilla
+0 | На, хавай, сука! | Here, eat this, bitch!
+== fight_attack_script_attack_13 | human/bandit_2/fight/attack/script_attack_13 | vanilla
+0 | Лови, педрила! | Catch, asshole!
+== fight_attack_script_attack_14 | human/bandit_2/fight/attack/script_attack_14 | vanilla
+0 | На, козлина! | Take that, bastard!
+== fight_attack_script_attack_15 | human/bandit_2/fight/attack/script_attack_15 | vanilla
+0 | Вот сучара! | What a bitch!
+== fight_backup_backup_1 | human/bandit_2/fight/backup/backup_1 | vanilla
+0 | Валим, пацаны! | Let's go, boys!
+== fight_backup_backup_2 | human/bandit_2/fight/backup/backup_2 | vanilla
+0 | Канаем, пацаны! | Let's get out, boys!
+== fight_backup_backup_3 | human/bandit_2/fight/backup/backup_3 | vanilla
+0 | Канаем! | Let's get out!
+== fight_backup_backup_4 | human/bandit_2/fight/backup/backup_4 | vanilla
+0 | Не духарись, пацаны! Валим! | Don't get cocky, boys! Let's go!
+== fight_cover_fire_cover_fire_1 | human/bandit_2/fight/cover_fire/cover_fire_1 | vanilla
+0 | Получи, сука! | Take that, bitch!
+== fight_cover_fire_cover_fire_2 | human/bandit_2/fight/cover_fire/cover_fire_2 | vanilla
+0 | На тебе! | Take that!
+== fight_cover_fire_cover_fire_3 | human/bandit_2/fight/cover_fire/cover_fire_3 | vanilla
+0 | На, хавай, сука! | Here, eat this, bitch!
+== fight_cover_fire_cover_fire_4 | human/bandit_2/fight/cover_fire/cover_fire_4 | vanilla
+0 | Лови, педрила! | Catch, asshole!
+== fight_cover_fire_cover_fire_5 | human/bandit_2/fight/cover_fire/cover_fire_5 | vanilla
+0 | На, козлина! | Take that, bastard!
+== fight_cover_fire_cover_fire_6 | human/bandit_2/fight/cover_fire/cover_fire_6 | vanilla
+0 | Вот сучара! | What a bitch!
+== fight_detour_detour_1 | human/bandit_2/fight/detour/detour_1 | vanilla
+0 | Заходи, сбоку заходи! | Go round, go round the side!
+== fight_detour_detour_2 | human/bandit_2/fight/detour/detour_2 | vanilla
+0 | А ну давай, давай! | Come on, come on!
+== fight_detour_detour_3 | human/bandit_2/fight/detour/detour_3 | vanilla
+0 | Берём его тёпленьким! | Let's take him while he's warm!
+== fight_detour_detour_4 | human/bandit_2/fight/detour/detour_4 | vanilla
+0 | Не мандражуй, пацаны! Обходим! | Don't be scared, boys! Go around!
+== fight_detour_detour_5 | human/bandit_2/fight/detour/detour_5 | vanilla
+0 | Ща мы их! | Now we'll get them!
+== fight_detour_detour_6 | human/bandit_2/fight/detour/detour_6 | vanilla
+0 | Вали, вали его! | Get him, get him!
+== fight_detour_detour_7 | human/bandit_2/fight/detour/detour_7 | vanilla
+0 | А ну, чики-брики и в дамки! | Come on, cheeki breeki!
+== fight_detour_detour_8 | human/bandit_2/fight/detour/detour_8 | vanilla
+0 | Шустро обходи, обходи эту шелупонь! | Quick, go around, go around that scum!
+== fight_detour_detour_9 | human/bandit_2/fight/detour/detour_9 | vanilla
+0 | Ну, подорвали, пацаны! | All right, move it, boys!
+== fight_detour_detour_10 | human/bandit_2/fight/detour/detour_10 | vanilla
+0 | Кандёхаем веселее! | Move it, livelier!
+== fight_enemy_enemy_1 | human/bandit_2/fight/enemy/enemy_1 | vanilla
+0 | Гондурасы! | Jerks!
+== fight_enemy_enemy_2 | human/bandit_2/fight/enemy/enemy_2 | vanilla
+0 | Пацаны, атас! | Boys, watch out!
+== fight_enemy_enemy_3 | human/bandit_2/fight/enemy/enemy_3 | vanilla
+0 | ВОЛЫНЫ К БОЮ! | Guns at the ready!
+== fight_enemy_enemy_4 | human/bandit_2/fight/enemy/enemy_4 | vanilla
+0 | Стволы доставайте, пацаны! | Get your guns out, boys!
+== fight_enemy_enemy_5 | human/bandit_2/fight/enemy/enemy_5 | vanilla
+0 | Атанда! | Watch out!
+== fight_enemy_enemy_6 | human/bandit_2/fight/enemy/enemy_6 | vanilla
+0 | Шухер! | Look out!
+== fight_enemy_enemy_7 | human/bandit_2/fight/enemy/enemy_7 | vanilla
+0 | Срисовали нас, шухер! | They've spotted us, look out!
+== fight_enemy_enemy_8 | human/bandit_2/fight/enemy/enemy_8 | vanilla
+0 | Чушпаны! | Wimps!
+== fight_enemy_enemy_9 | human/bandit_2/fight/enemy/enemy_9 | vanilla
+0 | Ша! Кипиш пошёл! | Hey! It's kicking off!
+== fight_enemy_enemy_10 | human/bandit_2/fight/enemy/enemy_10 | vanilla
+0 | Фраера повалили! | Suckers incoming!
+== fight_enemy_enemy_11 | human/bandit_2/fight/enemy/enemy_11 | vanilla
+0 | Ха! Смотрите, кто к нам колёса катит! | Ha! Look who's rolling up to us!
+== fight_enemy_enemy_12 | human/bandit_2/fight/enemy/enemy_12 | vanilla
+0 | Опа! Ливер вылез! | Whoa! Some meat crawled out!
+== fight_enemy_enemy_13 | human/bandit_2/fight/enemy/enemy_13 | vanilla
+0 | Архаровцы, ша! | Hush, you rowdies!
+1.76 | Слышали? | Did you hear that?
+== fight_enemy_enemy_14 | human/bandit_2/fight/enemy/enemy_14 | vanilla
+0 | Ша, пацаны! | Hush, boys!
+== fight_enemy_enemy_15 | human/bandit_2/fight/enemy/enemy_15 | vanilla
+0 | Атас! | Watch out!
+== fight_enemy_enemy_16 | human/bandit_2/fight/enemy/enemy_16 | vanilla
+0 | Шухер! | Look out!
+== fight_enemy_enemy_17 | human/bandit_2/fight/enemy/enemy_17 | vanilla
+0 | Ша, пока нам бебехи не вывалили! | Hush, before they spill our guts!
+== fight_enemy_enemy_18 | human/bandit_2/fight/enemy/enemy_18 | vanilla
+0 | Завязывай со ржачкой! | Stop that cackling!
+2.1 | Тихо! | Quiet!
+== fight_friend_hitted_hit_friend_1 | human/bandit_2/fight/friend_hitted/hit_friend_1 | vanilla
+0 | Братана клюнуло! | Our brother got hit!
+== fight_friend_hitted_hit_friend_2 | human/bandit_2/fight/friend_hitted/hit_friend_2 | vanilla
+0 | Пацаны у нас поранены! | Boys, we've got wounded!
+== fight_friendly_fire_friendly_fire_1 | human/bandit_2/fight/friendly_fire/friendly_fire_1 | vanilla
+0 | Ты чё, баклан? | What are you, a moron?
+== fight_friendly_fire_friendly_fire_2 | human/bandit_2/fight/friendly_fire/friendly_fire_2 | vanilla
+0 | БАШКУ ОТОРВУ, СУКА! | I'll rip your head off, bitch!
+== fight_friendly_fire_friendly_fire_3 | human/bandit_2/fight/friendly_fire/friendly_fire_3 | vanilla
+0 | Хана тебе, урод! | You're done for, freak!
+== fight_friendly_fire_friendly_fire_4 | human/bandit_2/fight/friendly_fire/friendly_fire_4 | vanilla
+0 | Отпетушу нахрен, понял? | I'll fuck you up, got it?
+== fight_friendly_fire_friendly_fire_5 | human/bandit_2/fight/friendly_fire/friendly_fire_5 | vanilla
+0 | Совсем охерел? | Have you totally lost it?
+== fight_friendly_grenade_friendly_grenade_1 | human/bandit_2/fight/friendly_grenade/friendly_grenade_1 | vanilla
+0 | Сука, я тебя сейчас конкретно в буршлат деревянный одену! | Bitch, I'm gonna put you in a wooden overcoat for real!
+== fight_friendly_grenade_friendly_grenade_2 | human/bandit_2/fight/friendly_grenade/friendly_grenade_2 | vanilla
+0 | Урою нах, педрила! | I'll fucking bury you, asshole!
+== fight_friendly_grenade_friendly_grenade_3 | human/bandit_2/fight/friendly_grenade/friendly_grenade_3 | vanilla
+0 | Не, ну я не понял. | Hey, I don't get it.
+== fight_friendly_grenade_friendly_grenade_4 | human/bandit_2/fight/friendly_grenade/friendly_grenade_4 | vanilla
+0 | Ты чё, типа завалить меня собрался? | Are you, like, trying to kill me?
+== fight_grenade_grenade_1 | human/bandit_2/fight/grenade/grenade_1 | vanilla
+0 | Шухер, пацаны! | Look out, boys!
+== fight_grenade_grenade_2 | human/bandit_2/fight/grenade/grenade_2 | vanilla
+0 | Граната! | Grenade!
+== fight_grenade_grenade_3 | human/bandit_2/fight/grenade/grenade_3 | vanilla
+0 | Граната, пацаны! | Grenade, boys!
+== fight_grenade_grenade_ready_1 | human/bandit_2/fight/grenade/grenade_ready_1 | vanilla
+0 | Кушай лимончик, падла! | Have a lemon, scumbag!
+== fight_grenade_grenade_ready_2 | human/bandit_2/fight/grenade/grenade_ready_2 | vanilla
+0 | А на тебе гранату! | Here's a grenade for you!
+== fight_grenade_grenade_ready_3 | human/bandit_2/fight/grenade/grenade_ready_3 | vanilla
+0 | Кушай яблочко, сука! | Have an apple, bitch!
+== fight_grenade_grenade_ready_4 | human/bandit_2/fight/grenade/grenade_ready_4 | vanilla
+0 | Хавай гранату, падла! | Eat a grenade, scumbag!
+== fight_grenade_grenade_ready_5 | human/bandit_2/fight/grenade/grenade_ready_5 | vanilla
+0 | На, сука, яблочко! | Here's an apple, bitch!
+== fight_grenade_grenade_ready_6 | human/bandit_2/fight/grenade/grenade_ready_6 | vanilla
+0 | Я ж тебя гранатой, фраер! | I'll get you with a grenade, sucker!
+== fight_grenade_grenade_ready_7 | human/bandit_2/fight/grenade/grenade_ready_7 | vanilla
+0 | Лимончик те, педрила! | A lemon for you, asshole!
+== fight_grenade_ready_1 | human/bandit_2/fight/grenade/ready_1 | vanilla
+0 | Получи, сука! | Take that, bitch!
+== fight_grenade_ready_2 | human/bandit_2/fight/grenade/ready_2 | vanilla
+0 | Лови, педрила! | Catch, asshole!
+== fight_post_combat_wait_relax_1 | human/bandit_2/fight/post_combat_wait/relax_1 | vanilla
+0 | Ну, доставай водяру, помянем жмуров свеженьких. | Well, get the vodka out, let's drink to the fresh stiffs.
+== fight_post_combat_wait_relax_2 | human/bandit_2/fight/post_combat_wait/relax_2 | vanilla
+0 | Ну чё тупим? Всё, погудели! | What are we standing around for? That's it, party's over!
+== fight_post_combat_wait_relax_3 | human/bandit_2/fight/post_combat_wait/relax_3 | vanilla
+0 | Харэ втыкать! Шухер уехал! | Quit staring! The trouble's gone!
+== fight_post_combat_wait_wait_1 | human/bandit_2/fight/post_combat_wait/wait_1 | vanilla
+0 | Э-э-э, рано волыны чехлить, пацаны! | Hey, too early to put your guns away, boys!
+== fight_post_combat_wait_wait_2 | human/bandit_2/fight/post_combat_wait/wait_2 | vanilla
+0 | Ну чё, ждём ещё лошков? | Well, do we wait for more suckers?
+== fight_post_combat_wait_wait_3 | human/bandit_2/fight/post_combat_wait/wait_3 | vanilla
+0 | Ныкайся, ныкайся, пацаны! | Hide, hide, boys!
+== fight_post_combat_wait_wait_4 | human/bandit_2/fight/post_combat_wait/wait_4 | vanilla
+0 | Не втыкай, сейчас фраера припрутся! | Don't space out, the suckers will be here soon!
+== fight_post_combat_wait_wait_5 | human/bandit_2/fight/post_combat_wait/wait_5 | vanilla
+0 | Зырить в оба! | Keep your eyes open!
+== fight_post_combat_wait_wait_6 | human/bandit_2/fight/post_combat_wait/wait_6 | vanilla
+0 | Тихо! Бабаи шастают! | Quiet! Boogeymen are prowling around!
+== fight_post_combat_wait_wait_7 | human/bandit_2/fight/post_combat_wait/wait_7 | vanilla
+0 | Тихо! Никто ничего не срисовал? | Quiet! Anybody spot anything?
+== fight_post_combat_wait_wait_8 | human/bandit_2/fight/post_combat_wait/wait_8 | vanilla
+0 | Чё там? | What's up there?
+== fight_searching_enemy_enemy_lost_1 | human/bandit_2/fight/searching_enemy/enemy_lost_1 | vanilla
+0 | Ну, где ты заныкался? | Well, where did you hide?
+== fight_searching_enemy_enemy_lost_2 | human/bandit_2/fight/searching_enemy/enemy_lost_2 | vanilla
+0 | Тихо, пацаны! На цирлах! | Quiet, boys! On tiptoe!
+== fight_searching_enemy_enemy_lost_3 | human/bandit_2/fight/searching_enemy/enemy_lost_3 | vanilla
+0 | Ныкайся, не ныкайся, все равно найдем! | Hide or don't hide, we'll find you anyway!
+== fight_searching_enemy_enemy_lost_4 | human/bandit_2/fight/searching_enemy/enemy_lost_4 | vanilla
+0 | Бычара, ты труп, ты понял? | You're a corpse, you ox, got it?
+== fight_searching_enemy_search_1 | human/bandit_2/fight/searching_enemy/search_1 | vanilla
+0 | Вылазь, вылазь! | Come out, come out!
+== fight_searching_enemy_search_2 | human/bandit_2/fight/searching_enemy/search_2 | vanilla
+0 | Выходи, по-любому найдём! | Come out, we'll find you anyway!
+== fight_searching_enemy_search_3 | human/bandit_2/fight/searching_enemy/search_3 | vanilla
+0 | Выходи по-хорошему! | Come out while I'm asking nicely!
+== fight_searching_enemy_search_4 | human/bandit_2/fight/searching_enemy/search_4 | vanilla
+0 | Эй, Баклан! Разговор есть, выходи! | Hey, moron! We need to talk, come out!
+== fight_searching_enemy_search_5 | human/bandit_2/fight/searching_enemy/search_5 | vanilla
+0 | Найдём — на меха порежем! | When we find you, we'll cut you up for fur!
+== fight_searching_enemy_search_6 | human/bandit_2/fight/searching_enemy/search_6 | vanilla
+0 | Фраер! Выходи, не тронем! | Sucker! Come out, we won't touch you!
+== fight_searching_enemy_search_7 | human/bandit_2/fight/searching_enemy/search_7 | vanilla
+0 | Слышь, мы тебя не тронем, зуб даю! | Listen, we won't touch you, I swear!
+== fight_searching_enemy_search_8 | human/bandit_2/fight/searching_enemy/search_8 | vanilla
+0 | Ну ты мужик или нет? | Are you a man or not?
+2.34 | Выходи! | Come out!
+== fight_searching_enemy_search_9 | human/bandit_2/fight/searching_enemy/search_9 | vanilla
+0 | Покажись, педрила! | Show yourself, asshole!
+== fight_searching_enemy_search_10 | human/bandit_2/fight/searching_enemy/search_10 | vanilla
+0 | Оп, мы тебе ща кровяночку-то пустим! | Hop, now we'll let some of your blood out!
+== fight_searching_enemy_search_11 | human/bandit_2/fight/searching_enemy/search_11 | vanilla
+0 | Слышь, фраер, сейчас ты у нас крякнешь! | Hear that, sucker? You're about to croak!
+== fight_searching_enemy_search_12 | human/bandit_2/fight/searching_enemy/search_12 | vanilla
+0 | Не бойся, мы тебя резать не будем. | Don't be afraid, we won't cut you.
+== fight_searching_enemy_search_13 | human/bandit_2/fight/searching_enemy/search_13 | vanilla
+0 | Эй, фраер, ты там не духарься, поймаем, долго резать будем. | Hey, sucker, don't get cocky. When we catch you, we'll take our time cutting.
+== fight_searching_enemy_search_14 | human/bandit_2/fight/searching_enemy/search_14 | vanilla
+0 | А ну-ка, помацаем! Кто тут у нас? | Come on, let's feel around! Who have we got here?
+== fight_tolls_tolls_1 | human/bandit_2/fight/tolls/tolls_1 | vanilla
+0 | Мочат нас! | They're killing us!
+== fight_tolls_tolls_2 | human/bandit_2/fight/tolls/tolls_2 | vanilla
+0 | Шухер! | Look out!
+== fight_tolls_tolls_3 | human/bandit_2/fight/tolls/tolls_3 | vanilla
+0 | Атас, пацаны! | Watch out, boys!
+== fight_tolls_tolls_4 | human/bandit_2/fight/tolls/tolls_4 | vanilla
+0 | Пацанов валят! | They're killing the boys!
+== fight_tolls_tolls_5 | human/bandit_2/fight/tolls/tolls_5 | vanilla
+0 | Мля, наших валят! | Damn, they're killing our guys!
+== help_wounded_kill_wounded_1 | human/bandit_2/help/wounded/kill_wounded_1 | vanilla
+0 | На, получи! | Here, take that!
+== help_wounded_kill_wounded_2 | human/bandit_2/help/wounded/kill_wounded_2 | vanilla
+0 | Ща, ща я тебя вылечу! | Now, now I'll cure you!
+== help_wounded_kill_wounded_3 | human/bandit_2/help/wounded/kill_wounded_3 | vanilla
+0 | Счастливого пути, фраер! | Have a nice trip, sucker!
+== help_wounded_medkit_1 | human/bandit_2/help/wounded/medkit_1 | vanilla
+0 | Держись, братело! | Hang on, bro!
+== help_wounded_medkit_2 | human/bandit_2/help/wounded/medkit_2 | vanilla
+0 | Ну ты в натуре лох, братело. Так подставиться конкретно! | You're a real sucker, bro. Leaving yourself open like that!
+== help_wounded_medkit_3 | human/bandit_2/help/wounded/medkit_3 | vanilla
+0 | Сейчас я тебя подлатаю. | Now I'll patch you up.
+== help_wounded_heavy_help_1 | human/bandit_2/help/wounded_heavy/help_1 | vanilla
+0 | Дыранули меня, пацаны! | They put a hole in me, boys!
+== help_wounded_heavy_help_2 | human/bandit_2/help/wounded_heavy/help_2 | vanilla
+0 | Ну, поймал маслину! | Damn, I caught a bullet!
+== help_wounded_heavy_help_3 | human/bandit_2/help/wounded_heavy/help_3 | vanilla
+0 | Пацаны! Помогите! | Boys! Help me!
+== help_wounded_heavy_help_4 | human/bandit_2/help/wounded_heavy/help_4 | vanilla
+0 | Люди, спасите! | People, save me!
+== help_wounded_thanx_thanx_1 | human/bandit_2/help/wounded_thanx/thanx_1 | vanilla
+0 | О, вот это реальный пацан! Спасибо, брат! | Oh, that's a real one! Thanks, brother!
+== help_wounded_thanx_thanx_2 | human/bandit_2/help/wounded_thanx/thanx_2 | vanilla
+0 | Вот это реальная тема! | Now that's the real thing!
+2.16 | Дай пять, братело! | High five, bro!
+== help_wounded_thanx_thanx_3 | human/bandit_2/help/wounded_thanx/thanx_3 | vanilla
+0 | Ох, ё! | Oh, wow!
+1.94 | Спасибо, братан. | Thanks, bro.
+== reactions_joke_reaction_joke_1 | human/bandit_2/reactions/joke/reaction_joke_1 | vanilla
+0 | А это типа про чё? | What was it about?
+== reactions_joke_reaction_joke_2 | human/bandit_2/reactions/joke/reaction_joke_2 | vanilla
+0 | Ха-ха! Смешно прям не могу! | Ha-ha! So funny I can't stand it!
+== reactions_joke_reaction_joke_3 | human/bandit_2/reactions/joke/reaction_joke_3 | vanilla
+0 | Ты бы еще про Штирлица рассказал, комик. | You might as well tell one about Stirlitz, comedian.
+== reactions_music_reaction_music_1 | human/bandit_2/reactions/music/reaction_music_1 | vanilla
+0 | Эх, за душу берет. | Eh, it grabs your soul.
+== reactions_music_reaction_music_2 | human/bandit_2/reactions/music/reaction_music_2 | vanilla
+0 | Нифига ты играть не умеешь! | You can't play for shit!
+== reactions_music_reaction_music_3 | human/bandit_2/reactions/music/reaction_music_3 | vanilla
+0 | А у нас в малолетке даже гитары не было. | We didn't even have a guitar in juvie.
+== reactions_music_reaction_music_4 | human/bandit_2/reactions/music/reaction_music_4 | vanilla
+0 | Не, это не то. Не прет. | No, that's not it. Doesn't move me.
+== reactions_music_reaction_music_5 | human/bandit_2/reactions/music/reaction_music_5 | vanilla
+0 | Не, ну я чисто не понял, чё, продолжения не будет? | Hey, I just don't get it, isn't there going to be more?
+== reactions_music_reaction_music_6 | human/bandit_2/reactions/music/reaction_music_6 | vanilla
+0 | Не, ну ты молодец! Клёво слабал! | Man, you're good! That was a cool tune!
+== reactions_story_laughter_2 | human/bandit_2/reactions/story/laughter_2 | vanilla
+0 | Ну ты уморил в натуре | You really killed me with that one!
+6.48 | Я отвечаю | I swear!
+== reactions_story_laughter_3 | human/bandit_2/reactions/story/laughter_3 | vanilla
+0 | Ну ты дал, чертила, вообще, бля! | That was something, you devil, fuck!
+== reactions_story_laughter_4 | human/bandit_2/reactions/story/laughter_4 | vanilla
+0 | Ну ты вообще | You're something else!
+== states_idle_idle_1 | human/bandit_2/states/idle/idle_1 | vanilla
+0 | Мля, хавать охота! | Damn, I'm hungry!
+== states_idle_idle_2 | human/bandit_2/states/idle/idle_2 | vanilla
+0 | Ёлы-палы, не, у меня сейчас в натуре бебехи с голодухи в узлы завяжутся. | Holy crap, my guts are really going to tie themselves in knots from hunger.
+== states_idle_idle_3 | human/bandit_2/states/idle/idle_3 | vanilla
+0 | Не, ну твою мать, не, ну нельзя же столько ничего не топтать. | Goddamn it, a man can't go this long without eating anything.
+== states_idle_idle_4 | human/bandit_2/states/idle/idle_4 | vanilla
+0 | И чё б забодяжить? | What could I whip up?
+2.2 | Жрать охота сил нет. | I'm so hungry I can't stand it.
+== states_idle_idle_5 | human/bandit_2/states/idle/idle_5 | vanilla
+0 | Блин, на кармане в натуре голяк. | Damn, my pockets are really empty.
+3.36 | Хоть бы олень какой попался с хабаром. | I wish some moron would turn up with loot.
+6.32 | Или лучше с баблом. | Or better, with cash.
+== states_idle_idle_6 | human/bandit_2/states/idle/idle_6 | vanilla
+0 | Раздавить бы ща ампулку на двоих. | I'd love to share a bottle now.
+3.18 | Или к шмаре какой завалиться. | Or drop in on some chick.
+== states_idle_idle_7 | human/bandit_2/states/idle/idle_7 | vanilla
+0 | Сейчас бы водяры, да под закусь душевную. | I'd love some vodka now, with a nice snack to go with it.
+== states_idle_idle_8 | human/bandit_2/states/idle/idle_8 | vanilla
+0 | Хоть бы косорылых каких пошмалять, а то скукота! | I'd even shoot at some crooked mugs, it's so boring!
+== states_idle_idle_9 | human/bandit_2/states/idle/idle_9 | vanilla
+0 | Ой, заколебала уже тут париться. | Oh, I'm sick of sweating it out here.
+3.62 | Ни подогрева тебе толкового, ни хрена. | No decent supplies, no nothing.
+== states_idle_idle_10 | human/bandit_2/states/idle/idle_10 | vanilla
+0 | Ёханый бабай! Заманало уже голодным бегать. Хавать охота! | Goddamn! I'm fed up with running around hungry. I want to eat!
+== states_idle_idle_11 | human/bandit_2/states/idle/idle_11 | vanilla
+0 | Буграм чё? Им чё? Им хорошо. | What do the bosses care? They're fine.
+3.06 | Сидят себе с мобилами, командуют. | They sit there with their mobiles, giving orders.
+== states_idle_idle_12 | human/bandit_2/states/idle/idle_12 | vanilla
+0 | Достало тут уже все! | I'm sick of everything here!
+2.14 | И понты еще эти фраерские! | And all that showing off!
+4.1 | Мы типа сталкеры! | Like, we're stalkers!
+5.98 | Мы крутые! | We're tough!
+== states_idle_idle_13 | human/bandit_2/states/idle/idle_13 | vanilla
+0 | И какого я сюда полез, скачковал бы себе по-старому на районе, и всё. | Why the hell did I come here? I could've kept hustling in my old neighbourhood, and that's it.
+== states_idle_idle_14 | human/bandit_2/states/idle/idle_14 | vanilla
+0 | Вот природа, ёп! | Some nature this is, damn!
+2.32 | Шмотки, походу, обсохнуть не успевают. | My clothes never get a chance to dry.
+5.2 | Ноги все время мокрые. | My feet are always wet.
+7.42 | Манал я эту Зону! | Screw this Zone!
+9.26 | В город хочу! | I want to go to the city!
+== states_idle_idle_15 | human/bandit_2/states/idle/idle_15 | vanilla
+0 | Нету жизни, блин, нигде нету. | There's no life, damn it, not anywhere.
+3.86 | В городе менты шмонают, тут салабоны гоняют. | In the city the cops shake you down, here greenhorns chase you around.
+8.74 | Волына — это, конечно, хорошо, | Having a gun is good, of course,
+11.06 | только бугор как дал, так и отобрать может. | but the boss gave it, so the boss can take it away.
+== states_idle_idle_16 | human/bandit_2/states/idle/idle_16 | vanilla
+0 | Что в натуре за порядки ментовские завелись? | What the hell are these cop-like rules around here?
+3.02 | Ну, бабла мало. | Well, there's not much cash.
+5.84 | Хабар этот... арте... артеф... | This loot, these arte... artef...
+8.28 | Фу, блин, не выговоришь. | Ugh, damn, you can't even pronounce it.
+10.52 | В хабаре доли нет. | You get no share of the loot.
+12.36 | Ствол, если себе в деле добудешь, | If you get yourself a gun on a job,
+14.7 | так тоже отберут, козлы. | they'll take that too, the bastards.
+17.96 | Не, канать отсюда. | No, I've got to get out of here.
+20.98 | Канать! | Get out!
+== states_idle_idle_17 | human/bandit_2/states/idle/idle_17 | vanilla
+0 | Эх, бабу бы! Приголубил бы любую, лишь бы все нужное на месте было. | Eh, I need a woman! I'd cuddle any of them, as long as everything's in the right place.
+== states_idle_idle_27 | human/bandit_2/states/idle/idle_27 | vanilla
+0 | Надо было того пидора приложить получше, | Should've given that prick a better beating,
+3.68 | чтоб потом лишнего не свистел. | so he doesn't squeal too much later.
+5.96 | И так, блин, народу вокруг, хрен заныкаешься, если шо. | There's so many people around, damn, you can't hide if something happens.
+== states_idle_idle_28 | human/bandit_2/states/idle/idle_28 | vanilla
+0 | Ничего. Вот пройдёт ещё чутка времени, куплю себе волыну реальную, конкретную. | It's all right. A little more time and I'll buy myself a real, serious gun.
+7.88 | А там уже только так свою бригаду сколочу. | And then I'll put my own crew together.
+12.52 | Бугром заделаюсь, сам командовать буду. | I'll become the boss and give the orders myself.
+== states_idle_idle_29 | human/bandit_2/states/idle/idle_29 | vanilla
+0 | Ну и какого мы сюда припёрлись? | So why the hell did we drag ourselves here?
+2.5 | Бугру типа виднее. | The boss knows better, I guess.
+4.38 | Ну, мля, лучше б пацанов спросил. | Damn, he should have asked the boys.
+7.26 | Не, ну реально. | No, seriously.
+== states_loot_loot_bad_1 | human/bandit_2/states/loot/loot_bad_1 | vanilla
+0 | Да ну, он вообще пустой. | Oh come on, he's got nothing at all.
+== states_loot_loot_bad_2 | human/bandit_2/states/loot/loot_bad_2 | vanilla
+0 | Не, ну ты, жмур, реально тупой был по жизни. | Man, you really were dumb in life, stiff.
+3.28 | Ни запаса, ни хрена. | No supplies, no nothing.
+== states_loot_loot_bad_3 | human/bandit_2/states/loot/loot_bad_3 | vanilla
+0 | Вот же, блин, босота попадается. | Damn, nothing but beggars around here.
+3.1 | Конкретная босота. | Real beggars.
+== states_loot_loot_begin_1 | human/bandit_2/states/loot/loot_begin_1 | vanilla
+0 | Опа-опа, и чё у нас тут? | Whoa, whoa, what have we got here?
+== states_loot_loot_begin_2 | human/bandit_2/states/loot/loot_begin_2 | vanilla
+0 | Ща пощупаем. | Let's have a feel.
+1.52 | Жмурикам-то оно всё уже без мазы. | It's no use to stiffs anymore.
+== states_loot_loot_begin_3 | human/bandit_2/states/loot/loot_begin_3 | vanilla
+0 | А жмур он добрый. Жмур сейчас со мной поделится, да? | The stiff's a kind man. The stiff's going to share with me now, right?
+== states_loot_loot_good_1 | human/bandit_2/states/loot/loot_good_1 | vanilla
+0 | Опаньки! А тут ничего так расклад! | Well, well! Not a bad deal here!
+== states_loot_loot_good_2 | human/bandit_2/states/loot/loot_good_2 | vanilla
+0 | Жирно, жирно, молоток жмур, уважаю. | Rich, rich! Well done, stiff, I respect that.
+== states_loot_loot_good_3 | human/bandit_2/states/loot/loot_good_3 | vanilla
+0 | Ох ты, неслабо! Запасливый был пацан! | Oh wow, not bad! The guy was well stocked!
+== states_meet_meet_hello_1 | human/bandit_2/states/meet/meet_hello_1 | vanilla
+0 | Так, балаболь быстрее, чё надо? | Right, spit it out, what do you want?
+== states_meet_meet_hello_2 | human/bandit_2/states/meet/meet_hello_2 | vanilla
+0 | Типа я слушаю. | I'm, like, listening.
+== states_meet_meet_hello_3 | human/bandit_2/states/meet/meet_hello_3 | vanilla
+0 | Ну типа привет. | Well, like, hi.
+== states_meet_meet_hello_4 | human/bandit_2/states/meet/meet_hello_4 | vanilla
+0 | Чё нового, а? | What's new, eh?
+== states_meet_meet_hello_5 | human/bandit_2/states/meet/meet_hello_5 | vanilla
+0 | Ну, за что перетереть хотел? | Well, what did you want to talk about?
+== states_meet_meet_hello_6 | human/bandit_2/states/meet/meet_hello_6 | vanilla
+0 | Ну чё ты зеньки вылупил? Ну чё надо? | What are you gawking at? What do you want?
+== states_meet_meet_hello_7 | human/bandit_2/states/meet/meet_hello_7 | vanilla
+0 | Чё, ну чё ты тут мельтешишь? | What? What are you flitting around here for?
+== states_meet_meet_hello_8 | human/bandit_2/states/meet/meet_hello_8 | vanilla
+0 | Лопни мои глазоньки, и кто это к нам пожаловал? | Well, strike me blind, who's come to visit us?
+== states_meet_meet_hide_weapon_1 | human/bandit_2/states/meet/meet_hide_weapon_1 | vanilla
+0 | Волыной не свети, нехрен! | Don't flash that gun around, no need!
+== states_meet_meet_hide_weapon_2 | human/bandit_2/states/meet/meet_hide_weapon_2 | vanilla
+0 | Заныкал волыну, быренько! | Put that gun away, quick!
+== states_meet_meet_hide_weapon_3 | human/bandit_2/states/meet/meet_hide_weapon_3 | vanilla
+0 | Что, крутой, да? Убери волыну. | So you're tough, huh? Put the gun away.
+== states_meet_meet_hide_weapon_4 | human/bandit_2/states/meet/meet_hide_weapon_4 | vanilla
+0 | Ты чё, охренел, на? Пушку нафиг! | Are you nuts? Lose the gun!
+== states_meet_meet_stop_1 | human/bandit_2/states/meet/meet_stop_1 | vanilla
+0 | Ну ты загадочный. | Aren't you mysterious.
+== states_meet_meet_stop_2 | human/bandit_2/states/meet/meet_stop_2 | vanilla
+0 | Слышишь ты, ошибка природы. | Hey you, mistake of nature.
+1.92 | Нет базара — моргала не мозоль. Ты понял, нет? | Got nothing to say, then get out of my sight. Got it or not?
+== states_meet_meet_stop_3 | human/bandit_2/states/meet/meet_stop_3 | vanilla
+0 | Это, как прокурор нарисуется, я тебя позову с ним помолчать, угу? | When the prosecutor shows up, I'll call you to be silent with him, okay?
+== states_meet_meet_stop_4 | human/bandit_2/states/meet/meet_stop_4 | vanilla
+0 | Во, мудак в натуре! | What a real asshole!
+== states_meet_meet_stop_5 | human/bandit_2/states/meet/meet_stop_5 | vanilla
+0 | Не, я первый раз такого конченого вижу. | Man, I've never seen anyone this messed up.
+== states_meet_meet_stop_6 | human/bandit_2/states/meet/meet_stop_6 | vanilla
+0 | Не, чтоб тебе девки так давали, как ты базаришь, олень. | May girls put out for you the way you talk, moron.
+== states_meet_meet_use_no_default_1 | human/bandit_2/states/meet/meet_use_no_default_1 | vanilla
+0 | Слышишь, иди с другими трепись, я пас. | Hey, go chat with the others, I'll pass.
+== states_meet_meet_use_no_default_2 | human/bandit_2/states/meet/meet_use_no_default_2 | vanilla
+0 | Кореш, мне сейчас не до тёрок. | Mate, I've got no time for talk right now.
+== states_meet_meet_use_no_default_3 | human/bandit_2/states/meet/meet_use_no_default_3 | vanilla
+0 | Отвали! | Get lost!
+== states_meet_meet_use_no_fight_1 | human/bandit_2/states/meet/meet_use_no_fight_1 | vanilla
+0 | Ты чё, охренел? | Are you nuts?
+== states_meet_meet_use_no_fight_2 | human/bandit_2/states/meet/meet_use_no_fight_2 | vanilla
+0 | Стреляй давай, потом побазарим! | Shoot, we'll talk later!
+== states_meet_meet_use_no_fight_3 | human/bandit_2/states/meet/meet_use_no_fight_3 | vanilla
+0 | Чё, ну чё ты варежку разевал? Потом перетрём! | What are you flapping your mouth for? We'll talk later!
+== states_meet_meet_use_no_talk_leader_1 | human/bandit_2/states/meet/meet_use_no_talk_leader_1 | vanilla
+0 | Со всеми вопросами, вали к бугру! | Take all your questions to the boss!
+== states_meet_meet_use_no_talk_leader_2 | human/bandit_2/states/meet/meet_use_no_talk_leader_2 | vanilla
+0 | Иди бугру по ушам катайся, а мои не казённые. | Go and talk the boss's ears off, mine aren't state property.
+== states_meet_meet_use_no_talk_leader_3 | human/bandit_2/states/meet/meet_use_no_talk_leader_3 | vanilla
+0 | Если тебе перетереть что надо, вон пахан. | If you need to talk something over, there's the big man.
+== states_meet_meet_use_no_weapon_1 | human/bandit_2/states/meet/meet_use_no_weapon_1 | vanilla
+0 | Со стволом в лапах какой базар? Убери нах! | What talk, with a gun in your paws? Put it the hell away!
+== states_meet_meet_use_no_weapon_2 | human/bandit_2/states/meet/meet_use_no_weapon_2 | vanilla
+0 | Волыну заныкай, тогда и побазарим. | Stash the gun, then we'll talk.
+== states_meet_meet_use_no_weapon_3 | human/bandit_2/states/meet/meet_use_no_weapon_3 | vanilla
+0 | Или пушку нах, или сам вали. | Either lose the gun or get lost yourself.
+== states_meet_meet_use_no_weapon_4 | human/bandit_2/states/meet/meet_use_no_weapon_4 | vanilla
+0 | Слышь ты, тушкан, ты запарил уже стволом размахивать. | Hey you, jerboa, I'm sick of you waving that gun around.
+== states_meet_meet_wait_1 | human/bandit_2/states/meet/meet_wait_1 | vanilla
+0 | Так, балаболь быстрее, чё надо? | Right, spit it out, what do you want?
+== states_meet_meet_wait_2 | human/bandit_2/states/meet/meet_wait_2 | vanilla
+0 | Типа я слушаю. | I'm, like, listening.
+== states_meet_meet_wait_3 | human/bandit_2/states/meet/meet_wait_3 | vanilla
+0 | Ну чё ты зеньки вылупил? Ну чё надо? | What are you gawking at? What do you want?
+== states_meet_meet_wait_4 | human/bandit_2/states/meet/meet_wait_4 | vanilla
+0 | Ну, за что перетереть хотел? | Well, what did you want to talk about?
+== states_meet_meet_wait_5 | human/bandit_2/states/meet/meet_wait_5 | vanilla
+0 | Чё, язык в жопе потерял? | What, lost your tongue up your ass?
+== states_meet_meet_wait_6 | human/bandit_2/states/meet/meet_wait_6 | vanilla
+0 | Ты чё, баклан, дефективный? | Are you defective, moron?
+== states_meet_meet_wait_7 | human/bandit_2/states/meet/meet_wait_7 | vanilla
+0 | Слышь, может, ты дебил? | Hey, maybe you're a moron?
+== states_meet_meet_wait_8 | human/bandit_2/states/meet/meet_wait_8 | vanilla
+0 | Ёханый бабай, ну терпеть не могу отмороженных! | Goddamn, I can't stand these head cases!
+== states_meet_meet_wait_9 | human/bandit_2/states/meet/meet_wait_9 | vanilla
+0 | Ты терпение моё испытываешь? | Are you testing my patience?
+== states_meet_meet_wait_10 | human/bandit_2/states/meet/meet_wait_10 | vanilla
+0 | Ты рамсы попутал или чё? Базарь уже давай! | Have you forgotten your place or what? Talk already!
+== states_meet_meet_wait_11 | human/bandit_2/states/meet/meet_wait_11 | vanilla
+0 | Слышишь, ты в натуре меня напрягать начинаешь. | Listen, you're really starting to get on my nerves.
+== states_meet_meet_wait_12 | human/bandit_2/states/meet/meet_wait_12 | vanilla
+0 | Слушай, а я нервный. | Listen, I'm a nervous guy.
+1.18 | Чё ты тут немую рыбу корчишь? | Why are you acting like a mute fish?
+== states_meet_meet_wait_13 | human/bandit_2/states/meet/meet_wait_13 | vanilla
+0 | Так тебе надо что? Или не надо? | So do you want something? Or not?
+1.74 | Тогда вали нах! | Then get the hell out!
+== states_panic_human_panic_human_1 | human/bandit_2/states/panic_human/panic_human_1 | vanilla
+0 | Мужики, не стреляйте! | Don't shoot, guys!
+== states_panic_human_panic_human_2 | human/bandit_2/states/panic_human/panic_human_2 | vanilla
+0 | Сдаюсь, мужики! | I surrender, guys!
+== states_panic_human_panic_human_3 | human/bandit_2/states/panic_human/panic_human_3 | vanilla
+0 | Всё, всё, я без волыны, всё! | That's it, that's it, I've got no gun, that's it!
+== states_panic_human_panic_human_4 | human/bandit_2/states/panic_human/panic_human_4 | vanilla
+0 | Сдаюсь! Я без пушки! | I surrender! I've got no gun!
+== states_panic_human_panic_human_5 | human/bandit_2/states/panic_human/panic_human_5 | vanilla
+0 | Мужики, не шмаляйте! | Guys, don't shoot!
+== states_panic_monster_panic_monster_1 | human/bandit_2/states/panic_monster/panic_monster_1 | vanilla
+0 | А-а-а, скотина! | Aah, you beast!
+== states_panic_monster_panic_monster_2 | human/bandit_2/states/panic_monster/panic_monster_2 | vanilla
+0 | Тварь! А-а-а! Тварь! | Beast! Aaah! Beast!
+== states_panic_monster_panic_monster_3 | human/bandit_2/states/panic_monster/panic_monster_3 | vanilla
+0 | Уберите! Уберите это от меня! | Get it off! Get this thing off me!
+== talk_intros_intro_joke_1 | human/bandit_2/talk/intros/intro_joke_1 | vanilla
+0 | Короче, типа вот чего. | Anyway, like, here's one.
+== talk_intros_intro_joke_2 | human/bandit_2/talk/intros/intro_joke_2 | vanilla
+0 | А чё я ещё слышал? | What else have I heard?
+== talk_intros_intro_joke_3 | human/bandit_2/talk/intros/intro_joke_3 | vanilla
+0 | Ну чё, пацаны, типа анекдот. | Well, boys, here's, like, a joke.
+== talk_intros_intro_joke_4 | human/bandit_2/talk/intros/intro_joke_4 | vanilla
+0 | Ну, короче, анекдот. | Well, anyway, a joke.
+== talk_intros_intro_music_1 | human/bandit_2/talk/intros/intro_music_1 | vanilla
+0 | А вот сейчас для души. | And now something for the soul.
+== talk_intros_intro_music_2 | human/bandit_2/talk/intros/intro_music_2 | vanilla
+0 | Ща чё-нить сбацаю. | I'll play you something now.
+== talk_intros_intro_music_3 | human/bandit_2/talk/intros/intro_music_3 | vanilla
+0 | Эх, давно я музыки в руки не брал. | Eh, it's been a while since I picked up some music.
+== talk_intros_intro_music_4 | human/bandit_2/talk/intros/intro_music_4 | vanilla
+0 | А ну-ка дайте-ка я что-нибудь сбацаю. | Come on, let me bang something out.
+== talk_intros_intro_music_5 | human/bandit_2/talk/intros/intro_music_5 | vanilla
+0 | Сейчас проверим, разучился я лабать или нет. | Let's see if I've forgotten how to play or not.
+== talk_intros_intro_music_6 | human/bandit_2/talk/intros/intro_music_6 | vanilla
+0 | Раз, два, все дела и поехали! | One, two, all that stuff, and off we go!
+== talk_jokes_joke_1 | human/bandit_2/talk/jokes/joke_1 | vanilla
+0 | Один кореш спрашивает другого. | One guy asks another:
+2.16 | «Слышь, ты чё в Зону-то попёрся?» | "Hey, why did you come to the Zone?"
+4.74 | «Да из ментовки убежал, вот решил здесь укрыться». | "I ran away from the cops, so I decided to hide here."
+7.7 | «А в ментовку-то за что?» | "And what did the cops get you for?"
+9.78 | «Да ни за что! Остановили, как обычно. Всё им не так. | "For nothing! They pulled me over, as usual. Nothing was right for them:
+13.68 | Номера грязные, аптечки нет. | dirty plates, no first aid kit.
+15.74 | Ехал на красный, по встречке, задом, пьяный, с пятью стволами в багажнике». | Ran a red light, against the traffic, in reverse, drunk, with five guns in the trunk."
+== talk_jokes_joke_2 | human/bandit_2/talk/jokes/joke_2 | vanilla
+0 | Заходит как-то братан в бар на Скадовске и говорит Бороде: | A gangster walks into the bar on the Skadovsk and says to Beard:
+4.12 | «Слышь, браток, бухла мне плесни!» | "Hey, brother, pour me some booze!"
+7.5 | А Борода ему: «Бокал пива или рюмку водки?» | Beard says: "A glass of beer or a shot of vodka?"
+11.32 | «Ёпт! Конечно, бокал водки!» | "Damn! A glass of vodka, of course!"
+== talk_jokes_joke_3 | human/bandit_2/talk/jokes/joke_3 | vanilla
+0 | Вернулся лошара-сталкер в Зону после того, как дома побывал. | Some sucker of a stalker comes back to the Zone from a visit home.
+3.6 | Ну и жалуется: | And he complains:
+5.08 | «Толкнул артефакты, купил тачку, а её через неделю угнали!» | "I sold my artefacts, bought a car, and a week later it got stolen!"
+10.48 | «Вот, блин, невезуха. | "Damn, bad luck.
+12.56 | А в ментуре ты был?» | Did you go to the cops?"
+14.18 | «Да был. | "I did.
+15.5 | Сказали, что не они». | They said it wasn't them."
+== talk_jokes_joke_4 | human/bandit_2/talk/jokes/joke_4 | vanilla
+0 | Мать, короче, присылает пацану на кичу маляву. | So, a mother sends a letter to her boy in the joint.
+3.66 | Типа: «Сынок, ты как на крытую пошёл, по хозяйству жопа. | Like: "Son, since you went to prison, the household's gone to hell.
+8.12 | Типа, уже весна пришла, надо огород перекопать, | Spring is here, the garden needs digging,
+10.84 | картошку посадить, сама нифига не справляюсь | the potatoes need planting, I can't cope alone,
+13.66 | и ни одна сука не поможет». | and not one bitch will help."
+16.2 | Пацан ей отписывает: «Ты огород, мамань, лучше вообще не трогай, | The guy writes back: "Mum, better not touch the garden at all,
+20.72 | а то такое выкопаешь, что не только мне срок накинут, | or you'll dig up something that'll not only add to my time,
+23.88 | а и тебя на крытую отправят». | but land you in prison too."
+26.42 | Матушка такая через неделю пишет: «Фига себе, родной! | A week later his mum writes: "Wow, my dear!
+30 | После твоего письма менты набежали | After your letter the cops came running,
+33.12 | Весь огород перекопали, только не нашли ни хрена | dug up the whole garden, but didn't find a damn thing.
+36.4 | Злые такие были, маты до неба гнули». | They were so angry, swearing to high heaven."
+39.76 | А пацан ей так отвечает: «Ну, типа, мать, | And the guy answers: "Well, mother,
+42.82 | Чем смог, тем помог | I helped as best I could.
+45.04 | А картошку как-нить уж сама посадишь». | The potatoes you'll have to plant yourself."
+== talk_jokes_joke_5 | human/bandit_2/talk/jokes/joke_5 | vanilla
+0 | Два братана сидят, трындят. | Two buddies are sitting and chatting.
+2.52 | Один такой: «Слышь, братан, мы же с тобой с малолетки корешаемся. | One goes: "Listen, bro, we've been mates since juvie.
+7.46 | А ну давай я тебе на память что-нибудь наколю». | Let me ink you something to remember me by!"
+9.98 | Второй такой, «О, ничего так тема. | The other goes: "Oh, nice idea!
+12.98 | Давай, типа, танк на спине. Но только чтоб красиво, сечёшь?» | How about a tank on my back? But make it pretty, got it?"
+17.92 | Тот такой: «Обижаешь! Опупенно будет, зуб даю!» | The first: "You're insulting me! It'll be awesome, I swear!"
+22.58 | Проходит пять минут. | Five minutes pass.
+24.18 | Кольщик такой: «Зашибись, готово!» | The tattooist goes: "Awesome, done!"
+28.16 | Второй такой: «Опа, а чё так быстро?» | The other goes: "Whoa, why so fast?"
+32.04 | «А хули, там всего четыре буквы!» | "What's the big deal, it's only four letters!"
+== talk_jokes_joke_6 | human/bandit_2/talk/jokes/joke_6 | vanilla
+0 | Типа идёт «Что? Где? Когда?». | So, the quiz show "What? Where? When?" is on.
+2.34 | Ведущий такой: «А ща вопрос будет задавать реальный пацан Вован». | The host goes: "The next question comes from a real gangster, Vovan."
+7.88 | Уважаемые знатоки, два месяца назад мой дружбан Колян занял у меня пять косарей и не отдал. | "Dear experts! Two months ago my buddy Kolyan borrowed five grand from me and didn't pay it back.
+15.98 | Месяц назад Колян занял у меня три косаря и не отдал. | A month ago Kolyan borrowed three grand from me and didn't pay it back.
+20.24 | Неделю назад он занял всего полтинник, но тоже не отдал. | A week ago he borrowed just fifty, but didn't pay that back either.
+25.34 | Короче, мля, вопрос: кто лежит в чёрном ящике?» | So, damn it, the question is: who is lying in the black box?"
+== talk_jokes_joke_7 | human/bandit_2/talk/jokes/joke_7 | vanilla
+0 | Стоят, типа, два таких конкретных лоха-сталкера на свалке. | So, two total suckers, stalkers, are standing at the Garbage.
+4.58 | Один у другого, типа, спрашивает. | One asks the other:
+6.68 | Слышь, я чё-то не понял. | "Hey, I don't get something.
+9.8 | Мы им бабло дали, а чё эти пацаны куда-то слиняли и не танцуют? | We gave them the money, so why did those guys split, and nobody's dancing?"
+15 | Ну ты вообще дятел. | "Man, you're a total blockhead.
+17.18 | Я тебе уже сто раз говорил. | I've told you a hundred times:
+19.52 | Гопак и гоп-стоп — по-любому не одна и та же шняга!» | the hopak folk dance and a holdup are definitely not the same thing!"
+== talk_jokes_joke_8 | human/bandit_2/talk/jokes/joke_8 | vanilla
+0 | Слепили, короче, пацаны одного сталкерюгу живым. | So, the boys caught some stalker alive.
+3.2 | Ну и говорят: «О, типа, тема! | And they say: "Oh, great!
+6.1 | Будет кому нам парашу чистить. | Now we've got someone to clean our slop bucket!"
+8.78 | А он, короче, типа тёртый фраер, не зассал и говорит: | But he's a seasoned one, doesn't get scared and says:
+12.1 | братва, я же вам в натуре не шестерка какая, не олень рогатый. | "Guys, I'm no errand boy and no moron.
+16.96 | Давайте мне чё почище!» | Give me something cleaner!"
+19.02 | Ну, пацаны перетерли и говорят, да не вопрос, мужик. | The boys talk it over and say: "No problem, man.
+23.44 | Иди вон из аномалии барахло жмуриковское доставать. | Go and get the dead guys' stuff out of that anomaly!"
+27.18 | Тот так подумал, подумал и говорит, | He thinks it over and says:
+28.66 | Короче, пацаны, а где у вас тут этот сортир? | "All right, boys, so where's that toilet of yours?"
+== talk_jokes_joke_9 | human/bandit_2/talk/jokes/joke_9 | vanilla
+0 | Перетирают два кровососа. | Two Bloodsuckers are chatting.
+2.44 | Один другому такой. | One says to the other:
+4.18 | Ты, короче, как на сталкеров охотишься? | "So how do you hunt stalkers?"
+7.7 | Тот ему, ну, короче, значит, замечаю сталкера. | The other: "Well, I spot a stalker.
+12.26 | Потом вокруг него большой круг делаю. | Then I make a big circle around him.
+15.54 | Через пять минут маленький. | Five minutes later a small one.
+17.64 | И только еще через пять минут нападаю. | And only another five minutes later I attack."
+22.38 | Первый такой, я не понял. | The first one: "I don't get it.
+24.46 | Ну, а в чем вообще прикол, кореш? | What's the point, mate?
+26.38 | Нафига эти круги? Типа ж по-любому можно сразу мясца захавать!» | Why the circles? You could just have your meat right away!"
+30.6 | А второй такой | And the second goes:
+32.04 | «Типа, не, братело, ты тему не сечёшь. | "No, bro, you're missing the point.
+37.14 | Наехать сразу можно, не вопрос | Sure, you can attack right away.
+40.26 | Только тогда придется его с говном хавать | But then you have to eat him with the shit still in."
