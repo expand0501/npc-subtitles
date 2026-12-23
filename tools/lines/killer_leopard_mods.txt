@@ -1,0 +1,17 @@
+# NPC Subtitles source text: voice set killer_leopard, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== meet_hello_1_4284 | human/killer_leopard/meet_hello_1 | 8- Better Merc voicelines - YankeeGolf@4284
+0 | Меня зовут Леопард. Нужна скорость — ты нашёл кого надо. | They call me Leopard. If you want speed, you've found the right guy.
+== meet_hello_2_4832 | human/killer_leopard/meet_hello_2 | 8- Better Merc voicelines - YankeeGolf@4832
+0 | Быстрый переход — не магия. Просто я знаю местность. | Fast travel isn't magic. It's just me knowing the terrain.
+== meet_hello_3_5564 | human/killer_leopard/meet_hello_3 | 8- Better Merc voicelines - YankeeGolf@5564
+0 | Безопасные тропы, рисковые — выбирай. Знаю все. | Safe paths, risky paths, your call. I know them all.
+== meet_hello_4_2925 | human/killer_leopard/meet_hello_4 | 8- Better Merc voicelines - YankeeGolf@2925
+0 | Леопард не ждёт, и тебе не советует! | Leopard doesn't wait, and neither should you!
+== meet_stop_1_2925 | human/killer_leopard/meet_stop_1 | 8- Better Merc voicelines - YankeeGolf@2925
+0 | Ладно, дело твоё. Я пошёл. | Alright, your call. I'm out.
+== meet_stop_2_4284 | human/killer_leopard/meet_stop_2 | 8- Better Merc voicelines - YankeeGolf@4284
+0 | Неинтересно? Ладно. Смотри не пожалей. | Not interested? Fine. Try not to regret it.
+== meet_stop_3_3866 | human/killer_leopard/meet_stop_3 | 8- Better Merc voicelines - YankeeGolf@3866
+0 | Принял. Передумаешь — знаешь, где меня найти. | Copy that. If you change your mind, you know where to find me.

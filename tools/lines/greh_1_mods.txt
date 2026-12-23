@@ -1,0 +1,5 @@
+# NPC Subtitles source text: voice set greh_1, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== states_idle_idle_6_5006 | human/greh_1/states/idle/idle_6 | vanilla@5006
+0 | Ай... Ай, мать! | Ow... ow, damn!

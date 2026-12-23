@@ -1,0 +1,29 @@
+# NPC Subtitles source text: voice set killer_hog, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== states_meet_meet_hello_1_15490 | human/killer_hog/states/meet/meet_hello_1 | 8- Better Merc voicelines - YankeeGolf@15490
+0 | Эй, халло! Я местный механик. Звать Герцог. Все зовут просто Хог. | Hey, hallo! I'm the local mechanic. Name's Herzog. Everyone just calls me Hog.
+7.26 | Могу починить снарягу, но бесплатно ничего, я? | I can fix your gear, but nothing's free, ja?
+11 | Ещё меняю ремкомплекты на оружие. Аллес клар? | I also trade maintenance supplies for weapons. Alles klar?
+== states_meet_meet_hello_2_4284 | human/killer_hog/states/meet/meet_hello_2 | 8- Better Merc voicelines - YankeeGolf@4284
+0 | Гутен таг, у меня есть всё, чтобы починить твою снарягу. | Guten Tag, I've got everything you need to fix your gear.
+== states_meet_meet_hello_3_14210 | human/killer_hog/states/meet/meet_hello_3 | 8- Better Merc voicelines - YankeeGolf@14210
+0 | Шайсе! КПК сломался? Или и ночник накрылся? | Scheisse! You've got a broken PDA? Or are your NVGs broken too?
+7.44 | Фердаммт! На твоё счастье, у меня есть всё для ремонта. | Verdammt! Fortunately for you, I've got what you need to repair them.
+== states_meet_meet_hello_4_19487 | human/killer_hog/states/meet/meet_hello_4 | 8- Better Merc voicelines - YankeeGolf@19487
+0 | Хочешь разблокировать КПК — спрашивай. | If you want to unlock PDAs, ask me.
+4.2 | Ещё продаю кучу инструментов, чтоб ствол работал или чтоб смастерить что нужно в походе. | I also sell a lot of tools to get your gun working or to craft what you need on your adventure.
+11.38 | Можешь даже взять мой верстак. Не стесняйся, я? | And you can even use my workbench. Feel free, ja?
+17 | Аллес клар! Давай, делай! | Alles klar! Just do it!
+== states_meet_meet_stop_1_4205 | human/killer_hog/states/meet/meet_stop_1 | 8- Better Merc voicelines - YankeeGolf@4205
+0 | Ладно. Увидимся. Береги себя, да? | All right. See you around. Take care, yeah?
+== states_meet_meet_stop_2_4754 | human/killer_hog/states/meet/meet_stop_2 | 8- Better Merc voicelines - YankeeGolf@4754
+0 | Ну иди. Уходи. Но будет что чинить — возвращайся, я? | Go on then. Leave. But come back if you need fixing, ja?
+== states_meet_meet_stop_3_1488 | human/killer_hog/states/meet/meet_stop_3 | 8- Better Merc voicelines - YankeeGolf@1488
+0 | Ауф видерзеен! | Auf Wiedersehen!
+== states_meet_meet_stop_4_1488 | human/killer_hog/states/meet/meet_stop_4 | 8- Better Merc voicelines - YankeeGolf@1488
+0 | До скорого! | See you later!
+== states_meet_meet_stop_5_12120 | human/killer_hog/states/meet/meet_stop_5 | 8- Better Merc voicelines - YankeeGolf@12120
+0 | Оставайся живым! Это важно! | Stay alive! That's important!
+4.64 | Пока! | Bye!
+6.02 | Не понял? Значит, проваливай! | If you didn't understand, it means go away!

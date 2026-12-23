@@ -1,0 +1,108 @@
+# NPC Subtitles source text: voice set dolg_2, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== talk_intros_intro_joke_1_959 | human/dolg_2/talk/intros/intro_joke_1 | ce@959
+0 | Ну вот, значит. | So, anyway.
+== talk_intros_intro_joke_2_1474 | human/dolg_2/talk/intros/intro_joke_2 | ce@1474
+0 | А вот что я ещё слышал. | And here's something else I heard.
+== talk_intros_intro_joke_3_1417 | human/dolg_2/talk/intros/intro_joke_3 | ce@1417
+0 | Короче, хохма. | So, a gag.
+== talk_intros_intro_joke_4_1477 | human/dolg_2/talk/intros/intro_joke_4 | ce@1477
+0 | А такое слышали? | Ever heard this one?
+== talk_jokes_joke_1_20774 | human/dolg_2/talk/jokes/joke_1 | ce@20774
+0 | Приходит крутой к сталкеру и говорит: достань мне артефакт, золотую рыбку. | A big shot comes to a stalker: get me an artifact, a Goldfish.
+6.06 | У всех пацанов есть, только я как лох. | All the guys have one, only I'm like a loser.
+9.6 | Так это, он же радиоактивный. | But it's radioactive.
+11.84 | Да какая хрен разница, радиоактивный, радиопассивный. | What the hell's the difference, radioactive, radiopassive.
+16.2 | Я ж его не в трусы положу, а на цепочке носить буду. | I'm not putting it in my pants, I'll wear it on a chain.
+== talk_jokes_joke_10_25103 | human/dolg_2/talk/jokes/joke_10 | ce@25103
+0 | Учит контролер слепого пса заднее сальто делать. | A controller is teaching a blind dog to do a backflip.
+3.32 | Взмок аж. | He's broken into a sweat.
+4.92 | А тут зомби мимо проходит. | Then a zombie walks past.
+7.16 | Ну, останавливается, смотрит так скептически и говорит. | Stops, looks on sceptically and says.
+11.14 | Да нет, фигня это, не выйдет ничего. | Nah, that's rubbish, it'll never work.
+14.36 | Кончай страдать. | Quit torturing yourself.
+15.38 | А этот циркач отвечает ему строго. | And the circus trainer answers sternly.
+18.62 | Я тебе дам фигня. | I'll give you rubbish.
+20.6 | Ты вот, сталкер, тоже вначале не особенно послушный был. | You weren't very obedient at first either, stalker.
+== talk_jokes_joke_2_17874 | human/dolg_2/talk/jokes/joke_2 | ce@17874
+0 | Встречаются двое сталкеров. | Two stalkers meet.
+2.04 | Слышь, а ты про Васю, ну того, который в детстве ещё хотел лётчиком стать, знаешь? | Hey, you know about Vasya, the one who wanted to be a pilot as a kid?
+7.4 | А чё с ним? | What about him?
+8.36 | Да он вчера в трамплин попал. | He walked into a springboard yesterday.
+10.7 | Опа. | Whoa.
+11.64 | Ну, сбылась, можно сказать, у человека заветная мечта. | Well, you could say the man's dream came true.
+17.1 | Полетел. | He flew.
+== talk_jokes_joke_3_34782 | human/dolg_2/talk/jokes/joke_3 | ce@34782
+0 | Сталкер пришёл к костоправу, жалуется. | A stalker goes to the sawbones and complains.
+2.76 | Доктор, совсем спать не могу. | Doc, I can't sleep at all.
+5.52 | Как засну, сразу вижу, будто меня в саркофаге с кучей монстров заперли. | The moment I doze off I see myself locked in the Sarcophagus with a pile of monsters.
+10.96 | У-у-у, это вас, судя по всему, контролер предупреждает. | Ooh, looks like that's a controller warning you.
+16.58 | Значит, как в следующий раз в поле пойдёте, не забудьте бутылку ему оставить, а не то... | So next time you go out, don't forget to leave him a bottle, or else...
+23.84 | Благодарю, доктор. | Thank you, doctor.
+25.36 | Обязательно, обязательно. | Be sure to, be sure to.
+27.4 | Да не за что, говорит контролер. | Don't mention it, says the controller.
+29.32 | Вот за доктора - это да, это спасибо! Порадовал старика. | But thanks for calling me doctor! You've cheered an old man.
+== talk_jokes_joke_4_23287 | human/dolg_2/talk/jokes/joke_4 | ce@23287
+0 | Стоит сталкер у перекрёстка в Зоне и указатели читает. | A stalker stands at a crossroads in the Zone reading the signs.
+4.44 | Направо - аномалии, вперёд - монстры, налево - кабаки и девки. | Right: anomalies. Straight on: monsters. Left: bars and girls.
+11.34 | Подумал сталкер, подумал и пошёл вперёд. | The stalker thought and thought and went straight on.
+14.74 | Думает: выживу, надо будет у бывалых спросить, | If I survive, he thinks, I'll have to ask the old hands
+18.84 | что за ужасы такие новые и непонятные: кабаки и девки. | what these new, unheard-of horrors are: bars and girls.
+== talk_jokes_joke_5_23628 | human/dolg_2/talk/jokes/joke_5 | ce@23628
+0 | Заблудился сталкер. Идёт и кричит: люди, ау, эй, кто-нибудь. Вдруг его шлёп сзади по плечу кто-то. Он оборачивается, а там здоровенная такая, страхолюдная тварюга. И говорит ему печально: ты чего тут разорался, сталкер? Так я это, того, заблудился. Думаю, может, хоть кто услышит. Тварюга вздыхает: ну, я услышала. А смысл? | A stalker got lost. He walks and shouts: hello, anyone, hey! Suddenly someone taps his shoulder. He turns round and there's a huge, hideous beast. It says sadly: what are you yelling for, stalker? Well, I, um, got lost. I thought maybe someone would hear. The beast sighs: well, I heard. So what's the point?
+== talk_jokes_joke_6_41197 | human/dolg_2/talk/jokes/joke_6 | ce@41197
+0 | Идёт молодой сталкер по Зоне. | A young stalker is walking through the Zone.
+2.1 | Вдруг озеро, которого на карте нету. | Suddenly a lake that isn't on the map.
+4.88 | Он туда-сюда, а потом смотрит: какой-то мужик неподалёку маячит. | He paces to and fro, then sees some man looming nearby.
+8.5 | Ну, молодой к нему и спрашивает. | So he goes up and asks.
+10.2 | Уважаемый, как бы мне это озеро-то обойти? | Sir, how do I get round this lake?
+12.96 | Тот отвечает. | The man answers.
+14.06 | Пошли, мне по дороге, покажу. | Come on, it's on my way, I'll show you.
+16.3 | Ну, идут, идут, а молодой спрашивает. | They walk and walk, and the young one asks.
+18.16 | Вы, наверное, каждый кустик тут знаете, раз без оружия ходить не боитесь. | You must know every bush here, if you're not scared to walk unarmed.
+22.76 | Мужик смеётся. | The man laughs.
+23.82 | Кого тут, говорит, бояться-то? | Who's there to fear here, he says?
+26.2 | Ну, монстров там всяких, зомби, контролеров. | Well, all sorts of monsters, zombies, controllers.
+30 | Мужик подумал, подумал да и говорит: ладно, монстры ж, монстры, это понятно, зомби ещё туда-сюда, но нас-то, контролеров, чего бояться-то? | The man thinks and thinks and says: alright, monsters are monsters, that's clear, zombies, maybe so, but why would anyone be afraid of us controllers?
+== talk_jokes_joke_7_31012 | human/dolg_2/talk/jokes/joke_7 | ce@31012
+0 | Сорвался как-то на базе у свободовцев кусок шифера с крыши. | A sheet of roofing slid off a roof at the Freedom base once.
+3.38 | Зашибло кого-то. | It clobbered someone.
+4.5 | Как всегда, собралась куча народу. | As usual, a crowd gathered.
+6.46 | Все сочувствуют. | Everyone sympathizes.
+7.32 | Ну да, это же легче, чем шифер нормально прибить. | Well, sure, it's easier than nailing the roofing down properly.
+10.2 | Вот, мол, не повезло мужику. | Poor guy, they say, bad luck.
+12.14 | Потом пригляделись. | Then they take a closer look.
+13.48 | А это не мужик, а зомби. | It's not a guy, it's a zombie.
+15.24 | Прямо на территорию забрёл. | Wandered right onto the grounds.
+16.9 | И что думаете, стали они за голову хвататься и посты усиливать? | And do you think they panicked and doubled the guard?
+21.2 | Нихрена. | Hell no.
+22.18 | Стали ещё сильнее убиваться. | They grieved even harder.
+23.72 | Это ж надо, ужас какой. | What a horror, they said.
+25.84 | Развелось, мол, тварей, и плюнуть некуда. | So many creatures about, nowhere to spit.
+28.4 | Так до сих пор и убиваются. | And they're still grieving.
+== talk_jokes_joke_8_17650 | human/dolg_2/talk/jokes/joke_8 | ce@17650
+0 | Не разъехались в Зоне наёмники и бандюки. | Mercenaries and bandits couldn't get past each other in the Zone.
+3 | Ну, повыскакивали, стволы подоставали, пошла пальба. | They jumped out, drew their guns and started blasting.
+6.78 | А контролер, что у перекрёстка засел, доволен. | And the controller lurking by the crossroads is pleased.
+9.8 | Вот, мол, как удачно место я выбрал. | What a lucky spot I picked, he says.
+13.24 | Давно хотел на настоящие пацанские разборки поглядеть. | I've long wanted to watch a real gang showdown.
+== talk_jokes_joke_9_49022 | human/dolg_2/talk/jokes/joke_9 | ce@49022
+0 | Паркуются в лесочке у бара двое сталкеров. | Two stalkers park in the woods by the bar.
+2.88 | Первый, крутой такой весь, аж из ушей лезет, на "Лендровере" или типа того. | The first is a real big shot, swagger pouring out of his ears, in a Land Rover or something.
+8.36 | Второй, замухрышистый, на драной "Ниве". | The second is a scruffy one in a tatty Niva.
+10.94 | Ну и начинает крутой прикалываться, глядя, как тот всё никак помятую дверцу захлопнуть не может. | The big shot starts mocking him as he keeps failing to slam his dented door.
+16.78 | Кричит ему: мужик, что ты со своей развалюхой морочишься? | He shouts: man, why fuss with your heap?
+19.94 | Кому она нужна? | Who'd want it?
+21.1 | Ты бы ещё противоугонку поставил, комик. | Why not fit an alarm too, comedian.
+23.66 | Я вон свою и то не закрываю, кого тут бояться? | I don't even lock mine, who's there to fear?
+26.44 | Ну, второй молчит, а дверь кое-как всё-таки закрыл. | The other says nothing and finally gets the door shut.
+29.46 | Возвращается он, значит, из бара. | So he comes back from the bar.
+31.3 | А крутой молча стоит у своей машины, как окаменел, | And the big shot stands by his car in silence, as if turned to stone,
+34.24 | и только в салон смотрит. | just staring into the cab.
+35.74 | Сталкер подходит, тоже смотрит, | The stalker walks up, looks too,
+37.68 | а потом сочувственно так: | and says sympathetically:
+39.04 | да, приятель, не повезло. | yeah, mate, rough luck.
+41.32 | У меня вот тоже такое как-то случилось: | Happened to me once:
+43.86 | не закрыл дверь, так бюреры залезли | didn't lock the door, the burers got in
+46.78 | и засрали всё в усмерть. | and shat all over everything.

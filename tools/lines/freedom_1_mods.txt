@@ -1,0 +1,134 @@
+# NPC Subtitles source text: voice set freedom_1, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_12_15366 | human/freedom_1/help/wounded_heavy/help_12 | 4- Injury Audio Extended - DesmanMetzger@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.
+== help_wounded_heavy_help_17_3444 | human/freedom_1/help/wounded_heavy/help_17 | DeathRattleExpanded4@3444
+0 | Мать его! Смерть фашистским захватчикам! | Damn it! Death to the fascist invaders!
+== help_wounded_heavy_help_19_15366 | human/freedom_1/help/wounded_heavy/help_19 | DeathRattleExpanded4@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.
+== reactions_story_laughter_6_4891 | human/freedom_1/reactions/story/laughter_6 | vanilla@4891
+0 | Умора. | That's a riot.
+== talk_campfire_expanded_ua_intro_joke_1_1578 | human/freedom_1/talk/campfire_expanded_ua/intro_joke_1 | ce@1578
+0 | Значит, дело было так. | So, here's how it went.
+== talk_campfire_expanded_ua_intro_joke_2_1283 | human/freedom_1/talk/campfire_expanded_ua/intro_joke_2 | ce@1283
+0 | Вот, слушайте. | Here, listen.
+== talk_campfire_expanded_ua_intro_joke_4_2254 | human/freedom_1/talk/campfire_expanded_ua/intro_joke_4 | ce@2254
+0 | А щас буду шутить. Все приготовились. | Now I'm going to joke. Everybody ready.
+== talk_campfire_expanded_ua_joke_1_15984 | human/freedom_1/talk/campfire_expanded_ua/joke_1 | ce@15984
+0 | Разговаривает Моисей с Богом. Господи, ну десять заповедей - это слишком много! Давай парочку уберём! Ну хотя бы эту: не прелюбодействуй! Господь гневается: Моисей, ты не на базаре, не торгуйся! А Мойша Богу: что-что? А где тут не торгуйся? | Moses is talking with God. Lord, ten commandments is way too many! Let's drop a couple! At least this one: no adultery! The Lord is angry: Moses, you're not at a market, stop haggling! And Moishe says to God: what's that? And where does it say no haggling?
+== talk_campfire_expanded_ua_joke_2_9399 | human/freedom_1/talk/campfire_expanded_ua/joke_2 | ce@9399
+0 | Как-то мама-плоть видит неподалёку долговца и шепчет своим поросятам: | A mother flesh spots a Duty guy nearby and whispers to her piglets:
+4.46 | ну-ка, детки, быстренько закройте ушки. | come on, kids, quick, cover your ears.
+6.98 | Сейчас он по нам промажет, да как заматерится. | Now he'll miss us and start swearing like anything.
+== talk_campfire_expanded_ua_joke_3_11280 | human/freedom_1/talk/campfire_expanded_ua/joke_3 | ce@11280
+0 | Встречаются два монолитовца, а у одного рука перебита. | Two Monolith fighters meet, and one has a broken arm.
+3.44 | На Припяти долг да долг. | Duty, nothing but Duty in Pripyat.
+7.64 | Подстрелил гранатой? Да нет, наступил на одного. | Caught a grenade? No, stepped on one of them.
+== talk_jokes_joke_1_24699 | human/freedom_1/talk/jokes/joke_1 | ce@24699
+0 | Один мужик говорит врачу. | A man tells a doctor.
+1.78 | Доктор, я совсем перестал спать. | Doc, I've stopped sleeping altogether.
+3.94 | Вот только лягу, мне сразу же снится, будто я заперт в бункере со стаей кровососов. | The moment I lie down I dream I'm locked in a bunker with a pack of bloodsuckers.
+9.38 | Так, бросайте траву курить, уважаемый. | Right, give up smoking weed, my friend.
+12 | Пора уже образумиться, не мальчик всё-таки. | Time to come to your senses, you're not a boy.
+14.92 | Воздержание, только воздержание от любых галлюциногенов вас спасёт. | Only abstaining from any hallucinogens will save you.
+19.38 | А за доктора спасибо. | And thanks for calling me doctor.
+21.4 | Меня, простого контролера, так ещё никто не называл. | Nobody's ever called a simple controller like me that.
+== talk_jokes_joke_15_24418 | human/freedom_1/talk/jokes/joke_15 | ce@24418
+0 | Устроил как-то "Долг" на Кордоне жутко секретную засаду и перехватил одного сталкера. | Duty once set up a top secret ambush at the Cordon and caught a stalker.
+5.48 | А у того полный рюкзак хабара, бадун жутчайший, и чувство раскаяния накатило. | He had a backpack full of loot, a monster hangover and a wave of remorse.
+11.18 | Командир, отпусти ты меня. | Commander, let me go.
+13.66 | Вот говорили мне, что пить вредно, а я не слушался. | They told me drinking was bad for you, but I didn't listen.
+16.46 | А ведь верно, да? | And it's true, right?
+17.68 | Если бы я трезвый был, разве сунулся бы сюда? | If I'd been sober, would I have come this way?
+20.56 | Вчера ж вся Зона видела, как вы на этой тропе засаду устраивали. | The whole Zone saw you setting up the ambush on this path yesterday.
+== talk_jokes_joke_16_41238 | human/freedom_1/talk/jokes/joke_16 | ce@41238
+0 | Идёт молодой сталкер по Зоне и вдруг видит озеро, которого нету на карте. | A young stalker is walking through the Zone and sees a lake that isn't on the map.
+4.44 | Он туда-сюда, а потом смотрит: какой-то мужик неподалёку маячит. | He paces to and fro, then sees some man looming nearby.
+8.74 | Ну, молодой к нему и спрашивает: уважаемый, а как бы мне озеро обойти? | He goes up and asks: sir, how do I get round the lake?
+13.82 | Тот отвечает: пошли, по дороге я покажу. | Come on, the man says, I'll show you on the way.
+17.12 | Ну, идут, а молодой говорит: вы, наверное, каждый кустик тут знаете, раз без оружия ходить не боитесь. | They walk, and the young one says: you must know every bush here if you're not scared to go unarmed.
+23.4 | Мужик смеётся: а кого тут, говорит, бояться-то? | The man laughs: who's there to fear here?
+26.42 | Ну, монстров там всяких, зомби, контролеров. | Well, all sorts of monsters, zombies, controllers.
+30.34 | Мужик задумался и отвечает. | The man thinks and answers.
+32.92 | Ладно, монстры ж монстры, это понятно. | Alright, monsters are monsters, that's clear.
+35.52 | Ну, зомби тоже ещё туда-сюда. | Well, zombies, maybe.
+38.04 | Ну а нас-то, контролеров, чего бояться? | But why would anyone fear us controllers?
+== talk_jokes_joke_17_16427 | human/freedom_1/talk/jokes/joke_17 | ce@16427
+0 | Дрессирует как-то контролер слепого пса, а рядом зомби стоит и потешается. | A controller is training a blind dog, and a zombie stands by laughing.
+4.56 | Контролер обиделся и говорит: знаешь, сталкер, я, между прочим, ещё помню, как ты сам выкобенивался. | Offended, the controller says: you know, stalker, I still remember how you kicked up a fuss yourself.
+11.44 | То не сделаю, это не буду. Я человек, а не крыса подопытная. | Won't do this, won't do that. I'm a human, not a lab rat.
+== talk_jokes_joke_18_25622 | human/freedom_1/talk/jokes/joke_18 | ce@25622
+0 | Встречаются два конкретно подсевших зомби. | Two seriously hooked zombies meet.
+2.68 | Слышь, мэн, у тебя есть чем догнаться? | Hey man, got anything to top up with?
+5.92 | Йоу, чувак, мне тут один сталкер знакомый такую мощную штуку подогнал, вообще. | Yo dude, a stalker I know hooked me up with some really strong stuff.
+11.08 | Класс, а как вставляет? | Cool, how does it hit?
+12.72 | Да пять секунд - и просто отпад. | Five seconds and you're just gone.
+15.1 | Офигеть, а сильно гребёт? | Whoa, is it strong?
+17.02 | Да сталкер сказал, что до полного отрыва башки. | The stalker said it'll blow your head clean off.
+20.18 | Ууу, кайф. | Ooh, sweet.
+21.6 | А называется как? | What's it called?
+23.48 | А называется граната. | It's called a grenade.
+== talk_jokes_joke_19_21712 | human/freedom_1/talk/jokes/joke_19 | ce@21712
+0 | Решили как-то зомби в футбол поиграть. | Some zombies decided to play football.
+2.06 | Разбились на команды, нашли мяч, начали. | They split into teams, found a ball, started.
+4.74 | Ну, в общем, наигрались, ухайдакались. | They played till they were worn out.
+6.98 | В общем, пора по хатам. | Time to head home.
+8.42 | Ну, думают, мяч-то надо забрать, ещё ж пригодится. | We'd better take the ball, they think, it'll come in handy.
+11.24 | Нагибается один за мячиком, а тот ему и говорит. | One bends down for it, and it says.
+14.62 | Эй, братан, да ты чё? Не надо, я сам домой приду. | Hey bro, what are you doing? Don't, I'll get home myself.
+18.6 | Вот как только тело где-то шляться перестанет, так и приду. | As soon as my body stops wandering about, I'll come.
+== talk_jokes_joke_2_13615 | human/freedom_1/talk/jokes/joke_2 | ce@13615
+0 | Заблудился как-то долговец в Зоне. | A Duty guy got lost in the Zone.
+2.46 | Еле живой, ходит и кричит. | Barely alive, he walks and shouts.
+4.32 | Кто-нибудь, спасите, помогите. | Somebody, save me, help.
+7.2 | Честное слово, пить, курить брошу. | I swear I'll quit drinking and smoking.
+9.94 | И даже про свободовца плохого слова никогда не скажу. | And I'll never say a bad word about Freedom again.
+== talk_jokes_joke_20_16475 | human/freedom_1/talk/jokes/joke_20 | ce@16475
+0 | Столкнулись как-то кровосос и контролер в подземке Агропрома. | A bloodsucker and a controller collided in the Agroprom underground.
+3 | Кровосос: ну ты, урод, напугал меня. | The bloodsucker: you freak, you scared me.
+6.06 | Контролер: на себя посмотри. | The controller: look at yourself.
+8.52 | Кровосос так: да пошёл ты. | The bloodsucker goes: piss off.
+10.72 | А контролер берёт его под контроль, нагибает над лужей. | And the controller takes him over and bends him over a puddle.
+14.2 | А я говорю, посмотри. | I said, look.
+== talk_jokes_joke_3_24418 | human/freedom_1/talk/jokes/joke_3 | ce@24418
+0 | Устроил как-то "Долг" на Кордоне жутко секретную засаду и перехватил одного сталкера. | Duty once set up a top secret ambush at the Cordon and caught a stalker.
+5.48 | А у того полный рюкзак хабара, бадун жутчайший, и чувство раскаяния накатило. | He had a backpack full of loot, a monster hangover and a wave of remorse.
+11.18 | Командир, отпусти ты меня. | Commander, let me go.
+13.66 | Вот говорили мне, что пить вредно, а я не слушался. | They told me drinking was bad for you, but I didn't listen.
+16.46 | А ведь верно, да? | And it's true, right?
+17.68 | Если бы я трезвый был, разве сунулся бы сюда? | If I'd been sober, would I have come this way?
+20.56 | Вчера ж вся Зона видела, как вы на этой тропе засаду устраивали. | The whole Zone saw you setting up the ambush on this path yesterday.
+== talk_jokes_joke_4_19279 | human/freedom_1/talk/jokes/joke_4 | ce@19279
+0 | Стоит сталкер у перекрёстка в Зоне и читает указатели. | A stalker stands at a crossroads in the Zone reading the signs.
+3.58 | Направо - аномалии, вперёд - монстры, налево - кабаки и девки. | Right: anomalies. Straight on: monsters. Left: bars and girls.
+8.9 | Подумал сталкер, подумал и пошёл вперёд. | The stalker thought and thought and went straight on.
+11.94 | Думает: выживу, надо будет у свободовцев спросить, | If I survive, he thinks, I'll have to ask the Freedom guys
+15.2 | что за ужасы такие новые и непонятные: кабаки и девки. | what these new, unheard-of horrors are: bars and girls.
+== talk_jokes_joke_5_41238 | human/freedom_1/talk/jokes/joke_5 | ce@41238
+0 | Идёт молодой сталкер по Зоне и вдруг видит озеро, которого нету на карте. | A young stalker is walking through the Zone and sees a lake that isn't on the map.
+4.44 | Он туда-сюда, а потом смотрит: какой-то мужик неподалёку маячит. | He paces to and fro, then sees some man looming nearby.
+8.74 | Ну, молодой к нему и спрашивает: уважаемый, а как бы мне озеро обойти? | He goes up and asks: sir, how do I get round the lake?
+13.82 | Тот отвечает: пошли, по дороге я покажу. | Come on, the man says, I'll show you on the way.
+17.12 | Ну, идут, а молодой говорит: вы, наверное, каждый кустик тут знаете, раз без оружия ходить не боитесь. | They walk, and the young one says: you must know every bush here if you're not scared to go unarmed.
+23.4 | Мужик смеётся: а кого тут, говорит, бояться-то? | The man laughs: who's there to fear here?
+26.42 | Ну, монстров там всяких, зомби, контролеров. | Well, all sorts of monsters, zombies, controllers.
+30.34 | Мужик задумался и отвечает. | The man thinks and answers.
+32.92 | Ладно, монстры ж монстры, это понятно. | Alright, monsters are monsters, that's clear.
+35.52 | Ну, зомби тоже ещё туда-сюда. | Well, zombies, maybe.
+38.04 | Ну а нас-то, контролеров, чего бояться? | But why would anyone fear us controllers?
+== talk_jokes_joke_6_28462 | human/freedom_1/talk/jokes/joke_6 | ce@28462
+0 | Свалился на заброшенном заводе кирпич с крыши и зашиб одного мэна. | A brick fell off a roof at an abandoned factory and clobbered some guy.
+4.04 | Народ собрался, переживает. | People gather and fret.
+5.94 | Блин, монстров и контролеров и так хватает, так ещё и кирпичи с крыш летят. | Damn, monsters and controllers aren't enough, now bricks fall off roofs.
+10.74 | Во фигня, не повезло чуваку, ну и так далее. | What rotten luck, poor guy, and so on.
+13.74 | Но один бывалый пригляделся и говорит. | But one old hand takes a closer look and says.
+16.74 | Спокуха, мужики, туда ему и дорога. | Easy, lads, serves him right.
+19.18 | Это ж зомби-бродяга. | It's just a stray zombie.
+21.06 | А народ ещё больше расстроился. | And the people got even more upset.
+22.8 | Блин, ну чё за фигня такая? | Damn, what is this?
+25.56 | Зомби поразвелось, кирпичу упасть негде. | So many zombies a brick has nowhere to fall.
+== talk_jokes_joke_7_16427 | human/freedom_1/talk/jokes/joke_7 | ce@16427
+0 | Дрессирует как-то контролер слепого пса, а рядом зомби стоит и потешается. | A controller is training a blind dog, and a zombie stands by laughing.
+4.56 | Контролер обиделся и говорит: знаешь, сталкер, я, между прочим, ещё помню, как ты сам выкобенивался. | Offended, the controller says: you know, stalker, I still remember how you kicked up a fuss yourself.
+11.44 | То не сделаю, это не буду. Я человек, а не крыса подопытная. | Won't do this, won't do that. I'm a human, not a lab rat.

@@ -46,8 +46,17 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 
 ## Open items
 
-- In-game test of 0.2.0 (`tests.md`); not run. Autotest of 0.1.1: done (`docs/history.md`); by hand: readability, transcription, walls, combat, level change.
+- Autotest of 0.2.0 done (`docs/history.md`); by hand: readability, transcription, walls, level change (`tests.md`).
+- Bandit, mercenary and zombie sets have no texts for threat and "enemy down" shouts (seen in game for `bandit_3`).
+- `view` scenario failed once with no text visible, passed on rerun; cause unknown.
 - Every set needs a listening check in game; bandit slang most of all (unclear words were guessed from context).
   `stalker_3`: its `alife/` files are silent.
-- No texts for GAMMA's mercenary recordings (Better Mercs Voices, YankeeGolf); a separate job.
+- Recordings without a text (`tools/find_missing.py <MO2 profile>`, 2026-12-24, profile `Claude Test`): 405 replaced,
+  3281 with no entry, 4.6 h distinct; mercenary sets are 281 and 2185 of them (Better Mercs Voices, YankeeGolf).
+  Transcribed 2026-12-24 (step 2): 2842 distinct in `reports/npcsub_stt_missing/stt.jsonl` (copy in
+  `D:\Claude Mods\npc-subtitles\npcsub_stt_missing`), 2363 English (mercenaries, `isg_custom`), 479 Russian or Ukrainian.
+  All translated (2026-12-24): mercenaries (`merc_fix*.txt`) and the other sets (`rest_fix*.txt`, with `isg_custom`)
+  in `tools/lines/*_mods.txt` via `tools/voicemod_lines.py`; answers in `reports/npcsub_stt_missing/`, copies in
+  `D:\Claude Mods`. 11193 recordings in the built file; the rest are groans, laughter or Whisper's inventions.
+  Built, not seen in game, not checked by ear, in 0.3.0. Next: in-game check.
 - Texts of NPCs standing close together may overlap. GitHub repository not created (ask Expand: public or private).

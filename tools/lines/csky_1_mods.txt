@@ -1,0 +1,191 @@
+# NPC Subtitles source text: voice set csky_1, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_3_2519 | human/csky_1/help/wounded_heavy/help_3 | 4- Injury Audio Extended - DesmanMetzger@2519
+0 | Ко мне! Ко мне! | Over here! Over here!
+== talk_campfire_expanded_ua_intro_joke_1_1192 | human/csky_1/talk/campfire_expanded_ua/intro_joke_1 | ce@1192
+0 | Внимание! Анекдот! | Attention! A joke!
+== talk_campfire_expanded_ua_intro_joke_2_955 | human/csky_1/talk/campfire_expanded_ua/intro_joke_2 | ce@955
+0 | Я тут прогадал? | Did I miss something here?
+== talk_campfire_expanded_ua_intro_joke_3_1126 | human/csky_1/talk/campfire_expanded_ua/intro_joke_3 | ce@1126
+0 | Вспомнилось. Вот. | Something came to mind. Here.
+== talk_campfire_expanded_ua_intro_joke_4_1004 | human/csky_1/talk/campfire_expanded_ua/intro_joke_4 | ce@1004
+0 | А вот анекдот. | Here's a joke.
+== talk_campfire_expanded_ua_joke_1_29916 | human/csky_1/talk/campfire_expanded_ua/joke_1 | ce@29916
+0 | Заходит как-то в бар опытный сталкер. | A seasoned stalker walks into a bar.
+3.44 | Бармен, дай что-нибудь перекусить. | Barman, give me a bite to eat.
+5.86 | Бармен: сегодня у нас окорочка в томатном соусе, | The barman: today we've got legs in tomato sauce,
+9.84 | жареные лапки снорков в томатном соусе | fried snork paws in tomato sauce,
+12.96 | и щупальца кровососа тоже в томатном соусе. | and bloodsucker tentacles, also in tomato sauce.
+16.84 | Сталкер как заорёт на него: | The stalker yells at him:
+19 | да ты что, сдурел? | are you out of your mind?
+20.78 | Людей травить? | Trying to poison people?
+22.12 | Бармен растерялся. | The barman is flustered.
+23.52 | Так а что ты, я же... | But what's wrong, I...
+24.58 | А сталкер: | And the stalker:
+25.28 | что я? | what's wrong?
+25.94 | Что я? | What's wrong?
+26.9 | С грибным соусом давай! | Give it to me with mushroom sauce!
+28.82 | Какой, к чёрту, томатный? | What the hell is this tomato stuff?
+== talk_campfire_expanded_ua_joke_2_18050 | human/csky_1/talk/campfire_expanded_ua/joke_2 | ce@18050
+0 | Посадил сталкер псевдорепку. | A stalker planted a pseudo-turnip.
+3.06 | И выросла псевдорепка большая-пребольшая. | And the pseudo-turnip grew huge, truly huge.
+7.98 | Взял сталкер гранатомёт и пошёл её добывать. | The stalker took a grenade launcher and went to harvest it.
+12.36 | И всё, наверное, у него бы вышло, | And he'd probably have managed it,
+15.14 | если бы псевдожучки и псевдомышки не набежали. | if the pseudo-Zhuchkas and pseudo-mice hadn't swarmed in.
+== talk_campfire_expanded_ua_joke_3_24391 | human/csky_1/talk/campfire_expanded_ua/joke_3 | ce@24391
+0 | Попал как-то сталкер на экскурсию в ад. | A stalker once got a tour of hell.
+3.16 | Ну, черти ему показывают муки, что там грешники терпят. | The devils show him the torments the sinners suffer there.
+6.48 | Кипящая смола, кнуты, раскалённые угли, | Boiling tar, whips, red-hot coals,
+9.62 | огонь кругом, крики, серой смердит. | fire all around, screams, the stink of brimstone.
+13 | Сталкер посмотрел, всему подивился и | The stalker looks, marvels at it all and
+15.84 | к чёрту обращается: | turns to a devil:
+16.8 | ну что, чуваки, тепло у вас тут, сухо, | well, lads, it's warm and dry down here,
+20.24 | и развлечений больше, чем у нас. | and there's more fun than we've got.
+22.06 | Так что я, пожалуй, тут и останусь. | So I reckon I'll stay.
+== talk_campfire_expanded_ua_joke_4_20810 | human/csky_1/talk/campfire_expanded_ua/joke_4 | ce@20810
+0 | Заблудилась как-то машина скорой помощи на полесских дорогах. | An ambulance once got lost on the Polesia roads.
+3.94 | Ну и заехала в Зону. | And ended up in the Zone.
+6.16 | Едут, значит, медики. Едут. | So the medics drive on. And on.
+7.72 | Вдруг видят: по дороге зомби идут. | Suddenly they see zombies walking down the road.
+10.38 | У кого рука отваливается, у кого нога. | One's arm is falling off, another's leg.
+13.12 | Водила к врачам поворачивается: | The driver turns to the doctors:
+15.48 | ого, такие мужики. | wow, look at those guys.
+17 | К этим пациентам мы точно уже опоздали. | We're definitely too late for these patients.
+== talk_intros_intro_joke_1_861 | human/csky_1/talk/intros/intro_joke_1 | ce@861
+0 | А вот анекдот. | Here's a joke.
+== talk_intros_intro_joke_2_1307 | human/csky_1/talk/intros/intro_joke_2 | ce@1307
+0 | Я тут вспомнил вот. | Just remembered this one.
+== talk_intros_intro_joke_3_1963 | human/csky_1/talk/intros/intro_joke_3 | ce@1963
+0 | Внимание, анекдот! | Attention, a joke!
+== talk_intros_intro_joke_4_1246 | human/csky_1/talk/intros/intro_joke_4 | ce@1246
+0 | Вот такое знает кто? | Anybody know this one?
+== talk_jokes_joke_1_71967 | human/csky_1/talk/jokes/joke_1 | ce@71967
+0 | Идёт, значится, молодой сталкер по Зоне. | So a young stalker is walking through the Zone.
+3.08 | Тут бац, рощица. | Then bang, a grove.
+4.92 | И не маленькая, а на карте её нету. | Not a small one, but it's not on the map.
+8.06 | Ну, зелёный туда-сюда, как быть? | The greenhorn paces to and fro, what to do?
+10.68 | И соваться стрёмно, и как обойти, неизвестно. | Scary to go in, no idea how to get around.
+14.02 | Тут глядь, мужик какой-то неподалёку маячит. | Then he sees some man looming nearby.
+17.28 | И ни на долговца, ни на наёмника не похож. | Doesn't look like Duty or a merc.
+21 | Обрадовался, значит, молодой и к нему. | Glad, the young one goes up to him.
+22.68 | Так, мол, и так, не подскажете, как бы мне вот эту рощу обойти? | So, could you tell me how to get round this grove?
+26.72 | Тот и говорит: мне тоже в ту сторону, пошли вместе. | The man says: I'm headed that way too, let's go together.
+30 | Идут себе хорошо, спокойно идут. | On they go, nice and quiet.
+32.76 | Молодому скучно стало, он и начинает подлизываться. | The young one gets bored and starts buttering him up.
+36.18 | Вот, значит, здорово быть тёртым сталкером. | Must be great to be a seasoned stalker.
+40.58 | Не шарахаться от каждого шороха, оружия много не таскать. | Not jumping at every rustle, not lugging lots of guns.
+45.18 | У мужика того и правда ствола видно не было. | And the man really didn't seem to have a gun.
+48.74 | Ну, тот, стало быть, начинает ржать. | So the older one starts laughing.
+51.52 | Да кого тут вообще бояться? | Who's there to be scared of here anyway?
+53.44 | Как кого, удивляется молодой? | What do you mean, who, the young one says?
+55.1 | Ну, монстров, контролеры одни чего стоят. | Well, monsters, controllers alone are bad enough.
+58.68 | Мужик так помолчал и говорит обиженно: | The man is silent a bit, then says, hurt:
+62.14 | дурак ты. | you fool.
+63.58 | Если б сказал зомби или кровосос, но нас-то, контролеров, за что монстрами обзывать? | If you'd said zombies or bloodsuckers, but why call us controllers monsters?
+== talk_jokes_joke_10_15235 | human/csky_1/talk/jokes/joke_10 | ce@15235
+0 | Посадил сталкер псевдорепку. | A stalker planted a pseudo-turnip.
+2.18 | Выросла псевдорепка большая-пребольшая. | The pseudo-turnip grew huge, truly huge.
+5.24 | Взял сталкер гранатомёт и пошёл её добывать. | The stalker took a grenade launcher and went to harvest it.
+9.28 | И всё бы у него наверняка получилось, | And he'd surely have managed it,
+12.14 | если бы псевдожучки и псевдомышки не набежали. | if the pseudo-Zhuchkas and pseudo-mice hadn't swarmed in.
+== talk_jokes_joke_11_24600 | human/csky_1/talk/jokes/joke_11 | ce@24600
+0 | Попал как-то раз сталкер на экскурсию в ад. | A stalker once got a tour of hell.
+3.6 | Ему чёрт показывает муки, которые грешники терпят. | A devil shows him the torments the sinners suffer.
+6.72 | Кипящая смола, плётки, раскалённые угли, | Boiling tar, whips, red-hot coals,
+10.1 | огонь кругом, вопли, серой воняет. | fire all around, screams, the reek of brimstone.
+13 | Сталкер посмотрел на всё это и говорит чертям. | The stalker looks at it all and tells the devils.
+16.08 | Ну что, чуваки, тепло у вас тут, сухо, | Well, lads, it's warm and dry down here,
+19.28 | да и развлечений побольше, чем у нас на болотах. | and there's more fun than we've got out in the swamps.
+21.96 | Так что я, пожалуй, тут пока останусь. | So I reckon I'll stick around.
+== talk_jokes_joke_12_31411 | human/csky_1/talk/jokes/joke_12 | ce@31411
+0 | Как-то раз сидим мы с мужиками в засаде. | So one time the lads and I were sitting in an ambush.
+3.18 | К вечеру ветер поднялся, посвистывает, завывает, холодно, трясёмся все, | By evening the wind picked up, whistling and howling, cold, all of us shivering,
+8.22 | а пустой живот бурчит, что твоя тёща. | and my empty belly grumbled like a mother-in-law.
+11.1 | И тут кто-то меня за плечо осторожненько так трогает. | Then someone gently touches my shoulder.
+14.72 | Я оборачиваюсь, а там кровосос. | I turn round, and there's a bloodsucker.
+17.74 | Ну да я не растерялся, как заору, как прыгну на него, и давай ему глаза замазывать. | But I didn't lose my head, I yelled, jumped on it and started smearing its eyes shut.
+24.06 | Спрашиваете, чем кровососу глаза замазать можно? | You ask what you can smear a bloodsucker's eyes with?
+26.5 | Как увидите кровососа в двух шагах, узнаете чем. | See a bloodsucker two steps away and you'll find out.
+30.18 | Само найдётся. | It turns up all by itself.
+== talk_jokes_joke_2_41234 | human/csky_1/talk/jokes/joke_2 | ce@41234
+0 | Появился, значит, в Зоне чёрный сталкер. | So a Black Stalker appeared in the Zone.
+3.02 | Повадился ночью к лагерю приходить, | He took to visiting a camp at night,
+4.94 | сунет руку в палатку и говорит: | pokes a hand into a tent and says:
+7.32 | водички, попить! | water, something to drink!
+10.48 | А если не дашь хлебнуть из фляжки или наружу полезешь, пришибёт. | And if you didn't give him a swig from your flask, or you came out, he'd finish you.
+14.6 | Раз мужик один решил пошутить, | Once a guy decided to play a joke,
+16.94 | вылез тихо из палатки, надел кожаную перчатку | slipped out of his tent, pulled on a leather glove
+19.7 | и полез к соседям в палатку. | and reached into the neighbours' tent.
+21.4 | Полез, значит, и жалостно попрошайничает. | So he reaches in, begging pitifully.
+24.96 | Водички, водички попить! | Water, a sip of water!
+27.68 | А тут из палатки навстречу ему высовывается рука, цап его за горло, и сиплый такой голосок тихонько отзывается. | Then a hand shoots out of the tent, grabs his throat, and a hoarse little voice quietly replies.
+36.6 | А тебе моя водичка зачем нужна? | And what do you want with my water?
+== talk_jokes_joke_3_29431 | human/csky_1/talk/jokes/joke_3 | ce@29431
+0 | Как-то поймали наёмники сталкера. | Mercenaries once caught a stalker.
+2.84 | Подвели к колодцу, окунули головой вниз по пояс. | They took him to a well and dunked him head first to the waist.
+6.54 | Через минуту достают и спрашивают. | A minute later they pull him out and ask.
+8.66 | Артефакты, бабло есть? | Got artifacts, got cash?
+10.7 | Он им: нету. | He says: no.
+12.18 | Опускают его ещё раз, достали, спрашивают. | They lower him again, pull him out, ask.
+14.44 | Артефакты, бабло есть? | Got artifacts, got cash?
+16.56 | Да нету. | I said no.
+17.9 | Опять окунули и опять спрашивают. | Dunked him again and asked again.
+19.9 | Артефакты, бабло есть? | Got artifacts, got cash?
+21.58 | Ну, тот и не выдержал. | Well, he finally cracked.
+23.58 | Блин, вы или опускайте глубже, или держите дольше. | Damn, either lower me deeper or hold me longer.
+27.3 | Дно мутное, ни хрена не видно. | The bottom's murky, can't see a bloody thing.
+== talk_jokes_joke_4_22828 | human/csky_1/talk/jokes/joke_4 | ce@22828
+0 | Возвращается опытный сталкер к своему джипу. | A seasoned stalker comes back to his jeep.
+3.08 | Тут раз! Рядом контролер ошивается. | And there's a controller hanging around it!
+6.08 | Сталкер ему: пошёл вон отсюда, пока цел! | The stalker says: get lost while you're still in one piece!
+9.02 | Контролер обиделся: ну ты сдурел, что ли? Нужна мне твоя развалюха сто лет! | The controller takes offence: are you nuts? What would I want with your heap of junk!
+15 | А сталкер своё гнёт. Я сказал, вали! Угнать, скажем, не угонишь, | But the stalker keeps on. I said beat it! Steal it you won't,
+19.68 | а вот нацарапать какую-нибудь похабщину с тебя станет! | but you'd scratch something dirty on it, all right!
+== talk_jokes_joke_5_23576 | human/csky_1/talk/jokes/joke_5 | ce@23576
+0 | Старый и молодой долговцы идут по Зоне. | An old and a young Duty man are walking through the Zone.
+3.32 | Вдруг старый останавливается и шёпотом говорит молодому. | Suddenly the old one stops and whispers to the young one.
+6.98 | Тихонько иди вон к тому дереву. | Walk quietly over to that tree there.
+10.1 | Головастик на цыпочках пополз, аж вспотел. | The rookie creeps on tiptoe, breaks into a sweat.
+13.88 | Дошёл и руками показывает: мол, дальше-то что делать? | He gets there and gestures: what do I do now?
+16.98 | А бывалый как завопит радостно. | And the veteran yells happily.
+19.22 | Во, я же говорил, брешут, брешут, что тут аномалия. | Ha, I told you, they're lying, lying about an anomaly here.
+== talk_jokes_joke_6_11327 | human/csky_1/talk/jokes/joke_6 | ce@11327
+0 | Как-то столкнулись в подземельях Агропрома кровосос и контролер. | A bloodsucker and a controller once collided in the Agroprom tunnels.
+3.7 | Кровосос: ну ты меня и напугал, чудовище. | The bloodsucker: you scared me, you monster.
+6.84 | Контролер: ты на себя посмотри. | The controller: look at yourself.
+9.2 | Тоже мне принц прекрасный. | Some Prince Charming you are.
+== talk_jokes_joke_7_29186 | human/csky_1/talk/jokes/joke_7 | ce@29186
+0 | Идёт новичок по Зоне. | A rookie is walking through the Zone.
+1.8 | Замечтался, врага не заметил и как покатится под откос. | Daydreaming, he misses the danger and goes rolling down a slope.
+5.52 | А внизу мясорубка. | And at the bottom is a Whirligig.
+6.86 | Ну, сталкер думает: всё, прощай, мама. | The stalker thinks: that's it, goodbye, mum.
+9.84 | И тут его кто-то цоп, смотрит. | Then someone grabs him, he looks.
+12.18 | Это зомби его схватил и тянет теперь куда-то. | A zombie has caught him and is dragging him somewhere.
+15.44 | Сталкер его и спрашивает. | The stalker asks it.
+16.84 | Зомби, спасибо, что от мясорубки спас. | Zombie, thanks for saving me from the anomaly.
+20.14 | А куда ты меня тащишь? | But where are you dragging me?
+22.14 | А зомби ему. | And the zombie says.
+23.7 | Контролер свежее мясо любит, фарш не любит. | Controller likes fresh meat, doesn't like mince.
+26.96 | О еде разговаривать нельзя. | No talking about food.
+== talk_jokes_joke_8_24381 | human/csky_1/talk/jokes/joke_8 | ce@24381
+0 | Ушёл на покой старый сталкер, сидит себе у камина с ручной собачкой и читает. | An old stalker retired, sits by the fireplace with his pet dog and reads.
+4.42 | В греческой и римской мифологии Цербер - чудовищный трёхглавый пёс со змеиным хвостом, охраняющий вход в подземное царство. | In Greek and Roman mythology Cerberus is a monstrous three-headed dog with a snake's tail, guarding the entrance to the underworld.
+14.3 | Тут пёс: гав! Сталкер всполошился, сразу за стволом полез, а кругом всё тихо. | Then the dog: woof! The stalker jumps, grabs for his gun, but all is quiet.
+19.52 | Он к собаке: ты чего, дружок? А тот: гав-гав! Говно ваша мифология! | He asks the dog: what's up, buddy? And it says: woof woof! Your mythology is crap!
+== talk_jokes_joke_9_28923 | human/csky_1/talk/jokes/joke_9 | ce@28923
+0 | Заходит сталкер в бар. | A stalker walks into a bar.
+1.68 | Бармен, дай чего-нибудь пожрать. | Barman, give me something to eat.
+4.3 | Бармен, значит, начинает. | So the barman starts.
+6.02 | Ну вот, сегодня есть глаз плоти в томатном соусе, | Well, today there's flesh eye in tomato sauce,
+9.2 | жареные лапки снорков в томатном соусе, | fried snork paws in tomato sauce,
+12.26 | щупальца кровососа в томатном соусе. | bloodsucker tentacles in tomato sauce.
+16.02 | Сталкера аж перекосило. | The stalker's face twists.
+17.86 | Ты, говорит, чего это вздумал? | What, he says, are you playing at?
+19.72 | Людей травить? | Trying to poison people?
+21.22 | Бармена тоже перекосило. | The barman's face twists too.
+22.68 | Кто кричит? Я? | Who's shouting? Me?
+23.8 | А сталкер? | And the stalker?
+24.52 | А что, я? | What, me?
+25.7 | С грибным соусом давай. | Give it to me with mushroom sauce.
+27.62 | Какой, нафиг, томат? | What the hell is this tomato?

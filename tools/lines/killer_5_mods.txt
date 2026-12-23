@@ -1,0 +1,512 @@
+# NPC Subtitles source text: voice set killer_5, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== fight_attack_attack_1_757 | human/killer_5/fight/attack/attack_1 | 8- Better Merc voicelines - YankeeGolf@757
+0 | Контакт. | Contact.
+== fight_attack_attack_2_1567 | human/killer_5/fight/attack/attack_2 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | Атаковать левый фланг. | Attack left flank.
+== fight_attack_attack_3_1227 | human/killer_5/fight/attack/attack_3 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Атаковать правый фланг. | Attack right flank.
+== fight_attack_attack_4_992 | human/killer_5/fight/attack/attack_4 | 8- Better Merc voicelines - YankeeGolf@992
+0 | РАБОТАЕМ ГРОМКО! | GO LOUD!
+== fight_attack_attack_5_1306 | human/killer_5/fight/attack/attack_5 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Пошли, пошли, пошли! | Go, go, go!
+== fight_attack_attack_6_1227 | human/killer_5/fight/attack/attack_6 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | ЗАРЯЖАЙ НА ХОДУ! | WALK AND LOAD!
+== fight_attack_attack_7_1227 | human/killer_5/fight/attack/attack_7 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Огонь разрешён! | Weapons free!
+== fight_attack_attack_8_1488 | human/killer_5/fight/attack/attack_8 | 8- Better Merc voicelines - YankeeGolf@1488
+0 | ОГОНЬ! | OPEN FIRE!
+== fight_attack_attack_many_1_1567 | human/killer_5/fight/attack/attack_many_1 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | Несколько целей! | Multiple tangos!
+== fight_attack_attack_one_1_1149 | human/killer_5/fight/attack/attack_one_1 | 8- Better Merc voicelines - YankeeGolf@1149
+0 | Он там один! | There's just one!
+== fight_attack_script_attack_1_679 | human/killer_5/fight/attack/script_attack_1 | 8- Better Merc voicelines - YankeeGolf@679
+0 | Зажги их! | Light 'em up!
+== fight_attack_script_attack_10_1227 | human/killer_5/fight/attack/script_attack_10 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Найти и уничтожить! | Search and destroy!
+== fight_attack_script_attack_11_2272 | human/killer_5/fight/attack/script_attack_11 | 8- Better Merc voicelines - YankeeGolf@2272
+0 | Приступаю к устранению реальных угроз! | Proceeding to eliminate actual threats!
+== fight_attack_script_attack_12_1724 | human/killer_5/fight/attack/script_attack_12 | 8- Better Merc voicelines - YankeeGolf@1724
+0 | Веду бой с несколькими противниками! | Engaging multiple enemies!
+== fight_attack_script_attack_13_2194 | human/killer_5/fight/attack/script_attack_13 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Веду бой с несколькими целями поблизости! | Engaging multiple tangos in the vicinity!
+== fight_attack_script_attack_2_1959 | human/killer_5/fight/attack/script_attack_2 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Видел я такую тактику! | I've seen those tactics before!
+== fight_attack_script_attack_3_1306 | human/killer_5/fight/attack/script_attack_3 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Вали их! | Take em down!
+== fight_attack_script_attack_4_1306 | human/killer_5/fight/attack/script_attack_4 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Атаковать их фланг! | Attack their flank!
+== fight_attack_script_attack_5_3082 | human/killer_5/fight/attack/script_attack_5 | 8- Better Merc voicelines - YankeeGolf@3082
+0 | Замечено несколько целей! Приступаю к нейтрализации, приём! | Multiple tangos spotted! Proceeding to neutralize them, over!
+== fight_attack_script_attack_6_1227 | human/killer_5/fight/attack/script_attack_6 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Веду огонь по целям! | Engaging targets!
+== fight_attack_script_attack_7_3160 | human/killer_5/fight/attack/script_attack_7 | 8- Better Merc voicelines - YankeeGolf@3160
+0 | Цель замечена! Начинаю прочёсывать район! Приём! | Target spotted! Proceeding to sweep the area! Over!
+== fight_attack_script_attack_8_1488 | human/killer_5/fight/attack/script_attack_8 | 8- Better Merc voicelines - YankeeGolf@1488
+0 | Зачистим всё подчистую! | Let's do a clean sweep!
+== fight_attack_script_attack_9_1227 | human/killer_5/fight/attack/script_attack_9 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | СТЕРЕТЬ ИХ! | WIPE THEM OUT!
+== fight_backup_backup_1_2586 | human/killer_5/fight/backup/backup_1 | 8- Better Merc voicelines - YankeeGolf@2586
+0 | Нас прижали! Высылайте группу быстрого реагирования! | We're pinned down! Send the QRF!
+== fight_backup_backup_2_4597 | human/killer_5/fight/backup/backup_2 | 8- Better Merc voicelines - YankeeGolf@4597
+0 | Всем подразделениям, мы под шквальным огнём! Срочно нужна наземная поддержка, приём! | To all units, we're under heavy fire! Requesting ground support ASAP, over!
+== fight_backup_backup_3_3317 | human/killer_5/fight/backup/backup_3 | 8- Better Merc voicelines - YankeeGolf@3317
+0 | Прошу огневую группу ко мне! Передаю координаты! | Requesting fire squad on my location! I'm sending coordinates!
+== fight_backup_backup_4_3866 | human/killer_5/fight/backup/backup_4 | 8- Better Merc voicelines - YankeeGolf@3866
+0 | Все подразделения! Нужна подмога! Долго не продержусь! | All units! I need backup on my location! I won't hold much longer!
+== fight_cover_fire_cover_fire_1_1071 | human/killer_5/fight/cover_fire/cover_fire_1 | 8- Better Merc voicelines - YankeeGolf@1071
+0 | Огневая база. | Base of fire.
+== fight_cover_fire_cover_fire_2_1567 | human/killer_5/fight/cover_fire/cover_fire_2 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | ОГОНЬ НА ПОДАВЛЕНИЕ! | SUPPRESSING FIRE!
+== fight_cover_fire_cover_fire_3_1567 | human/killer_5/fight/cover_fire/cover_fire_3 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | ПРИКРЫВАЮ! | COVERING FIRE!
+== fight_cover_fire_cover_fire_4_1880 | human/killer_5/fight/cover_fire/cover_fire_4 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Ставлю заградительный огонь! | Laying down suppressing fire!
+== fight_cover_fire_cover_fire_5_1880 | human/killer_5/fight/cover_fire/cover_fire_5 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Прикрываю свой сектор! | Covering fire on my sector!
+== fight_cover_fire_cover_fire_6_1959 | human/killer_5/fight/cover_fire/cover_fire_6 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Даю огонь прикрытия. | Laying down some covering fire.
+== fight_detour_detour_1_1959 | human/killer_5/fight/detour/detour_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Смена планов! Берём шире! | Change of plans! Go wide!
+== fight_detour_detour_10_3239 | human/killer_5/fight/detour/detour_10 | 8- Better Merc voicelines - YankeeGolf@3239
+0 | Выдвигаюсь к ближайшей точке. Попробую другой путь. | I'm Oscar Mike to the nearest location. I'm trying a different route.
+== fight_detour_detour_2_1567 | human/killer_5/fight/detour/detour_2 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | Выполняю обход! | Executing a bypass!
+== fight_detour_detour_3_1227 | human/killer_5/fight/detour/detour_3 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Меняем направление! | Changing Axis!
+== fight_detour_detour_4_1645 | human/killer_5/fight/detour/detour_4 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Обход подтверждаю! | Detour confirmed!
+== fight_detour_detour_5_2037 | human/killer_5/fight/detour/detour_5 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Отклонение от маршрута подтверждаю! Ждите! | Deviation confirmed! Stand by!
+== fight_detour_detour_6_1227 | human/killer_5/fight/detour/detour_6 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | СМЕНА МАРШРУТА, ИГНОРИРУЙ! | ROUTE CHANGE, IGNORE IT!
+== fight_detour_detour_7_1880 | human/killer_5/fight/detour/detour_7 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Принял! Запасной маршрут! | Wilco! Alternate route!
+== fight_detour_detour_8_1645 | human/killer_5/fight/detour/detour_8 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | ОБХОЖУ ИХ С ФЛАНГА! | FLANKING THEIR POSITION!
+== fight_detour_detour_9_1959 | human/killer_5/fight/detour/detour_9 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Ладно, иду в обход! Прикройте! | Okay, I'm going around! Cover me!
+== fight_enemy_enemy_1_1645 | human/killer_5/fight/enemy/enemy_1 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Вижу его! Сюда! | I see him! Over here!
+== fight_enemy_enemy_10_1567 | human/killer_5/fight/enemy/enemy_10 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | ВРАГ ПОБЛИЗОСТИ! | ENEMY IN THE VICINITY!
+== fight_enemy_enemy_11_2194 | human/killer_5/fight/enemy/enemy_11 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Цель замечена! Вступаю в бой! | Tango spotted! Engaging target!
+== fight_enemy_enemy_2_1959 | human/killer_5/fight/enemy/enemy_2 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | РАНЕН ИЛИ ЗАМЕЧЕН! ВАЛИ ЕГО! | INJURED OR SPOTTED! TAKE HIM DOWN!
+== fight_enemy_enemy_3_1880 | human/killer_5/fight/enemy/enemy_3 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Вижу чужака! Он вооружён! | I see an intruder! He's armed!
+== fight_enemy_enemy_4_914 | human/killer_5/fight/enemy/enemy_4 | 8- Better Merc voicelines - YankeeGolf@914
+0 | Контакт. | Contact.
+== fight_enemy_enemy_5_1227 | human/killer_5/fight/enemy/enemy_5 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | КОНТАКТ ПО ФРОНТУ! | CONTACT FRONT!
+== fight_enemy_enemy_6_2194 | human/killer_5/fight/enemy/enemy_6 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Враг замечен! Вали его! | Enemy spotted! Take him down!
+== fight_enemy_enemy_7_1227 | human/killer_5/fight/enemy/enemy_7 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Вижу цель! | I got eyes on target!
+== fight_enemy_enemy_8_1306 | human/killer_5/fight/enemy/enemy_8 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Цель замечена! | Target spotted!
+== fight_enemy_enemy_9_2272 | human/killer_5/fight/enemy/enemy_9 | 8- Better Merc voicelines - YankeeGolf@2272
+0 | Враг на двенадцать часов, вижу! | Enemy in my line of sight at 12 o'clock!
+== fight_enemy_down_enemy_down_1_889 | human/killer_5/fight/enemy_down/enemy_down_1 | 8- Better Merc voicelines - YankeeGolf@889
+0 | ЦЕЛЬ НЕЙТРАЛИЗОВАНА | TARGET NEUTRALIZED
+== fight_enemy_down_enemy_down_2_882 | human/killer_5/fight/enemy_down/enemy_down_2 | 8- Better Merc voicelines - YankeeGolf@882
+0 | ЦЕЛЬ НЕЙТРАЛИЗОВАНА | TARGET NEUTRALIZED
+== fight_enemy_down_enemy_down_3_708 | human/killer_5/fight/enemy_down/enemy_down_3 | 8- Better Merc voicelines - YankeeGolf@708
+0 | Цель уничтожена! | Target down!
+== fight_enemy_down_enemy_down_4_575 | human/killer_5/fight/enemy_down/enemy_down_4 | 8- Better Merc voicelines - YankeeGolf@575
+0 | Цель уничтожена! | Target down!
+== fight_enemy_down_enemy_down_5_643 | human/killer_5/fight/enemy_down/enemy_down_5 | 8- Better Merc voicelines - YankeeGolf@643
+0 | Цель легла. | Tango down.
+== fight_enemy_down_enemy_down_6_657 | human/killer_5/fight/enemy_down/enemy_down_6 | 8- Better Merc voicelines - YankeeGolf@657
+0 | Цель легла. | Tango down.
+== fight_enemy_down_enemy_down_7_636 | human/killer_5/fight/enemy_down/enemy_down_7 | 8- Better Merc voicelines - YankeeGolf@636
+0 | Враг убит! | Enemy down!
+== fight_enemy_down_enemy_down_8_539 | human/killer_5/fight/enemy_down/enemy_down_8 | 8- Better Merc voicelines - YankeeGolf@539
+0 | Он лёг. | He's down.
+== fight_enemy_hit_enemy_hit_1_1645 | human/killer_5/fight/enemy_hit/enemy_hit_1 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Есть попадание! Он ранен! | Target hit! He's wounded!
+== fight_enemy_hit_enemy_hit_2_2194 | human/killer_5/fight/enemy_hit/enemy_hit_2 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Задел! Кажется, ранил! | Tango hit! I think I've injured him!
+== fight_enemy_hit_enemy_hit_3_1227 | human/killer_5/fight/enemy_hit/enemy_hit_3 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Хорошо попал! Хорошо! | Good hit! Good hit!
+== fight_enemy_hit_enemy_hit_4_1802 | human/killer_5/fight/enemy_hit/enemy_hit_4 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Попадание! Состояние неизвестно! | Target hit! Status unknown!
+== fight_enemy_hit_enemy_hit_5_1227 | human/killer_5/fight/enemy_hit/enemy_hit_5 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Есть попадания по цели. | Rounds on target.
+== fight_enemy_hit_enemy_hit_6_914 | human/killer_5/fight/enemy_hit/enemy_hit_6 | 8- Better Merc voicelines - YankeeGolf@914
+0 | Его задело! | He's hit!
+== fight_enemy_hit_enemy_hit_7_1880 | human/killer_5/fight/enemy_hit/enemy_hit_7 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Враг задет! Движется! | Enemy hit! Moving!
+== fight_enemy_hit_enemy_hit_8_4519 | human/killer_5/fight/enemy_hit/enemy_hit_8 | 8- Better Merc voicelines - YankeeGolf@4519
+0 | Да ёб твою! Весь магазин выпустил, а он стоит! Валите его! | Fucking hell! I've emptied my mag and he's still standing! Take him down!
+== fight_enemy_hit_enemy_hit_9_3709 | human/killer_5/fight/enemy_hit/enemy_hit_9 | 8- Better Merc voicelines - YankeeGolf@3709
+0 | Цели не берёт! Двое живы и движутся! Меняю подход! | No effect on targets! Two moving and alive! Proceeding to a different approach!
+== fight_fire_fire_1_1227 | human/killer_5/fight/fire/fire_1 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Огонь разрешён! | Weapons free!
+== fight_fire_fire_2_1567 | human/killer_5/fight/fire/fire_2 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | ОГОНЬ! | OPEN FIRE!
+== fight_fire_fire_3_2037 | human/killer_5/fight/fire/fire_3 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | ОГОНЬ ПО ВРАГУ! | FIRE AT THE ENEMY!
+== fight_friend_hitted_hit_friend_1_1645 | human/killer_5/fight/friend_hitted/hit_friend_1 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Чёрт, нашего задели! | Shit, they got one of ours!
+== fight_friend_hitted_hit_friend_2_1227 | human/killer_5/fight/friend_hitted/hit_friend_2 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Наш боец ранен! | We got a man down!
+== fight_friendly_fire_friendly_fire_1_1217 | human/killer_5/fight/friendly_fire/friendly_fire_1 | 8- Better Merc voicelines - YankeeGolf@1217
+0 | Смотри, куда стреляешь, боец! | Check your fire, soldier!
+== fight_friendly_fire_friendly_fire_2_848 | human/killer_5/fight/friendly_fire/friendly_fire_2 | 8- Better Merc voicelines - YankeeGolf@848
+0 | СМОТРИ, КУДА СТРЕЛЯЕШЬ! | CHECK YOUR FIRE!
+== fight_friendly_fire_friendly_fire_3_1125 | human/killer_5/fight/friendly_fire/friendly_fire_3 | 8- Better Merc voicelines - YankeeGolf@1125
+0 | Эй, я свой! | Hey, I'm on your side!
+== fight_friendly_fire_friendly_fire_4_1464 | human/killer_5/fight/friendly_fire/friendly_fire_4 | 8- Better Merc voicelines - YankeeGolf@1464
+0 | Огонь по своим! Огонь по своим! | Friendly fire! Friendly fire!
+== fight_friendly_fire_friendly_fire_5_1227 | human/killer_5/fight/friendly_fire/friendly_fire_5 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Эй, смотри, куда палишь! | Hey, watch your fire!
+== fight_friendly_grenade_friendly_grenade_1_1306 | human/killer_5/fight/friendly_grenade/friendly_grenade_1 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | БЕРЕГИСЬ, ВЗРЫВ! | FIRE IN THE HOLE!
+== fight_friendly_grenade_friendly_grenade_2_1306 | human/killer_5/fight/friendly_grenade/friendly_grenade_2 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | ЛОВИ ОСКОЛОЧНУЮ! | HOP AND FRAG!
+== fight_friendly_grenade_friendly_grenade_3_444 | human/killer_5/fight/friendly_grenade/friendly_grenade_3 | 8- Better Merc voicelines - YankeeGolf@444
+0 | ГРАНАТА! | FRAG OUT!
+== fight_friendly_grenade_friendly_grenade_4_497 | human/killer_5/fight/friendly_grenade/friendly_grenade_4 | 8- Better Merc voicelines - YankeeGolf@497
+0 | Бросаю! | Frag out!
+== fight_friendly_grenade_friendly_grenade_5_721 | human/killer_5/fight/friendly_grenade/friendly_grenade_5 | 8- Better Merc voicelines - YankeeGolf@721
+0 | Бросаю осколочную. | Throwing frag.
+== fight_grenade_grenade_1_1880 | human/killer_5/fight/grenade/grenade_1 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Граната, ложись | Grenade, get down
+== fight_grenade_grenade_2_1567 | human/killer_5/fight/grenade/grenade_2 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | ЧЁРТ! ГРАНАТА! | FUCK! GRENADE!
+== fight_grenade_grenade_3_2037 | human/killer_5/fight/grenade/grenade_3 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Граната! | Grenade!
+== fight_grenade_grenade_ready_1_1802 | human/killer_5/fight/grenade/grenade_ready_1 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Граната наготове. | Grenade at the ready.
+== fight_grenade_ready_1_914 | human/killer_5/fight/grenade/ready_1 | 8- Better Merc voicelines - YankeeGolf@914
+0 | Готов! | Ready!
+== fight_post_combat_wait_relax_1_1959 | human/killer_5/fight/post_combat_wait/relax_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Жарко было. Меня чуть не убили. | It was hot. I almost got killed.
+== fight_post_combat_wait_relax_2_1071 | human/killer_5/fight/post_combat_wait/relax_2 | 8- Better Merc voicelines - YankeeGolf@1071
+0 | Тяжёлый был бой. | Quite a tough fight.
+== fight_post_combat_wait_relax_3_2037 | human/killer_5/fight/post_combat_wait/relax_3 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Рад, что выбрался живым. | I'm glad I made it out alive.
+== fight_post_combat_wait_relax_4_2351 | human/killer_5/fight/post_combat_wait/relax_4 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Ух, вот это напряжение. | Whoa, that was intense.
+== fight_post_combat_wait_wait_1_2847 | human/killer_5/fight/post_combat_wait/wait_1 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Это что?.. Ладно. Продолжаю обход. | Is that? Never mind. Resuming patrol.
+== fight_post_combat_wait_wait_2_2037 | human/killer_5/fight/post_combat_wait/wait_2 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Торчать тут нервно. | Waiting here makes me nervous.
+== fight_post_combat_wait_wait_3_2351 | human/killer_5/fight/post_combat_wait/wait_3 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Кто угодно может высунуться в любой момент | Someone can peek out at any time
+== fight_searching_enemy_enemy_lost_1_1227 | human/killer_5/fight/searching_enemy/enemy_lost_1 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Потерял из виду! | I lost visual!
+== fight_searching_enemy_enemy_lost_2_1645 | human/killer_5/fight/searching_enemy/enemy_lost_2 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Цель не наблюдаю! | No visual with the target!
+== fight_searching_enemy_enemy_lost_3_1959 | human/killer_5/fight/searching_enemy/enemy_lost_3 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Цель не опознана! | No positive ID on the target!
+== fight_searching_enemy_enemy_lost_4_1488 | human/killer_5/fight/searching_enemy/enemy_lost_4 | 8- Better Merc voicelines - YankeeGolf@1488
+0 | КОНТАКТ ИСЧЕЗ! | THE CONTACT VANISHED!
+== fight_searching_enemy_enemy_lost_5_2351 | human/killer_5/fight/searching_enemy/enemy_lost_5 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Контакт может быть ещё в районе. Ждите. | Contact may still be in the area. Stand by.
+== fight_searching_enemy_enemy_lost_6_2351 | human/killer_5/fight/searching_enemy/enemy_lost_6 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Возможен контакт поблизости. Ждите. | Possible contact in the vicinity. Stand by.
+== fight_searching_enemy_search_1_1802 | human/killer_5/fight/searching_enemy/search_1 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Эй! Выходи с поднятыми руками! | Hey! Come out with your hands up!
+== fight_searching_enemy_search_10_1724 | human/killer_5/fight/searching_enemy/search_10 | 8- Better Merc voicelines - YankeeGolf@1724
+0 | Я что-то услышал. Ждите. | I've heard something. Stand by.
+== fight_searching_enemy_search_11_1306 | human/killer_5/fight/searching_enemy/search_11 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Кажется, я что-то видел! | I think I saw something!
+== fight_searching_enemy_search_12_1724 | human/killer_5/fight/searching_enemy/search_12 | 8- Better Merc voicelines - YankeeGolf@1724
+0 | Где этот чёртов чужак? | Where's the goddamn intruder?
+== fight_searching_enemy_search_13_2194 | human/killer_5/fight/searching_enemy/search_13 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Где же ты, приятель? Где ты? | Where are you, buddy? Where are you?
+== fight_searching_enemy_search_14_6426 | human/killer_5/fight/searching_enemy/search_14 | 8- Better Merc voicelines - YankeeGolf@6426
+0 | Всем свободным, возможно, противник в бегах. | To all available units, we have a possible enemy on the run.
+3.3 | Наверное, где-то прячется. | He's probably hiding somewhere.
+4.88 | Действовать предельно осторожно. | Proceed with extreme caution.
+== fight_searching_enemy_search_15_1227 | human/killer_5/fight/searching_enemy/search_15 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | А? Что это было? | Huh? What was that?
+== fight_searching_enemy_search_2_2194 | human/killer_5/fight/searching_enemy/search_2 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Кто там? Назовись! | Is someone there? Identify yourself!
+== fight_searching_enemy_search_3_1959 | human/killer_5/fight/searching_enemy/search_3 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Что-то увидел. Пойду проверю. | I saw something. I'm gonna check it out.
+== fight_searching_enemy_search_4_2351 | human/killer_5/fight/searching_enemy/search_4 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Где он, чёрт возьми? Я знаю, он ещё тут! | Where is he, dammit? I know he's still here!
+== fight_searching_enemy_search_5_1645 | human/killer_5/fight/searching_enemy/search_5 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Хватит играть в прятки! | Stop playing hide-and-seek!
+== fight_searching_enemy_search_6_3395 | human/killer_5/fight/searching_enemy/search_6 | 8- Better Merc voicelines - YankeeGolf@3395
+0 | Лучше выходи и бросай оружие! Может, отпустим! | You better come out and drop your weapon! We may let you go!
+== fight_searching_enemy_search_7_2925 | human/killer_5/fight/searching_enemy/search_7 | 8- Better Merc voicelines - YankeeGolf@2925
+0 | Угадай, что будет, если я тебя найду, гад! | Guess what will happen if I find you, asshole!
+== fight_searching_enemy_search_8_2586 | human/killer_5/fight/searching_enemy/search_8 | 8- Better Merc voicelines - YankeeGolf@2586
+0 | Стоп, возможно, проблема. Ждите. | Wait, we may have a problem here. Stand by.
+== fight_searching_enemy_search_9_914 | human/killer_5/fight/searching_enemy/search_9 | 8- Better Merc voicelines - YankeeGolf@914
+0 | Кто там? | Someone there?
+== fight_threat_threat_close_1_1959 | human/killer_5/fight/threat/threat_close_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Цель приближается ко мне! | The target is approaching to my location!
+== fight_threat_threat_distant_1_1802 | human/killer_5/fight/threat/threat_distant_1 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Цель далеко! | The target is far in the distance!
+== fight_tolls_tolls_1_1959 | human/killer_5/fight/tolls/tolls_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Пора пополнить запасы. | I think I need a resupply.
+== fight_tolls_tolls_2_1567 | human/killer_5/fight/tolls/tolls_2 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | Чёрт, патроны почти кончились. | Shit, I'm almost out of ammo.
+== fight_tolls_tolls_3_3160 | human/killer_5/fight/tolls/tolls_3 | 8- Better Merc voicelines - YankeeGolf@3160
+0 | Надо где-то найти воды и еды. | Gotta go find some water and some food somewhere.
+== fight_tolls_tolls_4_2847 | human/killer_5/fight/tolls/tolls_4 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Хм. У меня нет таблеток от радиации? | Hmm. I don't have anti-RADS pills?
+== fight_tolls_tolls_5_3160 | human/killer_5/fight/tolls/tolls_5 | 8- Better Merc voicelines - YankeeGolf@3160
+0 | Есть у меня в рюкзаке чистый фильтр для противогаза? | Do I have a clean gas mask filter in my backpack?
+== fight_tolls_tolls_6_3082 | human/killer_5/fight/tolls/tolls_6 | 8- Better Merc voicelines - YankeeGolf@3082
+0 | Хорошо бы по дороге найти артефакт. | Would be cool if I find an artifact on my way.
+== help_wounded_kill_wounded_1_1149 | human/killer_5/help/wounded/kill_wounded_1 | 8- Better Merc voicelines - YankeeGolf@1149
+0 | Убийство подтверждаю. | Kill confirmed.
+== help_wounded_kill_wounded_2_757 | human/killer_5/help/wounded/kill_wounded_2 | 8- Better Merc voicelines - YankeeGolf@757
+0 | Он лёг. | He's down.
+== help_wounded_kill_wounded_3_679 | human/killer_5/help/wounded/kill_wounded_3 | 8- Better Merc voicelines - YankeeGolf@679
+0 | Он мёртв! | He's dead!
+== help_wounded_kill_wounded_4_2037 | human/killer_5/help/wounded/kill_wounded_4 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Цель поражена и устранена. | Target is down and eliminated.
+== help_wounded_kill_wounded_5_1306 | human/killer_5/help/wounded/kill_wounded_5 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Угроза нейтрализована! | Threat neutralized!
+== help_wounded_medkit_1_1084 | human/killer_5/help/wounded/medkit_1 | 8- Better Merc voicelines - YankeeGolf@1084
+0 | Держись, приятель, я с тобой. | Hang on, buddy, I got you.
+== help_wounded_medkit_2_1000 | human/killer_5/help/wounded/medkit_2 | 8- Better Merc voicelines - YankeeGolf@1000
+0 | Всё обойдётся, дружище. | You're gonna be okay, pal.
+== help_wounded_medkit_3_1374 | human/killer_5/help/wounded/medkit_3 | 8- Better Merc voicelines - YankeeGolf@1374
+0 | Держись, дружище, всё будет хорошо! | Hang in there pal, you're gonna be alright!
+== help_wounded_heavy_help_1_1315 | human/killer_5/help/wounded_heavy/help_1 | 8- Better Merc voicelines - YankeeGolf@1315
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_heavy_help_2_1202 | human/killer_5/help/wounded_heavy/help_2 | 8- Better Merc voicelines - YankeeGolf@1202
+0 | Скорее, я истекаю кровью! | Hurry up, I'm bleeding out!
+== help_wounded_heavy_help_3_1923 | human/killer_5/help/wounded_heavy/help_3 | 8- Better Merc voicelines - YankeeGolf@1923
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_heavy_help_4_1583 | human/killer_5/help/wounded_heavy/help_4 | 8- Better Merc voicelines - YankeeGolf@1583
+0 | Скорее! Я кровью истеку! | Hurry! I'm gonna bleed out!
+== help_wounded_thanx_thanx_1_1959 | human/killer_5/help/wounded_thanx/thanx_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Спасибо, мужик, за мной должок. | Thanks man, I owe you one.
+== help_wounded_thanx_thanx_2_1724 | human/killer_5/help/wounded_thanx/thanx_2 | 8- Better Merc voicelines - YankeeGolf@1724
+0 | Уф, спасибо, приятель. | Ugh, thanks buddy.
+== help_wounded_thanx_thanx_3_2586 | human/killer_5/help/wounded_thanx/thanx_3 | 8- Better Merc voicelines - YankeeGolf@2586
+0 | Уф, мужик. Дай возьму винтовку. | Ugh, man. Let me grab my rifle.
+== help_wounded_thanx_thanx_4_2586 | human/killer_5/help/wounded_thanx/thanx_4 | 8- Better Merc voicelines - YankeeGolf@2586
+0 | Уф, спасибо, друг. Мне полегчало. | Ugh, thanks, bud. I feel better now.
+== help_wounded_thanx_thanx_5_4440 | human/killer_5/help/wounded_thanx/thanx_5 | 8- Better Merc voicelines - YankeeGolf@4440
+0 | А, хм. Боль понемногу отпускает. Спасибо. | Ah, hmm. I feel my pain is slowly vanishing. Thanks.
+== help_wounded_thanx_thanx_6_1645 | human/killer_5/help/wounded_thanx/thanx_6 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Я снова на ногах! | I'm back on my feet!
+== help_wounded_thanx_thanx_7_2351 | human/killer_5/help/wounded_thanx/thanx_7 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Спасибо, что прикрыл мне спину. | You have my thanks for having my six.
+== reactions_joke_reaction_joke_1_992 | human/killer_5/reactions/joke/reaction_joke_1 | 8- Better Merc voicelines - YankeeGolf@992
+0 | Хорошая шутка, приятель. | Nice joke, buddy.
+== reactions_joke_reaction_joke_2_2351 | human/killer_5/reactions/joke/reaction_joke_2 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Смешно. Очень смешно. | Funny. Very funny.
+== reactions_joke_reaction_joke_3_2925 | human/killer_5/reactions/joke/reaction_joke_3 | 8- Better Merc voicelines - YankeeGolf@2925
+0 | Чувак, шутишь ты так же метко, как стреляешь. | Dude, your jokes are about as good as your aim in combat.
+== reactions_joke_reaction_joke_4_2272 | human/killer_5/reactions/joke/reaction_joke_4 | 8- Better Merc voicelines - YankeeGolf@2272
+0 | Наконец-то хорошая шутка! | Finally, a good joke!
+== reactions_joke_reaction_joke_5_5564 | human/killer_5/reactions/joke/reaction_joke_5 | 8- Better Merc voicelines - YankeeGolf@5564
+0 | ХА-ХА-ХА-ХА! Шучу. Шутка была дрянь. | HA HA HA HA HA HA! Just kidding. That was a really bad joke.
+== reactions_joke_reaction_joke_6_1880 | human/killer_5/reactions/joke/reaction_joke_6 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | А ты шутник, да? | You're kind of a jokester, right?
+== reactions_joke_reaction_joke_7_2272 | human/killer_5/reactions/joke/reaction_joke_7 | 8- Better Merc voicelines - YankeeGolf@2272
+0 | Кто-то сегодня клоуна на завтрак съел. | Someone had clown for breakfast today.
+== reactions_joke_reaction_joke_8_1645 | human/killer_5/reactions/joke/reaction_joke_8 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Ха! Умора! | Ha! Hilarious!
+== reactions_music_reaction_music_1_1306 | human/killer_5/reactions/music/reaction_music_1 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Хорошая музыка! | Good music!
+== reactions_music_reaction_music_2_2351 | human/killer_5/reactions/music/reaction_music_2 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Хорошая музыка! Замутим джем в Spotify? | Good music! Can we do a jam on Spotify?
+== reactions_music_reaction_music_3_3160 | human/killer_5/reactions/music/reaction_music_3 | 8- Better Merc voicelines - YankeeGolf@3160
+0 | Хорошие песни, парни. А давайте мою музыку послушаем? | Good songs, guys. How about we listen to my music?
+== reactions_music_reaction_music_4_1802 | human/killer_5/reactions/music/reaction_music_4 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Я эту песню уже слышал! | I've heard that song before!
+== reactions_music_reaction_music_5_1959 | human/killer_5/reactions/music/reaction_music_5 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Некоторые русские песни ничего так. | Some Russian songs are kinda cool.
+== reactions_music_reaction_music_6_1880 | human/killer_5/reactions/music/reaction_music_6 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | У этой колонки есть блютуз? | Does this speaker have a Bluetooth mode?
+== reactions_music_reaction_music_7_1149 | human/killer_5/reactions/music/reaction_music_7 | 8- Better Merc voicelines - YankeeGolf@1149
+0 | Эта мне нравится. | I like that one.
+== reactions_music_reaction_music_8_1959 | human/killer_5/reactions/music/reaction_music_8 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Аж ностальгия берёт от этой песни. | This song makes me nostalgic.
+== reactions_music_reaction_music_9_3552 | human/killer_5/reactions/music/reaction_music_9 | 8- Better Merc voicelines - YankeeGolf@3552
+0 | Хорошая музыка! Бодрит. Ну, вроде. | Nice music! It motivates me. Well, kind of.
+== reactions_story_laughter_1_3160 | human/killer_5/reactions/story/laughter_1 | 8- Better Merc voicelines - YankeeGolf@3160
+0 | Ха-ха-ха! Ох, мужик! Ха-ха-ха! | Ha ha ha ha! Oh man! Ha ha ha ha!
+== reactions_story_laughter_10_4675 | human/killer_5/reactions/story/laughter_10 | 8- Better Merc voicelines - YankeeGolf@4675
+0 | Ха-ха-ха! Ха-ха! Ох, мужик! Ха-ха! | Ha ha ha! Ha ha ha! Oh man! Ha ha ha!
+== reactions_story_laughter_2_3474 | human/killer_5/reactions/story/laughter_2 | 8- Better Merc voicelines - YankeeGolf@3474
+0 | Ого. | Oh, wow.
+== reactions_story_laughter_3_3395 | human/killer_5/reactions/story/laughter_3 | 8- Better Merc voicelines - YankeeGolf@3395
+0 | Ха-ха-ха! Ха-ха! Бесценно! Ха-ха! | Ha ha ha! Ha ha! That's priceless! Ha ha!
+== reactions_story_laughter_4_2847 | human/killer_5/reactions/story/laughter_4 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Ха-ха-ха-ха! Хм... | Ha ha ha ha ha ha ha! Hmm...
+== reactions_story_laughter_5_2847 | human/killer_5/reactions/story/laughter_5 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Ха, ха, ха, ха. | Ha, ha, ha, ha, ha, ha, ha.
+== reactions_story_laughter_6_3709 | human/killer_5/reactions/story/laughter_6 | 8- Better Merc voicelines - YankeeGolf@3709
+0 | Хе-хе-хе, кхе-кхе | Hehehehehehehehe Cough Cough Cough
+== reactions_story_laughter_7_2847 | human/killer_5/reactions/story/laughter_7 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Хе-хе-хе, кхе-кхе | Hehehehehehehehe Cough Cough
+== reactions_story_laughter_8_1227 | human/killer_5/reactions/story/laughter_8 | 8- Better Merc voicelines - YankeeGolf@1227
+0 | Ха-ха-ха! | Ha ha ha ha!
+== reactions_story_laughter_9_2194 | human/killer_5/reactions/story/laughter_9 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Хе, хе, хе. | Heh, heh, heh, heh.
+== states_idle_idle_1_2847 | human/killer_5/states/idle/idle_1 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Хм... «Монолит», дерутся они люто. | Hmm... Monolith, they're fierce fighters.
+== states_idle_idle_10_1959 | human/killer_5/states/idle/idle_10 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Эй, кто-нибудь знает, как попасть в Припять? | Hey, does anyone know where I can get to Pripyat?
+== states_idle_idle_11_2768 | human/killer_5/states/idle/idle_11 | 8- Better Merc voicelines - YankeeGolf@2768
+0 | Ищу хороший контракт. Кому надо? | I'm looking for a good contract. Anyone interested?
+== states_idle_idle_12_5146 | human/killer_5/states/idle/idle_12 | 8- Better Merc voicelines - YankeeGolf@5146
+0 | Нет у меня рублей на ту новую пушку у Душмана. Эх. | I don't have any rubles to buy the new gun that Dushman has. Man.
+== states_idle_idle_13_11807 | human/killer_5/states/idle/idle_13 | 8- Better Merc voicelines - YankeeGolf@11807
+0 | Ну почему так хрен найдёшь новые запчасти к оружию? | Okay, why is it so fucking hard to find new weapon parts?
+3.76 | Я везде ищу! | I'm searching anywhere!
+5.02 | Кучу народу положил! | I killed tons of dudes!
+6.6 | «Долг», «Монолит», сталкеры! | Duty, Monolith, Stalkers!
+8.5 | И всё сломанное! | And everything was broken!
+9.96 | Они что, за стволами не следят? | Don't they take care of their weapons or what?
+== states_idle_idle_2_2586 | human/killer_5/states/idle/idle_2 | 8- Better Merc voicelines - YankeeGolf@2586
+0 | Зачем «Теневая компания» лезет в Зону? | Why is the Shadow Company getting involved in the Zone?
+== states_idle_idle_3_2037 | human/killer_5/states/idle/idle_3 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Надо глянуть, есть ли у Душмана что новое. | I gotta check if Dushman has new stuff.
+== states_idle_idle_4_6765 | human/killer_5/states/idle/idle_4 | 8- Better Merc voicelines - YankeeGolf@6765
+0 | Надо купить новую бронеплиту, патронов, еды и, пожалуй, гранат. | I gotta buy a new ballistic plate, some ammo, food, and probably some nades.
+== states_idle_idle_5_4519 | human/killer_5/states/idle/idle_5 | 8- Better Merc voicelines - YankeeGolf@4519
+0 | Интересно. Что там за история со Стрелоком? Кто он вообще? | I'm curious. What's the story behind Strelok again? Who is this guy?
+== states_idle_idle_6_2429 | human/killer_5/states/idle/idle_6 | 8- Better Merc voicelines - YankeeGolf@2429
+0 | Кто-нибудь знает, где достать инструменты? | Does anyone know where I can find tools?
+== states_idle_idle_7_4048 | human/killer_5/states/idle/idle_7 | 8- Better Merc voicelines - YankeeGolf@4048
+0 | Ищу смазку. Для ствола, ясное дело. | I'm looking for some grease. Well, for my gun, obviously.
+== states_idle_idle_8_4911 | human/killer_5/states/idle/idle_8 | 8- Better Merc voicelines - YankeeGolf@4911
+0 | Вот бы инструменты, чтоб самому патроны крутить. | Damn, I wish I could have the tools to make my own ammo.
+3 | У «Голландца» цены заоблачные. | Dutchman prices are way too high.
+== states_idle_idle_9_5407 | human/killer_5/states/idle/idle_9 | 8- Better Merc voicelines - YankeeGolf@5407
+0 | Ну почему «Голландец» так дерёт? | Why on earth does Dutchman set prices so high?
+2.9 | Что с ним не так? | What's wrong with this guy?
+4.24 | Вот жадюга! | He's so greedy!
+== states_loot_loot_bad_1_1802 | human/killer_5/states/loot/loot_bad_1 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Попытаю счастья в другой раз. | I'll try my luck another day.
+== states_loot_loot_bad_2_1306 | human/killer_5/states/loot/loot_bad_2 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Сплошной мусор. | Just garbage.
+== states_loot_loot_bad_3_1567 | human/killer_5/states/loot/loot_bad_3 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | В основном хлам. | Junk, mostly.
+== states_loot_loot_begin_1_1645 | human/killer_5/states/loot/loot_begin_1 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Посмотрим, что у него в рюкзаке. | Let's see what's in his backpack.
+== states_loot_loot_begin_2_1802 | human/killer_5/states/loot/loot_begin_2 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Проверим, что он тащил. | Let's check what he was carrying.
+== states_loot_loot_begin_3_2925 | human/killer_5/states/loot/loot_begin_3 | 8- Better Merc voicelines - YankeeGolf@2925
+0 | Хе, выживает сильнейший, приятель. | Heh, only the strongest survive, pal.
+== states_loot_loot_good_1_1959 | human/killer_5/states/loot/loot_good_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | О да! Куш! | Hell yeah! Jackpot!
+== states_loot_loot_good_2_1645 | human/killer_5/states/loot/loot_good_2 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Похоже, мне сегодня везёт! | I guess it's my lucky day!
+== states_loot_loot_good_3_2351 | human/killer_5/states/loot/loot_good_3 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Ого, не знал, что у меня сегодня день рождения. | Wow, didn't know it was my birthday today.
+== states_meet_meet_hello_1_1071 | human/killer_5/states/meet/meet_hello_1 | 8- Better Merc voicelines - YankeeGolf@1071
+0 | Эй, привет, приятель! | Hey there, pal!
+== states_meet_meet_hide_weapon_1_1802 | human/killer_5/states/meet/meet_hide_weapon_1 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Да ладно, чувак, убери ствол! | Come on dude, put that gun away!
+== states_meet_meet_hide_weapon_2_2925 | human/killer_5/states/meet/meet_hide_weapon_2 | 8- Better Merc voicelines - YankeeGolf@2925
+0 | Когда в меня целятся, я нервничаю. | Having your weapon pointed at me makes me nervous.
+== states_meet_meet_hide_weapon_3_1802 | human/killer_5/states/meet/meet_hide_weapon_3 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Опусти ствол, ладно, сынок? | Lower your gun, will you, son?
+== states_meet_meet_use_no_talk_leader_1_2690 | human/killer_5/states/meet/meet_use_no_talk_leader_1 | 8- Better Merc voicelines - YankeeGolf@2690
+0 | Командир отряда вон там, если хочешь с ним поговорить. | The squad leader is right there in case you want to talk to him.
+== states_meet_meet_use_no_talk_leader_2_3082 | human/killer_5/states/meet/meet_use_no_talk_leader_2 | 8- Better Merc voicelines - YankeeGolf@3082
+0 | Тебе, наверное, нужен командир отряда, а не я, приятель. | You're probably looking for the squad leader, not me, pal.
+== states_panic_human_panic_human_1_1959 | human/killer_5/states/panic_human/panic_human_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Ну, парни, пора пошуметь! | Alright guys, time to get loud!
+== states_panic_human_panic_human_2_2194 | human/killer_5/states/panic_human/panic_human_2 | 8- Better Merc voicelines - YankeeGolf@2194
+0 | Так, господа, помните подготовку. | All right, gentlemen, remember training.
+== states_panic_monster_panic_monster_1_1802 | human/killer_5/states/panic_monster/panic_monster_1 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Ну, мужики, разберёмся! | Alright men, let's handle this!
+== states_panic_monster_panic_monster_2_1802 | human/killer_5/states/panic_monster/panic_monster_2 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Опять эти чернобыльские уроды! | One of those Chernobyl freaks again!
+== states_trade_buy_1_2586 | human/killer_5/states/trade/buy_1 | 8- Better Merc voicelines - YankeeGolf@2586
+0 | Надо пополнить запасы еды. | I must restock my food supply.
+== states_trade_buy_2_1802 | human/killer_5/states/trade/buy_2 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Новая оптика не помешала бы. | Some new optics would be nice.
+== states_trade_buy_3_4127 | human/killer_5/states/trade/buy_3 | 8- Better Merc voicelines - YankeeGolf@4127
+0 | Хочу те новые ночники, про которые Душман и ботаны всё твердят. | I want those new NVGs dushmen and nerds kept talking about.
+== states_trade_buy_4_4675 | human/killer_5/states/trade/buy_4 | 8- Better Merc voicelines - YankeeGolf@4675
+0 | Куплю, пожалуй, новые магазины к следующему контракту. Патронов понадобится больше. | I think I'll buy new mags for my next contract. It will probably require more ammo.
+== states_trade_buy_5_7157 | human/killer_5/states/trade/buy_5 | 8- Better Merc voicelines - YankeeGolf@7157
+0 | Хм. Ну, вроде всё есть. | Hmm. Well, I guess I have everything.
+2.64 | Ой! Чуть не забыл. Надо зайти к Доку и купить лекарств в аптечку. | Oops! I've almost forgotten. I need to see Doc and buy him meds to resupply my IFAC.
+== states_trade_buy_6_2847 | human/killer_5/states/trade/buy_6 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Новый приклад для моей AR-15 был бы кстати. | A new stock would be great for my AR-15.
+== states_trade_buy_7_4048 | human/killer_5/states/trade/buy_7 | 8- Better Merc voicelines - YankeeGolf@4048
+0 | А чёрт, опять по новой. На этот раз надо купить смазку. | Ah shit, here we go again. Gotta buy some lubricant this time.
+== states_trade_sell_1_1959 | human/killer_5/states/trade/sell_1 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Продаю всякое. | I'm selling every kind of stuff.
+== states_trade_sell_2_5799 | human/killer_5/states/trade/sell_2 | 8- Better Merc voicelines - YankeeGolf@5799
+0 | Продаю кое-какой... хлам. | I'm selling some... junk.
+2.1 | Ну, люди зовут это хламом. | Well, people call this junk.
+3.84 | А я зову это способом заработать. | I call this a way of making money.
+== states_trade_sell_3_1071 | human/killer_5/states/trade/sell_3 | 8- Better Merc voicelines - YankeeGolf@1071
+0 | Эй, глянь-ка. | Hey, check this out.
+== talk_intros_intro_joke_1_1488 | human/killer_5/talk/intros/intro_joke_1 | 8- Better Merc voicelines - YankeeGolf@1488
+0 | Эй, парни, слушайте! | Hey guys, listen up!
+== talk_intros_intro_joke_2_1880 | human/killer_5/talk/intros/intro_joke_2 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Ладно, ладно, есть анекдот. | Alright, alright, I got this joke.
+== talk_intros_intro_joke_3_1645 | human/killer_5/talk/intros/intro_joke_3 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Ладно, ладно, сейчас расскажу. | Alright, alright, let me tell ya.
+== talk_intros_intro_joke_4_1071 | human/killer_5/talk/intros/intro_joke_4 | 8- Better Merc voicelines - YankeeGolf@1071
+0 | Хотите анекдот? | Want to hear a joke?
+== talk_intros_intro_joke_5_1802 | human/killer_5/talk/intros/intro_joke_5 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Ну, приятель, эта тебе понравится! | Alright pal, you're gonna like this one!
+== talk_intros_intro_music_1_1645 | human/killer_5/talk/intros/intro_music_1 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Не против, если включу музыку? | Mind if I play some music?
+== talk_intros_intro_music_2_1880 | human/killer_5/talk/intros/intro_music_2 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Так, время музыки! | Alright, time for some music!
+== talk_intros_intro_music_3_1959 | human/killer_5/talk/intros/intro_music_3 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Так, включаю музыку. | Alright, rollin' some music.
+== talk_intros_intro_music_4_1567 | human/killer_5/talk/intros/intro_music_4 | 8- Better Merc voicelines - YankeeGolf@1567
+0 | Тут нужна музычка. | This calls for a little music.
+== talk_intros_intro_music_5_2351 | human/killer_5/talk/intros/intro_music_5 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Так, создадим настроение. | Alright, let's set the mood.
+== talk_intros_intro_music_6_1724 | human/killer_5/talk/intros/intro_music_6 | 8- Better Merc voicelines - YankeeGolf@1724
+0 | Врубаем музыку! | Let's get some tunes going!
+== talk_intros_intro_music_7_1306 | human/killer_5/talk/intros/intro_music_7 | 8- Better Merc voicelines - YankeeGolf@1306
+0 | Давай музыку. | Let's hit some music.
+== talk_jokes_joke_1_9560 | human/killer_5/talk/jokes/joke_1 | 8- Better Merc voicelines - YankeeGolf@9560
+0 | Почему из нацистов на пенсии выходят хорошие ветеринары? | Why do retired nazis make good animal doctors?
+4.8 | Потому что все они ветер-арийцы. | Because they're all veteran Aryans.
+== talk_jokes_joke_2_7810 | human/killer_5/talk/jokes/joke_2 | 8- Better Merc voicelines - YankeeGolf@7810
+0 | Почему русские не смеются над шутками «тук-тук»? | Why don't Russians laugh at knock-knock jokes?
+3.7 | Потому что думают, что за дверью Сталин. | Because they think Stalin's at the door.
+== talk_jokes_joke_3_8280 | human/killer_5/talk/jokes/joke_3 | 8- Better Merc voicelines - YankeeGolf@8280
+0 | Почему русский фермер принёс лестницу на водочный завод? | Why did the Russian farmer bring a ladder to the vodka distillery?
+4.24 | Потому что слышал, что там высокие градусы! | Because he heard the spirits were high!
+6.76 | Ха-ха-ха-ха-ха-ха! | Ha ha ha ha ha ha!
+== talk_jokes_joke_4_31007 | human/killer_5/talk/jokes/joke_4 | 8- Better Merc voicelines - YankeeGolf@31007
+0 | Заблудился бандит в Зоне, оголодал, оборвался. | A bandit got lost in the zone, starved, ragged.
+3.82 | Бредёт, куда глаза глядят, и орёт: | He's stumbling wherever his eyes lead him and yelling,
+6.5 | помогите кто-нибудь! Помогите по-настоящему! | Help me somebody! Help me for real!
+9.18 | И тут из-за дерева выходит пара сталкеров. | And then from behind a tree, a pair of stalkers come out.
+12.08 | Эй, чего орёшь? | Hey, why are you yelling?
+13.7 | Он к ним бежит. | He runs to them.
+14.78 | Ой, пацаны, выручайте! Пацаны! | Oh guys, help me out please! Guys!
+17.56 | А они ему ствол автомата в грудь. | But they just press the barrel of an assault rifle into his chest.
+20.92 | Стоят, смотрят, удивляются. | Stand there, stare, surprised.
+23.34 | Ха, глянь-ка. | Huh, look at that.
+24.64 | Тут вдруг сразу: | Here, all of a sudden it's,
+26.1 | пацаны, помогите! | Guys, please help me!
+27.48 | А на Свалке мы все козлы да пидоры, а? | But back at the garbage, we're all bastards and fags, huh?
+== talk_jokes_joke_5_12434 | human/killer_5/talk/jokes/joke_5 | 8- Better Merc voicelines - YankeeGolf@12434
+0 | Встречаются два сталкера, и один говорит: | Two stalkers run into each other, and one goes,
+2.68 | заходил я на днях в «Долг». | I stopped by duty the other day.
+4.34 | Ну? | Yeah?
+4.92 | И? | And?
+5.5 | И теперь я весь в долгах. | And now, I'm full of duty.
+7.56 | Потом зашёл в «Свободу». | Then I visited freedom.
+9.2 | И? | And?
+9.74 | И теперь я свободен! | And now, I'm free!
+== talk_jokes_joke_6_9325 | human/killer_5/talk/jokes/joke_6 | 8- Better Merc voicelines - YankeeGolf@9325
+0 | Стоят две коровы в поле. | Two cows were standing in a field.
+1.98 | Слыхала, коровье бешенство ходит? | Have you heard that mad cow disease is going around?
+4.24 | спрашивает первая. | Asked the first.
+5.22 | Ага. | Yeah.
+5.8 | отвечает вторая. | The other cow replied.
+7 | Хорошо, что я пингвин. | Makes me glad I'm a penguin.
+== talk_jokes_joke_7_6034 | human/killer_5/talk/jokes/joke_7 | 8- Better Merc voicelines - YankeeGolf@6034
+0 | Как назвать солдата, который забыл рюкзак? Рядовой без ничего личного. | What do you call a soldier who forgets his backpack? Private belongings.

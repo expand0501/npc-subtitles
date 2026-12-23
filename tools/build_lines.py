@@ -36,7 +36,9 @@ def load():
                 ids.add(rid)
                 path = "characters_voice/" + path
                 recs.append({"id": rid, "path": path.lower().replace("/", "\\"), "lines": [],
-                             "len": ogg_ms(os.path.join(ORIGINS[origin], path + ".ogg"))})
+                             # <origin>@<ms>: a voice mod's recording, length stored so the build needs no installed mod
+                             "len": int(origin.rsplit("@", 1)[1]) if "@" in origin else
+                             ogg_ms(os.path.join(ORIGINS[origin], path + ".ogg"))})
                 continue
             start, ru, en = [x.strip() for x in line.split(" | ")]
             ms = int(round(float(start) * 1000))

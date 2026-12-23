@@ -1,13 +1,14 @@
-NPC Subtitles 0.2.0 by Expand (prototype)
+NPC Subtitles 0.3.0 by Expand (prototype)
 
 Shows what NPCs say as text above their heads, in English or Russian.
 This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,
 Clear Sky, ecologists, Sin, Monolith, zombies, women, the campfire storytellers and the build_1, 3 sets. They have
 text for the spoken lines (combat, talk, greetings, idle talk, jokes, stories); stalker_1 also for the jokes of
 Campfire Expanded (Ukrainian ones are shown in translation). Screams, coughs, laughter and music have no text.
-Mercenaries: GAMMA's voice mods ("G.A.M.M.A. Better Mercs Voices", "Better Merc voicelines - YankeeGolf") replace
-most of their recordings, and there are no texts for the new ones yet, so in GAMMA mercenaries rarely get a subtitle.
-Other voice mods can do the same for other factions.
+Voice mods: there are also texts for most recordings that GAMMA's voice mods add or replace, among them the
+mercenary voices ("G.A.M.M.A. Better Mercs Voices", "Better Merc voicelines - YankeeGolf"), and for the voices of
+Dux's character kit. These texts come from speech-to-text and nobody has checked them by ear, so expect mistakes.
+Voice mods not covered here change recordings, and those lines then have no subtitle.
 Many lines contain strong language, most of all the bandits'.
 A line appears only when the NPC is visible and close enough. Once shown, it stays until it ends, also if the NPC
 goes behind a wall or walks away; the next line waits until you can see the NPC again. A nearer speaker does not

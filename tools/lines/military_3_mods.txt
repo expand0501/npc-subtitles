@@ -1,0 +1,136 @@
+# NPC Subtitles source text: voice set military_3, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_12_8504 | human/military_3/help/wounded_heavy/help_12 | DeathRattleExpanded4@8504
+0 | А-а-а! Я ранен! Вперёд! В атаку! | Aah! I'm hit! Forward! Attack!
+== help_wounded_heavy_help_13_14448 | human/military_3/help/wounded_heavy/help_13 | DeathRattleExpanded4@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.
+== help_wounded_heavy_help_14_15597 | human/military_3/help/wounded_heavy/help_14 | DeathRattleExpanded4@15597
+0 | Мама, больно как. Мамочка, за что? | Mum, it hurts so much. Mummy, what for?
+== help_wounded_heavy_help_5_15597 | human/military_3/help/wounded_heavy/help_5 | 4- Injury Audio Extended - DesmanMetzger@15597
+0 | Мама, больно как. Мамочка, за что? | Mum, it hurts so much. Mummy, what for?
+== help_wounded_heavy_help_6_14448 | human/military_3/help/wounded_heavy/help_6 | 4- Injury Audio Extended - DesmanMetzger@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.
+== help_wounded_heavy_help_7_6745 | human/military_3/help/wounded_heavy/help_7 | DeathRattleExpanded4@6745
+0 | А-а-а! Помогите! Меня ранило! А-а-а! Больно-то как! | Aah! Help! I'm hit! Aah! It hurts so bad!
+== help_wounded_heavy_help_8_5489 | human/military_3/help/wounded_heavy/help_8 | DeathRattleExpanded4@5489
+0 | Товарищи, помогите! | Comrades, help!
+== help_wounded_heavy_help_9_5441 | human/military_3/help/wounded_heavy/help_9 | DeathRattleExpanded4@5441
+0 | Я ранен! Ничего, продержусь. | I'm hit! It's fine, I'll hold on.
+== talk_campfire_expanded_ua_intro_joke_1_3716 | human/military_3/talk/campfire_expanded_ua/intro_joke_1 | ce@3716
+0 | У нас во взводе один был, так он как отмочит, ну, например. | There was this guy in our platoon, he'd come out with stuff, for instance.
+== talk_campfire_expanded_ua_intro_joke_2_1483 | human/military_3/talk/campfire_expanded_ua/intro_joke_2 | ce@1483
+0 | Короче, анекдот гражданский. | So, a civilian joke.
+== talk_campfire_expanded_ua_intro_joke_3_1496 | human/military_3/talk/campfire_expanded_ua/intro_joke_3 | ce@1496
+0 | Значит, слушайте. | So, listen.
+== talk_campfire_expanded_ua_intro_joke_4_684 | human/military_3/talk/campfire_expanded_ua/intro_joke_4 | ce@684
+0 | Вот же так. | That's how it is.
+== talk_campfire_expanded_ua_intro_joke_5_1509 | human/military_3/talk/campfire_expanded_ua/intro_joke_5 | ce@1509
+0 | А ещё мне как-то рассказали. | And here's another one I was told.
+== talk_campfire_expanded_ua_joke_1_21620 | human/military_3/talk/campfire_expanded_ua/joke_1 | ce@21620
+0 | В военном городке к генералу приходит жена капитана. | At a military base a captain's wife comes to the general.
+3.7 | Товарищ генерал, я нашла у мужа в кармане лифчик. | Comrade general, I found a bra in my husband's pocket.
+6.92 | Как быть? | What should I do?
+8.28 | Давайте, говорит генерал, я сам разберусь. | Give it here, says the general, I'll sort it out myself.
+10.62 | Ну и забыл. | And he forgets about it.
+11.94 | А вечером, когда он вернулся домой, лифчик в кармане находит жена. | In the evening, when he gets home, his wife finds the bra in his pocket.
+16.4 | О, говорит, Люба, ну ты шутник. | Oh, says Lyuba, you joker.
+18.96 | Никак не могла вспомнить, где я его оставила. | I just couldn't remember where I'd left it.
+== talk_campfire_expanded_ua_joke_2_17872 | human/military_3/talk/campfire_expanded_ua/joke_2 | ce@17872
+0 | Как-то двое рядовых решили подколоть прапора. | Two privates once decided to trick a warrant officer.
+3.14 | Товарищ прапорщик, а скажите, что тяжелее, кило ваты или кило железа? | Comrade warrant officer, which is heavier, a kilo of cotton or a kilo of iron?
+8.1 | Ну, кило железа. | A kilo of iron.
+9.58 | Ха-ха, а вот и неправда. | Ha-ha, wrong.
+11.46 | Они одинаково весят. | They weigh the same.
+13.08 | А вот я сейчас вам дам по голове сначала кило ваты, а потом кило железа, а там посмотрим. | Now I'll whack you on the head first with a kilo of cotton, then with a kilo of iron, and we'll see.
+== talk_campfire_expanded_ua_joke_3_28833 | human/military_3/talk/campfire_expanded_ua/joke_3 | ce@28833
+0 | Приезжает как-то на Кордон на блокпост генерал. | A general comes to a checkpoint at the Cordon.
+2.66 | И спрашивает одного из солдат. | And asks one of the soldiers.
+4.06 | Ну, сынок, как служба? | Well, son, how's the service?
+6.38 | Да ничего, товарищ генерал, привыкаю. | Fine, comrade general, getting used to it.
+8.76 | Помни, сокол, ты же теперь защищаешь людей и родную землю от Зоны. | Remember, lad, you're now protecting people and your homeland from the Zone.
+13.56 | Как сюда попал? | How did you end up here?
+14.84 | Наверное, по собственному желанию? | Volunteered, I suppose?
+16.56 | Да, я согласен, что людей от Зоны надо беречь. | Well, I agree people need protecting from the Zone.
+19.24 | Ну, генерал улыбается. | The general smiles.
+20.98 | Вот какие, значит, сознательные у него солдаты. | Such conscientious soldiers he has.
+23.44 | А тот дальше продолжает. | And the lad goes on.
+24.22 | Я и в военкомате сто раз говорил. | I told them a hundred times at the draft office.
+26.54 | Я же нормальный человек, нечего мне в Зоне делать. | I'm a normal person, I've got no business in the Zone.
+== talk_campfire_expanded_ua_joke_4_19344 | human/military_3/talk/campfire_expanded_ua/joke_4 | ce@19344
+0 | Прапор проходит медкомиссию. | A warrant officer is at his medical.
+1.78 | Врач-окулист ему и говорит: | The eye doctor tells him:
+3.16 | левый глаз закройте. | cover your left eye.
+4.34 | Какие буквы видите? | What letters do you see?
+5.4 | Прапор молчит. | The man says nothing.
+6.74 | Он ему снова: | The doctor again:
+7.66 | левый глаз, говорю, закройте. | cover your left eye, I said.
+9.26 | Какие буквы? | What letters?
+10.22 | Прапор молчит. | The man says nothing.
+11.78 | Доктор не врубается. | The doctor doesn't get it.
+13.02 | Вы что, вообще слепой? | Are you completely blind?
+14.48 | Нет, доктор, не слепой. | No, doc, I'm not blind.
+16.18 | Вот эти вот вижу чётко, | I can see these ones clearly,
+17.56 | только забыл, как называются. | I just forgot what they're called.
+== talk_campfire_expanded_ua_joke_5_17595 | human/military_3/talk/campfire_expanded_ua/joke_5 | ce@17595
+0 | Муштрует, значит, командир блокпоста рядового по уставу караульной службы. | A checkpoint commander is drilling a private on guard duty rules.
+4.24 | Слушай сюда, Петренко. | Listen here, Petrenko.
+6.02 | Стоишь ты, значит, на посту ночью. | You're standing guard at night.
+8.24 | Вдруг видишь, к тебе что-то тёмное подползает. | Suddenly you see something dark crawling towards you.
+11.6 | Ну, твои действия? | So, what do you do?
+13.24 | Да это же я. | But it's me.
+15.18 | Вас, товарищ командир, домой отнесу. | I carry you home, comrade commander.
+== talk_campfire_expanded_ua_joke_6_8976 | human/military_3/talk/campfire_expanded_ua/joke_6 | ce@8976
+0 | Генерал говорит солдату: я так вижу, рядовой, ты что-то уж очень умный. | A general tells a soldier: I see you're getting awfully clever, private.
+5.44 | А тот: кто, я? Генерал: ну не я же. | He goes: who, me? The general: well, not me.
+== talk_campfire_expanded_ua_joke_7_14975 | human/military_3/talk/campfire_expanded_ua/joke_7 | ce@14975
+0 | Приехал, значит, новый полковник в часть. | So a new colonel arrives at a unit.
+1.8 | То да сё, перекур. | This and that, smoke break.
+3.12 | Он с офицерами в курилку. | He goes to the smoking area with the officers.
+4.7 | Ну и там анекдот рассказал. | And tells a joke there.
+6.34 | Все смеются, а один лейтенант нет. | Everyone laughs except one lieutenant.
+9.2 | Слушайте, лейтенант, всем смешно, а вам нет? | Say, lieutenant, everyone finds it funny but you?
+12.44 | А я не из вашей части, товарищ полковник. | I'm not from your unit, comrade colonel.
+== talk_campfire_expanded_ua_joke_8_22299 | human/military_3/talk/campfire_expanded_ua/joke_8 | ce@22299
+0 | Салага в каптёрке жалуется: товарищ прапорщик, а чего мне фигню какую-то выдали? Штаны до колен, рубаха болтается, рукава короткие, берцы с ног слетают. Я тут в зеркало глянул, страшно стало. А прапор ему: всё как надо, солдат, всё как положено. Запомни, мы должны вселять во врага что? Правильно! Страх! | A rookie complains in the storeroom: comrade warrant officer, why did I get this junk? Trousers to the knees, shirt flapping, sleeves short, boots falling off. I looked in the mirror and got scared. And the officer says: all as it should be, soldier. Remember, we must strike what into the enemy? Right! Fear!
+== talk_campfire_expanded_ua_joke_9_20714 | human/military_3/talk/campfire_expanded_ua/joke_9 | ce@20714
+0 | Пришёл какой-то вертолётчик на медкомиссию. | A helicopter pilot came in for his medical.
+2.22 | Ну, раздели его, осмотрели, | They stripped him and looked him over,
+3.64 | потом начали расспрашивать, | then started asking questions,
+4.94 | а он отвечает. | and he answers.
+6.38 | Рост? 190. Вес? 102. | Height? 190. Weight? 102.
+9.28 | Спирометрия? А что это за фигня? | Spirometry? What the hell is that?
+11.64 | Ну, сколько выдуваешь? | Well, how much do you blow?
+13.1 | Да литра два. | About two litres.
+14.7 | Странно, что-то маловато. | Strange, that's a bit low.
+16.26 | Да и в карте написано: четыре. | And your card says four.
+17.92 | Так это четыре, может, после ста грамм? | Well, maybe it's four after a hundred grams?
+== talk_jokes_joke_1_30505 | human/military_3/talk/jokes/joke_1 | ce@30505
+0 | Заблудился сталкер, идёт по лесу, значит, и кричит. | A stalker got lost, walks through the woods and shouts.
+2.92 | Люди! Ау! Эй, кто-нибудь! | Hello! Anyone! Hey!
+6.96 | Вдруг его шлёп сзади по плечу кто-то. | Suddenly someone taps his shoulder.
+9.48 | Он, значит, оборачивается, а там здоровенная такая страхолюдная тварюга. | He turns round and there's a huge, hideous beast.
+14.58 | И говорит ему печально. | It says sadly.
+15.86 | Ты чего тут разорался, а? | What are you yelling about?
+19.24 | Сталкер. | Stalker.
+19.98 | Так я это, ну того, заблудился я. | Well, I, um, got lost.
+23.16 | Думаю, может, кто-нибудь услышит, вот и кричу. | I thought maybe someone would hear, so I'm shouting.
+26.38 | Тварюга вздыхает. | The beast sighs.
+27.64 | Ну, я услышала. | Well, I heard.
+29.1 | А смысл? | So what's the point?
+== talk_jokes_joke_2_18547 | human/military_3/talk/jokes/joke_2 | ce@18547
+0 | Столкнулись, значит, в Зоне как-то две "Нивы". | So two Nivas crashed in the Zone once.
+2.74 | Из одной четверо сталкеров выскочили, из другой не меньше. | Four stalkers jumped out of one, no fewer out of the other.
+6.1 | Ну, слово за слово, мордобой пошёл. | One word led to another, fists flew.
+8.46 | Потом пальба началась. | Then the shooting started.
+10.46 | А в кустах у дороги сидит контролер и радуется. | And a controller sits in the roadside bushes, delighted.
+14.12 | Хе-хе, да, не пропал денёк зря. | Heh, the day wasn't wasted.
+16.7 | Сейчас дружбанов на шашлык соберу. | Time to call my pals over for shashlik.
+== talk_jokes_joke_3_17504 | human/military_3/talk/jokes/joke_3 | ce@17504
+0 | Пробует, значит, контролер слепого пса научить на задних лапах стоять. | So a controller is trying to teach a blind dog to stand on its hind legs.
+3.44 | Пробует, пробует, а зомби ему и говорит. | He tries and tries, and a zombie says.
+6.26 | Да брось ты это дело. | Give it up.
+8.18 | Он ведь сейчас не слушается тебя нифига. | It's not listening to you at all now.
+10.54 | И потом не послушается. | And it won't later either.
+12.5 | А контролер ему. | And the controller says.
+13.92 | Забыл, сталкер, как ты сам вначале выёживался? | Forgot how you played up at first, stalker?

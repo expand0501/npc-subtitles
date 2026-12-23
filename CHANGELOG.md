@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+
+- Subtitles for most recordings that voice mods add or replace: GAMMA's mercenary voice mods (Better Mercs Voices,
+  YankeeGolf) and Dux's character kit voices among them. 2973 more recordings, 11193 in total.
+- These texts are speech-to-text, corrected from context; nobody has checked them by ear.
+
 ## 0.2.0
 
 - Fixed: the usual fight shouts (backup, detour, attack) had no subtitle.
@@ -8,6 +14,7 @@
   started. The text now waits for the voice.
 - Fixed: a nearer speaker could cut off a subtitle already on screen.
 - Readmes: GAMMA's mercenary voice mods, and no subtitles through a scope or binoculars.
+- Autotest 2026-12-24: the fixes work in game (`docs/history.md`).
 - Mercenary, military and Duty voices: `killer_1` (135), `killer_3` (159), `military_1` (236), `military_3` (242), `dolg_1` (365), `dolg_3` (389).
   In total 4278 recordings.
 - Freedom, Clear Sky and ecologist voices: `freedom_1` (411), `freedom_3` (411), `csky_1` (373), `csky_3` (373), `ecolog_1` (352),

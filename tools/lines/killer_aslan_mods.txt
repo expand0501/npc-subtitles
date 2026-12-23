@@ -1,0 +1,22 @@
+# NPC Subtitles source text: voice set killer_aslan, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== states_meet_meet_hello_1_5720 | human/killer_aslan/states/meet/meet_hello_1 | 8- Better Merc voicelines - YankeeGolf@5720
+0 | Я тут местный бармен, но все зовут меня Аслан. | I'm the local barman here, but everybody calls me Aslan.
+3.02 | В основном торгую консервами. | I mostly sell canned food.
+4.54 | Не стесняйся, осматривайся. | Feel free to look around.
+== states_meet_meet_hello_2_7706 | human/killer_aslan/states/meet/meet_hello_2 | 8- Better Merc voicelines - YankeeGolf@7706
+0 | Продаю сухпайки: американские, русские, украинские. | I sell MREs, Russian combat rations, Ukrainian rations.
+3.92 | И выпивку, если захочешь устроить гулянку в Зоне или на базе. | I also sell alcohol if you want to throw a party in the zone or back at base.
+== states_meet_meet_hello_3_4362 | human/killer_aslan/states/meet/meet_hello_3 | 8- Better Merc voicelines - YankeeGolf@4362
+0 | Еда, питьё, сигареты — всё, чтоб в брюхе было сыто, а лёгкие довольны. | Food, drinks, cigarettes, whatever keeps your belly full and your lungs happy.
+== states_meet_meet_hello_4_4519 | human/killer_aslan/states/meet/meet_hello_4 | 8- Better Merc voicelines - YankeeGolf@4519
+0 | Что-то нужно? Спрашивай! Я ещё шевроны собираю, есть — сменяемся! | Need something? Just ask! I collect patches too, so if you've got any, we can trade!
+== states_meet_meet_stop_1_1645 | human/killer_aslan/states/meet/meet_stop_1 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | До встречи, брат! | Until next time, brother!
+== states_meet_meet_stop_2_1410 | human/killer_aslan/states/meet/meet_stop_2 | 8- Better Merc voicelines - YankeeGolf@1410
+0 | Не подохни там! | Don't die out there!
+== states_meet_meet_stop_3_1488 | human/killer_aslan/states/meet/meet_stop_3 | 8- Better Merc voicelines - YankeeGolf@1488
+0 | Постарайся ничего не сломать. | Try not to break anything.
+== states_meet_meet_stop_4_1724 | human/killer_aslan/states/meet/meet_stop_4 | 8- Better Merc voicelines - YankeeGolf@1724
+0 | Сделаю вид, что не видел тебя. | I'll pretend I didn't see you.

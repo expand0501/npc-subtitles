@@ -1,0 +1,40 @@
+# NPC Subtitles source text: voice set military_2, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== talk_intros_intro_joke_1_3960 | human/military_2/talk/intros/intro_joke_1 | ce@3960
+0 | У нас во взводе один был, так тот как отмочит. Вот, например. | There was this guy in our platoon, he'd come out with stuff. For instance.
+== talk_intros_intro_joke_2_1679 | human/military_2/talk/intros/intro_joke_2 | ce@1679
+0 | Короче, анекдот гражданский. | So, a civilian joke.
+== talk_intros_intro_joke_3_1396 | human/military_2/talk/intros/intro_joke_3 | ce@1396
+0 | Короче, слушайте. | So, listen.
+== talk_intros_intro_joke_4_1784 | human/military_2/talk/intros/intro_joke_4 | ce@1784
+0 | А вот что мне как-то рассказали. | Here's something somebody told me.
+== talk_jokes_joke_1_30505 | human/military_2/talk/jokes/joke_1 | ce@30505
+0 | Заблудился сталкер, идёт по лесу, значит, и кричит. | A stalker got lost, walks through the woods and shouts.
+2.92 | Люди! Ау! Эй, кто-нибудь! | Hello! Anyone! Hey!
+6.96 | Вдруг его шлёп сзади по плечу кто-то. | Suddenly someone taps his shoulder.
+9.48 | Он, значит, оборачивается, а там здоровенная такая страхолюдная тварюга. | He turns round and there's a huge, hideous beast.
+14.58 | И говорит ему печально. | It says sadly.
+15.86 | Ты чего тут разорался, а? | What are you yelling about?
+19.26 | Сталкер. | Stalker.
+19.98 | Так я это, ну того, заблудился я. | Well, I, um, got lost.
+23.16 | Думаю, может, кто-нибудь услышит, вот и кричу. | I thought maybe someone would hear, so I'm shouting.
+26.38 | Тварюга вздыхает. | The beast sighs.
+27.64 | Ну, я услышала. | Well, I heard.
+29.1 | А смысл? | So what's the point?
+== talk_jokes_joke_2_18547 | human/military_2/talk/jokes/joke_2 | ce@18547
+0 | Столкнулись, значит, в Зоне как-то две "Нивы". | So two Nivas crashed in the Zone once.
+2.74 | Из одной четверо сталкеров выскочили, из другой не меньше. | Four stalkers jumped out of one, no fewer out of the other.
+6.1 | Ну, слово за слово, мордобой пошёл. | One word led to another, fists flew.
+8.46 | Потом пальба началась. | Then the shooting started.
+10.46 | А в кустах у дороги сидит контролер и радуется. | And a controller sits in the roadside bushes, delighted.
+14.12 | Хе-хе, да, не пропал денёк зря. | Heh, the day wasn't wasted.
+16.7 | Сейчас дружбанов на шашлык соберу. | Time to call my pals over for shashlik.
+== talk_jokes_joke_3_17504 | human/military_2/talk/jokes/joke_3 | ce@17504
+0 | Пробует, значит, контролер слепого пса научить на задних лапах стоять. | So a controller is trying to teach a blind dog to stand on its hind legs.
+3.44 | Пробует, пробует, а зомби ему и говорит. | He tries and tries, and a zombie says.
+6.28 | Да брось ты это дело. | Give it up.
+8.16 | Он ведь сейчас не слушается тебя нифига. | It's not listening to you at all now.
+10.16 | И потом не послушается. | And it won't later either.
+12.54 | А контролер ему. | And the controller says.
+13.9 | Забыл, сталкер, как ты сам вначале выёживался? | Forgot how you played up at first, stalker?

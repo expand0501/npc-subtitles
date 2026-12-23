@@ -1,0 +1,21 @@
+# NPC Subtitles source text: voice set stalker_1, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_14_2790 | human/stalker_1/help/wounded_heavy/help_14 | DeathRattleExpanded4@2790
+0 | А чтоб вас! Всех убью! Всех! | Damn you! I'll kill you all! All of you!
+== help_wounded_heavy_help_17_4077 | human/stalker_1/help/wounded_heavy/help_17 | DeathRattleExpanded4@4077
+0 | Я ранен! Ну, погодите! | I'm hit! Just you wait!
+== help_wounded_heavy_help_18_15597 | human/stalker_1/help/wounded_heavy/help_18 | DeathRattleExpanded4@15597
+0 | Мама, больно как. Мамочка, за что? | Mum, it hurts so much. Mummy, what for?
+== help_wounded_heavy_help_3_15597 | human/stalker_1/help/wounded_heavy/help_3 | 4- Injury Audio Extended - DesmanMetzger@15597
+0 | Мама, больно как. Мамочка, за что? | Mum, it hurts so much. Mummy, what for?
+== help_wounded_heavy_help_5_4077 | human/stalker_1/help/wounded_heavy/help_5 | 4- Injury Audio Extended - DesmanMetzger@4077
+0 | Я ранен! Ну, погодите! | I'm hit! Just you wait!
+== help_wounded_heavy_help_6_5441 | human/stalker_1/help/wounded_heavy/help_6 | DeathRattleExpanded4@5441
+0 | Я ранен! Ничего, продержусь. | I'm hit! It's fine, I'll hold on.
+== help_wounded_heavy_help_8_15366 | human/stalker_1/help/wounded_heavy/help_8 | DeathRattleExpanded4@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.
+== help_wounded_heavy_help_9_14448 | human/stalker_1/help/wounded_heavy/help_9 | DeathRattleExpanded4@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.
+== reactions_story_laughter_4_2956 | human/stalker_1/reactions/story/laughter_4 | vanilla@2956
+0 | А хорошо! | Oh, that's good!

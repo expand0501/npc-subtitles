@@ -1,6 +1,6 @@
 {
   "name": "NPC Subtitles",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "zip": "NPC_Subtitles_by_Expand_{version}",
   "versionFiles": [
     "src/README_EN.txt",

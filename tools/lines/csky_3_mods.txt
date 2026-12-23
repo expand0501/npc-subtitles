@@ -1,0 +1,9 @@
+# NPC Subtitles source text: voice set csky_3, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_15_14031 | human/csky_3/help/wounded_heavy/help_15 | 4- Injury Audio Extended - DesmanMetzger@14031
+0 | Ерунда. | It's nothing.
+== help_wounded_heavy_help_25_14031 | human/csky_3/help/wounded_heavy/help_25 | DeathRattleExpanded4@14031
+0 | Ерунда. | It's nothing.
+== help_wounded_heavy_help_3_2519 | human/csky_3/help/wounded_heavy/help_3 | 4- Injury Audio Extended - DesmanMetzger@2519
+0 | Ко мне! Ко мне! | Over here! Over here!

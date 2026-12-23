@@ -1,0 +1,377 @@
+# NPC Subtitles source text: voice set stalker_3, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_14_2790 | human/stalker_3/help/wounded_heavy/help_14 | DeathRattleExpanded4@2790
+0 | А чтоб вас! Всех убью! Всех! | Damn you! I'll kill you all! All of you!
+== help_wounded_heavy_help_3_15597 | human/stalker_3/help/wounded_heavy/help_3 | 4- Injury Audio Extended - DesmanMetzger@15597
+0 | Мама, больно как. Мамочка, за что? | Mum, it hurts so much. Mummy, what for?
+== help_wounded_heavy_help_5_4077 | human/stalker_3/help/wounded_heavy/help_5 | 4- Injury Audio Extended - DesmanMetzger@4077
+0 | Я ранен! Ну, погодите! | I'm hit! Just you wait!
+== help_wounded_heavy_help_6_15597 | human/stalker_3/help/wounded_heavy/help_6 | DeathRattleExpanded4@15597
+0 | Мама, больно как. Мамочка, за что? | Mum, it hurts so much. Mummy, what for?
+== help_wounded_heavy_help_6_5441 | human/stalker_3/help/wounded_heavy/help_6 | 4- Injury Audio Extended - DesmanMetzger@5441
+0 | Я ранен! Ничего, продержусь. | I'm hit! It's fine, I'll hold on.
+== help_wounded_heavy_help_8_15366 | human/stalker_3/help/wounded_heavy/help_8 | DeathRattleExpanded4@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.
+== help_wounded_heavy_help_9_14448 | human/stalker_3/help/wounded_heavy/help_9 | DeathRattleExpanded4@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.
+== talk_campfire_expanded_ua_intro_joke_1_1131 | human/stalker_3/talk/campfire_expanded_ua/intro_joke_1 | ce@1131
+0 | А вот анекдот. | Here's a joke.
+== talk_campfire_expanded_ua_intro_joke_2_1217 | human/stalker_3/talk/campfire_expanded_ua/intro_joke_2 | ce@1217
+0 | Вспомнилось. Вот. | Something came to mind. Here.
+== talk_campfire_expanded_ua_intro_joke_3_1549 | human/stalker_3/talk/campfire_expanded_ua/intro_joke_3 | ce@1549
+0 | А ещё я его ищу. | And I'm still looking for him.
+== talk_campfire_expanded_ua_intro_joke_4_1710 | human/stalker_3/talk/campfire_expanded_ua/intro_joke_4 | ce@1710
+0 | Внимание, анекдот. | Attention, a joke.
+== talk_campfire_expanded_ua_intro_joke_5_1540 | human/stalker_3/talk/campfire_expanded_ua/intro_joke_5 | ce@1540
+0 | А вот такой, кто знает? | And how about this one, who knows it?
+== talk_campfire_expanded_ua_joke_1_53797 | human/stalker_3/talk/campfire_expanded_ua/joke_1 | ce@53797
+0 | Пробираются, значит, по улицам Припяти двое сталкеров. Один опытный, другой новичок. Новичок постоянно сверяется с картой, бывалый только посмеивается. Тут на одном из перекрёстков бывалый как хлопнет себя по лбу, вырвал у новичка карту, глянул. Точно! А ну, салага, давай до того дома проберёмся. Пробрались. Бывалый: теперь давай до этого подъезда. | So two stalkers are creeping through the streets of Pripyat. One a veteran, the other a rookie. The rookie keeps checking the map, the veteran just chuckles. Then at a crossroads the veteran slaps his forehead, snatches the map and looks. Yes! Come on, greenhorn, let's get to that house. They get there. The veteran: now to this entrance.
+23.38 | Зашли, поднялись по лестнице. | They go up the stairs.
+25.6 | Бывалый говорит: стой, | The veteran says: stop,
+26.84 | ломай эту дверь. | break this door down.
+28.74 | Новичок с ходу выносит дверь. | The rookie takes it out at once.
+31.5 | Бывалый: давай на кухню, | The veteran: into the kitchen,
+33.24 | ломай вытяжку. | rip out the extractor hood.
+34.22 | Новичок пытается отодрать решётку от стены, но не выходит. | The rookie tries to tear the grate off the wall, but can't.
+37.62 | Утомился и пока отдыхает, | He tires out and while resting
+39.76 | спрашивает так уважительно: | asks respectfully:
+41.5 | артефакт, наверное, ценный, | must be a valuable artifact,
+43.02 | не смогли когда-то вынести? | you couldn't carry it out back then?
+44.24 | А бывалый ему: какой, к чёрту, артефакт! | And the veteran: what bloody artifact!
+47.34 | Я до аварии в этой квартире жил, | Before the disaster I lived in this flat,
+49.18 | в вентиляции водку от жены прятал, | I hid vodka from my wife in the vent,
+51.72 | так что давай, ломай сильнее! | so come on, pull harder!
+== talk_campfire_expanded_ua_joke_10_43700 | human/stalker_3/talk/campfire_expanded_ua/joke_10 | ce@43700
+0 | Как-то пошёл сталкер лечиться. | A stalker once went to get treated.
+2.14 | Ну, нашёл там человека в белом халате | He found a man in a white coat there
+4.68 | да и давай ему жаловаться. | and started complaining to him.
+6.58 | Доктор, совсем не могу спать, | Doc, I can't sleep at all,
+9.08 | мне, понимаете, снится, | you see, I keep dreaming
+10.12 | будто я заперт в саркофаге, | that I'm locked in the Sarcophagus,
+12.84 | созываю монстров, | calling monsters,
+14.22 | и они медленно рвут меня на куски. | and they slowly tear me apart.
+17.04 | А доктор ему: | And the doctor says:
+17.64 | это вас, уважаемый, контролер предупреждает. | that's a controller warning you, my friend.
+20.68 | Но вылечить можно, | But it can be cured,
+22.6 | и рецепт простой. | and the recipe is simple.
+24.22 | Значит, как в следующий раз | So next time
+25.52 | пойдёшь в глубь Зоны, | you head deep into the Zone,
+26.76 | обязательно бутылку контролеру отнеси, а то, не приведи Господи, сон сбудется. | be sure to take the controller a bottle, or God forbid the dream comes true.
+34.8 | Вот спасибо вам, доктор. | Thank you so much, doctor.
+36.4 | Да нет, зови меня просто контролер. | No, just call me controller.
+38.8 | Это тебе за доктора спасибо. | And thank you for calling me doctor.
+40.86 | Очень уж, знаешь, приятно. | That's really very nice, you know.
+== talk_campfire_expanded_ua_joke_11_35233 | human/stalker_3/talk/campfire_expanded_ua/joke_11 | ce@35233
+0 | Учит опытный сталкер новичка, как в Зоне жить. | A veteran stalker is teaching a rookie how to live in the Zone.
+3 | Что делать, чтобы в неприятную ситуацию не попасть. | What to do to stay out of trouble.
+6.1 | Молодой спрашивает. | The young one asks.
+7.52 | Вот представьте такое. | Now imagine this.
+8.92 | Идём мы с вами Зоной, | We're walking through the Zone,
+11.22 | и тут со всех сторон монстры. | and monsters come from all sides.
+13.26 | Все, какие только есть в Зоне. | Every kind there is in the Zone.
+14.98 | А у нас всего один патрон на двоих. | And we've got one round between us.
+17.08 | У вас, в стволе. | In your barrel.
+18.62 | Вы тогда как поступите? | What would you do then?
+19.96 | Сами застрелитесь, а меня на растерзание бросите? | Shoot yourself and leave me to be torn apart?
+22.62 | Или меня застрелите, а сами как-нибудь выкрутиться попробуете? | Or shoot me and try to get out somehow yourself?
+27.26 | Старый сталкер, не раздумывая: | The old stalker, without a thought:
+29.6 | ха, тоже мне вопрос! | ha, what a question!
+32.02 | Конечно, тебя щас застрелю, | Of course I'd shoot you right now,
+34.12 | чтоб больше не каркал. | so you'd quit jinxing it.
+== talk_campfire_expanded_ua_joke_12_29663 | human/stalker_3/talk/campfire_expanded_ua/joke_12 | ce@29663
+0 | Заползает пьяный сталкер в бар на карачках. | A drunk stalker crawls into a bar on all fours.
+2.62 | Поворачивает к стене и начинает ползти вверх. | Turns to the wall and starts crawling up it.
+5.44 | Перелезает на потолок, потом по другой стене сползает к стойке. | Climbs onto the ceiling, then slides down the other wall to the counter.
+8.9 | Заказывает бутылку водки и выпивает. | Orders a bottle of vodka and drinks it.
+11.06 | Потом достаёт из рюкзака артефакт и закусывает. | Then takes an artifact from his backpack and eats it as a chaser.
+14.66 | После этого разворачивается и выползает из помещения. | After that he turns round and crawls out.
+18.12 | Один сталкер оторопел и говорит другому. | One stalker is stunned and says to another.
+20.8 | Ты видел? А тот ему: факт, что видел. | Did you see that? The other says: sure did.
+24.08 | Эх, не те времена. | Ah, times have changed.
+26.52 | Раньше порядочный сталкер артефакт только занюхивал. | In the old days a decent stalker only sniffed an artifact after a shot.
+== talk_campfire_expanded_ua_joke_13_33412 | human/stalker_3/talk/campfire_expanded_ua/joke_13 | ce@33412
+0 | Допрашивает майор на блокпосту старого сталкера. | A major at a checkpoint interrogates an old stalker.
+3 | Вы признаёте, что в нетрезвом виде пытались покинуть территорию Зоны в районе 12-го блокпоста | Do you admit you tried to leave the Zone drunk near checkpoint 12
+10.26 | и имели при себе запрещённые к выносу за её пределы предметы? | carrying items banned from export?
+15.78 | Ну, а сталкера уже третий час под конвоем парят. | By now the stalker has been sweating under guard for three hours.
+19.06 | И жара, нервы все вымотали, ну, злой как три чёрта. | It's hot, his nerves are shot, he's mad as hell.
+23.24 | А тот, значит, перец ему выговаривает, он как ляпнет. | And the major keeps lecturing him, so he blurts out.
+25.74 | А что? Признаю, командир. | So what? I admit it, commander.
+27.76 | Был пьяный. | I was drunk.
+28.58 | А был бы я трезвый, то ни за что бы мимо вас, придурков, с хабаром не попёрся. | If I'd been sober, I'd never have walked past you morons with loot.
+== talk_campfire_expanded_ua_joke_14_67378 | human/stalker_3/talk/campfire_expanded_ua/joke_14 | ce@67378
+0 | Идёт себе молодой сталкер по Зоне. | A young stalker is walking through the Zone.
+2.12 | Тут бац! Озеро. | Then bang! A lake.
+3.6 | И вроде маленькое, а на карте его нет. | Looks small, but it's not on the map.
+5.76 | Ну, парень туда-сюда, как быть? | The lad paces to and fro, what to do?
+8.26 | И суётся всюду, как бы получше обойти, чёрт его знает. | He pokes around for the best way past, who knows.
+11.48 | Тут глядь, мужик какой-то неподалёку стоит. | Then he sees some man standing nearby.
+14.02 | И ни на солдата, ни на наёмника не похож. | Doesn't look like a soldier or a merc.
+16.54 | Ну, совсем никак. | Nothing like it.
+18.38 | Обрадовался, значит, молодой и к нему побежал. | Glad, the young one runs up to him.
+20.86 | Так и так, мол, не подскажете, уважаемый, как бы мне озеро это обойти? | Like so: could you tell me, sir, how to get round this lake?
+25 | Тот говорит: мне тоже в ту сторону. | The man says: I'm headed that way too.
+27 | Так что пошли вместе. Идут себе. | So they set off together. On they go.
+28.98 | Хорошо так, спокойно идут. | Walking along nice and quiet.
+31.06 | Ну, молодому скучновато как-то стало. | The young one gets a bit bored.
+33.18 | Он и начинает подлизываться. | And starts buttering him up.
+34.92 | Вот, говорит, здорово быть тёртым сталкером, | Must be great to be a seasoned stalker, he says,
+38.3 | не шарахаться от каждого шороха, оружия много не таскать. | not jumping at every rustle, not lugging lots of guns.
+40.96 | А у мужика того что-то вообще ствола не видно было. | And the man didn't seem to have a gun at all.
+44.24 | Ну и начинает тот, старший, типа прикалываться. | So the older one starts kind of joking.
+47.52 | Да кого тут вообще бояться? | Who's there to be scared of here anyway?
+49.84 | Я кого, говорит молодой? | Who, says the young one?
+51.54 | Ну, этих, монстров, одни контролеры чего стоят. | Well, those monsters, controllers alone are bad enough.
+54.1 | Мужик так помолчал и говорит, как-то даже обиженно: | The man is silent a bit, then says, even hurt:
+57.62 | вот ты дурень. | you fool.
+60.06 | Если бы сказал зомби или там кровососа ещё, | If you'd said zombies or even bloodsuckers,
+63.4 | но нас, контролеров, за что монстрами обзывать? | but why call us controllers monsters?
+== talk_campfire_expanded_ua_joke_15_39953 | human/stalker_3/talk/campfire_expanded_ua/joke_15 | ce@39953
+0 | Появился, значит, в Зоне чёрный сталкер. | So a Black Stalker appeared in the Zone.
+2.34 | Начал приходить ночью к одному лагерю. | He started visiting one camp at night.
+4.28 | А там сунет руку в палатку и говорит таким страшным голосом: | He'd poke a hand into a tent and say in a scary voice:
+8.38 | водички, попить. | water, something to drink.
+10.94 | А если кто-то не даёт чего хлебнуть или в Зону полезет, прибьёт он того. | And if someone gave him nothing to sip or went into the Zone, he'd finish them off.
+15.46 | Как-то раз один хлопец пошутить решил. | Once a lad decided to play a prank.
+17.92 | Вылез тихо из палатки, натянул кожаную перчатку и полез к соседям. | He slipped out of his tent, pulled on a leather glove and crept to the neighbours.
+22.04 | Полез и просит так жалобно: | Reached in and asked pitifully:
+25.42 | водички, водички попить. | water, a sip of water.
+28.2 | А тут из палатки навстречу ему высовывается рука, и за горло его цоп! | Then a hand shoots out of the tent and grabs him by the throat!
+33.98 | И сиплый такой голосок тихо говорит: а на что тебе моя водичка? | And a hoarse little voice says quietly: and what do you want with my water?
+== talk_campfire_expanded_ua_joke_16_31830 | human/stalker_3/talk/campfire_expanded_ua/joke_16 | ce@31830
+0 | Поймали как-то наёмники сталкера. | Mercenaries once caught a stalker.
+2.22 | Подошли, значит, к колодцу, окунули его вниз головой. | So they took him to a well and dunked him head first.
+5.72 | Через минуту достают и спрашивают. | A minute later they pull him out and ask.
+7.46 | Артефакты, бабло есть? | Got artifacts, got cash?
+10.02 | Он им: нет. | He says: no.
+11.42 | Опустили его ещё раз, достали, снова спрашивают. | They lower him again, pull him out, ask again.
+14.92 | Артефакты, бабло есть? | Got artifacts, got cash?
+17.72 | Нет. | No.
+18.62 | Ещё раз окунули, ещё раз спрашивают. | They dunk him once more, ask once more.
+21.04 | Артефакты, бабло есть? | Got artifacts, got cash?
+23.48 | Ну, тот и не выдержал. | Well, he finally cracked.
+24.44 | Ребята, вы либо опускайте глубже, либо держите дольше. | Guys, either lower me deeper or hold me longer.
+28.26 | Там же вода мутная, не видно ничего. | The water's murky down there, can't see a thing.
+== talk_campfire_expanded_ua_joke_17_25683 | human/stalker_3/talk/campfire_expanded_ua/joke_17 | ce@25683
+0 | Как-то вечером собрал контролер всякое зверьё и втолковывает им. | One evening a controller gathered all sorts of beasts and explained.
+4.06 | Значит, рано утром всей сворой кидаемся на ближайший лагерь сталкеров. | So, early in the morning the whole pack hits the nearest stalker camp.
+9.86 | С одной стороны заходят псевдособаки, с другой подтянутся плоти, а в центре на прорыв пойдёт отряд зомби. | Pseudodogs go in from one side, the fleshes close from the other, and a squad of zombies breaks through the middle.
+16.8 | А сам я буду внимательно следить за вами с наблюдательного пункта, из вон того глубокого и надёжного подвала. | And I'll be watching you closely from my observation post, that deep, solid cellar over there.
+== talk_campfire_expanded_ua_joke_18_31589 | human/stalker_3/talk/campfire_expanded_ua/joke_18 | ce@31589
+0 | Возвращается как-то опытный сталкер к своему джипу. | A seasoned stalker comes back to his jeep.
+3.46 | Тут раз, видит: рядом с машиной контролер трётся. | And there's a controller hanging around it.
+6.82 | Ну, сталкер ему: | The stalker says:
+9 | а ну, гэть отсюда, пока цел, паскудник. | get lost while you're still in one piece, you creep.
+11.58 | А тот, значит, обиделся и говорит: | The controller takes offence:
+13.32 | не, ну ты сдурел, сталкер, что ли? | have you lost your mind, stalker?
+16.32 | Нужна мне твоя развалюха сто лет. | What would I want with your heap of junk?
+19.1 | А сталкер всё свою линию гнёт. | But the stalker keeps on.
+21.1 | Я сказал, пошёл вон. | I said beat it.
+22.8 | Украсть ты, скажем, не украдёшь, | Steal it, fine, you won't,
+25.18 | а вот нацарапать какую-нибудь гадость - это запросто. | but scratch something filthy on it, you sure would.
+28.54 | Я ж вас, бандюг, знаю! | I know your sort!
+== talk_campfire_expanded_ua_joke_19_29899 | human/stalker_3/talk/campfire_expanded_ua/joke_19 | ce@29899
+0 | Как-то идут бывалый сталкер и новичок по Зоне. | A seasoned stalker and a rookie are walking through the Zone.
+3.08 | Тут раз! | Then bam!
+4.14 | В одном месте бывалый вдруг останавливается как вкопанный. | At one spot the veteran suddenly stops dead.
+6.98 | И тихонько так говорит молодому. | And says quietly to the kid.
+8.76 | Чуешь? | Listen.
+9.9 | Вот щас медленно иди вон до того дерева. | Now walk slowly over to that tree there.
+13.66 | Зелёный на цыпочках, | The kid, on tiptoe,
+15.12 | еле-еле пополз, аж вспотел. | creeps along, barely moving, breaks into a sweat.
+17.54 | Добрался как-то, стоит. | Somehow he gets there and stands.
+18.86 | Руками показывает. | He gestures.
+19.98 | А дальше что делать? | What do I do now?
+20.9 | А бывалый радостно так как завопит: | And the veteran yells happily:
+23.6 | а, так я и знал! | ha, I knew it!
+25.98 | Брешут, что тут аномалия. | Lying about an anomaly here.
+28.18 | Точно брешут! | Definitely lying!
+== talk_campfire_expanded_ua_joke_2_36885 | human/stalker_3/talk/campfire_expanded_ua/joke_2 | ce@36885
+0 | Летит, значит, "Нива" со сталкерами по Зоне. | So a Niva full of stalkers is tearing through the Zone.
+2.9 | Аномалии обходит на бешеной скорости. | Dodging anomalies at mad speed.
+5.26 | Встречных монстров на бампер берёт. | Taking monsters on the bumper.
+7.78 | Влетает на блокпост, проходит его насквозь, | Flies into a checkpoint, goes straight through it,
+10.64 | едва не протаранив БТР, | nearly ramming an APC,
+12.26 | и несётся дорогой прочь из Зоны. | and races down the road out of the Zone.
+15.1 | Пассажиры в полной прострации. | The passengers are in total shock.
+16.48 | А водила так спокойно, одной рукой | And the driver calmly, one hand
+19.52 | крутит руль, в другой держит бутылку пива | on the wheel, a bottle of beer in the other,
+22.34 | и время от времени из горла хлебает. | takes a swig now and then.
+24.54 | Тут один сталкер малость приходит в себя. | Then one stalker comes round a bit.
+26.94 | Ну ты даёшь, говорит. | Man, you're something, he says.
+28.42 | Ты где так водить научился? | Where did you learn to drive like that?
+30 | А водила смеётся: это ещё фигня, вот когда я раньше в Киеве на маршрутке работал. | The driver laughs: that's nothing, back when I drove a minibus taxi in Kyiv.
+== talk_campfire_expanded_ua_joke_20_43911 | human/stalker_3/talk/campfire_expanded_ua/joke_20 | ce@43911
+0 | Как-то пьяный сталкер в третьем | A drunk stalker comes home
+1.94 | часу ночи возвращается домой. | after two in the morning.
+4.18 | Ну, а жена стоит, | And his wife stands there,
+5.52 | со сковородкой, ждёт. | frying pan in hand, waiting.
+7.46 | Сталкер на карачках вполз в квартиру, | The stalker crawls into the flat on all fours,
+9.86 | достал гайку, швырнул | takes out a bolt, tosses it
+11.56 | в туалет, посмотрел | into the toilet, watches
+13.3 | минуту и пополз туда. | a minute and crawls after it.
+15.22 | Жена всё это молча | The wife silently
+17.2 | наблюдает. Сталкер | watches all this. The stalker
+19.06 | проблевался, выполз из туалета, | throws up, crawls out of the toilet,
+21.58 | достал гайку, швырнул в спальню, | takes a bolt, tosses it into the bedroom,
+23.94 | посмотрел, пополз. | watches, crawls.
+25.78 | Тут жена его с размаху | Then the wife swings
+27.24 | сковородкой по голове - хрясь! | the frying pan onto his head, wham!
+29.18 | Сталкер - раз! - отключился. | And out goes the stalker!
+31.66 | Потом пришёл в себя, карту достал, | He comes to, takes out his map,
+34.34 | отмечает место новой аномалии и бормочет: | marks a new anomaly and mutters:
+37.32 | вот это фарт! Вот это фарт! | what luck! What luck!
+40.74 | В такую сильную аномалию влипнуть! | To walk into an anomaly that strong!
+== talk_campfire_expanded_ua_joke_21_27937 | human/stalker_3/talk/campfire_expanded_ua/joke_21 | ce@27937
+0 | Значит, какой-то новый русский | So some New Russian
+1.18 | звонит знакомому сталкеру. | calls a stalker he knows.
+2.38 | Слышишь? Золотую рыбку мне подгони, да? | Listen, get me a Goldfish, yeah?
+5.9 | Ну, бабла тебе подкину, сколько скажешь. | I'll throw you cash, however much you say.
+8.28 | А то что за дела? | What's the deal otherwise?
+9.24 | У пацанов у всех в натуре есть, | All the guys seriously have one,
+10.7 | один я как лох. | only I'm like a loser.
+12.16 | А сталкер растерялся. | And the stalker is stumped.
+13.62 | Да это же артефакт радиоактивный, | But it's a radioactive artifact,
+16.34 | новый русский. | man.
+17.58 | Не, ну хорош гнать! | Come on, quit it!
+19.42 | Артефакт, шмартефакт. | Artifact, shmartifact.
+21.34 | Я ж его не в трусы положу. | I'm not putting it in my pants.
+22.96 | Я его на цепуру повешу, на шею, | I'll hang it on a chain round my neck,
+26.28 | чтобы всё как у людей. | so it's all like proper people.
+== talk_campfire_expanded_ua_joke_3_32027 | human/stalker_3/talk/campfire_expanded_ua/joke_3 | ce@32027
+0 | Как-то одному мажору надоела халявная жизнь, захотелось крутого экстрима. | A rich kid got bored of his easy life and wanted some extreme thrills.
+5.16 | Затарился он, значит, не на шутку: броник купил, волыну самую лучшую, навесил на неё всё, что только можно. | He stocked up big time: bought body armour, the finest gun, hung everything possible on it.
+11.84 | Да ещё и прицел позолотил. | Even gold-plated the sight.
+13.76 | Короче, упаковался как мог, ну и отправился в Зону. | Basically kitted out to the max and headed into the Zone.
+17.74 | Нахально проехал через блокпост, часовым на ходу пачку баксов кинул, едет, значит, по Зоне, хеннесси из горла хлебает, и тут опа! | He drove brazenly through a checkpoint, tossed the guards a wad of dollars, rolls through the Zone swigging Hennessy, and then, whoa!
+26.22 | Грибы, голоса в мозгу. | Mushrooms, voices in his head.
+28.56 | Слышишь, хлопец, закурить не найдётся? | Hey, lad, got a smoke?
+== talk_campfire_expanded_ua_joke_4_13192 | human/stalker_3/talk/campfire_expanded_ua/joke_4 | ce@13192
+0 | Наткнулись, значит, кровосос и контролер в подземельях Агропрома. | So a bloodsucker and a controller bumped into each other in the Agroprom tunnels.
+3.86 | Кровосос: | The bloodsucker:
+4.92 | ух, ну ты меня и напугал, чудище. | whoa, you scared me, you monster.
+7.56 | А контролер ему: | And the controller says:
+8.84 | на себя посмотри. | look at yourself.
+10.3 | Тоже мне прекрасный принц нашёлся. | Some Prince Charming you are.
+== talk_campfire_expanded_ua_joke_5_28091 | human/stalker_3/talk/campfire_expanded_ua/joke_5 | ce@28091
+0 | Ушёл на покой старый сталкер. | An old stalker retired.
+2.16 | Сидит себе у камина с ручной собачкой | He sits by the fireplace with his pet dog
+4.84 | и читает. | and reads.
+5.92 | В греческой и римской мифологии | In Greek and Roman mythology
+7.8 | Цербер - страшный трёхглавый пёс | Cerberus is a fearsome three-headed dog
+10.36 | со змеиным хвостом, | with a snake's tail,
+12.1 | который охранял вход в подземное царство. | who guarded the entrance to the underworld.
+15.1 | Вот это да. | Now that's something.
+16.44 | Вот это я понимаю, пёс. | That's what I call a dog.
+18.92 | Правильная мутация. | A proper mutation.
+19.92 | Тут собака. | Then the dog.
+22.22 | Сталкер, ты чего? | Stalker, what's up?
+23.86 | Шарик. | Sharik.
+25.28 | Говно. | Crap.
+26.34 | Это ваша мифология. | That mythology of yours.
+== talk_campfire_expanded_ua_joke_6_28327 | human/stalker_3/talk/campfire_expanded_ua/joke_6 | ce@28327
+0 | Заходит как-то в бар опытный сталкер. | A seasoned stalker walks into a bar.
+2.8 | Бармен, дай что-нибудь перекусить. | Barman, give me a bite to eat.
+5.4 | Бармен: сегодня у нас окорочка в томатном соусе, | The barman: today we've got legs in tomato sauce,
+9.24 | жареные лапки снорков в томатном соусе | fried snork paws in tomato sauce,
+11.68 | и щупальца кровососа тоже в томатном соусе. | and bloodsucker tentacles, also in tomato sauce.
+15.04 | Сталкер как заорёт на него: | The stalker yells at him:
+17.08 | да ты что, сдурел? Людей травишь? | are you out of your mind? Poisoning people?
+20.14 | Бармен растерялся. | The barman is flustered.
+21.06 | Да ты что, я же... | What do you mean, I...
+23.06 | А сталкер: что я? Что я? | And the stalker: what's wrong?
+25.24 | С грибным соусом давай, | Give it to me with mushroom sauce,
+27.04 | какой, к чёрту, томат! | what the hell is this tomato stuff!
+== talk_campfire_expanded_ua_joke_7_14734 | human/stalker_3/talk/campfire_expanded_ua/joke_7 | ce@14734
+0 | Посадил сталкер псевдорепку. | A stalker planted a pseudo-turnip.
+2.58 | И выросла псевдорепка большая-пребольшая. | And the pseudo-turnip grew huge, truly huge.
+5.88 | Взял сталкер гранатомёт и пошёл её добывать. | The stalker took a grenade launcher and went to harvest it.
+9.36 | И всё, наверное, у него бы и вышло, | And he'd probably have managed it,
+11.06 | если бы псевдожучки и псевдомышки не набежали. | if the pseudo-Zhuchkas and pseudo-mice hadn't swarmed in.
+== talk_campfire_expanded_ua_joke_8_25386 | human/stalker_3/talk/campfire_expanded_ua/joke_8 | ce@25386
+0 | Попал как-то сталкер на экскурсию в ад. | A stalker once got a tour of hell.
+3.26 | Ну, черти ему показывают муки, | The devils show him the torments
+4.76 | что там грешники терпят. | the sinners suffer there.
+6.32 | Кипящая смола, кнуты, | Boiling tar, whips,
+8.6 | раскалённые угли, | red-hot coals,
+10.36 | огонь кругом, крики, | fire all around, screams,
+12.22 | серой смердит. | the stink of brimstone.
+13.72 | Сталкер, значит, посмотрел, | So the stalker looks,
+15.28 | подивился и говорит чертям: | marvels and says to the devils:
+16.64 | ну что, чуваки, | well, lads,
+19.02 | тепло у вас тут, сухо, | it's warm and dry down here,
+21 | да и развлечений больше, чем у нас. | and there's more fun than we've got.
+23.2 | Так что я, пожалуй, тут и останусь. | So I reckon I'll stay.
+== talk_campfire_expanded_ua_joke_9_19658 | human/stalker_3/talk/campfire_expanded_ua/joke_9 | ce@19658
+0 | Заблудилась как-то машина скорой помощи на полесских дорогах. | An ambulance once got lost on the Polesia roads.
+3.62 | Ну и заехала в Зону. | And ended up in the Zone.
+5.58 | Едут, значит, медики, едут. | So the medics drive on and on.
+7.18 | Вдруг видят: зомби по дороге идут. | Suddenly they see zombies walking down the road.
+9.86 | У кого рука | One's arm
+10.82 | отваливается. | is falling off.
+11.66 | У кого нога? | Another's leg?
+12.82 | Водила к врачам поворачивается. | The driver turns to the doctors.
+15.12 | Вот такие мужики. | Look at those guys.
+16.12 | К этим пациентам мы уже точно опоздали. | We're definitely too late for these patients.
+== talk_intros_intro_joke_2_1287 | human/stalker_3/talk/intros/intro_joke_2 | ce@1287
+0 | Я тут вспомнил вот. | Just remembered this one.
+== talk_intros_intro_joke_3_1943 | human/stalker_3/talk/intros/intro_joke_3 | ce@1943
+0 | Внимание, анекдот! | Attention, a joke!
+== talk_intros_intro_joke_4_1226 | human/stalker_3/talk/intros/intro_joke_4 | ce@1226
+0 | Вот такое знает кто? | Anybody know this one?
+== talk_jokes_joke_1_71947 | human/stalker_3/talk/jokes/joke_1 | ce@71947
+0 | Идёт, значится, молодой сталкер по Зоне. Тут бац! Рощица. И не маленькая, а на карте её нету. Ну, зелёный туда-сюда, как быть? И соваться стрёмно, и как обойти, неизвестно. Тут глядь, мужик какой-то неподалёку маячит. И ни на долговца, ни на наёмника не похож. | So a young stalker is walking through the Zone. Then bang, a grove. Not a small one, but it's not on the map. The greenhorn paces to and fro, what to do? Scary to go in, no idea how to get around. Then he sees some man looming nearby. Doesn't look like Duty or a merc.
+20.96 | Обрадовался, значит, молодой и к нему. | Glad, the young one goes up to him.
+22.66 | Так, мол, и так, не подскажете, как бы мне вот эту рощу обойти? | So, could you tell me how to get round this grove?
+26.92 | Тот и говорит: мне тоже в ту сторону, пошли вместе. | The man says: I'm headed that way too, let's go together.
+30.14 | Идут себе хорошо, спокойно идут. | On they go, nice and quiet.
+32.76 | Молодому скучно стало, он и начинает подлизываться. | The young one gets bored and starts buttering him up.
+36.18 | Вот, значит, здорово быть тёртым сталкером. | Must be great to be a seasoned stalker.
+40.56 | Не шарахаться от каждого шороха, оружия много не таскать. | Not jumping at every rustle, not lugging lots of guns.
+44.74 | У мужика того и правда ствола видно не было. | And the man really didn't seem to have a gun.
+48.7 | Ну, тот, стало быть, начинает ржать. | So the older one starts laughing.
+51.5 | Да кого тут вообще бояться? | Who's there to be scared of here anyway?
+53.44 | Как кого, удивляется молодой? | What do you mean, who, the young one says?
+55.16 | Ну, монстров, контролеры одни чего стоят. | Well, monsters, controllers alone are bad enough.
+59.26 | Мужик так помолчал и говорит обиженно. | The man is silent a bit, then says, hurt.
+62.5 | Дурак ты. | You fool.
+64.08 | Если б сказал зомби или кровосос, но нас-то, контролеров, за что монстрами обзывать? | If you'd said zombies or bloodsuckers, but why call us controllers monsters?
+== talk_jokes_joke_2_41214 | human/stalker_3/talk/jokes/joke_2 | ce@41214
+0 | Появился, значит, в Зоне чёрный сталкер. | So a Black Stalker appeared in the Zone.
+2.48 | Повадился ночью к лагерю приходить, сунет руку в палатку и говорит: | He took to visiting a camp at night, pokes a hand into a tent and says:
+7.3 | водички попить! | water, something to drink!
+10.48 | А если не дашь хлебнуть из фляжки или наружу полезешь, пришибёт. | And if you didn't give him a swig from your flask, or you came out, he'd finish you.
+14.6 | Раз мужик один решил пошутить, вылез тихо из палатки, надел кожаную перчатку и полез к соседям в палатку. | Once a guy decided to play a joke, slipped out of his tent, pulled on a leather glove and reached into the neighbours' tent.
+21.8 | Полез, значит, и жалостно попрошайничает: водички, водички попить! | So he reaches in, begging pitifully: water, a sip of water!
+27.64 | А тут из палатки навстречу ему высовывается рука, цап его за горло, и сиплый такой голосок тихонько отзывается. | Then a hand shoots out of the tent, grabs his throat, and a hoarse little voice quietly replies.
+36.58 | А тебе моя водичка зачем нужна? | And what do you want with my water?
+== talk_jokes_joke_3_29411 | human/stalker_3/talk/jokes/joke_3 | ce@29411
+0 | Как-то поймали наёмники сталкера. | Mercenaries once caught a stalker.
+2.84 | Подвели к колодцу, окунули головой вниз по пояс. | They took him to a well and dunked him head first to the waist.
+6.54 | Через минуту достают и спрашивают. | A minute later they pull him out and ask.
+8.66 | Артефакты, бабло есть? | Got artifacts, got cash?
+10.7 | Он им: нету. | He says: no.
+12.18 | Опускают его ещё раз, достали, спрашивают. | They lower him again, pull him out, ask.
+14.42 | Артефакты, бабло есть? | Got artifacts, got cash?
+16.54 | Да нету. | I said no.
+17.88 | Опять окунули и опять спрашивают. | Dunked him again and asked again.
+19.88 | Артефакты, бабло есть? | Got artifacts, got cash?
+21.56 | Ну, тот и не выдержал. | Well, he finally cracked.
+23.56 | Блин, вы или опускайте глубже, или держите дольше. | Damn, either lower me deeper or hold me longer.
+27.3 | Дно мутное, ни хрена не видно. | The bottom's murky, can't see a bloody thing.
+== talk_jokes_joke_4_22808 | human/stalker_3/talk/jokes/joke_4 | ce@22808
+0 | Возвращается опытный сталкер к своему джипу. | A seasoned stalker comes back to his jeep.
+3.08 | Тут раз! Рядом контролер ошивается. | And there's a controller hanging around it!
+6.08 | Сталкер ему: пошёл вон отсюда, пока цел! | The stalker says: get lost while you're still in one piece!
+9.02 | Контролер обиделся: ну ты сдурел, что ли? Нужна мне твоя развалюха сто лет! | The controller takes offence: are you nuts? What would I want with your heap of junk!
+15 | А сталкер своё гнёт. Я сказал, вали! Угнать, скажем, не угонишь, | But the stalker keeps on. I said beat it! Steal it you won't,
+19.68 | а вот нацарапать какую-нибудь похабщину с тебя станет! | but you'd scratch something dirty on it, all right!
+== talk_jokes_joke_5_23556 | human/stalker_3/talk/jokes/joke_5 | ce@23556
+0 | Старый и молодой долговцы идут по Зоне. | An old and a young Duty man are walking through the Zone.
+3.3 | Вдруг старый останавливается и шёпотом говорит молодому. | Suddenly the old one stops and whispers to the young one.
+6.96 | Тихонько иди вон к тому дереву. | Walk quietly over to that tree there.
+10.08 | Головастик на цыпочках пополз, аж вспотел. | The rookie creeps on tiptoe, breaks into a sweat.
+13.86 | Дошёл и руками показывает: мол, дальше-то что делать? | He gets there and gestures: what do I do now?
+16.98 | А бывалый как завопит радостно. | And the veteran yells happily.
+19.2 | Во, я же говорил, брешут, брешут, что тут аномалия. | Ha, I told you, they're lying, lying about an anomaly here.

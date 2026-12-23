@@ -1,0 +1,825 @@
+# NPC Subtitles source text: voice set killer_3, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== fight_attack_attack_1_1382 | human/killer_3/fight/attack/attack_1 | G.A.M.M.A. Better Mercs Voices@1382
+0 | Они здесь! Открыть огонь! | They're here! Open fire!
+== fight_attack_attack_2_1667 | human/killer_3/fight/attack/attack_2 | G.A.M.M.A. Better Mercs Voices@1667
+0 | Хладнокровно, достаём их! | Stay frosty, hunt them down!
+== fight_attack_attack_3_1842 | human/killer_3/fight/attack/attack_3 | G.A.M.M.A. Better Mercs Voices@1842
+0 | Вижу его! Он здесь! | I see him! He's over here!
+== fight_attack_attack_4_1978 | human/killer_3/fight/attack/attack_4 | G.A.M.M.A. Better Mercs Voices@1978
+0 | Противник вызывает подкрепление! | Enemy side are requesting backup!
+== fight_attack_attack_5_1202 | human/killer_3/fight/attack/attack_5 | G.A.M.M.A. Better Mercs Voices@1202
+0 | ВРАГ ВНУТРИ, ВИЖУ ЕГО! | I HAVE THE ENEMY INSIDE!
+== fight_attack_attack_6_1920 | human/killer_3/fight/attack/attack_6 | G.A.M.M.A. Better Mercs Voices@1920
+0 | Руки вверх! Быстро! | Get your hands up! Do it now!
+== fight_attack_attack_7_1432 | human/killer_3/fight/attack/attack_7 | G.A.M.M.A. Better Mercs Voices@1432
+0 | У нас тут ситуация! | We have a situation here!
+== fight_attack_attack_8_1243 | human/killer_3/fight/attack/attack_8 | G.A.M.M.A. Better Mercs Voices@1243
+0 | Проверить, вперёд, вперёд! | Check it out, go, go!
+== fight_attack_attack_many_1_1571 | human/killer_3/fight/attack/attack_many_1 | G.A.M.M.A. Better Mercs Voices@1571
+0 | БЕГОМ КО МНЕ! | HUSTLE IN MY LOCATION!
+== fight_attack_attack_one_1_1528 | human/killer_3/fight/attack/attack_one_1 | G.A.M.M.A. Better Mercs Voices@1528
+0 | БРОСЬ ОРУЖИЕ! БРОСАЙ! | DROP YOUR WEAPON! DROP IT NOW!
+== fight_attack_script_attack_1_4104 | human/killer_3/fight/attack/script_attack_1 | G.A.M.M.A. Better Mercs Voices@4104
+0 | Эти в броне. Заряжай бронебойные и цель в голову. | These guys are armored up. Load AP rounds and aim for headshots.
+== fight_attack_script_attack_10_3485 | human/killer_3/fight/attack/script_attack_10 | G.A.M.M.A. Better Mercs Voices@3485
+0 | Действуем агрессивно. Не терять цель из виду. | Maintain aggressive posture. Stay in visual contact with the target.
+== fight_attack_script_attack_11_2178 | human/killer_3/fight/attack/script_attack_11 | G.A.M.M.A. Better Mercs Voices@2178
+0 | Пошли, пошли! Не сбавлять натиск! | Let's go, let's go! Stay on the offensive!
+== fight_attack_script_attack_12_1185 | human/killer_3/fight/attack/script_attack_12 | G.A.M.M.A. Better Mercs Voices@1185
+0 | Ричард, пошёл! | Richard, go!
+== fight_attack_script_attack_13_2233 | human/killer_3/fight/attack/script_attack_13 | G.A.M.M.A. Better Mercs Voices@2233
+0 | Огонь разрешён. Группа «Чарли», на перехват. | Weapons free. Charlie team, move to intercept.
+== fight_attack_script_attack_14_2362 | human/killer_3/fight/attack/script_attack_14 | G.A.M.M.A. Better Mercs Voices@2362
+0 | Группа «Альфа», отход на точку сбора «Честер». | Alpha Team, fall back to rally point Chester.
+== fight_attack_script_attack_15_4203 | human/killer_3/fight/attack/script_attack_15 | G.A.M.M.A. Better Mercs Voices@4203
+0 | Противник проник глубоко в комплекс, уничтожать без пощады. | Hostiles have penetrated deep into the complex, terminated with extreme prejudice.
+== fight_attack_script_attack_16_2399 | human/killer_3/fight/attack/script_attack_16 | G.A.M.M.A. Better Mercs Voices@2399
+0 | Вижу цель. Перехожу на автоматический. | I've got eyes on target. Engaging full auto.
+== fight_attack_script_attack_17_2860 | human/killer_3/fight/attack/script_attack_17 | G.A.M.M.A. Better Mercs Voices@2860
+0 | Парни, таблетка подействовала. Стреляю ровно. | Guys, the pill's kicking in. I'm steady downrange.
+== fight_attack_script_attack_2_2488 | human/killer_3/fight/attack/script_attack_2 | G.A.M.M.A. Better Mercs Voices@2488
+0 | Действуют по методичке САС. Держать их в узде. | They're following the SAS handbook. Keep them in check.
+== fight_attack_script_attack_3_2899 | human/killer_3/fight/attack/script_attack_3 | G.A.M.M.A. Better Mercs Voices@2899
+0 | Жмите по флангу. Эти ребята предсказуемы. | Keep pushing around the flank. These guys are predictable.
+== fight_attack_script_attack_4_3151 | human/killer_3/fight/attack/script_attack_4 | G.A.M.M.A. Better Mercs Voices@3151
+0 | Хладнокровно. Работаем профессионально. Только в голову. | Stay frosty. Keep it professional. Headshots only.
+== fight_attack_script_attack_5_2898 | human/killer_3/fight/attack/script_attack_5 | G.A.M.M.A. Better Mercs Voices@2898
+0 | Убивал цели и посерьёзнее. Держать строй. | I killed harder targets than these guys. Stay in formation.
+== fight_attack_script_attack_6_2790 | human/killer_3/fight/attack/script_attack_6 | G.A.M.M.A. Better Mercs Voices@2790
+0 | «Апостол-3», прохожу сектор «Чарли-Зулу». | Disciple 3, flight through sector Charlie Zulu.
+== fight_attack_script_attack_7_2114 | human/killer_3/fight/attack/script_attack_7 | G.A.M.M.A. Better Mercs Voices@2114
+0 | Выбирайте цели. Эти умеют стрелять. | Pick your spots. These guys know how to shoot.
+== fight_attack_script_attack_8_2445 | human/killer_3/fight/attack/script_attack_8 | G.A.M.M.A. Better Mercs Voices@2445
+0 | Следить за секторами. Соблюдать дисциплину огня. | Watch your sectors. Maintain fire discipline.
+== fight_attack_script_attack_9_2383 | human/killer_3/fight/attack/script_attack_9 | G.A.M.M.A. Better Mercs Voices@2383
+0 | За выстрелы в голову платят вдвое. Бейте выше и кучнее. | Head shots pay double. Keep your shots high and tight.
+== fight_backup_backup_1_1978 | human/killer_3/fight/backup/backup_1 | G.A.M.M.A. Better Mercs Voices@1978
+0 | Противник вызывает подкрепление! | Enemy side are requesting backup!
+== fight_backup_backup_2_2500 | human/killer_3/fight/backup/backup_2 | G.A.M.M.A. Better Mercs Voices@2500
+0 | Прорыв периметра! Нужна подмога! | We have a security breach! I need backup!
+== fight_backup_backup_3_1551 | human/killer_3/fight/backup/backup_3 | G.A.M.M.A. Better Mercs Voices@1551
+0 | Что я могу сделать? Жди. | What can I do? You stand by.
+== fight_backup_backup_4_1870 | human/killer_3/fight/backup/backup_4 | G.A.M.M.A. Better Mercs Voices@1870
+0 | Помощь в пути! Займите их! | Help is on the way! Keep them busy!
+== fight_cover_fire_cover_fire_1_1371 | human/killer_3/fight/cover_fire/cover_fire_1 | G.A.M.M.A. Better Mercs Voices@1371
+0 | ОГОНЬ НА ПОДАВЛЕНИЕ! | SUPPRESSING FIRE!
+== fight_cover_fire_cover_fire_2_868 | human/killer_3/fight/cover_fire/cover_fire_2 | G.A.M.M.A. Better Mercs Voices@868
+0 | Убрать его! | Take him out!
+== fight_cover_fire_cover_fire_3_894 | human/killer_3/fight/cover_fire/cover_fire_3 | G.A.M.M.A. Better Mercs Voices@894
+0 | Отбей его! | FIGHT HIM OFF!
+== fight_cover_fire_cover_fire_4_1083 | human/killer_3/fight/cover_fire/cover_fire_4 | G.A.M.M.A. Better Mercs Voices@1083
+0 | Вали его! | Take him down!
+== fight_cover_fire_cover_fire_5_1250 | human/killer_3/fight/cover_fire/cover_fire_5 | G.A.M.M.A. Better Mercs Voices@1250
+0 | ОГОНЬ НА ПОДАВЛЕНИЕ! | SUPPRESSING FIRE!
+== fight_cover_fire_cover_fire_6_930 | human/killer_3/fight/cover_fire/cover_fire_6 | G.A.M.M.A. Better Mercs Voices@930
+0 | Вали его! | Take him down!
+== fight_detour_detour_1_2283 | human/killer_3/fight/detour/detour_1 | G.A.M.M.A. Better Mercs Voices@2283
+0 | Пошли, пошли! Не сбавлять натиск, медик! | Let's go, let's go! Stay on the offensive, Med!
+== fight_detour_detour_10_1435 | human/killer_3/fight/detour/detour_10 | G.A.M.M.A. Better Mercs Voices@1435
+0 | ГРУППЫ «ФОКСТРОТ», ЗАХОДИМ СЛЕВА | FOXTROT ELEMENTS SWEEP LEFT
+== fight_detour_detour_3_1645 | human/killer_3/fight/detour/detour_3 | G.A.M.M.A. Better Mercs Voices@1645
+0 | Проверить, вперёд, вперёд! | Check it out, go, go!
+== fight_detour_detour_4_2233 | human/killer_3/fight/detour/detour_4 | G.A.M.M.A. Better Mercs Voices@2233
+0 | Огонь разрешён. Группа «Чарли», на перехват. | Weapons free. Charlie team, move to intercept.
+== fight_detour_detour_5_2790 | human/killer_3/fight/detour/detour_5 | G.A.M.M.A. Better Mercs Voices@2790
+0 | «Апостол-3», прохожу сектор «Чарли-Зулу». | Disciple 3, flight through sector Charlie Zulu.
+== fight_detour_detour_6_1555 | human/killer_3/fight/detour/detour_6 | G.A.M.M.A. Better Mercs Voices@1555
+0 | Приготовиться выдвигаться! | Get ready to move in!
+== fight_detour_detour_7_4443 | human/killer_3/fight/detour/detour_7 | G.A.M.M.A. Better Mercs Voices@4443
+0 | «Оскар» и «Ромео», прочесать зону поражения, схема «Папа-Альфа»! | Oscar and Romeo chiefs sweep the blast zone, pattern Papa Alpha!
+== fight_detour_detour_8_1586 | human/killer_3/fight/detour/detour_8 | G.A.M.M.A. Better Mercs Voices@1586
+0 | Уничтожать без пощады. | terminate with extreme prejudice.
+== fight_detour_detour_9_1975 | human/killer_3/fight/detour/detour_9 | G.A.M.M.A. Better Mercs Voices@1975
+0 | Поиск по схеме «Эхо-Чарли». Вперёд! | Search pattern Echo Charlie. Go!
+== fight_enemy_enemy_1_1382 | human/killer_3/fight/enemy/enemy_1 | G.A.M.M.A. Better Mercs Voices@1382
+0 | Они здесь! Открыть огонь! | They're here! Open fire!
+== fight_enemy_enemy_10_3485 | human/killer_3/fight/enemy/enemy_10 | G.A.M.M.A. Better Mercs Voices@3485
+0 | Действуем агрессивно. Не терять цель из виду. | Maintain aggressive posture. Stay in visual contact with the target.
+== fight_enemy_enemy_11_2383 | human/killer_3/fight/enemy/enemy_11 | G.A.M.M.A. Better Mercs Voices@2383
+0 | За выстрелы в голову платят вдвое. Бейте выше и кучнее. | Head shots pay double. Keep your shots high and tight.
+== fight_enemy_enemy_12_2445 | human/killer_3/fight/enemy/enemy_12 | G.A.M.M.A. Better Mercs Voices@2445
+0 | Следить за секторами. Соблюдать дисциплину огня. | Watch your sectors. Maintain fire discipline.
+== fight_enemy_enemy_13_2114 | human/killer_3/fight/enemy/enemy_13 | G.A.M.M.A. Better Mercs Voices@2114
+0 | Выбирайте цели. Эти умеют стрелять. | Pick your spots. These guys know how to shoot.
+== fight_enemy_enemy_14_4104 | human/killer_3/fight/enemy/enemy_14 | G.A.M.M.A. Better Mercs Voices@4104
+0 | Эти в броне. Заряжай бронебойные и цель в голову. | These guys are armored up. Load AP rounds and aim for headshots.
+== fight_enemy_enemy_15_2898 | human/killer_3/fight/enemy/enemy_15 | G.A.M.M.A. Better Mercs Voices@2898
+0 | Убивал цели и посерьёзнее. Держать строй. | I killed harder targets than these guys. Stay in formation.
+== fight_enemy_enemy_16_1433 | human/killer_3/fight/enemy/enemy_16 | G.A.M.M.A. Better Mercs Voices@1433
+0 | Огонь разрешён! Убрать его! | Weapons free! Take him out!
+== fight_enemy_enemy_17_5033 | human/killer_3/fight/enemy/enemy_17 | G.A.M.M.A. Better Mercs Voices@5033
+0 | «Бокссайд», я «Апостол-9». Враждебный контакт примерно в 50 метрах от гнезда. Приём. | Box side, Disciple 9. We've got hostile contact approximately 50 meters from the nest. Over.
+== fight_enemy_enemy_2_1667 | human/killer_3/fight/enemy/enemy_2 | G.A.M.M.A. Better Mercs Voices@1667
+0 | Хладнокровно, достаём их! | Stay frosty, hunt them down!
+== fight_enemy_enemy_3_1842 | human/killer_3/fight/enemy/enemy_3 | G.A.M.M.A. Better Mercs Voices@1842
+0 | Вижу его! Он здесь! | I see him! He's over here!
+== fight_enemy_enemy_4_1978 | human/killer_3/fight/enemy/enemy_4 | G.A.M.M.A. Better Mercs Voices@1978
+0 | Противник вызывает подкрепление! | Enemy side are requesting backup!
+== fight_enemy_enemy_5_1202 | human/killer_3/fight/enemy/enemy_5 | G.A.M.M.A. Better Mercs Voices@1202
+0 | ВРАГ ВНУТРИ, ВИЖУ ЕГО! | I HAVE THE ENEMY INSIDE!
+== fight_enemy_enemy_6_1920 | human/killer_3/fight/enemy/enemy_6 | G.A.M.M.A. Better Mercs Voices@1920
+0 | Руки вверх! Быстро! | Get your hands up! Do it now!
+== fight_enemy_enemy_7_1432 | human/killer_3/fight/enemy/enemy_7 | G.A.M.M.A. Better Mercs Voices@1432
+0 | У нас тут ситуация! | We have a situation here!
+== fight_enemy_enemy_8_1243 | human/killer_3/fight/enemy/enemy_8 | G.A.M.M.A. Better Mercs Voices@1243
+0 | Проверить, вперёд, вперёд! | Check it out, go, go!
+== fight_enemy_enemy_9_3151 | human/killer_3/fight/enemy/enemy_9 | G.A.M.M.A. Better Mercs Voices@3151
+0 | Хладнокровно. Работаем профессионально. Только в голову. | Stay frosty. Keep it professional. Headshots only.
+== fight_enemy_down_enemy_down_1_912 | human/killer_3/fight/enemy_down/enemy_down_1 | G.A.M.M.A. Better Mercs Voices@912
+0 | Цель легла. | Tango down.
+== fight_enemy_down_enemy_down_2_1029 | human/killer_3/fight/enemy_down/enemy_down_2 | G.A.M.M.A. Better Mercs Voices@1029
+0 | Цель легла. | Tango down.
+== fight_enemy_down_enemy_down_3_588 | human/killer_3/fight/enemy_down/enemy_down_3 | G.A.M.M.A. Better Mercs Voices@588
+0 | Достал его. | Got him.
+== fight_enemy_down_enemy_down_4_1267 | human/killer_3/fight/enemy_down/enemy_down_4 | G.A.M.M.A. Better Mercs Voices@1267
+0 | ЦЕЛЬ НЕЙТРАЛИЗОВАНА | TARGET NEUTRALIZED
+== fight_enemy_down_enemy_down_5_1248 | human/killer_3/fight/enemy_down/enemy_down_5 | G.A.M.M.A. Better Mercs Voices@1248
+0 | ЦЕЛЬ НЕЙТРАЛИЗОВАНА | TARGET NEUTRALIZED
+== fight_enemy_down_enemy_down_6_1315 | human/killer_3/fight/enemy_down/enemy_down_6 | G.A.M.M.A. Better Mercs Voices@1315
+0 | ЦЕЛЬ НЕЙТРАЛИЗОВАНА | TARGET NEUTRALIZED
+== fight_enemy_down_enemy_down_7_1394 | human/killer_3/fight/enemy_down/enemy_down_7 | G.A.M.M.A. Better Mercs Voices@1394
+0 | ЦЕЛЬ НЕЙТРАЛИЗОВАНА | TARGET NEUTRALIZED
+== fight_enemy_down_enemy_down_8_4883 | human/killer_3/fight/enemy_down/enemy_down_8 | G.A.M.M.A. Better Mercs Voices@4883
+0 | Снаружи. У нас всё чисто. Цели лежат. Пришлось их положить. Приём. | Outside. We're status green over here. Tangos down. Had to grease them. Over.
+== fight_enemy_hit_enemy_hit_2_2272 | human/killer_3/fight/enemy_hit/enemy_hit_2 | 8- Better Merc voicelines - YankeeGolf@2272
+0 | Он молит о пощаде! Жми! Жми! | He's pleading! Push! Push!
+== fight_enemy_hit_enemy_hit_3_1645 | human/killer_3/fight/enemy_hit/enemy_hit_3 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Хорошо приложило! | Good impact on target!
+== fight_enemy_hit_enemy_hit_4_3552 | human/killer_3/fight/enemy_hit/enemy_hit_4 | 8- Better Merc voicelines - YankeeGolf@3552
+0 | Прямое попадание, повторяю, прямое, приём. | Direct impact, I repeat, direct impact, over.
+== fight_enemy_hit_enemy_hit_5_2768 | human/killer_3/fight/enemy_hit/enemy_hit_5 | 8- Better Merc voicelines - YankeeGolf@2768
+0 | От такого он не оправится! | He's not walking that off!
+== fight_enemy_hit_enemy_hit_6_2586 | human/killer_3/fight/enemy_hit/enemy_hit_6 | 8- Better Merc voicelines - YankeeGolf@2586
+0 | Видел, как попало в спину, а он всё стоит! | Saw it in back on target, but he's still standing!
+== fight_enemy_hit_enemy_hit_7_1880 | human/killer_3/fight/enemy_hit/enemy_hit_7 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Выдержал выстрел! | He took that shot!
+== fight_enemy_hit_enemy_hit_8_1645 | human/killer_3/fight/enemy_hit/enemy_hit_8 | 8- Better Merc voicelines - YankeeGolf@1645
+0 | Пули в цели! | Rounds on target!
+== fight_enemy_hit_enemy_hit_9_1149 | human/killer_3/fight/enemy_hit/enemy_hit_9 | 8- Better Merc voicelines - YankeeGolf@1149
+0 | ЕСТЬ ПОПАДАНИЕ! | SOLID HIT!
+== fight_fire_fire_2_2925 | human/killer_3/fight/fire/fire_2 | 8- Better Merc voicelines - YankeeGolf@2925
+0 | Всем подразделениям, огонь разрешён! | To all elements, you are clear to engage!
+== fight_fire_fire_3_992 | human/killer_3/fight/fire/fire_3 | 8- Better Merc voicelines - YankeeGolf@992
+0 | Огонь разрешён! | Weapons free!
+== fight_friend_hitted_hit_friend_1_1138 | human/killer_3/fight/friend_hitted/hit_friend_1 | G.A.M.M.A. Better Mercs Voices@1138
+0 | НЕ СТРЕЛЯЙ! | SHUT YOUR FIRE!
+== fight_friend_hitted_hit_friend_2_1363 | human/killer_3/fight/friend_hitted/hit_friend_2 | G.A.M.M.A. Better Mercs Voices@1363
+0 | ЭЙ! СМОТРИ, КУДА СТРЕЛЯЕШЬ! | HEY! CHECK YOUR FIRE!
+== fight_friend_hitted_hit_friend_3_1116 | human/killer_3/fight/friend_hitted/hit_friend_3 | G.A.M.M.A. Better Mercs Voices@1116
+0 | Смотри, куда палишь! | Watch your fire!
+== fight_friendly_fire_friendly_fire_1_1138 | human/killer_3/fight/friendly_fire/friendly_fire_1 | G.A.M.M.A. Better Mercs Voices@1138
+0 | НЕ СТРЕЛЯЙ! | SHUT YOUR FIRE!
+== fight_friendly_fire_friendly_fire_3_1116 | human/killer_3/fight/friendly_fire/friendly_fire_3 | G.A.M.M.A. Better Mercs Voices@1116
+0 | Смотри, куда палишь! | Watch your fire!
+== fight_friendly_fire_friendly_fire_4_1690 | human/killer_3/fight/friendly_fire/friendly_fire_4 | G.A.M.M.A. Better Mercs Voices@1690
+0 | Огонь по своим! Огонь по своим! | Friendly fire! Friendly fire!
+== fight_friendly_fire_friendly_fire_5_1115 | human/killer_3/fight/friendly_fire/friendly_fire_5 | G.A.M.M.A. Better Mercs Voices@1115
+0 | Осторожней с огнём! | Watch the fire!
+== fight_friendly_fire_friendly_fire_6_1199 | human/killer_3/fight/friendly_fire/friendly_fire_6 | G.A.M.M.A. Better Mercs Voices@1199
+0 | СМОТРИ, КУДА СТРЕЛЯЕШЬ! | CHECK YOUR FIRE!
+== fight_friendly_grenade_friendly_grenade_1_775 | human/killer_3/fight/friendly_grenade/friendly_grenade_1 | G.A.M.M.A. Better Mercs Voices@775
+0 | Бросаю! | Frag out!
+== fight_friendly_grenade_friendly_grenade_2_728 | human/killer_3/fight/friendly_grenade/friendly_grenade_2 | G.A.M.M.A. Better Mercs Voices@728
+0 | Бросаю! | Frag out!
+== fight_friendly_grenade_friendly_grenade_3_782 | human/killer_3/fight/friendly_grenade/friendly_grenade_3 | G.A.M.M.A. Better Mercs Voices@782
+0 | Бросаю! | Frag out!
+== fight_friendly_grenade_friendly_grenade_4_726 | human/killer_3/fight/friendly_grenade/friendly_grenade_4 | G.A.M.M.A. Better Mercs Voices@726
+0 | Граната! | Breakout!
+== fight_friendly_grenade_friendly_grenade_5_1088 | human/killer_3/fight/friendly_grenade/friendly_grenade_5 | G.A.M.M.A. Better Mercs Voices@1088
+0 | Гранаты! | Frags!
+== fight_friendly_grenade_friendly_grenade_6_1049 | human/killer_3/fight/friendly_grenade/friendly_grenade_6 | G.A.M.M.A. Better Mercs Voices@1049
+0 | Бросаю! | Frag out!
+== fight_grenade_grenade_1_811 | human/killer_3/fight/grenade/grenade_1 | G.A.M.M.A. Better Mercs Voices@811
+0 | Граната! | Grenade!
+== fight_grenade_grenade_2_785 | human/killer_3/fight/grenade/grenade_2 | G.A.M.M.A. Better Mercs Voices@785
+0 | Граната! | Grenade!
+== fight_grenade_grenade_3_1003 | human/killer_3/fight/grenade/grenade_3 | G.A.M.M.A. Better Mercs Voices@1003
+0 | Граната! | Grenade!
+== fight_grenade_grenade_4_1113 | human/killer_3/fight/grenade/grenade_4 | G.A.M.M.A. Better Mercs Voices@1113
+0 | РАССЛАБЬСЯ! ДВИГАЙ! | RELAX! MOVE!
+== fight_grenade_grenade_5_1363 | human/killer_3/fight/grenade/grenade_5 | G.A.M.M.A. Better Mercs Voices@1363
+0 | Отличный ход! | Great move!
+== fight_grenade_grenade_6_1084 | human/killer_3/fight/grenade/grenade_6 | 8- Better Merc voicelines - YankeeGolf@1084
+0 | БЕГИ! | RUN!
+== fight_grenade_grenade_7_1458 | human/killer_3/fight/grenade/grenade_7 | 8- Better Merc voicelines - YankeeGolf@1458
+0 | Спокойной ночи! Убирайся! | Good night! Get out of here!
+== fight_grenade_grenade_ready_1_1084 | human/killer_3/fight/grenade/grenade_ready_1 | G.A.M.M.A. Better Mercs Voices@1084
+0 | БЕГИ! | RUN!
+== fight_grenade_ready_1_1458 | human/killer_3/fight/grenade/ready_1 | G.A.M.M.A. Better Mercs Voices@1458
+0 | Спокойной ночи! Убирайся! | Good night! Get out of here!
+== fight_post_combat_wait_relax_2_1802 | human/killer_3/fight/post_combat_wait/relax_2 | 8- Better Merc voicelines - YankeeGolf@1802
+0 | Есть минутка передохнуть. | We've got a moment to relax.
+== fight_post_combat_wait_relax_3_1880 | human/killer_3/fight/post_combat_wait/relax_3 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Отдохни минуту. | Take it easy for a minute.
+== fight_post_combat_wait_relax_4_2037 | human/killer_3/fight/post_combat_wait/relax_4 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Наслаждайся тишиной, пока есть. | Enjoy the quiet while it lasts.
+== fight_post_combat_wait_wait_2_1880 | human/killer_3/fight/post_combat_wait/wait_2 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Держимся. | Hold steady.
+== fight_post_combat_wait_wait_3_2115 | human/killer_3/fight/post_combat_wait/wait_3 | 8- Better Merc voicelines - YankeeGolf@2115
+0 | Жду дальнейших приказов. | Standing by for further orders.
+== fight_searching_enemy_enemy_lost_1_2625 | human/killer_3/fight/searching_enemy/enemy_lost_1 | G.A.M.M.A. Better Mercs Voices@2625
+0 | Ладно. Продолжаю обход. | Never mind. I'm resuming my patrol.
+== fight_searching_enemy_enemy_lost_2_2527 | human/killer_3/fight/searching_enemy/enemy_lost_2 | G.A.M.M.A. Better Mercs Voices@2527
+0 | Здесь ничего. Продолжаю обход. | Nothing found over here. Resuming patrol.
+== fight_searching_enemy_enemy_lost_3_2965 | human/killer_3/fight/searching_enemy/enemy_lost_3 | G.A.M.M.A. Better Mercs Voices@2965
+0 | Ничего не было. Возвращаюсь на пост. | It was nothing. I'm returning to my post.
+== fight_searching_enemy_enemy_lost_4_1798 | human/killer_3/fight/searching_enemy/enemy_lost_4 | G.A.M.M.A. Better Mercs Voices@1798
+0 | Ничего не нашёл, но не расслабляться. | I didn't find anything, but stay alert.
+== fight_searching_enemy_enemy_lost_5_2337 | human/killer_3/fight/searching_enemy/enemy_lost_5 | G.A.M.M.A. Better Mercs Voices@2337
+0 | Докладывать нечего. Высматривайте чужих. | Nothing to report. Keep your eyes open for intruders.
+== fight_searching_enemy_enemy_lost_6_2001 | human/killer_3/fight/searching_enemy/enemy_lost_6 | G.A.M.M.A. Better Mercs Voices@2001
+0 | Ничего. Будьте начеку. | It was nothing. Stay vigilant.
+== fight_searching_enemy_search_1_2467 | human/killer_3/fight/searching_enemy/search_1 | G.A.M.M.A. Better Mercs Voices@2467
+0 | Всё чисто. Продолжаю обход. | It's all clear. I'm resuming my patrol.
+== fight_searching_enemy_search_10_1351 | human/killer_3/fight/searching_enemy/search_10 | G.A.M.M.A. Better Mercs Voices@1351
+0 | Я что-то слышал. Ждите. | I heard something. Stand by.
+== fight_searching_enemy_search_11_2034 | human/killer_3/fight/searching_enemy/search_11 | G.A.M.M.A. Better Mercs Voices@2034
+0 | Кажется, что-то видел. Ждите. | Think I saw something. Stand by.
+== fight_searching_enemy_search_12_772 | human/killer_3/fight/searching_enemy/search_12 | G.A.M.M.A. Better Mercs Voices@772
+0 | Эй, есть кто? | Hey, someone there?
+== fight_searching_enemy_search_13_1152 | human/killer_3/fight/searching_enemy/search_13 | G.A.M.M.A. Better Mercs Voices@1152
+0 | Это что ещё за хрень? | What the hell was that?
+== fight_searching_enemy_search_14_1432 | human/killer_3/fight/searching_enemy/search_14 | G.A.M.M.A. Better Mercs Voices@1432
+0 | У нас тут ситуация! | We have a situation here!
+== fight_searching_enemy_search_15_1975 | human/killer_3/fight/searching_enemy/search_15 | G.A.M.M.A. Better Mercs Voices@1975
+0 | Поиск по схеме «Эхо-Чарли». Вперёд! | Search pattern Echo Charlie. Go!
+== fight_searching_enemy_search_2_3425 | human/killer_3/fight/searching_enemy/search_2 | G.A.M.M.A. Better Mercs Voices@3425
+0 | Всё чисто. Следите за секторами. | All clear. Watch your sectors for any suspicious activity.
+== fight_searching_enemy_search_3_441 | human/killer_3/fight/searching_enemy/search_3 | G.A.M.M.A. Better Mercs Voices@441
+0 | Кто это был? | Who was it?
+== fight_searching_enemy_search_4_682 | human/killer_3/fight/searching_enemy/search_4 | G.A.M.M.A. Better Mercs Voices@682
+0 | Кто там? | Someone there?
+== fight_searching_enemy_search_5_2214 | human/killer_3/fight/searching_enemy/search_5 | G.A.M.M.A. Better Mercs Voices@2214
+0 | Стоп, возможно, проблема. Ждите. | Wait, we may have a problem here. Stand by.
+== fight_searching_enemy_search_6_1829 | human/killer_3/fight/searching_enemy/search_6 | G.A.M.M.A. Better Mercs Voices@1829
+0 | Кажется, у нас чужак. Ждите. | I think we may have an intruder. Stand by.
+== fight_searching_enemy_search_7_1346 | human/killer_3/fight/searching_enemy/search_7 | G.A.M.M.A. Better Mercs Voices@1346
+0 | Стоп, кажется, что-то вижу. | Wait, I think I see something.
+== fight_searching_enemy_search_8_1018 | human/killer_3/fight/searching_enemy/search_8 | G.A.M.M.A. Better Mercs Voices@1018
+0 | Э, кто здесь? | Uh, who's there?
+== fight_searching_enemy_search_9_889 | human/killer_3/fight/searching_enemy/search_9 | G.A.M.M.A. Better Mercs Voices@889
+0 | Что за шум? | What was that noise?
+== fight_tolls_tolls_10_2787 | human/killer_3/fight/tolls/tolls_10 | G.A.M.M.A. Better Mercs Voices@2787
+0 | Этот ублюдок меня реально выбесил. | This motherfucker's really pissed me off.
+== fight_tolls_tolls_11_2387 | human/killer_3/fight/tolls/tolls_11 | G.A.M.M.A. Better Mercs Voices@2387
+0 | Чёрт, мы чуть не облажались. | Shit, we nearly fucked up.
+== fight_tolls_tolls_2_1081 | human/killer_3/fight/tolls/tolls_2 | G.A.M.M.A. Better Mercs Voices@1081
+0 | Вы целы, парни? | You okay, guys?
+== fight_tolls_tolls_3_2616 | human/killer_3/fight/tolls/tolls_3 | G.A.M.M.A. Better Mercs Voices@2616
+0 | Пока всё нормально. Вроде бы. | So far, so good. Seems so, anyway.
+== fight_tolls_tolls_4_2416 | human/killer_3/fight/tolls/tolls_4 | G.A.M.M.A. Better Mercs Voices@2416
+0 | Чуть в штаны не наложил. Чёрт. | I nearly crapped my pants. Damn.
+== fight_tolls_tolls_5_2155 | human/killer_3/fight/tolls/tolls_5 | G.A.M.M.A. Better Mercs Voices@2155
+0 | Крутые были ребята. | Those guys were some real badasses.
+== fight_tolls_tolls_6_1969 | human/killer_3/fight/tolls/tolls_6 | G.A.M.M.A. Better Mercs Voices@1969
+0 | Блядь, на волосок. | Fuck, that was close.
+== fight_tolls_tolls_7_2689 | human/killer_3/fight/tolls/tolls_7 | G.A.M.M.A. Better Mercs Voices@2689
+0 | Больше так никогда не работаем. | Let's never work like this ever again.
+== fight_tolls_tolls_8_2146 | human/killer_3/fight/tolls/tolls_8 | G.A.M.M.A. Better Mercs Voices@2146
+0 | Знаешь что? Да ну это всё на хрен. | You know what? Fuck this shit.
+== fight_tolls_tolls_9_2480 | human/killer_3/fight/tolls/tolls_9 | G.A.M.M.A. Better Mercs Voices@2480
+0 | Чёрт, тяжко было. | Damn, that was heavy.
+== help_wounded_kill_wounded_1_912 | human/killer_3/help/wounded/kill_wounded_1 | G.A.M.M.A. Better Mercs Voices@912
+0 | Цель легла. | Tango down.
+== help_wounded_kill_wounded_2_1029 | human/killer_3/help/wounded/kill_wounded_2 | G.A.M.M.A. Better Mercs Voices@1029
+0 | Цель легла. | Tango down.
+== help_wounded_kill_wounded_3_588 | human/killer_3/help/wounded/kill_wounded_3 | G.A.M.M.A. Better Mercs Voices@588
+0 | Достал его. | Got him.
+== help_wounded_kill_wounded_4_1267 | human/killer_3/help/wounded/kill_wounded_4 | G.A.M.M.A. Better Mercs Voices@1267
+0 | ЦЕЛЬ НЕЙТРАЛИЗОВАНА | TARGET NEUTRALIZED
+== help_wounded_kill_wounded_5_4883 | human/killer_3/help/wounded/kill_wounded_5 | G.A.M.M.A. Better Mercs Voices@4883
+0 | Снаружи. У нас всё чисто. Цели лежат. Пришлось их положить. Приём. | Outside. We're status green over here. Tangos down. Had to grease them. Over.
+== help_wounded_medkit_1_638 | human/killer_3/help/wounded/medkit_1 | G.A.M.M.A. Better Mercs Voices@638
+0 | Скажи мне! | Tell me!
+== help_wounded_medkit_3_794 | human/killer_3/help/wounded/medkit_3 | G.A.M.M.A. Better Mercs Voices@794
+0 | Прикройте! | Cover me!
+== help_wounded_heavy_help_1_1315 | human/killer_3/help/wounded_heavy/help_1 | G.A.M.M.A. Better Mercs Voices@1315
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_heavy_help_10_1583 | human/killer_3/help/wounded_heavy/help_10 | G.A.M.M.A. Better Mercs Voices@1583
+0 | Скорее! Я кровью истеку! | Hurry! I'm gonna bleed out!
+== help_wounded_heavy_help_10_5020 | human/killer_3/help/wounded_heavy/help_10 | DeathRattleExpanded4@5020
+0 | Мне больно. | I'm hurt.
+== help_wounded_heavy_help_11_1583 | human/killer_3/help/wounded_heavy/help_11 | G.A.M.M.A. Better Mercs Voices@1583
+0 | Скорее! Я кровью истеку! | Hurry! I'm gonna bleed out!
+== help_wounded_heavy_help_2_1315 | human/killer_3/help/wounded_heavy/help_2 | G.A.M.M.A. Better Mercs Voices@1315
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_heavy_help_22_4229 | human/killer_3/help/wounded_heavy/help_22 | DeathRattleExpanded4@4229
+0 | О, мне конец. Эх, парни. | Oh, I'm a goner. Oh, guys.
+== help_wounded_heavy_help_27_5354 | human/killer_3/help/wounded_heavy/help_27 | DeathRattleExpanded4@5354
+0 | О господи. | Oh, God.
+== help_wounded_heavy_help_28_4247 | human/killer_3/help/wounded_heavy/help_28 | DeathRattleExpanded4@4247
+0 | Мне конец. Всё. | I'm a goner. I'm done.
+== help_wounded_heavy_help_3_1315 | human/killer_3/help/wounded_heavy/help_3 | G.A.M.M.A. Better Mercs Voices@1315
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_heavy_help_4_1202 | human/killer_3/help/wounded_heavy/help_4 | G.A.M.M.A. Better Mercs Voices@1202
+0 | Скорее, я истекаю кровью! | Hurry up, I'm bleeding out!
+== help_wounded_heavy_help_5_1202 | human/killer_3/help/wounded_heavy/help_5 | G.A.M.M.A. Better Mercs Voices@1202
+0 | Скорее, я истекаю кровью! | Hurry up, I'm bleeding out!
+== help_wounded_heavy_help_6_1202 | human/killer_3/help/wounded_heavy/help_6 | G.A.M.M.A. Better Mercs Voices@1202
+0 | Скорее, я истекаю кровью! | Hurry up, I'm bleeding out!
+== help_wounded_heavy_help_7_1923 | human/killer_3/help/wounded_heavy/help_7 | G.A.M.M.A. Better Mercs Voices@1923
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_heavy_help_8_1923 | human/killer_3/help/wounded_heavy/help_8 | G.A.M.M.A. Better Mercs Voices@1923
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_heavy_help_9_1923 | human/killer_3/help/wounded_heavy/help_9 | G.A.M.M.A. Better Mercs Voices@1923
+0 | СЮДА! Я ИСТЕКАЮ КРОВЬЮ! | GET OVER HERE! I'M BLEEDING OUT!
+== help_wounded_thanx_thanx_1_1673 | human/killer_3/help/wounded_thanx/thanx_1 | G.A.M.M.A. Better Mercs Voices@1673
+0 | Так, уже лучше. | Okay, that's better.
+== help_wounded_thanx_thanx_2_1081 | human/killer_3/help/wounded_thanx/thanx_2 | G.A.M.M.A. Better Mercs Voices@1081
+0 | Вот это другое дело. | That's more like it.
+== help_wounded_thanx_thanx_3_1313 | human/killer_3/help/wounded_thanx/thanx_3 | G.A.M.M.A. Better Mercs Voices@1313
+0 | Полегчало, да. | Feeling better, all right.
+== help_wounded_thanx_thanx_4_1751 | human/killer_3/help/wounded_thanx/thanx_4 | G.A.M.M.A. Better Mercs Voices@1751
+0 | А, совсем другое дело. | Ah, much better now.
+== help_wounded_thanx_thanx_5_988 | human/killer_3/help/wounded_thanx/thanx_5 | G.A.M.M.A. Better Mercs Voices@988
+0 | Готов к бою. | Ready to fight.
+== help_wounded_thanx_thanx_6_1446 | human/killer_3/help/wounded_thanx/thanx_6 | G.A.M.M.A. Better Mercs Voices@1446
+0 | Жить буду. Всё нормально. | I'm gonna live. It's okay.
+== reactions_joke_reaction_joke_1_3950 | human/killer_3/reactions/joke/reaction_joke_1 | G.A.M.M.A. Better Mercs Voices@3950
+0 | Очень смешно, придурок. Сам придумал? | Very funny, dickwad. You thought of that one all by yourself, huh?
+== reactions_joke_reaction_joke_10_2680 | human/killer_3/reactions/joke/reaction_joke_10 | G.A.M.M.A. Better Mercs Voices@2680
+0 | А, плевать. Козлы вы все. | You know, whatever. You guys are jerks.
+== reactions_joke_reaction_joke_11_7943 | human/killer_3/reactions/joke/reaction_joke_11 | G.A.M.M.A. Better Mercs Voices@7943
+0 | Погоди, так что там с «Комбат Джеком», что это за хрень? | So wait, did Combat Jack, what the hell is that?
+4.32 | Ты что, псих? | What, what are you, crazy?
+6.54 | Ты прямо посреди боя, что ли? | Are you, like, in the middle of a battle?
+== reactions_joke_reaction_joke_12_7764 | human/killer_3/reactions/joke/reaction_joke_12 | G.A.M.M.A. Better Mercs Voices@7764
+0 | Эй! Эй, Донни! Мне тут сзади помощь нужна. Одному не справиться. | Hey! Hey, Donnie! I might need some help back here. It's a two-man job.
+== reactions_joke_reaction_joke_13_6272 | human/killer_3/reactions/joke/reaction_joke_13 | G.A.M.M.A. Better Mercs Voices@6272
+0 | Ага, я там был. | Yeah, I was there.
+1.4 | Это было типа бах, в голову, в голову, в голову. | It was like, boom, headshot, headshot, headshot.
+4.74 | Эти парни крутые, мужик. | Those guys are badass, man.
+== reactions_joke_reaction_joke_14_6868 | human/killer_3/reactions/joke/reaction_joke_14 | G.A.M.M.A. Better Mercs Voices@6868
+0 | Может быть. | Maybe.
+1.2 | Тот парень прошёл полосу за 18.26. | That guy ran the course in 18.26.
+4.32 | Наши «дельтовцы» рядом с ним как в замедленной съёмке. | Made our D-boys look like they were moving in slow motion.
+== reactions_joke_reaction_joke_15_6351 | human/killer_3/reactions/joke/reaction_joke_15 | G.A.M.M.A. Better Mercs Voices@6351
+0 | Там был ещё один чувак, в балаклаве с черепом, 8.28. С 1911-м. | There's this other dude with a ski mask with a skull painted on it, 8.28. He had a 1911.
+== reactions_joke_reaction_joke_16_2188 | human/killer_3/reactions/joke/reaction_joke_16 | G.A.M.M.A. Better Mercs Voices@2188
+0 | Это как смотреть, как мартышка пытается трахнуть мяч. | It's like watching a monkey trying to screw a football.
+== reactions_joke_reaction_joke_17_2345 | human/killer_3/reactions/joke/reaction_joke_17 | G.A.M.M.A. Better Mercs Voices@2345
+0 | У тебя в пайке есть изюм в шоколаде? | You got any chocolate-covered raisins in your MRE?
+== reactions_joke_reaction_joke_18_1375 | human/killer_3/reactions/joke/reaction_joke_18 | G.A.M.M.A. Better Mercs Voices@1375
+0 | Ага, «дельтовцы» так и делают. | Yep, that's what the D-Boys do.
+== reactions_joke_reaction_joke_19_2185 | human/killer_3/reactions/joke/reaction_joke_19 | G.A.M.M.A. Better Mercs Voices@2185
+0 | Классная идея, мужик. Никогда бы не додумался. | Cool idea, man. I never thought of that.
+== reactions_joke_reaction_joke_2_2673 | human/killer_3/reactions/joke/reaction_joke_2 | G.A.M.M.A. Better Mercs Voices@2673
+0 | Да кого ты лечишь? Так тренируют только в «Дельте». | Yeah, who are you kidding? Only Delta gets that kind of practice.
+== reactions_joke_reaction_joke_20_1520 | human/killer_3/reactions/joke/reaction_joke_20 | G.A.M.M.A. Better Mercs Voices@1520
+0 | Эй, Трой, сигареты есть? | Hey, Troy, you got a pack of smokes?
+== reactions_joke_reaction_joke_21_2134 | human/killer_3/reactions/joke/reaction_joke_21 | G.A.M.M.A. Better Mercs Voices@2134
+0 | пришёл домой, а его баба уже с каким-то хмырём. | came home and his old lady was shacked up with some other guy.
+== reactions_joke_reaction_joke_22_936 | human/killer_3/reactions/joke/reaction_joke_22 | G.A.M.M.A. Better Mercs Voices@936
+0 | Эй, мужик, ты всё ещё гей? | Hey man, you still gay?
+== reactions_joke_reaction_joke_23_1876 | human/killer_3/reactions/joke/reaction_joke_23 | G.A.M.M.A. Better Mercs Voices@1876
+0 | Да шучу я. Все расслабились. | I'm joking. Everybody take it easy.
+== reactions_joke_reaction_joke_24_2031 | human/killer_3/reactions/joke/reaction_joke_24 | G.A.M.M.A. Better Mercs Voices@2031
+0 | Мужик, ты стреляешь как девчонка. Посмотри на себя. | Man, you shoot like a girl. Look at you.
+== reactions_joke_reaction_joke_25_2751 | human/killer_3/reactions/joke/reaction_joke_25 | G.A.M.M.A. Better Mercs Voices@2751
+0 | Ты глянь, как ты ствол держишь. Будто с Гражданской войны вылез. | Look how you hold your gun. You look like you're in, like, the Civil War.
+== reactions_joke_reaction_joke_26_2400 | human/killer_3/reactions/joke/reaction_joke_26 | G.A.M.M.A. Better Mercs Voices@2400
+0 | Честно, я бы любого в этом взводе уделал. | Honestly, I could fight anybody in this platoon.
+== reactions_joke_reaction_joke_27_6006 | human/killer_3/reactions/joke/reaction_joke_27 | G.A.M.M.A. Better Mercs Voices@6006
+0 | Бывает, проснусь утром и думаю: а знаешь что? | There are times when I wake up in the morning and I think, you know what?
+3.32 | Я бы, наверное, от пуль уворачивался, как в том фильме. | I could probably dodge bullets like that movie.
+== reactions_joke_reaction_joke_28_4206 | human/killer_3/reactions/joke/reaction_joke_28 | G.A.M.M.A. Better Mercs Voices@4206
+0 | Чувак, знаешь, что тут хорошо? Всем плевать, что ты под кайфом. | Dude, you know what's great about this place? Nobody minds if you're high.
+== reactions_joke_reaction_joke_29_3054 | human/killer_3/reactions/joke/reaction_joke_29 | G.A.M.M.A. Better Mercs Voices@3054
+0 | Никто не поймёт, что ты под кайфом, если ты в тёмных очках. | Nobody can tell if you're high if you're wearing shades.
+1.8 | Для того очки и нужны. | That's the whole point of shades.
+== reactions_joke_reaction_joke_3_3046 | human/killer_3/reactions/joke/reaction_joke_3 | G.A.M.M.A. Better Mercs Voices@3046
+0 | Чушь, мужик. Быстрее «Дельты» никого нет. Никого. | B.S., man. Nobody's faster than Delta. Nobody.
+== reactions_joke_reaction_joke_30_1467 | human/killer_3/reactions/joke/reaction_joke_30 | G.A.M.M.A. Better Mercs Voices@1467
+0 | Боже, ну вы и тупые. | God, how dumb are you guys?
+== reactions_joke_reaction_joke_31_1711 | human/killer_3/reactions/joke/reaction_joke_31 | G.A.M.M.A. Better Mercs Voices@1711
+0 | Богом клянусь, я уже песком сру. | I swear to God, I'm crapping sand now.
+== reactions_joke_reaction_joke_32_3999 | human/killer_3/reactions/joke/reaction_joke_32 | G.A.M.M.A. Better Mercs Voices@3999
+0 | Видели бы вы этих местных копов. | You should have seen these local cops.
+1.36 | Нам пришлось их тренировать. | We had to train.
+2.14 | Некоторые — полные деревенщины. | Some of these guys were total yahoos.
+== reactions_joke_reaction_joke_33_5614 | human/killer_3/reactions/joke/reaction_joke_33 | G.A.M.M.A. Better Mercs Voices@5614
+0 | Припрутся в спортивных костюмах и думают, что будут людям в лицо стрелять. | It's like they show up in track suits expecting to, you know, shoot people in the face.
+4.4 | Не знаю, что у этих парней в голове. | I don't know what these guys are thinking.
+== reactions_joke_reaction_joke_34_7592 | human/killer_3/reactions/joke/reaction_joke_34 | G.A.M.M.A. Better Mercs Voices@7592
+0 | Да нет, они в основном как дети были. | No, these guys were like kids, most of them.
+2.12 | Стреляют по соседям, | They're like, you know, shooting their neighbors,
+4.16 | а потом вдруг хотят в полицейские. | and then all of a sudden they want to be policemen.
+5.9 | Бред какой-то. | It's ridiculous.
+== reactions_joke_reaction_joke_35_2019 | human/killer_3/reactions/joke/reaction_joke_35 | G.A.M.M.A. Better Mercs Voices@2019
+0 | Ага, капитан из разведки передал. | Yeah, word came down from the captain in G2.
+== reactions_joke_reaction_joke_36_1724 | human/killer_3/reactions/joke/reaction_joke_36 | G.A.M.M.A. Better Mercs Voices@1724
+0 | Ха-ха-ха-ха-ха! | Ha ha ha ha ha!
+== reactions_joke_reaction_joke_38_2295 | human/killer_3/reactions/joke/reaction_joke_38 | G.A.M.M.A. Better Mercs Voices@2295
+0 | Видали группу «Дельты», что вчера тут проходила? | You guys see that Delta team that came through here yesterday?
+== reactions_joke_reaction_joke_39_1306 | human/killer_3/reactions/joke/reaction_joke_39 | G.A.M.M.A. Better Mercs Voices@1306
+0 | Хочешь жить — делай как они. | You want to live, you do what they do.
+== reactions_joke_reaction_joke_4_3947 | human/killer_3/reactions/joke/reaction_joke_4 | G.A.M.M.A. Better Mercs Voices@3947
+0 | Не знаю. По-моему, некоторые точно из «Дельты». | I don't know. I'm pretty sure some of them were Delta.
+2.26 | Разве что кроме того чудика в стрёмной маске. | Except for maybe that dude with the freaky mask.
+== reactions_joke_reaction_joke_40_4797 | human/killer_3/reactions/joke/reaction_joke_40 | G.A.M.M.A. Better Mercs Voices@4797
+0 | Кто-нибудь видел смазку для турели «Марк-19»? Пытаюсь починить погон турели. | Anyone see the grease for the Mark 19 turret? I'm trying to fix the turret ring.
+== reactions_joke_reaction_joke_41_12389 | human/killer_3/reactions/joke/reaction_joke_41 | G.A.M.M.A. Better Mercs Voices@12389
+0 | Эти чуваки, их убивают, и никто даже не знает. | Those dudes, they get killed and like nobody even knows.
+4.46 | Никто не знает, что они уходят, | Nobody knows, nobody knows they're going,
+5.68 | никто не знает, откуда они. | nobody knows where they're coming from.
+7.08 | Безумие. | It's crazy.
+8.12 | Я даже не могу, не знаю. | I can't even, I can't, I don't know.
+9.54 | Жена бы с ума сошла. | My wife would freak out.
+11.04 | Потому, наверное, они и не женаты. | Probably why most of them aren't even married.
+== reactions_joke_reaction_joke_42_5089 | human/killer_3/reactions/joke/reaction_joke_42 | G.A.M.M.A. Better Mercs Voices@5089
+0 | Только у одного был ирокез и говорил с каким-то смешным акцентом. | Except one guy had a mohawk and, like, spoke with some funny accent.
+3.96 | Не знаю, британец, что ли. | I don't know, British or something.
+== reactions_joke_reaction_joke_43_3847 | human/killer_3/reactions/joke/reaction_joke_43 | G.A.M.M.A. Better Mercs Voices@3847
+0 | Эй, Маркс, ты когда-нибудь видел взрослого мужика голым? | Hey, Marks, you ever seen a grown man naked?
+== reactions_joke_reaction_joke_5_3413 | human/killer_3/reactions/joke/reaction_joke_5 | G.A.M.M.A. Better Mercs Voices@3413
+0 | Одно плохо на передовой — баб нет. | So one bad thing about being up front, no women.
+== reactions_joke_reaction_joke_6_851 | human/killer_3/reactions/joke/reaction_joke_6 | G.A.M.M.A. Better Mercs Voices@851
+0 | Как там твоя семья? | How's your family doing?
+== reactions_joke_reaction_joke_7_6872 | human/killer_3/reactions/joke/reaction_joke_7 | G.A.M.M.A. Better Mercs Voices@6872
+0 | Да, понимаю. | I tell you, I hear that.
+0.92 | Вы, ребята, спите? | You guys sleeping?
+2.04 | Слышу, как ночью всё это грохочет. | I hear that crap going off at night.
+4.12 | Не могу уснуть. | I can't sleep.
+4.86 | По-моему, полгода уже не спал. | I don't think I slept in like six months.
+== reactions_joke_reaction_joke_8_9113 | human/killer_3/reactions/joke/reaction_joke_8 | G.A.M.M.A. Better Mercs Voices@9113
+0 | домой, своди девушку куда-нибудь. Тебе тут ещё четыре месяца. Я за ней присмотрю, | home, take your girlfriend out. Cause you're here for four more months. I'll take care of her,
+6.96 | чувак. Загляну к ней. Ты не против? | dude. I'll check in on her. Is that all right?
+== reactions_joke_reaction_joke_9_10399 | human/killer_3/reactions/joke/reaction_joke_9 | G.A.M.M.A. Better Mercs Voices@10399
+0 | Ой, смешно, прямо очень, очень смешные ребята. | Hey, funny, like funny, real, real funny guys.
+5.26 | Просто замечательно. | Oh, that's just great.
+6.82 | Знаете что? | You know what?
+7.98 | Я сейчас, а, чёрт. | I'm gonna, ah, damn it.
+== reactions_music_reaction_music_1_3950 | human/killer_3/reactions/music/reaction_music_1 | G.A.M.M.A. Better Mercs Voices@3950
+0 | Очень смешно, придурок. Сам придумал? | Very funny, dickwad. You thought of that one all by yourself, huh?
+== reactions_music_reaction_music_10_2680 | human/killer_3/reactions/music/reaction_music_10 | G.A.M.M.A. Better Mercs Voices@2680
+0 | А, плевать. Козлы вы все. | You know, whatever. You guys are jerks.
+== reactions_music_reaction_music_11_7943 | human/killer_3/reactions/music/reaction_music_11 | G.A.M.M.A. Better Mercs Voices@7943
+0 | Погоди, так что там с «Комбат Джеком», что это за хрень? | So wait, did Combat Jack, what the hell is that?
+4.32 | Ты что, псих? | What, what are you, crazy?
+6.54 | Ты прямо посреди боя, что ли? | Are you, like, in the middle of a battle?
+== reactions_music_reaction_music_12_7764 | human/killer_3/reactions/music/reaction_music_12 | G.A.M.M.A. Better Mercs Voices@7764
+0 | Эй! Эй, Донни! Мне тут сзади помощь нужна. Одному не справиться. | Hey! Hey, Donnie! I might need some help back here. It's a two-man job.
+== reactions_music_reaction_music_13_6272 | human/killer_3/reactions/music/reaction_music_13 | G.A.M.M.A. Better Mercs Voices@6272
+0 | Ага, я там был. | Yeah, I was there.
+1.4 | Это было типа бах, в голову, в голову, в голову. | It was like, boom, headshot, headshot, headshot.
+4.74 | Эти парни крутые, мужик. | Those guys are badass, man.
+== reactions_music_reaction_music_14_6868 | human/killer_3/reactions/music/reaction_music_14 | G.A.M.M.A. Better Mercs Voices@6868
+0 | Может быть. | Maybe.
+1.2 | Тот парень прошёл полосу за 18.26. | That guy ran the course in 18.26.
+4.32 | Наши «дельтовцы» рядом с ним как в замедленной съёмке. | Made our D-boys look like they were moving in slow motion.
+== reactions_music_reaction_music_15_6351 | human/killer_3/reactions/music/reaction_music_15 | G.A.M.M.A. Better Mercs Voices@6351
+0 | Там был ещё один чувак, в балаклаве с черепом, 8.28. С 1911-м. | There's this other dude with a ski mask with a skull painted on it, 8.28. He had a 1911.
+== reactions_music_reaction_music_16_2188 | human/killer_3/reactions/music/reaction_music_16 | G.A.M.M.A. Better Mercs Voices@2188
+0 | Это как смотреть, как мартышка пытается трахнуть мяч. | It's like watching a monkey trying to screw a football.
+== reactions_music_reaction_music_17_2345 | human/killer_3/reactions/music/reaction_music_17 | G.A.M.M.A. Better Mercs Voices@2345
+0 | У тебя в пайке есть изюм в шоколаде? | You got any chocolate-covered raisins in your MRE?
+== reactions_music_reaction_music_18_1375 | human/killer_3/reactions/music/reaction_music_18 | G.A.M.M.A. Better Mercs Voices@1375
+0 | Ага, «дельтовцы» так и делают. | Yep, that's what the D-Boys do.
+== reactions_music_reaction_music_19_2185 | human/killer_3/reactions/music/reaction_music_19 | G.A.M.M.A. Better Mercs Voices@2185
+0 | Классная идея, мужик. Никогда бы не додумался. | Cool idea, man. I never thought of that.
+== reactions_music_reaction_music_2_2673 | human/killer_3/reactions/music/reaction_music_2 | G.A.M.M.A. Better Mercs Voices@2673
+0 | Да кого ты лечишь? Так тренируют только в «Дельте». | Yeah, who are you kidding? Only Delta gets that kind of practice.
+== reactions_music_reaction_music_20_1520 | human/killer_3/reactions/music/reaction_music_20 | G.A.M.M.A. Better Mercs Voices@1520
+0 | Эй, Трой, сигареты есть? | Hey, Troy, you got a pack of smokes?
+== reactions_music_reaction_music_21_2134 | human/killer_3/reactions/music/reaction_music_21 | G.A.M.M.A. Better Mercs Voices@2134
+0 | пришёл домой, а его баба уже с каким-то хмырём. | came home and his old lady was shacked up with some other guy.
+== reactions_music_reaction_music_22_936 | human/killer_3/reactions/music/reaction_music_22 | G.A.M.M.A. Better Mercs Voices@936
+0 | Эй, мужик, ты всё ещё гей? | Hey man, you still gay?
+== reactions_music_reaction_music_23_1876 | human/killer_3/reactions/music/reaction_music_23 | G.A.M.M.A. Better Mercs Voices@1876
+0 | Да шучу я. Все расслабились. | I'm joking. Everybody take it easy.
+== reactions_music_reaction_music_24_2031 | human/killer_3/reactions/music/reaction_music_24 | G.A.M.M.A. Better Mercs Voices@2031
+0 | Мужик, ты стреляешь как девчонка. Посмотри на себя. | Man, you shoot like a girl. Look at you.
+== reactions_music_reaction_music_25_2751 | human/killer_3/reactions/music/reaction_music_25 | G.A.M.M.A. Better Mercs Voices@2751
+0 | Ты глянь, как ты ствол держишь. Будто с Гражданской войны вылез. | Look how you hold your gun. You look like you're in, like, the Civil War.
+== reactions_music_reaction_music_26_2400 | human/killer_3/reactions/music/reaction_music_26 | G.A.M.M.A. Better Mercs Voices@2400
+0 | Честно, я бы любого в этом взводе уделал. | Honestly, I could fight anybody in this platoon.
+== reactions_music_reaction_music_27_6006 | human/killer_3/reactions/music/reaction_music_27 | G.A.M.M.A. Better Mercs Voices@6006
+0 | Бывает, проснусь утром и думаю: а знаешь что? | There are times when I wake up in the morning and I think, you know what?
+3.32 | Я бы, наверное, от пуль уворачивался, как в том фильме. | I could probably dodge bullets like that movie.
+== reactions_music_reaction_music_28_4206 | human/killer_3/reactions/music/reaction_music_28 | G.A.M.M.A. Better Mercs Voices@4206
+0 | Чувак, знаешь, что тут хорошо? Всем плевать, что ты под кайфом. | Dude, you know what's great about this place? Nobody minds if you're high.
+== reactions_music_reaction_music_29_3054 | human/killer_3/reactions/music/reaction_music_29 | G.A.M.M.A. Better Mercs Voices@3054
+0 | Никто не поймёт, что ты под кайфом, если ты в тёмных очках. | Nobody can tell if you're high if you're wearing shades.
+1.8 | Для того очки и нужны. | That's the whole point of shades.
+== reactions_music_reaction_music_3_3046 | human/killer_3/reactions/music/reaction_music_3 | G.A.M.M.A. Better Mercs Voices@3046
+0 | Чушь, мужик. Быстрее «Дельты» никого нет. Никого. | B.S., man. Nobody's faster than Delta. Nobody.
+== reactions_music_reaction_music_30_1467 | human/killer_3/reactions/music/reaction_music_30 | G.A.M.M.A. Better Mercs Voices@1467
+0 | Боже, ну вы и тупые. | God, how dumb are you guys?
+== reactions_music_reaction_music_31_1711 | human/killer_3/reactions/music/reaction_music_31 | G.A.M.M.A. Better Mercs Voices@1711
+0 | Богом клянусь, я уже песком сру. | I swear to God, I'm crapping sand now.
+== reactions_music_reaction_music_32_3999 | human/killer_3/reactions/music/reaction_music_32 | G.A.M.M.A. Better Mercs Voices@3999
+0 | Видели бы вы этих местных копов. | You should have seen these local cops.
+1.36 | Нам пришлось их тренировать. | We had to train.
+2.14 | Некоторые — полные деревенщины. | Some of these guys were total yahoos.
+== reactions_music_reaction_music_33_5614 | human/killer_3/reactions/music/reaction_music_33 | G.A.M.M.A. Better Mercs Voices@5614
+0 | Припрутся в спортивных костюмах и думают, что будут людям в лицо стрелять. | It's like they show up in track suits expecting to, you know, shoot people in the face.
+4.4 | Не знаю, что у этих парней в голове. | I don't know what these guys are thinking.
+== reactions_music_reaction_music_34_7592 | human/killer_3/reactions/music/reaction_music_34 | G.A.M.M.A. Better Mercs Voices@7592
+0 | Да нет, они в основном как дети были. | No, these guys were like kids, most of them.
+2.12 | Стреляют по соседям, | They're like, you know, shooting their neighbors,
+4.16 | а потом вдруг хотят в полицейские. | and then all of a sudden they want to be policemen.
+5.9 | Бред какой-то. | It's ridiculous.
+== reactions_music_reaction_music_35_2019 | human/killer_3/reactions/music/reaction_music_35 | G.A.M.M.A. Better Mercs Voices@2019
+0 | Ага, капитан из разведки передал. | Yeah, word came down from the captain in G2.
+== reactions_music_reaction_music_36_1724 | human/killer_3/reactions/music/reaction_music_36 | G.A.M.M.A. Better Mercs Voices@1724
+0 | Ха-ха-ха-ха-ха! | Ha ha ha ha ha!
+== reactions_music_reaction_music_38_2295 | human/killer_3/reactions/music/reaction_music_38 | G.A.M.M.A. Better Mercs Voices@2295
+0 | Видали группу «Дельты», что вчера тут проходила? | You guys see that Delta team that came through here yesterday?
+== reactions_music_reaction_music_39_1306 | human/killer_3/reactions/music/reaction_music_39 | G.A.M.M.A. Better Mercs Voices@1306
+0 | Хочешь жить — делай как они. | You want to live, you do what they do.
+== reactions_music_reaction_music_4_3947 | human/killer_3/reactions/music/reaction_music_4 | G.A.M.M.A. Better Mercs Voices@3947
+0 | Не знаю. По-моему, некоторые точно из «Дельты». | I don't know. I'm pretty sure some of them were Delta.
+2.26 | Разве что кроме того чудика в стрёмной маске. | Except for maybe that dude with the freaky mask.
+== reactions_music_reaction_music_40_4797 | human/killer_3/reactions/music/reaction_music_40 | G.A.M.M.A. Better Mercs Voices@4797
+0 | Кто-нибудь видел смазку для турели «Марк-19»? Пытаюсь починить погон турели. | Anyone see the grease for the Mark 19 turret? I'm trying to fix the turret ring.
+== reactions_music_reaction_music_41_12389 | human/killer_3/reactions/music/reaction_music_41 | G.A.M.M.A. Better Mercs Voices@12389
+0 | Эти чуваки, их убивают, и никто даже не знает. | Those dudes, they get killed and like nobody even knows.
+4.46 | Никто не знает, что они уходят, | Nobody knows, nobody knows they're going,
+5.68 | никто не знает, откуда они. | nobody knows where they're coming from.
+7.08 | Безумие. | It's crazy.
+8.1 | Я даже не могу, не знаю. | I can't even, I can't, I don't know.
+9.54 | Жена бы с ума сошла. | My wife would freak out.
+11.04 | Потому, наверное, они и не женаты. | Probably why most of them aren't even married.
+== reactions_music_reaction_music_42_5089 | human/killer_3/reactions/music/reaction_music_42 | G.A.M.M.A. Better Mercs Voices@5089
+0 | Только у одного был ирокез и говорил с каким-то смешным акцентом. | Except one guy had a mohawk and, like, spoke with some funny accent.
+3.96 | Не знаю, британец, что ли. | I don't know, British or something.
+== reactions_music_reaction_music_43_3847 | human/killer_3/reactions/music/reaction_music_43 | G.A.M.M.A. Better Mercs Voices@3847
+0 | Эй, Маркс, ты когда-нибудь видел взрослого мужика голым? | Hey, Marks, you ever seen a grown man naked?
+== reactions_music_reaction_music_5_3413 | human/killer_3/reactions/music/reaction_music_5 | G.A.M.M.A. Better Mercs Voices@3413
+0 | Одно плохо на передовой — баб нет. | So one bad thing about being up front, no women.
+== reactions_music_reaction_music_6_851 | human/killer_3/reactions/music/reaction_music_6 | G.A.M.M.A. Better Mercs Voices@851
+0 | Как там твоя семья? | How's your family doing?
+== reactions_music_reaction_music_7_6872 | human/killer_3/reactions/music/reaction_music_7 | G.A.M.M.A. Better Mercs Voices@6872
+0 | Да, понимаю. | I tell you, I hear that.
+0.92 | Вы, ребята, спите? | You guys sleeping?
+2.06 | Слышу, как ночью всё это грохочет. | I hear that crap going off at night.
+4.12 | Не могу уснуть. | I can't sleep.
+4.88 | По-моему, полгода уже не спал. | I don't think I slept in like six months.
+== reactions_music_reaction_music_8_9113 | human/killer_3/reactions/music/reaction_music_8 | G.A.M.M.A. Better Mercs Voices@9113
+0 | домой, своди девушку куда-нибудь. Тебе тут ещё четыре месяца. Я за ней присмотрю, | home, take your girlfriend out. Cause you're here for four more months. I'll take care of her,
+6.96 | чувак. Загляну к ней. Ты не против? | dude. I'll check in on her. Is that all right?
+== reactions_music_reaction_music_9_10399 | human/killer_3/reactions/music/reaction_music_9 | G.A.M.M.A. Better Mercs Voices@10399
+0 | Ой, смешно, прямо очень, очень смешные ребята. | Hey, funny, like funny, real, real funny guys.
+5.26 | Просто замечательно. | Oh, that's just great.
+6.82 | Знаете что? | You know what?
+7.98 | Я сейчас, а, чёрт. | I'm gonna, ah, damn it.
+== reactions_story_laughter_1_4026 | human/killer_3/reactions/story/laughter_1 | G.A.M.M.A. Better Mercs Voices@4026
+0 | Ха-ха-ха. Вот поэтому я хладнокровный плотоядный воин, бро. | Ha ha ha. That's why I'm a cold-blooded carnivorous warrior, bro.
+== reactions_story_laughter_10_1219 | human/killer_3/reactions/story/laughter_10 | G.A.M.M.A. Better Mercs Voices@1219
+0 | Не за что. | You're welcome.
+== reactions_story_laughter_2_3630 | human/killer_3/reactions/story/laughter_2 | G.A.M.M.A. Better Mercs Voices@3630
+0 | Я это предвидел. Слабо, мужик. Слабо. | I saw that coming. Weak, man. Weak.
+== reactions_story_laughter_3_3847 | human/killer_3/reactions/story/laughter_3 | G.A.M.M.A. Better Mercs Voices@3847
+0 | Эй, Маркс, ты когда-нибудь видел взрослого мужика голым? | Hey, Marks, you ever seen a grown man naked?
+== reactions_story_laughter_4_636 | human/killer_3/reactions/story/laughter_4 | G.A.M.M.A. Better Mercs Voices@636
+0 | Шучу. | I'm kidding.
+== reactions_story_laughter_5_1876 | human/killer_3/reactions/story/laughter_5 | G.A.M.M.A. Better Mercs Voices@1876
+0 | Да шучу я. Все расслабились. | I'm joking. Everybody take it easy.
+== reactions_story_laughter_6_1467 | human/killer_3/reactions/story/laughter_6 | G.A.M.M.A. Better Mercs Voices@1467
+0 | Боже, ну вы и тупые. | God, how dumb are you guys?
+== reactions_story_laughter_7_1724 | human/killer_3/reactions/story/laughter_7 | G.A.M.M.A. Better Mercs Voices@1724
+0 | Ха-ха-ха-ха-ха! | Ha ha ha ha ha!
+== reactions_story_laughter_9_5245 | human/killer_3/reactions/story/laughter_9 | G.A.M.M.A. Better Mercs Voices@5245
+0 | Бендер говорит, ты видел, как тот с ирокезом уделал «дельтовцев» на стрельбище. | Bender says you saw that Mohawk guy bitch slap the D-Boys on the shooting course.
+== special_death_senya_1_1307 | human/killer_3/special/death_senya_1 | fatal-error-1796test@1307
+0 | Сука! | Bitch!
+== special_death_senya_3_1404 | human/killer_3/special/death_senya_3 | fatal-error-1796test@1404
+0 | Ах, бля! | Ah, fuck!
+== states_idle_idle_1_3950 | human/killer_3/states/idle/idle_1 | G.A.M.M.A. Better Mercs Voices@3950
+0 | Очень смешно, придурок. Сам придумал? | Very funny, dickwad. You thought of that one all by yourself, huh?
+== states_idle_idle_10_2680 | human/killer_3/states/idle/idle_10 | G.A.M.M.A. Better Mercs Voices@2680
+0 | А, плевать. Козлы вы все. | You know, whatever. You guys are jerks.
+== states_idle_idle_11_7943 | human/killer_3/states/idle/idle_11 | G.A.M.M.A. Better Mercs Voices@7943
+0 | Погоди, так что там с «Комбат Джеком», что это за хрень? | So wait, did Combat Jack, what the hell is that?
+4.32 | Ты что, псих? | What, what are you, crazy?
+6.54 | Ты прямо посреди боя, что ли? | Are you, like, in the middle of a battle?
+== states_idle_idle_12_7764 | human/killer_3/states/idle/idle_12 | G.A.M.M.A. Better Mercs Voices@7764
+0 | Эй! Эй, Донни! Мне тут сзади помощь нужна. Одному не справиться. | Hey! Hey, Donnie! I might need some help back here. It's a two-man job.
+== states_idle_idle_13_6272 | human/killer_3/states/idle/idle_13 | G.A.M.M.A. Better Mercs Voices@6272
+0 | Ага, я там был. | Yeah, I was there.
+1.4 | Это было типа бах, в голову, в голову, в голову. | It was like, boom, headshot, headshot, headshot.
+4.74 | Эти парни крутые, мужик. | Those guys are badass, man.
+== states_idle_idle_14_6868 | human/killer_3/states/idle/idle_14 | G.A.M.M.A. Better Mercs Voices@6868
+0 | Может быть. | Maybe.
+1.2 | Тот парень прошёл полосу за 18.26. | That guy ran the course in 18.26.
+4.32 | Наши «дельтовцы» рядом с ним как в замедленной съёмке. | Made our D-boys look like they were moving in slow motion.
+== states_idle_idle_15_6351 | human/killer_3/states/idle/idle_15 | G.A.M.M.A. Better Mercs Voices@6351
+0 | Там был ещё один чувак, в балаклаве с черепом, 8.28. С 1911-м. | There's this other dude with a ski mask with a skull painted on it, 8.28. He had a 1911.
+== states_idle_idle_16_2188 | human/killer_3/states/idle/idle_16 | G.A.M.M.A. Better Mercs Voices@2188
+0 | Это как смотреть, как мартышка пытается трахнуть мяч. | It's like watching a monkey trying to screw a football.
+== states_idle_idle_17_2345 | human/killer_3/states/idle/idle_17 | G.A.M.M.A. Better Mercs Voices@2345
+0 | У тебя в пайке есть изюм в шоколаде? | You got any chocolate-covered raisins in your MRE?
+== states_idle_idle_18_1375 | human/killer_3/states/idle/idle_18 | G.A.M.M.A. Better Mercs Voices@1375
+0 | Ага, «дельтовцы» так и делают. | Yep, that's what the D-Boys do.
+== states_idle_idle_19_2185 | human/killer_3/states/idle/idle_19 | G.A.M.M.A. Better Mercs Voices@2185
+0 | Классная идея, мужик. Никогда бы не додумался. | Cool idea, man. I never thought of that.
+== states_idle_idle_2_2673 | human/killer_3/states/idle/idle_2 | G.A.M.M.A. Better Mercs Voices@2673
+0 | Да кого ты лечишь? Так тренируют только в «Дельте». | Yeah, who are you kidding? Only Delta gets that kind of practice.
+== states_idle_idle_20_1520 | human/killer_3/states/idle/idle_20 | G.A.M.M.A. Better Mercs Voices@1520
+0 | Эй, Трой, сигареты есть? | Hey, Troy, you got a pack of smokes?
+== states_idle_idle_21_2134 | human/killer_3/states/idle/idle_21 | G.A.M.M.A. Better Mercs Voices@2134
+0 | пришёл домой, а его баба уже с каким-то хмырём. | came home and his old lady was shacked up with some other guy.
+== states_idle_idle_22_936 | human/killer_3/states/idle/idle_22 | G.A.M.M.A. Better Mercs Voices@936
+0 | Эй, мужик, ты всё ещё гей? | Hey man, you still gay?
+== states_idle_idle_23_1876 | human/killer_3/states/idle/idle_23 | G.A.M.M.A. Better Mercs Voices@1876
+0 | Да шучу я. Все расслабились. | I'm joking. Everybody take it easy.
+== states_idle_idle_24_2031 | human/killer_3/states/idle/idle_24 | G.A.M.M.A. Better Mercs Voices@2031
+0 | Мужик, ты стреляешь как девчонка. Посмотри на себя. | Man, you shoot like a girl. Look at you.
+== states_idle_idle_25_2751 | human/killer_3/states/idle/idle_25 | G.A.M.M.A. Better Mercs Voices@2751
+0 | Ты глянь, как ты ствол держишь. Будто с Гражданской войны вылез. | Look how you hold your gun. You look like you're in, like, the Civil War.
+== states_idle_idle_26_2400 | human/killer_3/states/idle/idle_26 | G.A.M.M.A. Better Mercs Voices@2400
+0 | Честно, я бы любого в этом взводе уделал. | Honestly, I could fight anybody in this platoon.
+== states_idle_idle_27_6006 | human/killer_3/states/idle/idle_27 | G.A.M.M.A. Better Mercs Voices@6006
+0 | Бывает, проснусь утром и думаю: а знаешь что? | There are times when I wake up in the morning and I think, you know what?
+3.32 | Я бы, наверное, от пуль уворачивался, как в том фильме. | I could probably dodge bullets like that movie.
+== states_idle_idle_28_4206 | human/killer_3/states/idle/idle_28 | G.A.M.M.A. Better Mercs Voices@4206
+0 | Чувак, знаешь, что тут хорошо? Всем плевать, что ты под кайфом. | Dude, you know what's great about this place? Nobody minds if you're high.
+== states_idle_idle_29_3054 | human/killer_3/states/idle/idle_29 | G.A.M.M.A. Better Mercs Voices@3054
+0 | Никто не поймёт, что ты под кайфом, если ты в тёмных очках. | Nobody can tell if you're high if you're wearing shades.
+1.8 | Для того очки и нужны. | That's the whole point of shades.
+== states_idle_idle_3_3046 | human/killer_3/states/idle/idle_3 | G.A.M.M.A. Better Mercs Voices@3046
+0 | Чушь, мужик. Быстрее «Дельты» никого нет. Никого. | B.S., man. Nobody's faster than Delta. Nobody.
+== states_idle_idle_30_1467 | human/killer_3/states/idle/idle_30 | G.A.M.M.A. Better Mercs Voices@1467
+0 | Боже, ну вы и тупые. | God, how dumb are you guys?
+== states_idle_idle_31_1711 | human/killer_3/states/idle/idle_31 | G.A.M.M.A. Better Mercs Voices@1711
+0 | Богом клянусь, я уже песком сру. | I swear to God, I'm crapping sand now.
+== states_idle_idle_32_3999 | human/killer_3/states/idle/idle_32 | G.A.M.M.A. Better Mercs Voices@3999
+0 | Видели бы вы этих местных копов. | You should have seen these local cops.
+1.36 | Нам пришлось их тренировать. | We had to train.
+2.14 | Некоторые — полные деревенщины. | Some of these guys were total yahoos.
+== states_idle_idle_33_5614 | human/killer_3/states/idle/idle_33 | G.A.M.M.A. Better Mercs Voices@5614
+0 | Припрутся в спортивных костюмах и думают, что будут людям в лицо стрелять. | It's like they show up in track suits expecting to, you know, shoot people in the face.
+4.4 | Не знаю, что у этих парней в голове. | I don't know what these guys are thinking.
+== states_idle_idle_34_7592 | human/killer_3/states/idle/idle_34 | G.A.M.M.A. Better Mercs Voices@7592
+0 | Да нет, они в основном как дети. | No, these guys are like kids, most of them.
+2.12 | Стреляют по соседям, | They're like, you know, shooting their neighbors,
+4.16 | а потом вдруг хотят в полицейские. | and then all of a sudden they want to be policemen.
+5.9 | Бред какой-то. | It's ridiculous.
+== states_idle_idle_35_2019 | human/killer_3/states/idle/idle_35 | G.A.M.M.A. Better Mercs Voices@2019
+0 | Ага, капитан из разведки передал. | Yeah, word came down from the captain in G2.
+== states_idle_idle_36_1724 | human/killer_3/states/idle/idle_36 | G.A.M.M.A. Better Mercs Voices@1724
+0 | Ха-ха-ха-ха-ха! | Ha ha ha ha ha!
+== states_idle_idle_38_2295 | human/killer_3/states/idle/idle_38 | G.A.M.M.A. Better Mercs Voices@2295
+0 | Видали группу «Дельты», что вчера тут проходила? | You guys see that Delta team that came through here yesterday?
+== states_idle_idle_39_1306 | human/killer_3/states/idle/idle_39 | G.A.M.M.A. Better Mercs Voices@1306
+0 | Хочешь жить — делай как они. | You want to live, you do what they do.
+== states_idle_idle_4_3947 | human/killer_3/states/idle/idle_4 | G.A.M.M.A. Better Mercs Voices@3947
+0 | Не знаю. По-моему, некоторые точно из «Дельты». | I don't know. I'm pretty sure some of them were Delta.
+2.26 | Разве что кроме того чудика в стрёмной маске. | Except for maybe that dude with the freaky mask.
+== states_idle_idle_40_4797 | human/killer_3/states/idle/idle_40 | G.A.M.M.A. Better Mercs Voices@4797
+0 | Кто-нибудь видел смазку для турели «Марк-19»? Пытаюсь починить погон турели. | Anyone see the grease for the Mark 19 turret? I'm trying to fix the turret ring.
+== states_idle_idle_5_3413 | human/killer_3/states/idle/idle_5 | G.A.M.M.A. Better Mercs Voices@3413
+0 | Одно плохо на передовой — баб нет. | So one bad thing about being up front, no women.
+== states_idle_idle_6_851 | human/killer_3/states/idle/idle_6 | G.A.M.M.A. Better Mercs Voices@851
+0 | Как там твоя семья? | How's your family doing?
+== states_idle_idle_7_6872 | human/killer_3/states/idle/idle_7 | G.A.M.M.A. Better Mercs Voices@6872
+0 | Да, понимаю. | I tell you, I hear that.
+0.92 | Вы, ребята, спите? | You guys sleeping?
+2.04 | Слышу, как ночью всё это грохочет. | I hear that crap going off at night.
+4.12 | Не могу уснуть. | I can't sleep.
+4.88 | По-моему, полгода уже не спал. | I don't think I slept in like six months.
+== states_idle_idle_8_9113 | human/killer_3/states/idle/idle_8 | G.A.M.M.A. Better Mercs Voices@9113
+0 | домой, своди девушку куда-нибудь. Тебе тут ещё четыре месяца. Я за ней присмотрю, | home, take your girlfriend out. Cause you're here for four more months. I'll take care of her,
+6.96 | чувак. Загляну к ней. Ты не против? | dude. I'll check in on her. Is that all right?
+== states_idle_idle_9_10399 | human/killer_3/states/idle/idle_9 | G.A.M.M.A. Better Mercs Voices@10399
+0 | Ой, смешно, прямо очень, очень смешные ребята. | Hey, funny, like funny, real, real funny guys.
+5.26 | Просто замечательно. | Oh, that's just great.
+6.82 | Знаете что? | You know what?
+7.98 | Я сейчас, а, чёрт. | I'm gonna, ah, damn it.
+== states_loot_loot_bad_1_1072 | human/killer_3/states/loot/loot_bad_1 | G.A.M.M.A. Better Mercs Voices@1072
+0 | Тут уже пошарили. | This has already been looted.
+== states_loot_loot_bad_2_1455 | human/killer_3/states/loot/loot_bad_2 | G.A.M.M.A. Better Mercs Voices@1455
+0 | Блядь, ничего. | Fuck, nothing here.
+== states_loot_loot_bad_3_1126 | human/killer_3/states/loot/loot_bad_3 | G.A.M.M.A. Better Mercs Voices@1126
+0 | Чёрт. Ничего. | Damn. Nothing.
+== states_loot_loot_bad_4_544 | human/killer_3/states/loot/loot_bad_4 | G.A.M.M.A. Better Mercs Voices@544
+0 | Пусто. | Empty.
+== states_loot_loot_bad_5_689 | human/killer_3/states/loot/loot_bad_5 | G.A.M.M.A. Better Mercs Voices@689
+0 | Здесь ничего. | Nothing here.
+== states_loot_loot_begin_2_1722 | human/killer_3/states/loot/loot_begin_2 | G.A.M.M.A. Better Mercs Voices@1722
+0 | Пойду соберу это добро. Прикрой. | I'm gonna go pick up this stuff. Cover me.
+== states_loot_loot_begin_3_1722 | human/killer_3/states/loot/loot_begin_3 | G.A.M.M.A. Better Mercs Voices@1722
+0 | Пойду соберу это добро. Прикрой. | I'm gonna go pick up this stuff. Cover me.
+== states_loot_loot_good_1_802 | human/killer_3/states/loot/loot_good_1 | G.A.M.M.A. Better Mercs Voices@802
+0 | Эй, вижу деньги. | Hey, I see money.
+== states_loot_loot_good_2_1063 | human/killer_3/states/loot/loot_good_2 | G.A.M.M.A. Better Mercs Voices@1063
+0 | Наличка, сюда. | Cash, over here.
+== states_loot_loot_good_3_1063 | human/killer_3/states/loot/loot_good_3 | G.A.M.M.A. Better Mercs Voices@1063
+0 | Наличка, сюда. | Cash, over here.
+== states_meet_meet_hello_2_2037 | human/killer_3/states/meet/meet_hello_2 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Не ожидал тебя тут увидеть. | Didn't expect to see you here.
+== states_meet_meet_hello_3_1880 | human/killer_3/states/meet/meet_hello_3 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Ну, смотрите, кто пришёл. | Well, look who it is.
+== states_meet_meet_hide_weapon_1_811 | human/killer_3/states/meet/meet_hide_weapon_1 | G.A.M.M.A. Better Mercs Voices@811
+0 | Оружие на предохранитель. | Weapons hold.
+== states_meet_meet_hide_weapon_2_1008 | human/killer_3/states/meet/meet_hide_weapon_2 | G.A.M.M.A. Better Mercs Voices@1008
+0 | Без оружия! | No firearms!
+== states_meet_meet_hide_weapon_3_3970 | human/killer_3/states/meet/meet_hide_weapon_3 | 8- Better Merc voicelines - YankeeGolf@3970
+0 | Да ну же, мужик! Не веди себя как салага, убери ствол! | Oh, come on, man! Stop acting like a rookie and put that gun away!
+== states_meet_meet_use_no_talk_leader_2_2050 | human/killer_3/states/meet/meet_use_no_talk_leader_2 | G.A.M.M.A. Better Mercs Voices@2050
+0 | Так, парни, нам всем надо работать вместе. | Okay, guys, we need to all work together.
+== states_meet_meet_use_no_talk_leader_3_982 | human/killer_3/states/meet/meet_use_no_talk_leader_3 | G.A.M.M.A. Better Mercs Voices@982
+0 | Хочешь посотрудничать? | Want to cooperate?
+== states_meet_meet_use_no_talk_leader_4_1516 | human/killer_3/states/meet/meet_use_no_talk_leader_4 | G.A.M.M.A. Better Mercs Voices@1516
+0 | Эй, бро, давай объединимся. | Hey, bro, let's unite.
+== states_meet_meet_use_no_talk_leader_5_1626 | human/killer_3/states/meet/meet_use_no_talk_leader_5 | G.A.M.M.A. Better Mercs Voices@1626
+0 | Эй, бро, давай в одну команду. | Hey, bro, let's team up.
+== states_meet_meet_use_no_talk_leader_6_2323 | human/killer_3/states/meet/meet_use_no_talk_leader_6 | G.A.M.M.A. Better Mercs Voices@2323
+0 | Есть предложение. Давай работать вместе. | I've got a proposition. Let's work together.
+== states_meet_meet_use_no_talk_leader_7_788 | human/killer_3/states/meet/meet_use_no_talk_leader_7 | G.A.M.M.A. Better Mercs Voices@788
+0 | Хочешь в команду? | Wanna party?
+== states_meet_meet_use_no_talk_leader_8_1679 | human/killer_3/states/meet/meet_use_no_talk_leader_8 | G.A.M.M.A. Better Mercs Voices@1679
+0 | Ха! Хочешь в команду? | Ha! Want to party?
+== states_panic_human_panic_human_1_3151 | human/killer_3/states/panic_human/panic_human_1 | G.A.M.M.A. Better Mercs Voices@3151
+0 | Хладнокровно. Работаем профессионально. Только в голову. | Stay frosty. Keep it professional. Headshots only.
+== states_panic_human_panic_human_2_3485 | human/killer_3/states/panic_human/panic_human_2 | G.A.M.M.A. Better Mercs Voices@3485
+0 | Действуем агрессивно. Не терять цель из виду. | Maintain aggressive posture. Stay in visual contact with the target.
+== states_panic_monster_panic_monster_1_3151 | human/killer_3/states/panic_monster/panic_monster_1 | G.A.M.M.A. Better Mercs Voices@3151
+0 | Хладнокровно. Работаем профессионально. Только в голову. | Stay frosty. Keep it professional. Headshots only.
+== states_panic_monster_panic_monster_2_3485 | human/killer_3/states/panic_monster/panic_monster_2 | G.A.M.M.A. Better Mercs Voices@3485
+0 | Действуем агрессивно. Не терять цель из виду. | Maintain aggressive posture. Stay in visual contact with the target.
+== states_trade_buy_1_2345 | human/killer_3/states/trade/buy_1 | G.A.M.M.A. Better Mercs Voices@2345
+0 | У тебя в пайке есть изюм в шоколаде? | You got any chocolate-covered raisins in your MRE?
+== states_trade_buy_2_1520 | human/killer_3/states/trade/buy_2 | G.A.M.M.A. Better Mercs Voices@1520
+0 | Эй, Трой, сигареты есть? | Hey, Troy, you got a pack of smokes?
+== states_trade_buy_3_1798 | human/killer_3/states/trade/buy_3 | G.A.M.M.A. Better Mercs Voices@1798
+0 | Ни патронов, ни брони. | No ammo, no armor.
+== states_trade_buy_4_2180 | human/killer_3/states/trade/buy_4 | G.A.M.M.A. Better Mercs Voices@2180
+0 | Гони сюда, мужик. Меняю на эти пакетики карри. | Fork it over, man. I'll trade you for these curry packets.
+== states_trade_buy_5_3103 | human/killer_3/states/trade/buy_5 | G.A.M.M.A. Better Mercs Voices@3103
+0 | Эй, нужен ещё магазин для «двести сорокового». Есть? | Hey, I need an extra mag for the 240. You got one?
+== states_trade_buy_6_2525 | human/killer_3/states/trade/buy_6 | G.A.M.M.A. Better Mercs Voices@2525
+0 | А, прокладки полетели. И свечи новые нужны. | Ah, gaskets are blown. Need new plugs, too.
+== states_trade_buy_7_1453 | human/killer_3/states/trade/buy_7 | G.A.M.M.A. Better Mercs Voices@1453
+0 | Эй, не забудь коробку трассеров. | Hey, don't forget a box of tracers.
+== states_trade_sell_2_2690 | human/killer_3/states/trade/sell_2 | 8- Better Merc voicelines - YankeeGolf@2690
+0 | Ха! Меняю припасы на что угодно! | Ha! Selling some supplies for whatever you got!
+== states_trade_sell_3_3239 | human/killer_3/states/trade/sell_3 | 8- Better Merc voicelines - YankeeGolf@3239
+0 | Я выжил, чтоб это донести, оно чего-то стоит. | I survived to bring this worth something.
+== talk_intros_intro_joke_1_2847 | human/killer_3/talk/intros/intro_joke_1 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Хе, подсаживайтесь, сейчас будет смешное! | Heh, gather round, funny story coming!
+== talk_intros_intro_joke_2_2847 | human/killer_3/talk/intros/intro_joke_2 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Есть история — не поверите. | I've got a story you won't believe.
+== talk_intros_intro_joke_3_2351 | human/killer_3/talk/intros/intro_joke_3 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Эй, хотите кое-что нелепое? | Hey, want to hear something ridiculous?
+== talk_intros_intro_joke_4_2037 | human/killer_3/talk/intros/intro_joke_4 | 8- Better Merc voicelines - YankeeGolf@2037
+0 | Это стоит услышать. | You'll want to hear this.
+== talk_intros_intro_joke_5_3709 | human/killer_3/talk/intros/intro_joke_5 | 8- Better Merc voicelines - YankeeGolf@3709
+0 | Ладно, ладно. Дело было так. | Alright, alright. It goes like this.
+== talk_intros_intro_jokes_1_1711 | human/killer_3/talk/intros/intro_jokes_1 | G.A.M.M.A. Better Mercs Voices@1711
+0 | Богом клянусь, я уже песком сру. | I swear to God, I'm crapping sand now.
+== talk_intros_intro_jokes_2_1467 | human/killer_3/talk/intros/intro_jokes_2 | G.A.M.M.A. Better Mercs Voices@1467
+0 | Боже, ну вы и тупые. | God, how dumb are you guys?
+== talk_intros_intro_jokes_3_3054 | human/killer_3/talk/intros/intro_jokes_3 | G.A.M.M.A. Better Mercs Voices@3054
+0 | Никто не поймёт, что ты под кайфом, если ты в тёмных очках. | Nobody can tell if you're high if you're wearing shades.
+1.8 | Для того очки и нужны. | That's the whole point of shades.
+== talk_intros_intro_jokes_4_4206 | human/killer_3/talk/intros/intro_jokes_4 | G.A.M.M.A. Better Mercs Voices@4206
+0 | Чувак, знаешь, что тут хорошо? Всем плевать, что ты под кайфом. | Dude, you know what's great about this place? Nobody minds if you're high.
+== talk_intros_intro_jokes_5_2400 | human/killer_3/talk/intros/intro_jokes_5 | G.A.M.M.A. Better Mercs Voices@2400
+0 | Честно, я бы любого в этом взводе уделал. | Honestly, I could fight anybody in this platoon.
+== talk_intros_intro_music_1_2295 | human/killer_3/talk/intros/intro_music_1 | G.A.M.M.A. Better Mercs Voices@2295
+0 | Видали группу «Дельты», что вчера тут проходила? | You guys see that Delta team that came through here yesterday?
+== talk_intros_intro_music_10_2673 | human/killer_3/talk/intros/intro_music_10 | G.A.M.M.A. Better Mercs Voices@2673
+0 | Да кого ты лечишь? Так тренируют только в «Дельте». | Yeah, who are you kidding? Only Delta gets that kind of practice.
+== talk_intros_intro_music_2_2185 | human/killer_3/talk/intros/intro_music_2 | G.A.M.M.A. Better Mercs Voices@2185
+0 | Классная идея, мужик. Никогда бы не додумался. | Cool idea, man. I never thought of that.
+== talk_intros_intro_music_3_1375 | human/killer_3/talk/intros/intro_music_3 | G.A.M.M.A. Better Mercs Voices@1375
+0 | Ага, «дельтовцы» так и делают. | Yep, that's what the D-Boys do.
+== talk_intros_intro_music_4_6351 | human/killer_3/talk/intros/intro_music_4 | G.A.M.M.A. Better Mercs Voices@6351
+0 | Там был ещё один чувак, в балаклаве с черепом, 8.28. С 1911-м. | There's this other dude with a ski mask with a skull painted on it, 8.28. He had a 1911.
+== talk_intros_intro_music_5_6868 | human/killer_3/talk/intros/intro_music_5 | G.A.M.M.A. Better Mercs Voices@6868
+0 | Может быть. | Maybe.
+1.2 | Тот парень прошёл полосу за 18.26. | That guy ran the course in 18.26.
+4.32 | Наши «дельтовцы» рядом с ним как в замедленной съёмке. | Made our D-boys look like they were moving in slow motion.
+== talk_intros_intro_music_6_7943 | human/killer_3/talk/intros/intro_music_6 | G.A.M.M.A. Better Mercs Voices@7943
+0 | Погоди, так что там с «Комбат Джеком», что это за хрень? | So wait, did Combat Jack, what the hell is that?
+4.32 | Ты что, псих? | What, what are you, crazy?
+6.54 | Ты прямо посреди боя, что ли? | Are you, like, in the middle of a battle?
+== talk_intros_intro_music_7_2680 | human/killer_3/talk/intros/intro_music_7 | G.A.M.M.A. Better Mercs Voices@2680
+0 | А, плевать. Козлы вы все. | You know, whatever. You guys are jerks.
+== talk_intros_intro_music_8_3947 | human/killer_3/talk/intros/intro_music_8 | G.A.M.M.A. Better Mercs Voices@3947
+0 | Не знаю. По-моему, некоторые точно из «Дельты». | I don't know. I'm pretty sure some of them were Delta.
+2.26 | Разве что кроме того чудика в стрёмной маске. | Except for maybe that dude with the freaky mask.
+== talk_intros_intro_music_9_3046 | human/killer_3/talk/intros/intro_music_9 | G.A.M.M.A. Better Mercs Voices@3046
+0 | Чушь, мужик. Быстрее «Дельты» никого нет. Никого. | B.S., man. Nobody's faster than Delta. Nobody.
+== talk_jokes_joke_1_3950 | human/killer_3/talk/jokes/joke_1 | G.A.M.M.A. Better Mercs Voices@3950
+0 | Очень смешно, придурок. Сам придумал? | Very funny, dickwad. You thought of that one all by yourself, huh?
+== talk_jokes_joke_2_3413 | human/killer_3/talk/jokes/joke_2 | G.A.M.M.A. Better Mercs Voices@3413
+0 | Одно плохо на передовой — баб нет. | So one bad thing about being up front, no women.
+== talk_jokes_joke_3_2188 | human/killer_3/talk/jokes/joke_3 | G.A.M.M.A. Better Mercs Voices@2188
+0 | Это как смотреть, как мартышка пытается трахнуть мяч. | It's like watching a monkey trying to screw a football.
+== talk_jokes_joke_4_2134 | human/killer_3/talk/jokes/joke_4 | G.A.M.M.A. Better Mercs Voices@2134
+0 | пришёл домой, а его баба уже с каким-то хмырём. | came home and his old lady was shacked up with some other guy.
+== talk_jokes_joke_5_936 | human/killer_3/talk/jokes/joke_5 | G.A.M.M.A. Better Mercs Voices@936
+0 | Эй, мужик, ты всё ещё гей? | Hey man, you still gay?
+== talk_jokes_joke_6_1876 | human/killer_3/talk/jokes/joke_6 | G.A.M.M.A. Better Mercs Voices@1876
+0 | Да шучу я. Все расслабились. | I'm joking. Everybody take it easy.
+== talk_jokes_joke_7_2031 | human/killer_3/talk/jokes/joke_7 | G.A.M.M.A. Better Mercs Voices@2031
+0 | Мужик, ты стреляешь как девчонка. Посмотри на себя. | Man, you shoot like a girl. Look at you.
+== talk_jokes_joke_8_2751 | human/killer_3/talk/jokes/joke_8 | G.A.M.M.A. Better Mercs Voices@2751
+0 | Ты глянь, как ты ствол держишь. Будто с Гражданской войны вылез. | Look how you hold your gun. You look like you're in, like, the Civil War.
+== talk_jokes_joke_9_6006 | human/killer_3/talk/jokes/joke_9 | G.A.M.M.A. Better Mercs Voices@6006
+0 | Бывает, проснусь утром и думаю: а знаешь что? | There are times when I wake up in the morning and I think, you know what?
+3.32 | Я бы, наверное, от пуль уворачивался, как в том фильме. | I could probably dodge bullets like that movie.

@@ -1,0 +1,11 @@
+# NPC Subtitles source text: voice set bandit_4, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_16_14448 | human/bandit_4/help/wounded_heavy/help_16 | DeathRattleExpanded4@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.
+== help_wounded_heavy_help_2_2301 | human/bandit_4/help/wounded_heavy/help_2 | 4- Injury Audio Extended - DesmanMetzger@2301
+0 | Дырканули меня, пацаны! | They've put a hole in me, boys!
+== help_wounded_heavy_help_22_4990 | human/bandit_4/help/wounded_heavy/help_22 | DeathRattleExpanded4@4990
+0 | Ебать! | Fuck!
+== help_wounded_heavy_help_8_14448 | human/bandit_4/help/wounded_heavy/help_8 | 4- Injury Audio Extended - DesmanMetzger@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.

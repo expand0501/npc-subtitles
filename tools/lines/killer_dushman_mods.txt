@@ -1,0 +1,44 @@
+# NPC Subtitles source text: voice set killer_dushman, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== states_meet_meet_hello_1_16927 | human/killer_dushman/states/meet/meet_hello_1 | 8- Better Merc voicelines - YankeeGolf@16927
+0 | Я отвечаю за оперативное командование нашими контрактниками здесь. | I'm responsible for the operational command of our contracted forces here.
+6.96 | Меня зовут Душман, можно просто Душ. | My name's Dushman, but you can call me Dush.
+11.42 | Я ещё местный торговец в Мёртвом городе. | I'm also the local trader in Dead City.
+14.66 | Что нужно — спрашивай. | If you need anything, just ask.
+== states_meet_meet_hello_2_14524 | human/killer_dushman/states/meet/meet_hello_2 | 8- Better Merc voicelines - YankeeGolf@14524
+0 | Эй, боец, надеюсь, тебе тут неплохо. | Hey, operator, I hope you're having a good time here.
+3.88 | У меня стволы, оптика, патроны, всё, чтоб тебе тут жилось полегче. | I have guns, optics, ammo, any stuff you need to make your time here easier.
+11.52 | Нужно что-то ещё — спрашивай, ладно? | If you need anything else, just ask, okay?
+== states_meet_meet_hello_3_20767 | human/killer_dushman/states/meet/meet_hello_3 | 8- Better Merc voicelines - YankeeGolf@20767
+0 | Зона жестока и не прощает. | The Zone is cruel and unforgiving.
+3.12 | Надеюсь, ты это понимаешь. | I hope you understand that.
+5.64 | Так что закупайся лучшим, что у меня есть. | You better equip yourself with the best stuff I'm selling here.
+9.6 | Дороговато, но таскать это сюда — та ещё задница. | It's a bit pricey, but it is a fucking pain in the ass to bring that stuff over here.
+15.8 | Нужно что-то, сведения или ещё что — спрашивай. | If you need anything, information about something or else, just ask.
+== states_meet_meet_hello_4_15072 | human/killer_dushman/states/meet/meet_hello_4 | 8- Better Merc voicelines - YankeeGolf@15072
+0 | Эй, как дела? | Hey, how are you doing?
+4.42 | Добро пожаловать в Мёртвый город, если ты тут впервые, или с возвращением, если нет. | Welcome to Dead City if this is your first time here, or welcome back if it isn't.
+10.36 | Не делай тут глупостей. | Don't do anything stupid here.
+13.18 | Смутьянов мы не любим. | We don't like troublemakers.
+== states_meet_meet_hello_5_42187 | human/killer_dushman/states/meet/meet_hello_5 | 8- Better Merc voicelines - YankeeGolf@42187
+0 | здравствуйте, господа, добро пожаловать, что нужно — спрашивайте, хотите торговать — у меня есть что ищете | hello gentlemen welcome if you need anything just ask you want to trade i have what you're looking
+9.36 | если нужен ремонт, идите к парню рядом со мной по имени Хог, он поможет | for if you're looking for repair stuff go see the guy next to me named hog he can help you figure
+16.74 | разобраться, но не бесплатно, если голодны или надо пополнить запасы еды, идите к моему приятелю | it out but it has a cost if you're hungry or just need to resupply your food stock go see my buddy
+23.2 | Аслану наверху, на первом этаже. Нужен быстрый переход — к Леопарду. Он неразговорчив, | Aslan upstairs first floor. If you want to fast travel, go see Leopard. He doesn't talk much,
+29.92 | но дело сделает. А если больны, ранены или ещё что — к нашему медику, | but he'll do the job. And if you're sick, injured, or anything else, go see our medic,
+36.5 | Хирургу, на последнем этаже. Он вас подлатает. Приятного времяпровождения. | surgeon, last floor. He'll get you fixed. Enjoy your time here.
+== states_meet_meet_hello_6_3709 | human/killer_dushman/states/meet/meet_hello_6 | 8- Better Merc voicelines - YankeeGolf@3709
+0 | Добро пожаловать в мою лавку. Что нужно — спрашивай. | Welcome to my shop. If you need anything, just ask.
+== states_meet_meet_stop_1_1724 | human/killer_dushman/states/meet/meet_stop_1 | 8- Better Merc voicelines - YankeeGolf@1724
+0 | До следующего раза. | Until next time.
+== states_meet_meet_stop_2_3239 | human/killer_dushman/states/meet/meet_stop_2 | 8- Better Merc voicelines - YankeeGolf@3239
+0 | Пока. | Goodbye.
+== states_meet_meet_stop_3_3631 | human/killer_dushman/states/meet/meet_stop_3 | 8- Better Merc voicelines - YankeeGolf@3631
+0 | Захочешь что-то купить — заглядывай. | Don't forget to see me again if you want to buy some stuff.
+== states_meet_meet_stop_4_3239 | human/killer_dushman/states/meet/meet_stop_4 | 8- Better Merc voicelines - YankeeGolf@3239
+0 | Береги себя, ладно? | Take care, all right?
+== states_meet_meet_stop_5_2351 | human/killer_dushman/states/meet/meet_stop_5 | 8- Better Merc voicelines - YankeeGolf@2351
+0 | Прощай. | Farewell.
+== states_meet_meet_stop_6_8907 | human/killer_dushman/states/meet/meet_stop_6 | 8- Better Merc voicelines - YankeeGolf@8907
+0 | Увидимся. | See you around.

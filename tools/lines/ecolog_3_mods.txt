@@ -1,0 +1,19 @@
+# NPC Subtitles source text: voice set ecolog_3, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_12_1693 | human/ecolog_3/help/wounded_heavy/help_12 | DeathRattleExpanded4@1693
+0 | Помоги, брат! | Help me, brother!
+== help_wounded_heavy_help_18_15366 | human/ecolog_3/help/wounded_heavy/help_18 | DeathRattleExpanded4@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.
+== help_wounded_heavy_help_6_15366 | human/ecolog_3/help/wounded_heavy/help_6 | 4- Injury Audio Extended - DesmanMetzger@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.
+== talk_campfire_expanded_ua_intro_joke_1_1502 | human/ecolog_3/talk/campfire_expanded_ua/intro_joke_1 | ce@1502
+0 | Ну, теперь я расскажу. | Well, my turn now.
+== talk_campfire_expanded_ua_intro_joke_2_1878 | human/ecolog_3/talk/campfire_expanded_ua/intro_joke_2 | ce@1878
+0 | А вот что я один раз слышал. | Here's something I once heard.
+== talk_campfire_expanded_ua_intro_joke_3_1682 | human/ecolog_3/talk/campfire_expanded_ua/intro_joke_3 | ce@1682
+0 | Значит, анекдот. | So, a joke.
+== talk_campfire_expanded_ua_intro_joke_4_2488 | human/ecolog_3/talk/campfire_expanded_ua/intro_joke_4 | ce@2488
+0 | Ну, немного не в тему, но вот вспомнилось. | A bit off topic, but it came to mind.
+== talk_campfire_expanded_ua_intro_joke_5_979 | human/ecolog_3/talk/campfire_expanded_ua/intro_joke_5 | ce@979
+0 | Анекдот. | A joke.

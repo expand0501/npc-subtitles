@@ -1,0 +1,11 @@
+# NPC Subtitles source text: voice set stalker_4, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_3_1580 | human/stalker_4/help/wounded_heavy/help_3 | 4- Injury Audio Extended - DesmanMetzger@1580
+0 | Помогите! | Help!
+== states_idle_idle_16_2652 | human/stalker_4/states/idle/idle_16 | vanilla@2652
+0 | Эх. | Eh.
+== states_idle_idle_25_2652 | human/stalker_4/states/idle/idle_25 | vanilla@2652
+0 | Эх. | Eh.
+== states_idle_idle_26_2841 | human/stalker_4/states/idle/idle_26 | vanilla@2841
+0 | Эх. | Eh.

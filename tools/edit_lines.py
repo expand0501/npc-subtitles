@@ -8,6 +8,15 @@ import html, http.server, json, pathlib, subprocess, sys, webbrowser
 TOOLS = pathlib.Path(__file__).resolve().parent
 WS = TOOLS.parents[2]
 ORIGINS = {"ce": WS / "mods/campfire-expanded/src/gamedata/sounds", "vanilla": WS / "external/unpacked/sounds_voices/sounds"}
+
+
+def sounds(origin):
+    """The sounds folder of a header origin: ce, vanilla or a voice mod's name, maybe followed by @<ms>."""
+    mod = origin.rsplit("@", 1)[0]
+    if mod in ORIGINS:
+        return ORIGINS[mod]
+    mo2 = json.loads((WS / "workspace.paths.json").read_text(encoding="utf-8-sig"))["mo2"]
+    return pathlib.Path(mo2) / "mods" / mod / "gamedata" / "sounds"
 PORT = 8765
 
 
@@ -154,7 +163,7 @@ def main():
         for header, lines in read_blocks(txt)[1]:
             rid, path, origin = parts(header)
             folder, name = path.split("/", 2)[2].rsplit("/", 1)
-            yield {"id": rid, "folder": folder, "name": name, "lines": lines}, ORIGINS[origin] / "characters_voice" / (path + ".ogg")
+            yield {"id": rid, "folder": folder, "name": name, "lines": lines}, sounds(origin) / "characters_voice" / (path + ".ogg")
 
     class Handler(http.server.BaseHTTPRequestHandler):
         def reply(self, body, kind, code=200):

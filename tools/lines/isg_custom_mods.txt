@@ -1,0 +1,279 @@
+# NPC Subtitles source text: voice set isg_custom, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== fight_attack_attack_1_1733 | human/isg_custom/fight/attack/attack_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1733
+0 | Сдохни, мудила! | Die, motherfucker!
+== fight_attack_attack_10_1569 | human/isg_custom/fight/attack/attack_10 | 29- Dux's Innemurable Characters Kit - DuxFortis@1569
+0 | Вали его! | Take him down!
+== fight_attack_attack_2_1510 | human/isg_custom/fight/attack/attack_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1510
+0 | Нас положили! | We're down!
+== fight_attack_attack_3_1007 | human/isg_custom/fight/attack/attack_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1007
+0 | Убей его! | Kill him!
+== fight_attack_attack_4_1428 | human/isg_custom/fight/attack/attack_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1428
+0 | Я тебе покажу! | I'll show you!
+== fight_attack_attack_6_1346 | human/isg_custom/fight/attack/attack_6 | 29- Dux's Innemurable Characters Kit - DuxFortis@1346
+0 | Убрать его! | Take him out!
+== fight_attack_attack_7_1569 | human/isg_custom/fight/attack/attack_7 | 29- Dux's Innemurable Characters Kit - DuxFortis@1569
+0 | Вали его! | Take him down!
+== fight_attack_attack_8_1452 | human/isg_custom/fight/attack/attack_8 | 29- Dux's Innemurable Characters Kit - DuxFortis@1452
+0 | Не давайте ему продыху! | Don't let up on him!
+== fight_attack_attack_9_1452 | human/isg_custom/fight/attack/attack_9 | 29- Dux's Innemurable Characters Kit - DuxFortis@1452
+0 | Не давайте ему продыху! | Don't let up on him!
+== fight_attack_script_attack_1_1733 | human/isg_custom/fight/attack/script_attack_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1733
+0 | Сдохни, мудила! | Die, motherfucker!
+== fight_attack_script_attack_11_1452 | human/isg_custom/fight/attack/script_attack_11 | 29- Dux's Innemurable Characters Kit - DuxFortis@1452
+0 | Не давайте ему продыху! | Don't let up on him!
+== fight_attack_script_attack_12_1194 | human/isg_custom/fight/attack/script_attack_12 | 29- Dux's Innemurable Characters Kit - DuxFortis@1194
+0 | Эй! | Hello!
+== fight_attack_script_attack_2_1510 | human/isg_custom/fight/attack/script_attack_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1510
+0 | Нас положили! | We're down!
+== fight_attack_script_attack_3_1007 | human/isg_custom/fight/attack/script_attack_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1007
+0 | Убей его! | Kill him!
+== fight_attack_script_attack_4_1464 | human/isg_custom/fight/attack/script_attack_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1464
+0 | Движение! | Movement!
+== fight_attack_script_attack_5_1428 | human/isg_custom/fight/attack/script_attack_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1428
+0 | Я тебе покажу! | I'll show you!
+== fight_attack_script_attack_7_1346 | human/isg_custom/fight/attack/script_attack_7 | 29- Dux's Innemurable Characters Kit - DuxFortis@1346
+0 | Убрать его! | Take him out!
+== fight_attack_script_attack_8_1569 | human/isg_custom/fight/attack/script_attack_8 | 29- Dux's Innemurable Characters Kit - DuxFortis@1569
+0 | Вали его! | Take him down!
+== fight_attack_script_attack_9_1370 | human/isg_custom/fight/attack/script_attack_9 | 29- Dux's Innemurable Characters Kit - DuxFortis@1370
+0 | Огонь! | Fire!
+== fight_backup_backup_1_1393 | human/isg_custom/fight/backup/backup_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1393
+0 | Нужна помощь! | I need help!
+== fight_backup_backup_2_1709 | human/isg_custom/fight/backup/backup_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1709
+0 | Нужно подкрепление. | Need reinforcements.
+== fight_backup_backup_3_1674 | human/isg_custom/fight/backup/backup_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1674
+0 | Мне нужна поддержка! | I need backup!
+== fight_backup_backup_4_2073 | human/isg_custom/fight/backup/backup_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@2073
+0 | СРОЧНО НУЖНА ПОДДЕРЖКА! | NEED BACKUP NOW!
+== fight_cover_fire_cover_fire_1_1663 | human/isg_custom/fight/cover_fire/cover_fire_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1663
+0 | Подавляющий огонь! | Suppressive fire!
+== fight_cover_fire_cover_fire_2_1218 | human/isg_custom/fight/cover_fire/cover_fire_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1218
+0 | Назад! | Get back!
+== fight_cover_fire_cover_fire_3_1440 | human/isg_custom/fight/cover_fire/cover_fire_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1440
+0 | Огонь на подавление! | Suppression fire!
+== fight_cover_fire_cover_fire_4_1499 | human/isg_custom/fight/cover_fire/cover_fire_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1499
+0 | Вызываю огонь! | Call fire!
+== fight_cover_fire_cover_fire_5_1534 | human/isg_custom/fight/cover_fire/cover_fire_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1534
+0 | Давай, запевай! | Come on, sing it out!
+== fight_cover_fire_cover_fire_6_1524 | human/isg_custom/fight/cover_fire/cover_fire_6 | 29- Dux's Innemurable Characters Kit - DuxFortis@1524
+0 | ЛЕЖАТЬ! | STAY DOWN!
+== fight_detour_detour_1_1225 | human/isg_custom/fight/detour/detour_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1225
+0 | Ярость! | Rage!
+== fight_detour_detour_10_1077 | human/isg_custom/fight/detour/detour_10 | 29- Dux's Innemurable Characters Kit - DuxFortis@1077
+0 | Сближаюсь! | Closing!
+== fight_detour_detour_2_1428 | human/isg_custom/fight/detour/detour_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1428
+0 | Я тебе покажу! | I'll show you!
+== fight_detour_detour_3_1674 | human/isg_custom/fight/detour/detour_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1674
+0 | Пошли, пошли, пошли! | Go, go, go!
+== fight_detour_detour_6_1346 | human/isg_custom/fight/detour/detour_6 | 29- Dux's Innemurable Characters Kit - DuxFortis@1346
+0 | Убрать его! | Take him out!
+== fight_detour_detour_7_1569 | human/isg_custom/fight/detour/detour_7 | 29- Dux's Innemurable Characters Kit - DuxFortis@1569
+0 | Вали его! | Take him down!
+== fight_detour_detour_8_1452 | human/isg_custom/fight/detour/detour_8 | 29- Dux's Innemurable Characters Kit - DuxFortis@1452
+0 | Не давайте ему продыху! | Don't let up on him!
+== fight_detour_detour_9_1452 | human/isg_custom/fight/detour/detour_9 | 29- Dux's Innemurable Characters Kit - DuxFortis@1452
+0 | Наступаю! | Advancing!
+== fight_enemy_enemy_1_1147 | human/isg_custom/fight/enemy/enemy_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1147
+0 | Вот дерьмо! | Oh, shit!
+== fight_enemy_enemy_11_1464 | human/isg_custom/fight/enemy/enemy_11 | 29- Dux's Innemurable Characters Kit - DuxFortis@1464
+0 | Сейчас я его добью. | I'm gonna finish him off.
+== fight_enemy_enemy_2_1159 | human/isg_custom/fight/enemy/enemy_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1159
+0 | Берегись! | Look out!
+== fight_enemy_enemy_3_1185 | human/isg_custom/fight/enemy/enemy_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1185
+0 | Берегись! | Look out!
+== fight_enemy_enemy_4_761 | human/isg_custom/fight/enemy/enemy_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@761
+0 | Бля! | Fuck!
+== fight_enemy_enemy_6_1604 | human/isg_custom/fight/enemy/enemy_6 | 29- Dux's Innemurable Characters Kit - DuxFortis@1604
+0 | Цель замечена! | Target sighted!
+== fight_enemy_enemy_7_1522 | human/isg_custom/fight/enemy/enemy_7 | 29- Dux's Innemurable Characters Kit - DuxFortis@1522
+0 | Противник замечен! | Hostile sighted!
+== fight_enemy_enemy_8_1405 | human/isg_custom/fight/enemy/enemy_8 | 29- Dux's Innemurable Characters Kit - DuxFortis@1405
+0 | Не вижу цель! | No visual!
+== fight_friend_hitted_hit_friend_1_1454 | human/isg_custom/fight/friend_hitted/hit_friend_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1454
+0 | Не надо! | I don't want it!
+== fight_friend_hitted_hit_friend_2_1703 | human/isg_custom/fight/friend_hitted/hit_friend_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1703
+0 | Уйди с дороги! | Get out of the way!
+== fight_friendly_fire_friendly_fire_1_1643 | human/isg_custom/fight/friendly_fire/friendly_fire_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1643
+0 | Прекратить огонь! | Cease fire!
+== fight_friendly_fire_friendly_fire_2_1554 | human/isg_custom/fight/friendly_fire/friendly_fire_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1554
+0 | Смотри, куда палишь! | Check your fire!
+== fight_friendly_fire_friendly_fire_3_1564 | human/isg_custom/fight/friendly_fire/friendly_fire_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1564
+0 | Не стрелять! | Hold your fire!
+== fight_friendly_fire_friendly_fire_4_972 | human/isg_custom/fight/friendly_fire/friendly_fire_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@972
+0 | Ладно. | Okay.
+== fight_friendly_fire_friendly_fire_5_1569 | human/isg_custom/fight/friendly_fire/friendly_fire_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1569
+0 | Какого чёрта? | What the hell?
+== fight_friendly_grenade_friendly_grenade_1_1218 | human/isg_custom/fight/friendly_grenade/friendly_grenade_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1218
+0 | Граната! | Grenade!
+== fight_friendly_grenade_friendly_grenade_2_1557 | human/isg_custom/fight/friendly_grenade/friendly_grenade_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1557
+0 | Ложись, граната! | Fire in the hole!
+== fight_friendly_grenade_friendly_grenade_3_1241 | human/isg_custom/fight/friendly_grenade/friendly_grenade_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1241
+0 | Бросаю гранату! | Grenade out!
+== fight_grenade_grenade_1_1581 | human/isg_custom/fight/grenade/grenade_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1581
+0 | Ложись! | Get down!
+== fight_grenade_grenade_2_936 | human/isg_custom/fight/grenade/grenade_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@936
+0 | БЕЖИМ! | RUN!
+== fight_grenade_grenade_3_1323 | human/isg_custom/fight/grenade/grenade_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1323
+0 | Бля! | Fuck!
+== fight_searching_enemy_enemy_lost_1_1440 | human/isg_custom/fight/searching_enemy/enemy_lost_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1440
+0 | Контакт потерян. | Lost contact.
+== fight_searching_enemy_enemy_lost_2_1288 | human/isg_custom/fight/searching_enemy/enemy_lost_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1288
+0 | Он ушёл. | He got away.
+== fight_searching_enemy_enemy_lost_3_1182 | human/isg_custom/fight/searching_enemy/enemy_lost_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1182
+0 | Я его потерял. | I lost him.
+== fight_searching_enemy_enemy_lost_4_1358 | human/isg_custom/fight/searching_enemy/enemy_lost_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1358
+0 | Здесь его нет! | He's not in here!
+== fight_searching_enemy_enemy_lost_5_1524 | human/isg_custom/fight/searching_enemy/enemy_lost_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1524
+0 | Почти контакт! | Almost contact!
+== fight_searching_enemy_enemy_lost_6_1370 | human/isg_custom/fight/searching_enemy/enemy_lost_6 | 29- Dux's Innemurable Characters Kit - DuxFortis@1370
+0 | По бокам чисто. | Sides are clear.
+== fight_searching_enemy_search_1_1054 | human/isg_custom/fight/searching_enemy/search_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1054
+0 | Найти его! | Find him!
+== fight_searching_enemy_search_10_1253 | human/isg_custom/fight/searching_enemy/search_10 | 29- Dux's Innemurable Characters Kit - DuxFortis@1253
+0 | Разведка! | Recon!
+== fight_searching_enemy_search_11_1241 | human/isg_custom/fight/searching_enemy/search_11 | 29- Dux's Innemurable Characters Kit - DuxFortis@1241
+0 | Где он? | Where is he?
+== fight_searching_enemy_search_12_1159 | human/isg_custom/fight/searching_enemy/search_12 | 29- Dux's Innemurable Characters Kit - DuxFortis@1159
+0 | Где он? | Where is he?
+== fight_searching_enemy_search_13_1674 | human/isg_custom/fight/searching_enemy/search_13 | 29- Dux's Innemurable Characters Kit - DuxFortis@1674
+0 | Обыскать тут всё! | Search this area!
+== fight_searching_enemy_search_14_1089 | human/isg_custom/fight/searching_enemy/search_14 | 29- Dux's Innemurable Characters Kit - DuxFortis@1089
+0 | Куда он делся? | Where'd he go?
+== fight_searching_enemy_search_15_1206 | human/isg_custom/fight/searching_enemy/search_15 | 29- Dux's Innemurable Characters Kit - DuxFortis@1206
+0 | Где он? | Where is he?
+== fight_searching_enemy_search_16_1206 | human/isg_custom/fight/searching_enemy/search_16 | 29- Dux's Innemurable Characters Kit - DuxFortis@1206
+0 | Где он? | Where is he?
+== fight_searching_enemy_search_2_1124 | human/isg_custom/fight/searching_enemy/search_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1124
+0 | Проверь! | Check it out!
+== fight_searching_enemy_search_3_972 | human/isg_custom/fight/searching_enemy/search_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@972
+0 | Что это? | What's that?
+== fight_searching_enemy_search_4_1311 | human/isg_custom/fight/searching_enemy/search_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1311
+0 | Ты это видел? | Did you see that?
+== fight_searching_enemy_search_5_1229 | human/isg_custom/fight/searching_enemy/search_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1229
+0 | Что это было? | What was that?
+== fight_searching_enemy_search_6_1042 | human/isg_custom/fight/searching_enemy/search_6 | 29- Dux's Innemurable Characters Kit - DuxFortis@1042
+0 | Слышно меня? | Can you hear me?
+== fight_searching_enemy_search_8_1206 | human/isg_custom/fight/searching_enemy/search_8 | 29- Dux's Innemurable Characters Kit - DuxFortis@1206
+0 | Пойду проверю. | I'll check it out.
+== fight_searching_enemy_search_9_1639 | human/isg_custom/fight/searching_enemy/search_9 | 29- Dux's Innemurable Characters Kit - DuxFortis@1639
+0 | Это было вон там! | It was over there!
+== fight_tolls_tolls_1_1300 | human/isg_custom/fight/tolls/tolls_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1300
+0 | Он мёртв? | Is he dead?
+== fight_tolls_tolls_2_1311 | human/isg_custom/fight/tolls/tolls_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1311
+0 | Есть движение? | Any movement?
+== fight_tolls_tolls_3_1229 | human/isg_custom/fight/tolls/tolls_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1229
+0 | Чисто? | Is it clear?
+== fight_tolls_tolls_4_1404 | human/isg_custom/fight/tolls/tolls_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1404
+0 | Угроза устранена! | Threat down!
+== fight_tolls_tolls_5_1295 | human/isg_custom/fight/tolls/tolls_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1295
+0 | Цель уничтожена! | Target down!
+== help_wounded_kill_wounded_1_1370 | human/isg_custom/help/wounded/kill_wounded_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1370
+0 | Добей его! | Finish him!
+== help_wounded_kill_wounded_2_2092 | human/isg_custom/help/wounded/kill_wounded_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@2092
+0 | ЗАКРОЙ СВОЙ ЁБАНЫЙ РОТ | SHUT YOUR FUCKING MOUTH
+== help_wounded_kill_wounded_3_1613 | human/isg_custom/help/wounded/kill_wounded_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1613
+0 | Угроза нейтрализована. | Threat neutralized.
+== help_wounded_kill_wounded_4_1603 | human/isg_custom/help/wounded/kill_wounded_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1603
+0 | Заткнись на хуй. | Shut the fuck up.
+== help_wounded_kill_wounded_5_1265 | human/isg_custom/help/wounded/kill_wounded_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1265
+0 | Заткнись! | Shut up!
+== help_wounded_medkit_1_906 | human/isg_custom/help/wounded/medkit_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@906
+0 | Ага. | Yeah.
+== help_wounded_medkit_2_1434 | human/isg_custom/help/wounded/medkit_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1434
+0 | Держи его! | Hold him down!
+== help_wounded_heavy_help_1_1136 | human/isg_custom/help/wounded_heavy/help_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1136
+0 | ЧЁРТ! | SHIT!
+== help_wounded_heavy_help_2_1136 | human/isg_custom/help/wounded_heavy/help_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1136
+0 | ЧЁРТ! | SHIT!
+== help_wounded_heavy_help_3_1897 | human/isg_custom/help/wounded_heavy/help_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1897
+0 | Кто-нибудь, помогите! | Somebody help me!
+== help_wounded_heavy_help_4_1264 | human/isg_custom/help/wounded_heavy/help_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1264
+0 | Я вас всех люблю. | I love you all.
+== help_wounded_heavy_help_5_1264 | human/isg_custom/help/wounded_heavy/help_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1264
+0 | Я вас всех люблю. | I love you all.
+== help_wounded_thanx_thanx_1_1404 | human/isg_custom/help/wounded_thanx/thanx_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1404
+0 | Я в порядке. | I'm all right.
+== help_wounded_thanx_thanx_2_1026 | human/isg_custom/help/wounded_thanx/thanx_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1026
+0 | Спасибо! | Thanks!
+== help_wounded_thanx_thanx_3_1075 | human/isg_custom/help/wounded_thanx/thanx_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1075
+0 | Я в норме. | I'm good.
+== reactions_joke_reaction_joke_1_1335 | human/isg_custom/reactions/joke/reaction_joke_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1335
+0 | Так точно. | Affirmative
+== reactions_joke_reaction_joke_2_1124 | human/isg_custom/reactions/joke/reaction_joke_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1124
+0 | Есть, сэр. | Yes, sir.
+== reactions_joke_reaction_joke_3_1089 | human/isg_custom/reactions/joke/reaction_joke_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1089
+0 | Ага. | Yeah.
+== reactions_joke_reaction_joke_4_913 | human/isg_custom/reactions/joke/reaction_joke_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@913
+0 | Понял! | Got it!
+== reactions_joke_reaction_joke_5_1100 | human/isg_custom/reactions/joke/reaction_joke_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1100
+0 | Нет! | No!
+== reactions_joke_reaction_joke_7_1218 | human/isg_custom/reactions/joke/reaction_joke_7 | 29- Dux's Innemurable Characters Kit - DuxFortis@1218
+0 | Уйди! | Go away!
+== reactions_joke_reaction_joke_8_2092 | human/isg_custom/reactions/joke/reaction_joke_8 | 29- Dux's Innemurable Characters Kit - DuxFortis@2092
+0 | ЗАКРОЙ СВОЙ ЁБАНЫЙ РОТ | SHUT YOUR FUCKING MOUTH
+== states_idle_idle_1_1494 | human/isg_custom/states/idle/idle_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1494
+0 | У вас чисто? | Are you secure?
+== states_idle_idle_11_1194 | human/isg_custom/states/idle/idle_11 | 29- Dux's Innemurable Characters Kit - DuxFortis@1194
+0 | Всё чисто. | All clear.
+== states_idle_idle_3_1564 | human/isg_custom/states/idle/idle_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1564
+0 | Докладывать не о чем. | Nothing to report.
+== states_idle_idle_5_1564 | human/isg_custom/states/idle/idle_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1564
+0 | Докладывать не о чем. | Nothing to report.
+== states_idle_idle_7_1075 | human/isg_custom/states/idle/idle_7 | 29- Dux's Innemurable Characters Kit - DuxFortis@1075
+0 | Всё чисто. | All clear.
+== states_idle_idle_9_796 | human/isg_custom/states/idle/idle_9 | 29- Dux's Innemurable Characters Kit - DuxFortis@796
+0 | Чисто. | Clear.
+== states_loot_loot_bad_2_1276 | human/isg_custom/states/loot/loot_bad_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1276
+0 | Вот он! | There he is!
+== states_loot_loot_bad_3_1171 | human/isg_custom/states/loot/loot_bad_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1171
+0 | ЧЁРТ! | SHIT!
+== states_loot_loot_begin_1_866 | human/isg_custom/states/loot/loot_begin_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@866
+0 | Погоди! | Hold up!
+== states_loot_loot_begin_2_1136 | human/isg_custom/states/loot/loot_begin_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1136
+0 | Смотри под ноги! | Watch your step!
+== states_loot_loot_begin_3_1077 | human/isg_custom/states/loot/loot_begin_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1077
+0 | Ищу! | Searching!
+== states_loot_loot_good_1_1604 | human/isg_custom/states/loot/loot_good_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1604
+0 | Так точно. | That's an affirmative.
+== states_loot_loot_good_2_1241 | human/isg_custom/states/loot/loot_good_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1241
+0 | Да, чёрт возьми! | Hell yeah!
+== states_loot_loot_good_3_1651 | human/isg_custom/states/loot/loot_good_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1651
+0 | Да ни хрена! | No fucking way!
+== states_meet_meet_hide_weapon_1_1382 | human/isg_custom/states/meet/meet_hide_weapon_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1382
+0 | Не подходи! | Stay away!
+== states_meet_meet_use_no_talk_leader_1_1564 | human/isg_custom/states/meet/meet_use_no_talk_leader_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1564
+0 | Держи рот на замке. | Keep your mouth shut.
+== states_meet_meet_use_no_talk_leader_2_1265 | human/isg_custom/states/meet/meet_use_no_talk_leader_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1265
+0 | Заткнись! | Shut up!
+== talk_intros_intro_joke_1_1165 | human/isg_custom/talk/intros/intro_joke_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1165
+0 | Отметьтесь! | Check in.
+== talk_intros_intro_joke_2_1653 | human/isg_custom/talk/intros/intro_joke_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1653
+0 | Отряд, перекличка! | Squad, check in.
+== talk_intros_intro_joke_3_1972 | human/isg_custom/talk/intros/intro_joke_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1972
+0 | Отряд, перекличка! | Squad, check in.
+== talk_intros_intro_joke_4_1155 | human/isg_custom/talk/intros/intro_joke_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@1155
+0 | Доклад. | Report.
+== talk_intros_intro_joke_5_1354 | human/isg_custom/talk/intros/intro_joke_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1354
+0 | Доложи обстановку! | What's your status?
+== talk_intros_intro_music_1_1384 | human/isg_custom/talk/intros/intro_music_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1384
+0 | Потише! | Quiet down!
+== talk_intros_intro_music_2_1384 | human/isg_custom/talk/intros/intro_music_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1384
+0 | Потише! | Quiet down!
+== talk_intros_intro_music_3_1384 | human/isg_custom/talk/intros/intro_music_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1384
+0 | Потише! | Quiet down!
+== talk_jokes_joke_1_1709 | human/isg_custom/talk/jokes/joke_1 | 29- Dux's Innemurable Characters Kit - DuxFortis@1709
+0 | Вернись на пост! | Get back to your post!
+== talk_jokes_joke_2_1358 | human/isg_custom/talk/jokes/joke_2 | 29- Dux's Innemurable Characters Kit - DuxFortis@1358
+0 | Поселение! | SETTLEMENT!
+== talk_jokes_joke_3_1546 | human/isg_custom/talk/jokes/joke_3 | 29- Dux's Innemurable Characters Kit - DuxFortis@1546
+0 | Держать позицию. | Hold your position.
+== talk_jokes_joke_4_2092 | human/isg_custom/talk/jokes/joke_4 | 29- Dux's Innemurable Characters Kit - DuxFortis@2092
+0 | Хватит тратить патроны! | Stop wasting ammo!
+== talk_jokes_joke_5_1245 | human/isg_custom/talk/jokes/joke_5 | 29- Dux's Innemurable Characters Kit - DuxFortis@1245
+0 | Ладно! | All right!
+== talk_jokes_joke_6_1424 | human/isg_custom/talk/jokes/joke_6 | 29- Dux's Innemurable Characters Kit - DuxFortis@1424
+0 | Не расслабляйся. | Stay alert.
+== talk_jokes_joke_7_1195 | human/isg_custom/talk/jokes/joke_7 | 29- Dux's Innemurable Characters Kit - DuxFortis@1195
+0 | Смотри в оба. | Stay sharp.

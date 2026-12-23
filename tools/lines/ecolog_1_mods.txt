@@ -1,0 +1,7 @@
+# NPC Subtitles source text: voice set ecolog_1, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_20_15366 | human/ecolog_1/help/wounded_heavy/help_20 | DeathRattleExpanded4@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.
+== help_wounded_heavy_help_6_15366 | human/ecolog_1/help/wounded_heavy/help_6 | 4- Injury Audio Extended - DesmanMetzger@15366
+0 | Ох, помогите, помогите, пожалуйста, кто-нибудь, люди добрые, помогите, пожалуйста, не оставляйте меня здесь. | Oh, help, help, please, somebody, good people, help, please, don't leave me here.

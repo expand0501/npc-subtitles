@@ -1,0 +1,134 @@
+# NPC Subtitles source text: voice set ecolog_2, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== talk_intros_intro_joke_1_1471 | human/ecolog_2/talk/intros/intro_joke_1 | ce@1471
+0 | Ну, теперь я расскажу. | Well, my turn now.
+== talk_intros_intro_joke_2_1556 | human/ecolog_2/talk/intros/intro_joke_2 | ce@1556
+0 | А вот что я однажды слышал. | Here's something I once heard.
+== talk_intros_intro_joke_3_1167 | human/ecolog_2/talk/intros/intro_joke_3 | ce@1167
+0 | Короче, анекдот. | So, a joke.
+== talk_intros_intro_joke_4_2531 | human/ecolog_2/talk/intros/intro_joke_4 | ce@2531
+0 | Так, рукой махну - все смеются, ясно? | Right, when I wave my hand, everybody laughs, got it?
+== talk_intros_intro_joke_5_2229 | human/ecolog_2/talk/intros/intro_joke_5 | ce@2229
+0 | Ну, немного не в тему, но вспомнил вот. | A bit off topic, but it came to mind.
+== talk_jokes_joke_1_22884 | human/ecolog_2/talk/jokes/joke_1 | ce@22884
+0 | Приходит новый русский к сталкеру и говорит. | A New Russian comes to a stalker and says.
+2.64 | Эээ, слушай, мне артефакт нужен, золотая рыбка называется. | Uh, listen, I need an artifact, it's called a Goldfish.
+8.7 | Хочу, как все братаны, на шее носить. | I want to wear it round my neck like all the bros.
+12.5 | Эээ, так он же радиоактивный? | Uh, but it's radioactive?
+14.58 | Слышь, ты чё мне мозги паришь? | Hey, why are you messing with my head?
+17.82 | Радиоактивный, радиопассивный, я ж его не в трусы засуну. | Radioactive, radiopassive, I'm not stuffing it in my pants.
+== talk_jokes_joke_10_20741 | human/ecolog_2/talk/jokes/joke_10 | ce@20741
+0 | Оставил бывалый сталкер свою машину в кустах. | A seasoned stalker left his car in the bushes.
+2.76 | Только уходить, видит: рядышком с ней уже кровосос ошивается. | Just as he's leaving he sees a bloodsucker hanging around it.
+6.12 | Ну, сталкер ему и говорит: валил бы ты отсюда, пока цел. | The stalker says: you'd better clear off while you're in one piece.
+9.08 | А тот обиделся: сто лет, мол, мне твоя машина не нужна. | It takes offence: what would I want with your car.
+12.7 | А сталкер ему отвечает: машина, может, и не нужна, блин, | And the stalker says: the car maybe not, damn it,
+16.72 | а вот похабщину нацарапать на ней - это вы мастера. | but scratching filth on it, you're experts at that.
+== talk_jokes_joke_11_39527 | human/ecolog_2/talk/jokes/joke_11 | ce@39527
+0 | Как-то пропал один долговец. Должен был прийти с утра, а нету. | A Duty guy went missing. He was due in the morning and didn't show.
+3.76 | Ждут его товарищи, беспокоятся. В конце концов прибегает. | His comrades wait and worry. Finally he runs up.
+7.48 | Ну, остальные к нему. | The others crowd round him.
+8.94 | Чё случилось-то? Ты куда пропал? | What happened? Where did you go?
+11.08 | А он им: да тут, значит, решил я с утра тварей в окрестностях немного помочить. | He says: well, I decided to take out a few beasts around here in the morning.
+15.98 | Как обычно, перемочил два десятка кровососов, пяток бюреров, | As usual, I wasted a couple of dozen bloodsuckers, five burers,
+20.64 | триста слепых псов извёл под корень. | wiped out three hundred blind dogs.
+23.34 | А зомби так и вообще не считал. | And I didn't even count the zombies.
+25.38 | Ну, это понятно. А что случилось-то? | Sure, sure. But what happened?
+27.84 | Да вот захожу я в палатку, гляжу, а там такой крутой, что даже мне с ним не справиться. Забыл, что зеркало у входа. Ну, в общем, обделался я со страху. | Well, I walk into the tent and there's a guy so tough even I couldn't take him. Forgot there's a mirror by the entrance. Basically, I crapped myself.
+== talk_jokes_joke_12_22248 | human/ecolog_2/talk/jokes/joke_12 | ce@22248
+0 | Свалился как-то у бара кирпич с трубы, ну и кого-то зашиб. | A brick fell off a chimney by the bar and clobbered someone.
+3.72 | Народ переживает, сочувствует: надо же, как не повезло мужику, кирпичом по голове. | People fret and sympathize: what rotten luck, a brick on the head.
+9.92 | А потом присмотрелись: ёханый бабай, это ж зомби. | Then they look closer: holy hell, it's a zombie.
+13.68 | Как от шока отошли, ещё больше переживать начали. | Once over the shock, they fretted even more.
+16.58 | О, это ж надо, зомби развелось, уже и у бара кирпичу упасть негде. | So many zombies now, a brick can't even fall by the bar.
+== talk_jokes_joke_13_24851 | human/ecolog_2/talk/jokes/joke_13 | ce@24851
+0 | Столкнулись крепко, значит, в Зоне две "Нивы". | So two Nivas crashed hard in the Zone.
+3.48 | Из одной четверо сталкеров вывалили, и из другой столько же. | Four stalkers piled out of one, and as many out of the other.
+7.18 | Слово за слово, мордобой пошёл, потом пальба началась. | One word led to another, fists flew, then the shooting started.
+11.72 | А в кустах у дороги сидит контролер и радуется. | And a controller sits in the roadside bushes, delighted.
+15.84 | Классное я местечко выбрал. | What a great spot I picked.
+18.3 | И поляну тут удобно с друзьями накрыть. | Handy for laying a spread with friends, too.
+21.08 | Вот только шашлык приготовится, так мы и сядем. | Soon as the shashlik's done, we'll dig in.
+== talk_jokes_joke_14_25054 | human/ecolog_2/talk/jokes/joke_14 | ce@25054
+0 | Подъезжают как-то к бару два сталкера. | Two stalkers pull up to the bar.
+2.16 | Один на навороченной "Тойоте", другой на раздолбанной такой "Ниве". | One in a pimped-up Toyota, the other in a beat-up Niva.
+6.24 | Ну, крутой выходит из тачки и видит: тот, что на "Ниве" приехал, | The big shot gets out and sees the Niva guy
+9.32 | дверь никак закрыть не может. | can't get his door shut.
+10.88 | Ну, он ему, значит, и говорит: мужик, ты чё уродуешься? | So he says: man, why are you killing yourself?
+13.9 | Кого тут бояться? Район спокойный, я тачку вообще никогда не закрываю. | Who's there to fear? Quiet area, I never lock my ride.
+18.78 | А тот ему отвечает: да я вот тоже не закрывал, | And the other says: yeah, I didn't either,
+21.64 | так вчера, блин, бюреры залезли и все сидушки заблевали. | then yesterday burers got in and puked all over the seats.
+== talk_jokes_joke_15_23596 | human/ecolog_2/talk/jokes/joke_15 | ce@23596
+0 | Учит, значит, контролер слепого пса всяким штукам. | So a controller is teaching a blind dog all sorts of tricks.
+3.48 | На задних лапах там ходить, мёртвым притворяться. | Walking on its hind legs, playing dead.
+6.74 | Дело туговато идёт, а рядом зомби стоит и прикалывается. | It's slow going, and a zombie stands by mocking.
+10.76 | Ничего у тебя не выйдет, фигнёй страдаешь. | You'll get nowhere, you're wasting your time.
+13.94 | А контролер ему пальцем так погрозил и отвечает. | The controller wags a finger at him and replies.
+17.72 | Слышь, сталкер, заткнись, да? | Hey, stalker, shut it, yeah?
+19.62 | Ты мне тапочки приносить тоже не сразу научился. | You didn't learn to fetch my slippers right away either.
+== talk_jokes_joke_2_13623 | human/ecolog_2/talk/jokes/joke_2 | ce@13623
+0 | Встречаются два сталкера. | Two stalkers meet.
+1.8 | Помнишь Васю, ну того, который ещё хотел лётчиком стать? | Remember Vasya, the one who wanted to be a pilot?
+5.14 | Ну и чё? | So what?
+6.18 | Да он вчера в трамплин попал. | He walked into a springboard yesterday.
+8.36 | Ну попал, и чё? | So he did, what of it?
+9.78 | Да ничего, сбылась у человека мечта. | Nothing, the man's dream came true.
+12.94 | Полетел. | He flew.
+== talk_jokes_joke_3_15952 | human/ecolog_2/talk/jokes/joke_3 | ce@15952
+0 | Сидят на берегу озера два сталкера. | Two stalkers sit on a lakeshore.
+2.38 | Первый говорит: брешут всё насчёт радиации. | The first says: all that talk about radiation is bull.
+5.62 | Я тут уже фиг знает сколько сижу, и хоть бы хны. | I've sat here who knows how long and I'm just fine.
+8.94 | А второй ему: точно-точно, врут, собаки. | The second says: you bet, the dogs are lying.
+11.82 | Хотя вот с хвоста почему-то шерсть облезать стала. | Though for some reason the fur's falling off my tail.
+14.68 | Врачу, что ли, показаться? | Should I see a doctor?
+== talk_jokes_joke_4_14222 | human/ecolog_2/talk/jokes/joke_4 | ce@14222
+0 | Встречаются как-то два сталкера. Ну, один другому и говорит: на днях к "Долгу" заходил на огонёк. Ну и? И остался должен. А потом зашёл к "Свободе". И чё? И стал свободен. | Two stalkers meet. One says: I dropped in on Duty the other day. And? Left owing them. Then I dropped in on Freedom. And? Came out free.
+== talk_jokes_joke_5_42007 | human/ecolog_2/talk/jokes/joke_5 | ce@42007
+0 | Студент на экзамене. | A student at his exam.
+1.62 | Профессор, понимаете, я не могу сдать математику, потому что в последнее время совсем не сплю. | Professor, I can't pass maths because I haven't been sleeping at all lately.
+6.78 | Только глаза закрою, сразу такой кошмар снится, | As soon as I close my eyes I have this nightmare,
+10 | будто меня на заброшенной атомной станции окружают страшные мутанты и вот-вот разорвут на кусочки. | that horrible mutants surround me at an abandoned nuclear plant and are about to tear me apart.
+17.54 | А профессор ему, значит, и говорит. | And the professor says.
+19.96 | Окончив институт с теперешними знаниями, молодой человек, | If you graduate with what you know now, young man,
+23.92 | наверняка подались бы в сталкеры, а там и до кошмара вашего недалеко. | you'd surely end up a stalker, and then your nightmare isn't far off.
+28.02 | Но у меня есть верное средство. Переэкзаменовку по математике вы так и не сдали, а следовательно, будете отчислены и пойдёте служить. И никаких монстров. Ну, кроме разве что дедов. | But I have a sure remedy. You haven't passed the maths resit, so you'll be expelled and drafted. No monsters. Well, except maybe the old hands.
+== talk_jokes_joke_6_17409 | human/ecolog_2/talk/jokes/joke_6 | ce@17409
+0 | Висит на стене бара объявление. | A notice hangs on the bar wall.
+2.08 | По поводу празднования Дня сталкера организуется выход в глубину Зоны для охоты на монстров и поиска артефактов. | To celebrate Stalker Day, a trip deep into the Zone to hunt monsters and search for artifacts.
+10.34 | Сбор всех сталкеров, любителей этого дела, назначен на 6:30. | All stalkers who enjoy this kind of thing, meet at 6:30.
+14.96 | Этого дела брать с собой по 2 литра. | Bring two litres of this kind of thing each.
+== talk_jokes_joke_7_26295 | human/ecolog_2/talk/jokes/joke_7 | ce@26295
+0 | Перехватили, значит, военные у блокпоста новичка-сталкера и давай парить. | So soldiers nabbed a rookie stalker at a checkpoint and started grilling him.
+4.92 | С какой целью вы в нетрезвом виде пытались проникнуть на территорию Зоны, | With what aim did you try to enter the Zone drunk,
+10.26 | имея при себе незарегистрированное охотничье ружьё и патроны к нему? | carrying an unregistered hunting rifle and ammo for it?
+15.58 | А он, значит, с похмелья, голова как бочка, всё задолбало, и говорит им. | And he, hungover, head like a barrel, fed up with it all, tells them.
+20.3 | Пьяный. Конечно, пьяный. | Drunk. Of course drunk.
+22.7 | Да если б я трезвый был, я б за пять километров вас, уроды, обошёл. | If I'd been sober, I'd have walked five kilometres around you morons.
+== talk_jokes_joke_8_40123 | human/ecolog_2/talk/jokes/joke_8 | ce@40123
+0 | Заблудился солдат в Зоне ночью, идёт и кричит. | A soldier got lost in the Zone at night, walks and shouts.
+2.9 | Ребята! Товарищ капитан! Ну хоть кто-нибудь! | Lads! Comrade captain! Anyone!
+7.46 | Тут глядь, огоньки в кустах горят, вроде как глаза. | Then he sees lights glowing in the bushes, like eyes.
+10.64 | Ну, он, короче, заткнулся сразу, а из кустов голос нечеловеческий. | He shuts up at once, and an inhuman voice comes from the bushes.
+14.82 | Зачем среди ночи шумишь? | Why are you making noise in the middle of the night?
+17.42 | Солдат с перепугу в штаны напустил, но отвечает. | The soldier wets himself from fright but answers.
+21.58 | Извините, я тут это... заблудился как бы. | Sorry, I'm, uh... kind of lost.
+24.94 | Вот кричу, думаю, может, товарищи услышат. | I'm shouting in case my comrades hear.
+28.72 | А тот в кустах тащится. | And the thing in the bushes is loving it.
+30.66 | Нет, товарищи не услышат. | No, your comrades won't hear.
+33.7 | А вот я услышал. | But I heard.
+35.68 | Только тебе от этого какая польза? | Only what good does that do you?
+38.44 | Ужин ты мой. | You're my dinner.
+== talk_jokes_joke_9_37785 | human/ecolog_2/talk/jokes/joke_9 | ce@37785
+0 | Поймали как-то долговцы свободовца-растамана. | Some Duty guys once caught a Freedom Rastaman.
+2.98 | Решили, что надо его потрясти, где чего у "Свободы" спрятано. | Decided to shake him down for where Freedom hides its stuff.
+7.24 | А он, значит, ни в какую не колется, пока не припёрло его покурить. | He wouldn't crack at all, until he got desperate for a smoke.
+11.42 | Дайте, говорит, пыхнуть, я вам всё выложу. | Give me a puff, he says, and I'll tell you everything.
+14.7 | Ну, долговцы вернули ему запас. | So the Duty guys gave him back his stash.
+16.66 | Он косяк забил, раскурил, сидит, кайфует. | He rolls a joint, lights up, sits there blissed out.
+21.38 | Ну, спрашивают: где? | So, where is it, they ask.
+23.06 | А он в непонятках. | And he's baffled.
+24.86 | Так это, ребята, вы чего, сами не видите? | Guys, can't you see for yourselves?
+27.48 | У вас артефакты прямо под ногами валяются. | There are artifacts lying right under your feet.
+32.06 | О, блин, а теперь и небо пошло в алмазах. | Oh man, and now the sky's full of diamonds.
+36.78 | Офигеть! | Far out!

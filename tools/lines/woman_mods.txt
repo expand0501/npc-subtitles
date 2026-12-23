@@ -1,0 +1,27 @@
+# NPC Subtitles source text: voice set woman, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== states_meet_meet_hello_1_1269 | human/woman/states/meet/meet_hello_1 | KVMA HD MR2.2@1269
+0 | Не видишь, я занята. | Can't you see I'm busy?
+== states_meet_meet_hello_2_1403 | human/woman/states/meet/meet_hello_2 | KVMA HD MR2.2@1403
+0 | Брось таращиться на меня. | Quit staring at me.
+== states_meet_meet_hello_3_1841 | human/woman/states/meet/meet_hello_3 | KVMA HD MR2.2@1841
+0 | Ну, и что теперь? | Well, what now?
+== states_meet_meet_hide_weapon_1_1214 | human/woman/states/meet/meet_hide_weapon_1 | KVMA HD MR2.2@1214
+0 | Эй, а ну брось! | Hey, drop it!
+== states_meet_meet_hide_weapon_2_2455 | human/woman/states/meet/meet_hide_weapon_2 | KVMA HD MR2.2@2455
+0 | Напишу тебе на надгробии: какая нелепая смерть. | I'll write on your gravestone: what a stupid death.
+== states_meet_meet_hide_weapon_3_1065 | human/woman/states/meet/meet_hide_weapon_3 | KVMA HD MR2.2@1065
+0 | Последнее желание есть? | Any last wish?
+== states_meet_meet_hide_weapon_4_1435 | human/woman/states/meet/meet_hide_weapon_4 | KVMA HD MR2.2@1435
+0 | Мне это принять на свой счёт? | Should I take that personally?
+== states_meet_meet_stop_1_1135 | human/woman/states/meet/meet_stop_1 | KVMA HD MR2.2@1135
+0 | Кого-нибудь ждём? | Waiting for someone?
+== states_meet_meet_stop_2_704 | human/woman/states/meet/meet_stop_2 | KVMA HD MR2.2@704
+0 | Ты ко мне? | You here for me?
+== states_meet_meet_wait_1_1290 | human/woman/states/meet/meet_wait_1 | KVMA HD MR2.2@1290
+0 | Не поняла. Что-что? | Didn't get that. What?
+== states_meet_meet_wait_2_1093 | human/woman/states/meet/meet_wait_2 | KVMA HD MR2.2@1093
+0 | Говори понятнее. | Speak so I can understand.
+== states_meet_meet_wait_3_913 | human/woman/states/meet/meet_wait_3 | KVMA HD MR2.2@913
+0 | Какой смысл? | What's the point?

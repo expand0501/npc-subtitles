@@ -3,11 +3,20 @@
 Usage: python view_lines.py <voice set>     (from any folder)
 Writes reports\\npcsub_<voice set>.html in the workspace. Edit the texts in tools/lines/<voice set>.txt, not the page.
 """
-import html, os, pathlib, sys
+import html, json, os, pathlib, sys
 
 from_dir = pathlib.Path(__file__).resolve().parent
 ws = from_dir.parents[2]
 ORIGINS = {"ce": ws / "mods/campfire-expanded/src/gamedata/sounds", "vanilla": ws / "external/unpacked/sounds_voices/sounds"}
+
+
+def sounds(origin):
+    """The sounds folder of a header origin: ce, vanilla or a voice mod's name, maybe followed by @<ms>."""
+    mod = origin.rsplit("@", 1)[0]
+    if mod in ORIGINS:
+        return ORIGINS[mod]
+    mo2 = json.loads((ws / "workspace.paths.json").read_text(encoding="utf-8-sig"))["mo2"]
+    return pathlib.Path(mo2) / "mods" / mod / "gamedata" / "sounds"
 
 voice = sys.argv[1]
 groups = {}  # folder -> [(name, origin, ogg, lines)]
@@ -18,7 +27,7 @@ for raw in open(from_dir / "lines" / (voice + ".txt"), encoding="utf-8"):
     if line.startswith("=="):
         _, path, origin = [x.strip() for x in line[2:].split("|")]
         folder, name = path.split("/", 2)[2].rsplit("/", 1)  # without human/<voice set>/
-        ogg = ORIGINS[origin] / "characters_voice" / (path + ".ogg")
+        ogg = sounds(origin) / "characters_voice" / (path + ".ogg")
         lines = []
         groups.setdefault(folder, []).append((name, origin, ogg, lines))
     else:

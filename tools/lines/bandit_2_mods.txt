@@ -1,0 +1,233 @@
+# NPC Subtitles source text: voice set bandit_2, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== help_wounded_heavy_help_16_14448 | human/bandit_2/help/wounded_heavy/help_16 | DeathRattleExpanded4@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.
+== help_wounded_heavy_help_2_2301 | human/bandit_2/help/wounded_heavy/help_2 | 4- Injury Audio Extended - DesmanMetzger@2301
+0 | Дырканули меня, пацаны! | They've put a hole in me, boys!
+== help_wounded_heavy_help_22_4990 | human/bandit_2/help/wounded_heavy/help_22 | DeathRattleExpanded4@4990
+0 | Ебать! | Fuck!
+== help_wounded_heavy_help_8_14448 | human/bandit_2/help/wounded_heavy/help_8 | 4- Injury Audio Extended - DesmanMetzger@14448
+0 | Прости меня, мама, прости меня. Мама, помоги мне. | Forgive me, mum, forgive me. Mum, help me.
+== talk_campfire_expanded_ua_intro_joke_1_1877 | human/bandit_2/talk/campfire_expanded_ua/intro_joke_1 | ce@1877
+0 | Ну, значит, слушайте, братаны. | Alright then, listen up, bros.
+== talk_campfire_expanded_ua_intro_joke_2_1342 | human/bandit_2/talk/campfire_expanded_ua/intro_joke_2 | ce@1342
+0 | Короче, вот так вот. | So, that's how it is.
+== talk_campfire_expanded_ua_intro_joke_3_1232 | human/bandit_2/talk/campfire_expanded_ua/intro_joke_3 | ce@1232
+0 | А чё я щас слышал? | Guess what I just heard.
+== talk_campfire_expanded_ua_intro_joke_4_1564 | human/bandit_2/talk/campfire_expanded_ua/intro_joke_4 | ce@1564
+0 | Ну чё, типа анекдот. | Well then, like, a joke.
+== talk_campfire_expanded_ua_intro_joke_5_854 | human/bandit_2/talk/campfire_expanded_ua/intro_joke_5 | ce@854
+0 | Ну, короче. | Well, anyway.
+== talk_campfire_expanded_ua_intro_joke_6_828 | human/bandit_2/talk/campfire_expanded_ua/intro_joke_6 | ce@828
+0 | Ну типа... | So, like...
+== talk_campfire_expanded_ua_joke_1_32947 | human/bandit_2/talk/campfire_expanded_ua/joke_1 | ce@32947
+0 | Короче, перетирают два кровососа, один другому: | So two bloodsuckers are chatting, and one says:
+3.16 | ты, короче, слухай, как на сталкеров охотишься? | hey, listen, how do you hunt stalkers?
+6.1 | Тот ему: ну, короче, вижу сталкера. | The other says: well, I spot a stalker.
+8.7 | Потом вокруг него большой круг делаю. | Then I make a big circle around him.
+11.4 | Через пять минут маленький круг. | Five minutes later, a small circle.
+13.66 | И только ещё через пять минут на него прыгаю. | And only five minutes after that I pounce.
+17.02 | Первый такой: а что за прикол, кореш? | The first goes: what's the deal, pal?
+19.9 | Нафига эти круги? Можно ж по-любому сразу мяска захавать. | Why the circles? You could just chow down on him right away.
+23.18 | А другой: не, братело, ты тему не сечёшь. | And the other: nah, bro, you don't get it.
+28.24 | Наехать сразу можно, не вопрос. | Sure, you can jump him right away.
+30.7 | Только тогда придётся его с говном хавать. | But then you have to eat him with the shit still in.
+== talk_campfire_expanded_ua_joke_10_17838 | human/bandit_2/talk/campfire_expanded_ua/joke_10 | ce@17838
+0 | Поехал сталкер домой, потом вернулся обратно в Зону и жалуется: | A stalker went home, then came back to the Zone complaining:
+4.66 | толкнул я артефакты, купил тачку, | I sold my artifacts, bought a car,
+8.52 | а её через неделю спёрли. | and a week later it got nicked.
+10.76 | Друганы такие: вот блин, невезуха. | His mates say: damn, rough luck.
+13.86 | А в ментуре был? Да был! | Did you go to the cops? I did!
+16.38 | Сказали, что это не они. | They said it wasn't them.
+== talk_campfire_expanded_ua_joke_11_45130 | human/bandit_2/talk/campfire_expanded_ua/joke_11 | ce@45130
+0 | Мать, короче, присылает пацану на кичу маляву: | So a mother sends her boy a note in jail:
+2.66 | сыночек, как тебя накрыли, | sonny, since they nabbed you,
+4.68 | по хозяйству | the household's
+6.48 | жопа настала. Уже весна | gone to hell. Spring is
+8.56 | пришла, надо огород перекопать, | here, the garden needs digging,
+10.44 | картошку и всякую другую муйню | potatoes and all that crap
+12.44 | посадить. Сама нифига не справляюсь, | need planting. I can't manage alone,
+14.6 | и ни одна сука не поможет. | and not one bastard will help.
+16.2 | Ну, пацан ей отписывает: | So the boy writes back:
+18.04 | мать, всё понятно, ты огород лучше | mum, got it, but better not
+19.98 | вообще не трогай. Так перебейся. | touch the garden at all. Make do.
+22.36 | А то такое выкопаешь, что и | Or you'll dig up something that
+24.12 | мне срок накинут, и тебя | adds years to my sentence and gets
+26.12 | заметут. Матушка через неделю | you hauled in. A week later mum
+28.28 | пишет: фига себе, родной, | writes: well I never, love,
+30.1 | после твоего письма менты набежали, | after your letter the cops swarmed in,
+32.54 | весь огород перекопали, | dug up the whole garden
+34.08 | только не нашли нифига. Злые такие | and found nothing. They were so
+36.24 | были, матом до неба крыли. | furious, cursing up a storm.
+38.36 | А пацан отвечает: | And the boy answers:
+40.2 | ну, мать, извини, чем смог, тем | sorry, mum, I helped
+42.28 | помог, а картошку уже | how I could, you can plant
+44.02 | сама посадишь. | the potatoes yourself.
+== talk_campfire_expanded_ua_joke_12_33502 | human/bandit_2/talk/campfire_expanded_ua/joke_12 | ce@33502
+0 | Сидят два братана и трындят. | Two bros are sitting and yakking.
+2.34 | Один такой: слышишь, братан, мы ж с тобой с малолетки корешимся. | One says: listen, bro, we've been pals since juvie.
+6.48 | А ну давай я тебе на память что-нибудь наколю. | Let me ink you something to remember it by.
+8.94 | Другой такой: о, ничего так тема. | The other goes: oh, not a bad idea.
+11.72 | Давай мне танк на спине, | Do me a tank on my back,
+14.8 | только чтоб красиво, чтоб вообще зачётный был. | but make it pretty, a really good one.
+18.04 | Тот такой: обижаешь, офигенно будет, зуб даю. | The first says: don't insult me, it'll be awesome, I swear.
+22.14 | Проходит пять минут, кольщик такой: зашибись, всё готово. | Five minutes later the inker says: great, all done.
+27.9 | Другой такой: опа, а что так быстро, я не понял? А что там, всего же четыре буквы! | The other goes: whoa, I don't get it, why so fast? Well, what's there to do, it's only four letters!
+== talk_campfire_expanded_ua_joke_13_31236 | human/bandit_2/talk/campfire_expanded_ua/joke_13 | ce@31236
+0 | Идёт, значит, "Что? Где? Когда?". | So there's this quiz show on.
+2.48 | Ведущий такой: а щас вопрос будет задавать реальный пацан Вован. | The host goes: now a question from a real guy, Vovan.
+7.7 | Уважаемые знатоки, два месяца назад мой дружбан Колян занял у меня пять косых и не отдал. | Dear experts, two months ago my buddy Kolyan borrowed five grand off me and never paid it back.
+14.7 | Месяц назад Колян занял у меня три косых и не отдал. | A month ago Kolyan borrowed three grand and never paid it back.
+19.24 | Неделю назад он занял всего полштуки, только тоже не отдал. | A week ago he borrowed just five hundred, never paid that either.
+23.68 | Короче, мля, вопрос. | So, the damn question.
+25.4 | Та-да-та-та-та-да-та-та-та-та! | Ta-da-ta-ta-ta-da-ta-ta-ta-ta!
+28.84 | Кто лежит в чёрном ящике? | Who's lying in the black box?
+== talk_campfire_expanded_ua_joke_14_20774 | human/bandit_2/talk/campfire_expanded_ua/joke_14 | ce@20774
+0 | Стоят, типа, два конкретных лоха-сталкера на Свалке. | So two total suckers of stalkers are standing in the Garbage.
+4.04 | Один у другого типа спрашивает: | One asks the other:
+5.94 | слышишь, я что-то не понял, | listen, I don't get it,
+7.66 | мы им бабло дали, а что эти пацаны куда-то слиняли и не танцуют? | we gave them our cash, so why did those guys run off instead of dancing?
+11.88 | А другой такой: | And the other goes:
+12.96 | вот ты ж дятел! | you blockhead!
+14.88 | Я тебе уже сто раз говорил: гопак и гоп-стоп - | I've told you a hundred times: a hopak and a hold-up
+18.6 | это по-любому не одна и та же шняга! | are definitely not the same thing!
+== talk_campfire_expanded_ua_joke_15_30380 | human/bandit_2/talk/campfire_expanded_ua/joke_15 | ce@30380
+0 | Слепили, короче, пацаны одного сталкера живьём и говорят: | So some guys grabbed a stalker alive and say:
+4.02 | о, типа, тема, будет кому парашу чистить. | oh, great, now we've got someone to clean the latrine.
+7.32 | А он тёртый фраер, не зассал и говорит: братва, я ж вам не шестёрка и не олень рогатый, давайте мне что почище. | But he's a seasoned one, he doesn't flinch and says: brothers, I'm nobody's errand boy or horned fool, give me something cleaner.
+17.78 | Ну, пацаны перетёрли: да не вопрос, мужик, иди у нас из аномалий жмуровское барахло доставай. | The guys talk it over: no problem, man, go fish dead men's junk out of the anomalies for us.
+24.16 | Тот подумал, подумал и говорит: | He thinks, and thinks, and says:
+27.64 | короче, пацаны, а где тут у вас тот сортир? | so, guys, where's that latrine of yours?
+== talk_campfire_expanded_ua_joke_2_31954 | human/bandit_2/talk/campfire_expanded_ua/joke_2 | ce@31954
+0 | Значит, к Бодяну, когда он ещё подростком был, | So back when Bodyan was still a teenager,
+3.4 | фея в гости завалилась. | a fairy dropped in on him.
+5.04 | Вся такая, знаешь, | You know, all that,
+6.8 | просто бомба. | a total knockout.
+7.72 | И говорит: хочешь, я тебе мозги дам по жизни офигенные | And she says: want me to give you some amazing brains for life
+11.38 | и память охренительную, как у ботана? | and a killer memory, like a nerd's?
+14.98 | А нет, так будешь ты правильным пацаном при делах. | Or else you'll be a proper tough guy with clout.
+19.48 | Ну и то, что в штанах. | And what's in your pants, too.
+21.2 | Ну, вы, короче, поняли, пацаны. | Well, you get the idea, guys.
+23.12 | С девками тоже всё будет окей. | You'll do fine with the girls as well.
+25.5 | Ну, я, короче, пытаю его: | So I keep asking him:
+27.62 | и что ж ты выбрал? | so which did you pick?
+28.56 | А он мне: ну что-что, а я что, помню? | And he says: like I'd remember!
+== talk_campfire_expanded_ua_joke_3_36187 | human/bandit_2/talk/campfire_expanded_ua/joke_3 | ce@36187
+0 | Подъезжает, значит, к бару пацан на джипе, в классном прикиде, и сталкер. | So a guy pulls up to the bar in a jeep, dressed sharp, and so does a stalker.
+5.18 | Лошара такой злостный, на разбитой в жопу "Ниве". | A real sad sack, in a beat-to-hell Niva.
+9.9 | Пацан выходит из тачки и видит: сталкер пять минут дверь захлопнуть не может. | The guy gets out and sees the stalker struggling for five minutes to slam his door.
+16.1 | Ну, пацан позырил на это дело и говорит: | He watches this for a bit and says:
+19.36 | слышь, кореш, что ты паришься? Ты что, стремаешься кого-то? | hey pal, why sweat it? Are you scared of someone?
+24.56 | Да тут вообще всегда спокойно, я вон тачилу свою никогда не закрываю. | It's always quiet here, I never lock my ride.
+29.14 | А сталкер такой: ага, я тоже не закрывал. | And the stalker says: yeah, I didn't either.
+33.4 | Так вчера бюреры залезли и на сиденье насрали. | Then yesterday burers got in and shat on the seat.
+== talk_campfire_expanded_ua_joke_4_17987 | human/bandit_2/talk/campfire_expanded_ua/joke_4 | ce@17987
+0 | Решил, значит, контролер слепого пса научить на задних лапах ходить. | So a controller decided to teach a blind dog to walk on its hind legs.
+5.44 | А зомби рядом стоит и прикалывается. | A zombie stands by and mocks him.
+8.78 | Слухай, ты завязывай. | Listen, give it up.
+10.58 | Всё равно хрен у тебя что выйдет. | You'll get nowhere anyway.
+12.6 | А контролер ему: | And the controller tells him:
+14.02 | закрой хлебало. | shut your trap.
+15.52 | Ты, сталкер долбаный, сперва тоже упирался. | You resisted at first too, you damn stalker.
+== talk_campfire_expanded_ua_joke_5_47094 | human/bandit_2/talk/campfire_expanded_ua/joke_5 | ce@47094
+0 | Короче, идут три сталкера и типа хвалятся, кто из них круче. | So, three stalkers are walking and bragging about who's the toughest.
+4.4 | Первый говорит: я крутой, я трёх бандюков убил. | The first says: I'm tough, I killed three bandits.
+8.74 | А другой: да я сто пудов круче, я десятерых положил. | The second: I'm way tougher, I dropped ten.
+13.72 | Третий: ну вы лохи конкретные, я их сотню замочил. | The third: you're total wimps, I wasted a hundred.
+18.3 | А тут смотрят, идёт пацанчик, уставший такой, в порванной кожанке, что-то насвистывает. | Then they see a young guy coming, tired, in a torn leather jacket, whistling something.
+26.12 | Сталкеры, опачки, выпали на измену и в кусты заныкались. | Whoops, the stalkers freak out and duck into the bushes.
+30 | Ну, пацанчик их не заметил, пошёл дальше, а они сидят, и тут один принюхался и говорит: слышите, а что тут за вонь? А другой: ну в натуре воняет, что за дела? А третий: а что вы на меня смотрите? Это я от ненависти. | The guy doesn't notice them and walks on, they stay put, and then one sniffs and says: hey, what's that stink? The second: yeah, it really reeks, what's going on? And the third: what are you looking at me for? That's just my hatred.
+== talk_campfire_expanded_ua_joke_6_27388 | human/bandit_2/talk/campfire_expanded_ua/joke_6 | ce@27388
+0 | Едут, короче, на бэхе по Зоне реальные пацаны. | So some real tough guys are cruising the Zone in a Beemer.
+3.84 | Ну, остановились чуток отлить. | They stop to take a leak.
+6.5 | Только встали, только ширинки расстегнули, и тут опа! | Just as they stand there and unzip, bam!
+11.54 | Из темноты кровосос выскакивает да как заорёт: засосу! | A bloodsucker leaps out of the dark and yells: I'll suck you dry!
+18.3 | Пацаны так переглянулись и давай ржать. | The guys look at each other and crack up.
+22.14 | Вот это чмо! | What a loser!
+24.3 | Да кому это такое надо, когда мы только с окружной? | Who needs that when we've just come from the ring road?
+== talk_campfire_expanded_ua_joke_7_8499 | human/bandit_2/talk/campfire_expanded_ua/joke_7 | ce@8499
+0 | Подходит, значит, пацан к барыге. | So a guy walks up to a trader.
+2.3 | Граната за пятёрку надо? | Want a grenade for five?
+3.84 | Хе, спрашиваешь. | Heh, do you even need to ask.
+5.66 | На, держи! | Here, take it!
+6.9 | А за чеку просит две сотни. | But for the pin he wants two hundred.
+== talk_campfire_expanded_ua_joke_8_20238 | human/bandit_2/talk/campfire_expanded_ua/joke_8 | ce@20238
+0 | Один кореш спрашивает другого: | One buddy asks another:
+2.16 | слушай, а ты что в Зону попёрся? | listen, why did you head into the Zone?
+4.48 | Да от ментов слинял, вот решил тут заныкаться. | Ran from the cops, figured I'd lie low here.
+7.56 | А в ментовку тебя за что? | What did the cops want you for?
+9.18 | Да ни за что! | For nothing!
+10.62 | Остановили раз, и всё им не так. | They pulled me over once and nothing suited them.
+13.08 | Номера грязные, аптечки нет, ехал на красный, по встречке, задом, пьяный, | Plates dirty, no first aid kit, ran a red light, wrong lane, in reverse, drunk,
+17.62 | и с пятью стволами в багажнике. | with five guns in the trunk.
+19.5 | Ну и что? | So what?
+== talk_campfire_expanded_ua_joke_9_14632 | human/bandit_2/talk/campfire_expanded_ua/joke_9 | ce@14632
+0 | Завалил я раз, братан, в бар на Скадовске и говорю Бороде: | So one time, bro, I barge into the bar on the Skadovsk and tell Beard:
+4.1 | слышь, братуха, бухла мне плесни. | hey, brother, pour me some booze.
+7.24 | Борода такой: бокал пива или рюмку водки? | Beard goes: a glass of beer or a shot of vodka?
+11.42 | Да ты гонишь, конечно, бокал водки. | You're kidding, a glass of vodka, of course.
+== talk_intros_intro_joke_1_2043 | human/bandit_2/talk/intros/intro_joke_1 | ce@2043
+0 | Короче, типа вот чего. | So, like, here's the thing.
+== talk_intros_intro_joke_2_2599 | human/bandit_2/talk/intros/intro_joke_2 | ce@2599
+0 | Эй, братва, а вот что я ещё слышал. | Hey bros, here's something else I heard.
+== talk_intros_intro_joke_3_2359 | human/bandit_2/talk/intros/intro_joke_3 | ce@2359
+0 | Ну чё, пацаны, типа анекдот. | So, lads, like, a joke.
+== talk_intros_intro_joke_4_894 | human/bandit_2/talk/intros/intro_joke_4 | ce@894
+0 | Ну, короче. | Well, anyway.
+== talk_intros_intro_joke_5_1907 | human/bandit_2/talk/intros/intro_joke_5 | ce@1907
+0 | Тихо! Тихо! Значит так. | Quiet! Quiet! Right then.
+== talk_jokes_joke_1_11386 | human/bandit_2/talk/jokes/joke_1 | ce@11386
+0 | Подходит пацан к барыге. | A guy walks up to a trader.
+2.12 | Типа, гранату за пятёрку надо? | Like, want a grenade for five?
+4.16 | Чё, блин, ну ты гонишь. | Damn, you're kidding.
+5.76 | Давай. | Give it.
+6.68 | На, держи. | Here, take it.
+8.26 | А он за кольцом: а это две сотни. | And for the pin: that's two hundred.
+== talk_jokes_joke_2_20002 | human/bandit_2/talk/jokes/joke_2 | ce@20002
+0 | К Бодяну, когда он ещё малолетка был, типа фея подвалила. | When Bodyan was still a kid, like, a fairy showed up.
+3.76 | Ну и гутарит: я тебе мозги дам по жизни, вообще чумовые, | And says: I'll give you brains for life, totally awesome,
+8.6 | и память такую, млин, как у ботана в натуре, | and a memory like a real nerd's,
+12.34 | либо будешь правильным пацаном при делах. | or else you'll be a proper tough guy with clout.
+15.4 | Ну я его типа спрашиваю: ну чё? | So I ask him: well, what?
+17.6 | А он мне: ну чё-чё, а я не помню чё. | And he says: what, what, I don't remember.
+== talk_jokes_joke_3_23511 | human/bandit_2/talk/jokes/joke_3 | ce@23511
+0 | Значит, стоит, типа, сталкер у перекрёстка в Зоне и указатели читает, будто читать умеет. | So a stalker stands at a crossroads in the Zone reading signposts, as if he can read.
+6.56 | Направо, значит, аномалии. | Right: anomalies.
+9.16 | Вперёд - монстры. | Straight on: monsters.
+10.56 | Налево - кабаки и девки. | Left: bars and girls.
+12.78 | Ну чё, повздыхал и вперёд, прикидывая дальше. | Well, he sighed and went straight on, figuring.
+16.02 | Не кокнут? | Won't they kill me?
+16.68 | Надо, типа, у бугров спросить, что за ужасы такие новые, вообще непонятные. | I should ask the old hands what these new, unheard-of horrors are.
+21.84 | Кабаки и девки. | Bars and girls.
+== talk_jokes_joke_4_22803 | human/bandit_2/talk/jokes/joke_4 | ce@22803
+0 | Идут в натуре двое сталкеров через лес. | So two stalkers are walking through the woods.
+2.6 | Старый молодому тут внезапно и говорит: | The old one suddenly tells the young one:
+5.04 | давай чеши медленно вон к тому дереву. | go on, move slowly over to that tree there.
+8.58 | Ну, молодой почапал. | The kid shuffles over.
+10.3 | Встал, спрашивает: чё дальше? | Stops and asks: what next?
+12.24 | А второй тихо так спрашивает: | And the other one asks quietly:
+14.56 | у тебя там всё пучком или как? | you all good over there or what?
+16.72 | Ну, типа пучком. | Yeah, all good.
+18.12 | Ах, зашибись! | Oh, brilliant!
+19.98 | Так я и знал, что гнали про эту аномалию. | I knew that talk about an anomaly was bull.
+== talk_jokes_joke_5_21689 | human/bandit_2/talk/jokes/joke_5 | ce@21689
+0 | Значит, пересеклись конкретно в Зоне две точилы. | So two rides crossed paths in the Zone.
+3.18 | Из одной вывалили, из другой. | Guys pile out of one and out of the other.
+6.46 | Короче, пошли тут тёрки, разборки, махалово конкретное. | Next thing there's squaring off and a proper punch-up.
+10.96 | А контролер на нычке сидит и лыбу давит. | And a controller sits hidden, grinning.
+14.08 | О, зашибись! | Oh, brilliant!
+15.82 | Щас поляна накроется, не стыдно и братанов чисто на хазу позвать. | The table's about to be laid, good enough to invite the bros over.
+== talk_jokes_joke_6_33872 | human/bandit_2/talk/jokes/joke_6 | ce@33872
+0 | Подъезжают к бару конкретно два сталкера. | Two stalkers pull up to the bar.
+2.78 | Один на распальцованной "Тойоте", весь на понтах. | One in a flashy Toyota, all swagger.
+7.8 | Другой на такой говёной "Ниве" расфигаченной. | The other in a crappy smashed-up Niva.
+11.82 | Ну, крутой выходит из тачки и видит: второй пять минут дверь захлопнуть не может. | The tough guy gets out and sees the other struggling for five minutes to slam his door.
+17.68 | Постоял рядом, говорит: кореш, ну чё ты паришься? Чё стремаешься? Кого? Да тут вообще всегда спокойно, я вон тачилу свою и то не закрываю. | He stands there and says: pal, why sweat it? Who are you scared of? It's always quiet here, I don't even lock my own ride.
+23.28 | А мужик ему: да я типа тоже не закрывал. | And the guy says: yeah, I didn't either.
+27.58 | Так вчера бюреры на сиденье насрали. | Then yesterday burers shat on the seat.
+== talk_jokes_joke_7_19284 | human/bandit_2/talk/jokes/joke_7 | ce@19284
+0 | Значит, решил контролер слепого пса научить на задних лапах топать. | So a controller decided to teach a blind dog to walk on its hind legs.
+6.52 | А зомби рядом сидит и прикалывается. | A zombie sits by and mocks him.
+9.38 | Типа, ты завязывай, всё равно хрен у тебя что выйдет. | Like, give it up, you'll get nowhere anyway.
+13.04 | А контролер ему: закрой хлебало, ты, сталкер долбаный, тоже не особо слушался. | And the controller says: shut your trap, you damn stalker, you weren't very obedient either.

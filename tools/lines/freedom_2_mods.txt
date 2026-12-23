@@ -1,0 +1,69 @@
+# NPC Subtitles source text: voice set freedom_2, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== talk_intros_intro_joke_1_2661 | human/freedom_2/talk/intros/intro_joke_1 | ce@2661
+0 | Короче, сейчас состоится шутка юмора. | So, a joke of humour is about to happen.
+== talk_intros_intro_joke_2_1527 | human/freedom_2/talk/intros/intro_joke_2 | ce@1527
+0 | Внимание, анекдот! | Attention, a joke!
+== talk_intros_intro_joke_3_2937 | human/freedom_2/talk/intros/intro_joke_3 | ce@2937
+0 | Так, как махну рукой, все смеются, поняли? | Right, when I wave my hand, everybody laughs, get it?
+== talk_intros_intro_joke_4_1214 | human/freedom_2/talk/intros/intro_joke_4 | ce@1214
+0 | Дело было так. | Here's how it went.
+== talk_intros_intro_joke_5_1000 | human/freedom_2/talk/intros/intro_joke_5 | ce@1000
+0 | Вот слушайте. | Here, listen.
+== talk_jokes_joke_1_24699 | human/freedom_2/talk/jokes/joke_1 | ce@24699
+0 | Один мужик говорит врачу. | A man tells a doctor.
+1.78 | Доктор, я совсем перестал спать. | Doc, I've stopped sleeping altogether.
+3.94 | Вот только лягу, мне сразу же снится, будто я заперт в бункере со стаей кровососов. | The moment I lie down I dream I'm locked in a bunker with a pack of bloodsuckers.
+9.38 | Так, бросайте траву курить, уважаемый. | Right, give up smoking weed, my friend.
+12 | Пора уже образумиться, не мальчик всё-таки. | Time to come to your senses, you're not a boy.
+14.92 | Воздержание, только воздержание от любых галлюциногенов вас спасёт. | Only abstaining from any hallucinogens will save you.
+19.38 | А за доктора спасибо. | And thanks for calling me doctor.
+21.4 | Меня, простого контролера, так ещё никто не называл. | Nobody's ever called a simple controller like me that.
+== talk_jokes_joke_2_13615 | human/freedom_2/talk/jokes/joke_2 | ce@13615
+0 | Заблудился как-то долговец в Зоне. | A Duty guy got lost in the Zone.
+2.46 | Еле живой, ходит и кричит. | Barely alive, he walks and shouts.
+4.32 | Кто-нибудь, спасите, помогите. | Somebody, save me, help.
+7.2 | Честное слово, пить, курить брошу. | I swear I'll quit drinking and smoking.
+9.94 | И даже про свободовца плохого слова никогда не скажу. | And I'll never say a bad word about Freedom again.
+== talk_jokes_joke_3_24418 | human/freedom_2/talk/jokes/joke_3 | ce@24418
+0 | Устроил как-то "Долг" на Кордоне жутко секретную засаду и перехватил одного сталкера. | Duty once set up a top secret ambush at the Cordon and caught a stalker.
+5.48 | А у того полный рюкзак хабара, бадун жутчайший, и чувство раскаяния накатило. | He had a backpack full of loot, a monster hangover and a wave of remorse.
+11.18 | Командир, отпусти ты меня. | Commander, let me go.
+13.66 | Вот говорили мне, что пить вредно, а я не слушался. | They told me drinking was bad for you, but I didn't listen.
+16.46 | А ведь верно, да? | And it's true, right?
+17.68 | Если бы я трезвый был, разве сунулся бы сюда? | If I'd been sober, would I have come this way?
+20.56 | Вчера ж вся Зона видела, как вы на этой тропе засаду устраивали. | The whole Zone saw you setting up the ambush on this path yesterday.
+== talk_jokes_joke_4_19279 | human/freedom_2/talk/jokes/joke_4 | ce@19279
+0 | Стоит сталкер у перекрёстка в Зоне и читает указатели. | A stalker stands at a crossroads in the Zone reading the signs.
+3.58 | Направо - аномалии, вперёд - монстры, налево - кабаки и девки. | Right: anomalies. Straight on: monsters. Left: bars and girls.
+8.9 | Подумал сталкер, подумал и пошёл вперёд. | The stalker thought and thought and went straight on.
+11.94 | Думает: выживу, надо будет у свободовцев спросить, | If I survive, he thinks, I'll have to ask the Freedom guys
+15.2 | что за ужасы такие новые и непонятные: кабаки и девки. | what these new, unheard-of horrors are: bars and girls.
+== talk_jokes_joke_5_41238 | human/freedom_2/talk/jokes/joke_5 | ce@41238
+0 | Идёт молодой сталкер по Зоне и вдруг видит озеро, которого нету на карте. | A young stalker is walking through the Zone and sees a lake that isn't on the map.
+4.44 | Он туда-сюда, а потом смотрит: какой-то мужик неподалёку маячит. | He paces to and fro, then sees some man looming nearby.
+8.74 | Ну, молодой к нему и спрашивает: уважаемый, а как бы мне озеро обойти? | He goes up and asks: sir, how do I get round the lake?
+13.82 | Тот отвечает: пошли, по дороге я покажу. | Come on, the man says, I'll show you on the way.
+17.12 | Ну, идут, а молодой говорит: вы, наверное, каждый кустик тут знаете, раз без оружия ходить не боитесь. | They walk, and the young one says: you must know every bush here if you're not scared to go unarmed.
+23.4 | Мужик смеётся: а кого тут, говорит, бояться-то? | The man laughs: who's there to fear here?
+26.42 | Ну, монстров там всяких, зомби, контролеров. | Well, all sorts of monsters, zombies, controllers.
+30.34 | Мужик задумался и отвечает. | The man thinks and answers.
+32.92 | Ладно, монстры ж монстры, это понятно. | Alright, monsters are monsters, that's clear.
+35.52 | Ну, зомби тоже ещё туда-сюда. | Well, zombies, maybe.
+38.04 | Ну а нас-то, контролеров, чего бояться? | But why would anyone fear us controllers?
+== talk_jokes_joke_6_28462 | human/freedom_2/talk/jokes/joke_6 | ce@28462
+0 | Свалился на заброшенном заводе кирпич с крыши и зашиб одного мэна. | A brick fell off a roof at an abandoned factory and clobbered some guy.
+4.04 | Народ собрался, переживает. | People gather and fret.
+5.94 | Блин, монстров и контролеров и так хватает, так ещё и кирпичи с крыш летят. | Damn, monsters and controllers aren't enough, now bricks fall off roofs.
+10.74 | Во фигня, не повезло чуваку, ну и так далее. | What rotten luck, poor guy, and so on.
+13.74 | Но один бывалый пригляделся и говорит. | But one old hand takes a closer look and says.
+16.74 | Спокуха, мужики, туда ему и дорога. | Easy, lads, serves him right.
+19.18 | Это ж зомби-бродяга. | It's just a stray zombie.
+21.06 | А народ ещё больше расстроился. | And the people got even more upset.
+22.8 | Блин, ну чё за фигня такая? | Damn, what is this?
+25.56 | Зомби поразвелось, кирпичу упасть негде. | So many zombies a brick has nowhere to fall.
+== talk_jokes_joke_7_16427 | human/freedom_2/talk/jokes/joke_7 | ce@16427
+0 | Дрессирует как-то контролер слепого пса, а рядом зомби стоит и потешается. | A controller is training a blind dog, and a zombie stands by laughing.
+4.56 | Контролер обиделся и говорит: знаешь, сталкер, я, между прочим, ещё помню, как ты сам выкобенивался. | Offended, the controller says: you know, stalker, I still remember how you kicked up a fuss yourself.
+11.44 | То не сделаю, это не буду. Я человек, а не крыса подопытная. | Won't do this, won't do that. I'm a human, not a lab rat.

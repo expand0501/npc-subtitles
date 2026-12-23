@@ -1,0 +1,19 @@
+# NPC Subtitles source text: voice set killer_surgeon, recordings of voice mods (UTF-8). Format: see stalker_1.txt;
+# the third header field is <mod>@<length in ms>. Speech-to-text, not checked by ear.
+
+== states_meet_meet_hello_1_3631 | human/killer_surgeon/states/meet/meet_hello_1 | 8- Better Merc voicelines - YankeeGolf@3631
+0 | Зови меня Хирург. Если ещё дышишь, с этим можно работать. | Call me surgeon. If you're still breathing, I can work with that.
+== states_meet_meet_hello_2_2847 | human/killer_surgeon/states/meet/meet_hello_2 | 8- Better Merc voicelines - YankeeGolf@2847
+0 | Я тут медицина. Постарайся не добавлять мне работы. | I'm the Medic here. Try not to make my job harder.
+== states_meet_meet_hello_3_3709 | human/killer_surgeon/states/meet/meet_hello_3 | 8- Better Merc voicelines - YankeeGolf@3709
+0 | Медикаменты на продажу. Не спрашивай, откуда они. | Medical supplies for sale. Don't ask where they came from.
+== states_meet_meet_hello_4_2507 | human/killer_surgeon/states/meet/meet_hello_4 | 8- Better Merc voicelines - YankeeGolf@2507
+0 | Ранен? Садись. Молчи. | You're injured? Sit down. Don't talk.
+== states_meet_meet_stop_1_2429 | human/killer_surgeon/states/meet/meet_stop_1 | 8- Better Merc voicelines - YankeeGolf@2429
+0 | Постарайся в следующий раз вернуться не в худшем виде. | Try not to come back worse than last time.
+== states_meet_meet_stop_2_1959 | human/killer_surgeon/states/meet/meet_stop_2 | 8- Better Merc voicelines - YankeeGolf@1959
+0 | Не помри до следующей встречи. | Don't die before I see you again.
+== states_meet_meet_stop_3_1880 | human/killer_surgeon/states/meet/meet_stop_3 | 8- Better Merc voicelines - YankeeGolf@1880
+0 | Лечение окончено. Освободи помещение. | Treatment complete. Exit the area.
+== states_meet_meet_stop_4_2115 | human/killer_surgeon/states/meet/meet_stop_4 | 8- Better Merc voicelines - YankeeGolf@2115
+0 | Я тебя подлатал. Не входи в привычку. | I fixed you. Don't make it a habit.

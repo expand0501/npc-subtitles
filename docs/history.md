@@ -1,5 +1,22 @@
 # NPC Subtitles: test runs
 
+## 2026-12-24, 0.2.0, autotest runs 20261224-010231, -011437, -011922
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No Lua error from
+the mod. Last result of each scenario: PASS 10 (`talk`, `saveload`, `no_mcm`, `story`, `death_shout`, `options`,
+`crowd`, `delayed`, `view`), FAIL 2 (`basics`, `fight`), both on missing texts, not on the 0.2.0 fixes.
+
+- Confirmed in game: the four parts of a campfire story (engine names `story1_part_01`..`31`); a queued shout about a
+  killed friend shows when audible (2.9 s later); a 4 s delayed line; list-path shouts in a fight (4 of 5).
+- `basics` `lengths`: 405 installed recordings differ in length, mostly mercenary ones (voice mods), some in other sets.
+- `fight`: the one list-path line without a text was `bandit_3` `threat_close_1`. `bandit_*`, `killer_*` and
+  `zombied_*` have no `fight_threat` / `fight_enemy_down` blocks in `tools/lines/` (verified); why is unknown.
+- `view` failed once (-011437: no slot visible for the whole scenario, other scenarios in the same launch passed) and
+  passed in -010231 (except test bugs) and -011922. Cause unknown; the runner now logs the slot state on a failure.
+- Test bugs fixed in the runner: two texts for one file, silent `crowd` lines, distance 3 m still in range, joke
+  requests in `view` after `disabled` (now `options`), `delayed` script error.
+- Not checked: PDA covering the text by screenshot, walls, level change, readability, wording.
+
 ## 2026-12-22, 0.1.1, autotest run 20261222-222248
 
 Same setup as below. PASS 5, FAIL 1 (`view`: 19 checks passed, `pda_hides` failed), UNCLEAR 0; no Lua error from the mod.
