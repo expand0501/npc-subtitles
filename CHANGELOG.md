@@ -5,6 +5,7 @@
 - Subtitles for most recordings that voice mods add or replace: GAMMA's mercenary voice mods (Better Mercs Voices,
   YankeeGolf) and Dux's character kit voices among them. 2973 more recordings, 11193 in total.
 - These texts are speech-to-text, corrected from context; nobody has checked them by ear.
+- Autotest 2026-12-24: no errors from the mod; `docs/history.md`.
 
 ## 0.2.0
 

@@ -1,5 +1,20 @@
 # NPC Subtitles: test runs
 
+## 2026-12-24, 0.3.0, autotest runs 20261224-040058 (all), -041117 (view x2, death_shout)
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 8 (`talk`, `options`, `crowd`, `saveload`, `no_mcm`, `story`, `delayed`, `fight`), plus `view` on the
+rerun (13/13 twice).
+
+- `basics` FAIL `lengths` only (files, lookup, texts pass): 34 `help/wounded_heavy` and `killer_3` `medkit_2` were
+  replaced by recordings with no words to transcribe, so no text (expected, verified by the file list).
+  138 `isg_custom` names are not installed in this profile.
+- `view` failed in -040058: the NPC's head was off screen (log), probably the test setup (inference); passed twice after.
+- `death_shout`: UNCLEAR in -040058 (no shout), FAIL in -041117: the mod matched the shout to its text
+  (`stalker_3` `tolls_1`), but the entry was gone 3 s later without being seen. Shouter died or was out of sight in the
+  firefight (inference, cause unknown). The display code is unchanged since 0.2.0 apart from the version line.
+- Not checked: timing of the new long lines against the voice, wording by ear, `isg_custom` (profile `G.A.M.M.A`).
+
 ## 2026-12-24, 0.2.0, autotest runs 20261224-010231, -011437, -011922
 
 Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No Lua error from
