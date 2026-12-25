@@ -1,5 +1,40 @@
 # NPC Subtitles: test runs
 
+## 2026-12-25, 0.6.2, rerun 20261225-184840
+
+Same setup as the run below, runner corrected (lines of other NPCs dropped). Run automatically; not tested by Expand. No
+[NPCSub] error line. PASS 1 (`view`), UNCLEAR 3 (`close`, `offscreen`, `car`), FAIL 1 (`front`); 3.9 minutes from RUN BEGIN to RUN END.
+Screenshots `reports/shots-npcsub06b`.
+
+- `view`: all 13 checks pass, also "turned away" (the resident stalker was the cause); no text over the PDA (screenshot 185307).
+- `offscreen`: all 9 checks pass: down, right, left, head; a full turn: 1031 samples, largest step 3 units, no overlap. UNCLEAR
+  only because the runner's own search for open ground found no place. Two of the three test speakers had a text.
+- `car` (0.6.1 fix): three texts for three speakers, the car's body in front of one of them. UNCLEAR for the same reason.
+- `front`, `close`: setup again (verified for `front`: all speakers on screen; inference for `close`: the save stands on a car, the
+  tilt range did not reach). Both setups rewritten afterwards, the search for open ground removed; **not run yet**.
+- Still unproven in game: 0.6.1 "in view comes first", 0.6.2 "text stays at the top edge" (offline tests pass).
+
+## 2026-12-25, 0.6.2, autotest run 20261225-183529
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 3 (`trader`, `hud_off`, `corners`), FAIL 4 (`basics`, `front`, `offscreen`, `view`), UNCLEAR 2 (`close`, `car`);
+one launch, 6.4 minutes from RUN BEGIN to RUN END. Screenshots `reports/shots-npcsub06`.
+
+- `trader`: the installed `mob_trader.reset_scheme` with a stand-in object: Sidorovich and Forester lines get a text, it
+  stays with a silent stand-in and goes 170 to 270 ms after the recording's end. Not the real traders, no trade window.
+- `hud_off`: text with `hud_draw 0`, none over the inventory, back after it, none with the option off (also seen on the screenshots).
+- `corners`: 2438 samples at the edge with the corners free, none inside; switches off: 988 of 2215 inside.
+- `car`: three texts for three speakers from the driver's seat (screenshot 184303). The car's body stood in front of none
+  of them, so the 0.6.1 fix itself is not proven.
+- `basics` failed only on `lengths`: the known 35 recordings that voice mods replace, the same number as in the runs before.
+- `offscreen`, `view`: a resident stalker of the save (`sim_default_stalker_020370`, voice `stalker_1`) muttered within the new
+  40 m and his text was counted (verified for `view` from the slot's NPC id; inference for `offscreen` from the log).
+- `offscreen`, `turn_slides`: 0 samples, the middle test NPC never had a text at the edge (cause unknown).
+- `front`: the save stands on a car in a village; both speakers meant to be behind came out in front (setup, verified:
+  screenshot 183925). `close`: the player stands higher than the NPC, the tilt range did not reach him (setup, inference).
+- Runner changed afterwards (open ground first, lines of other NPCs dropped); **not run yet**. So 0.6.1 "in view comes first" and
+  0.6.2 "text stays at the top edge" are still unproven in game.
+
 ## 2026-12-25, 0.5.0 side by side and sliding, autotest run 20261225-080121
 
 Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error

@@ -1,15 +1,18 @@
-NPC Subtitles 0.6.2 by Expand (prototype)
+NPC Subtitles 1.0.0 by Expand
 
 Shows what NPCs say as text above their heads, in English or Russian.
 This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,
 Clear Sky, ecologists, Sin, Monolith, zombies, women, the campfire storytellers and the build_1, 3 sets. Traders and
 other story characters have texts for what they say when you come and go, Sidorovich also for what he says about
 the trade. They have
-text for the spoken lines (combat, talk, greetings, idle talk, jokes, stories); stalker_1 also for the jokes of
-Campfire Expanded (Ukrainian ones are shown in translation). Screams, coughs, laughter and music have no text.
+text for the spoken lines (combat, talk, greetings, idle talk, jokes, stories); also the jokes of
+Campfire Expanded in all its voices (Ukrainian ones are shown in translation). Screams, coughs, laughter and music have no text.
 Voice mods: there are also texts for most recordings that GAMMA's voice mods add or replace, among them the
 mercenary voices ("G.A.M.M.A. Better Mercs Voices", "Better Merc voicelines - YankeeGolf"), and for the voices of
-Dux's character kit. These texts come from speech-to-text and nobody has checked them by ear, so expect mistakes.
+Dux's character kit. The texts for voice mods and many for the base game come from speech-to-text and nobody has checked
+them by ear, so expect mistakes.
+To correct texts, take NPC_Subtitles_check_texts.html from the mod's GitHub release page and open it in a browser: it plays
+the recordings from your own game and saves your corrections as a file you can send to Expand (GitHub issue or Discord).
 Voice mods not covered here change recordings, and those lines then have no subtitle.
 Many lines contain strong language, most of all the bandits'.
 A line appears only when the NPC is visible and close enough. Once shown, it stays until it ends, also if the NPC

@@ -70,16 +70,20 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 
 ## Open items
 
-- 0.4.0: autotest passed for the new look and again after the review fixes (`docs/history.md`); by hand: `tests.md`, "New in 0.4.0". ZIP built 2026-12-25, not released.
+- **1.0.0 released 2026-12-25** (first public release, repository public; Expand). Same code as 0.6.2. The release also carries
+  `NPC_Subtitles_check_texts.html` as a separate file (Expand); run `make_check_page.py` again for each release that changes texts.
+- Campfire Expanded: 444 of its 446 voice recordings have a text (2026-12-25); missing: `campfire_expanded_ua/intro_joke_3` of `freedom_1` and `freedom_3` (1.2 s each).
+- 0.4.0: autotest passed for the new look and again after the review fixes (`docs/history.md`); by hand: `tests.md`, "New in 0.4.0". ZIP built 2026-12-25.
 - Autotest `fight`: the player can be shot dead (the runner only heals them).
 - Autotest of 0.2.0 done (`docs/history.md`); by hand: readability, transcription, walls, level change (`tests.md`).
 - Bandit and mercenary `fight/threat`, `enemy_down`, `enemy_hit`, `fire`, `threat/`: the vanilla recordings are silent
   placeholders, zombies have none (checked 2026-12-25); nothing to write. Voice mods' versions have texts.
-- 0.6.2 ZIP built 2026-12-25 (both findings of the 0.6.1 review), not released, not seen in game. By hand: `tests.md`, "New in 0.6.2".
-- 0.6.1 ZIP built 2026-12-25 (review fixes), not released, not seen in game. By hand: `tests.md`, "New in 0.6.1".
-- **0.6.0 ZIP built 2026-12-25, not released, not seen in game:** unit tests and one review done. By hand: `tests.md`, "New in 0.6.0".
+- 0.6.2 ZIP built 2026-12-25 (both findings of the 0.6.1 review). Autotests 20261225-183529 and -184840: all of
+  0.6.x seen working except `front` (0.6.1, in view first) and `close` (0.6.2): test setup, rerun needed (`docs/history.md`). By hand: `tests.md`, "New in 0.6.2".
+- 0.6.1 ZIP built 2026-12-25 (review fixes), fixes not proven in game. By hand: `tests.md`, "New in 0.6.1".
+- 0.6.0 ZIP built 2026-12-25: unit tests, one review and the autotest above done. By hand: `tests.md`, "New in 0.6.0".
 - Sidorovich (`tools/lines/trader.txt`): 49 texts, speech-to-text, nobody listened.
-- 0.5.0 ZIP built 2026-12-25, not released: unit tests and two reviews done. Autotests 20261225-074015, -075326 and -080121 fine (`docs/history.md`).
+- 0.5.0 ZIP built 2026-12-25: unit tests and two reviews done. Autotests 20261225-074015, -075326 and -080121 fine (`docs/history.md`).
   By hand: `tests.md`, "New in 0.5.0".
 - Story characters (`tools/lines/scenario.txt`): 113 texts are the game's own captions; 45 are speech-to-text nobody checked by ear.
 - `view` scenario failed once with no text visible, passed on rerun; cause unknown.
@@ -93,4 +97,4 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
   in `tools/lines/*_mods.txt` via `tools/voicemod_lines.py`; answers in `reports/npcsub_stt_missing/`, copies in
   `D:\Claude Mods`. 11193 recordings in the built file; the rest are groans, laughter or Whisper's inventions.
   Built, not seen in game, not checked by ear, in 0.3.0. Next: in-game check.
-- GitHub repository not created (ask Expand: public or private).
+- GitHub repository: `expand0501/npc-subtitles`, public (Expand, 2026-12-25).

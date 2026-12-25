@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.0.0
+
+First public release.
+
+- Subtitles above the heads of NPCs, in English and Russian: campfire jokes and stories (Campfire Expanded's too), talk, greetings,
+  idle lines, combat shouts, traders and other story characters. All 29 voice sets of the base game, about 11000 recordings, with most
+  recordings that GAMMA's voice mods add or replace.
+- Speakers out of view: their text stands at the edge of the screen with an arrow and their name.
+- MCM: number of subtitles, distance, kinds of lines, combat lines, look, names, screen corners to keep free, language.
+- Many texts come from speech-to-text and nobody has checked them by ear: expect mistakes. `NPC_Subtitles_check_texts.html`
+  (separate download, not part of the mod) lets you listen to the lines in a browser and send corrections.
+- Since 0.6.2: only the readmes changed.
+
 ## 0.6.2
 
 - Fixed: the text of an NPC close to you could vanish, or move to the screen edge with an arrow, while their head was
