@@ -1,4 +1,8 @@
 -- MCM page of NPC Subtitles by Expand. Defaults: npcsub.defaults.
+local function header(id)
+	return { id = id, type = "title", text = "ui_mcm_npcsub_" .. id, align = "l", clr = {255, 200, 200, 200} }
+end
+
 function on_mcm_load()
 	local d = npcsub.defaults
 	return {
@@ -6,11 +10,20 @@ function on_mcm_load()
 			{ id = "title", type = "slide", link = "ui_options_slider_player", text = "ui_mcm_npcsub_title", size = {512, 50}, spacing = 20 },
 			{ id = "credits", type = "desc", text = "ui_mcm_npcsub_credits" },
 			{ id = "enabled", type = "check", val = 1, def = d.enabled },
-			{ id = "combat", type = "check", val = 1, def = d.combat },
 			{ id = "max", type = "track", val = 2, min = 1, max = npcsub.MAX_SLOTS, step = 1, def = d.max },
 			{ id = "distance", type = "track", val = 2, min = 3, max = 40, step = 1, def = d.distance },
-			{ id = "font", type = "list", val = 0, def = d.font, content = { {"small", "small"}, {"medium", "medium"}, {"large", "large"} } },
 			{ id = "lang", type = "list", val = 0, def = d.lang, content = { {"auto", "auto"}, {"en", "en"}, {"ru", "ru"} } },
+			header("header_look"),
+			{ id = "font", type = "list", val = 0, def = d.font, content = { {"small", "small"}, {"medium", "medium"}, {"large", "large"} } },
+			{ id = "outline", type = "check", val = 1, def = d.outline },
+			{ id = "shadow", type = "list", val = 0, def = d.shadow, content = { {"off", "off"}, {"light", "light"}, {"dark", "dark"} } },
+			{ id = "names", type = "check", val = 1, def = d.names },
+			{ id = "name_color", type = "check", val = 1, def = d.name_color },
+			header("header_combat"),
+			{ id = "combat_lines", type = "list", val = 0, def = d.combat_lines, content = { {"all", "all"}, {"friends", "friends"}, {"off", "off"} } },
+			{ id = "combat_distance", type = "track", val = 2, min = 3, max = 60, step = 1, def = d.combat_distance },
+			{ id = "combat_color", type = "check", val = 1, def = d.combat_color },
+			header("header_debug"),
 			{ id = "debug", type = "check", val = 1, def = d.debug },
 		}
 	}

@@ -1,5 +1,55 @@
 # NPC Subtitles: test runs
 
+## 2026-12-25, 0.4.0 after the review fixes, autotest run 20261225-054428
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 3 (`looks`, `options`, `fight`), FAIL 0, UNCLEAR 0; 4 minutes.
+
+- `looks`: four texts at once, no overlap in 360 meetings, gone afterwards. Screenshots 054607, 054609, 054612, 054617:
+  stacked in order, default look, large with the dark shadow, small without outline and shadow.
+- `options`: back on after "disabled" and the other language on a real line, both missing in -163246.
+- `fight`: ran to its end this time; 23 different fight texts, all 8 list-path lines resolved.
+- Not covered: two texts that only just touch and the slot order (offline tests only), a resolution change (not run at
+  all in game), "No enemies", combat distance.
+- During the run another session changed four files of PDA Expanded; no effect seen on this suite.
+
+## 2026-12-24, 0.4.0 with outline and soft shadow, autotest run 20261224-163246
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 2 (`talk`, `looks`), FAIL 2 (`basics`, `options`).
+
+- `looks`, screenshots 163930, 163935, 163938: outline, light and dark soft shadow without edges or seams, even line
+  breaks, names in faction color and gray, combat color on and off, all three text sizes; no overlap.
+- `basics` FAIL `lengths` only: the 35 known recordings.
+- `options` FAIL: after the "disabled" case the test NPC told no further joke in 6 requests (twice); the runner heard no
+  voice line from it, so there was nothing to show. Test NPC, not the mod (inference; same as in 0.1.1). Not covered
+  because of it: back on after "disabled", other language on a real line. Both passed in -160848, before the new look.
+
+## 2026-12-24, 0.4.0, autotest run 20261224-160848
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 4 (`talk`, `options`, `crowd`, `looks`), FAIL 2 (`basics`, `fight`), neither from the 0.4.0 changes.
+
+- `looks`: four NPCs close together, names and background on: texts stacked, no overlap in 6 s, gone afterwards.
+  Screenshot 161318: names in the loner color, strips fit, combat lines orange. A wrapped text's strip has the full
+  text width, wider than its lines.
+- `basics` FAIL `lengths` only: the 35 known recordings without words (see 0.3.0).
+- `fight` FAIL `alive`: the player was shot dead after 35 s, before the checks (test setup: the runner only heals the
+  player). Until then 12 fight texts were shown, orange in the screenshots.
+- Not checked: friends-only mode, combat distance and own color off in game (offline tests only); the strip and names
+  in the small and large sizes; the fade by eye.
+
+## 2026-12-24, 0.3.0, autotest run 20261224-154858 (death_shout x3)
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. PASS 3, FAIL 0,
+UNCLEAR 0; no [NPCSub] error line.
+
+- Three shouts got their text 2.1 to 2.4 s after the engine queued them.
+- In the third pass the first shout never started: the shouter was hit and its pain cry (`stalker_3` `fight/hit/hit_1`)
+  replaced the queued shout after 2.3 s (verified by the runner's log). The mod dropped the entry correctly.
+- The FAIL in -041117 was most likely the same (inference: that log has no reason line). Test bug; the runner now logs
+  why a shout was lost and kills the next loner, up to 3.
+
 ## 2026-12-24, 0.3.0, autotest runs 20261224-040058 (all), -041117 (view x2, death_shout)
 
 Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
@@ -11,8 +61,8 @@ rerun (13/13 twice).
   138 `isg_custom` names are not installed in this profile.
 - `view` failed in -040058: the NPC's head was off screen (log), probably the test setup (inference); passed twice after.
 - `death_shout`: UNCLEAR in -040058 (no shout), FAIL in -041117: the mod matched the shout to its text
-  (`stalker_3` `tolls_1`), but the entry was gone 3 s later without being seen. Shouter died or was out of sight in the
-  firefight (inference, cause unknown). The display code is unchanged since 0.2.0 apart from the version line.
+  (`stalker_3` `tolls_1`), but the entry was gone 3 s later without being seen. Probable cause: run
+  -154858 (above). The display code is unchanged since 0.2.0 apart from the version line.
 - Not checked: timing of the new long lines against the voice, wording by ear, `isg_custom` (profile `G.A.M.M.A`).
 
 ## 2026-12-24, 0.2.0, autotest runs 20261224-010231, -011437, -011922

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1251"?>
-<!-- NPC Subtitles 0.3.0 by Expand -->
+<!-- NPC Subtitles 0.4.0 by Expand -->
 <string_table>
 	<string id="npcsub_game_language">
 		<text>en</text>
@@ -11,19 +11,13 @@
 		<text>NPC Subtitles</text>
 	</string>
 	<string id="ui_mcm_npcsub_credits">
-		<text>NPC Subtitles by Expand. Shows what NPCs say above their heads. This version covers all the voice sets of the base game; recordings replaced by voice mods, most mercenary ones in GAMMA among them, have no text.</text>
+		<text>NPC Subtitles by Expand. Shows what NPCs say above their heads. Covers all the voice sets of the base game and most recordings of GAMMA's voice mods; recordings of other voice mods have no text.</text>
 	</string>
 	<string id="ui_mcm_npcsub_enabled">
 		<text>Show subtitles</text>
 	</string>
 	<string id="ui_mcm_npcsub_enabled_desc">
 		<text>Shows the text of a voice line above the NPC who is talking.</text>
-	</string>
-	<string id="ui_mcm_npcsub_combat">
-		<text>Combat lines</text>
-	</string>
-	<string id="ui_mcm_npcsub_combat_desc">
-		<text>Subtitles for shouts in a fight, attack and defence calls and panic. Off: these lines have no text, everything else is still shown.</text>
 	</string>
 	<string id="ui_mcm_npcsub_max">
 		<text>Subtitles at once</text>
@@ -35,7 +29,76 @@
 		<text>Distance (m)</text>
 	</string>
 	<string id="ui_mcm_npcsub_distance_desc">
-		<text>Subtitles are shown only for NPCs within this many meters.</text>
+		<text>Subtitles are shown only for NPCs within this many meters. Combat lines have their own distance.</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_lines">
+		<text>Combat lines</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_lines_desc">
+		<text>Whose combat lines get a subtitle: shouts in a fight, attack and defence calls, panic. "No enemies": enemies get none, so their text neither gives them away nor takes a place. Other lines are not affected.</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_all">
+		<text>Everyone</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_friends">
+		<text>No enemies</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_off">
+		<text>Off</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_distance">
+		<text>Combat lines: distance (m)</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_distance_desc">
+		<text>Combat lines are shown only for NPCs within this many meters.</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_color">
+		<text>Combat lines: own color</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_color_desc">
+		<text>Combat lines are orange. Off: white, like all other lines.</text>
+	</string>
+	<string id="ui_mcm_npcsub_names">
+		<text>Speaker name</text>
+	</string>
+	<string id="ui_mcm_npcsub_names_desc">
+		<text>Shows the name of the NPC above the text.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_look">
+		<text>Look</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_combat">
+		<text>Combat lines</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_debug">
+		<text>For finding problems</text>
+	</string>
+	<string id="ui_mcm_npcsub_outline">
+		<text>Outline</text>
+	</string>
+	<string id="ui_mcm_npcsub_outline_desc">
+		<text>A dark edge around the letters keeps them sharp on bright backgrounds. Off: only a thin shadow on one side.</text>
+	</string>
+	<string id="ui_mcm_npcsub_shadow">
+		<text>Soft shadow</text>
+	</string>
+	<string id="ui_mcm_npcsub_shadow_desc">
+		<text>A dark area without edges behind the text, easier to read against snow, sky or fire.</text>
+	</string>
+	<string id="npcsub_shadow_lst_off">
+		<text>Off</text>
+	</string>
+	<string id="npcsub_shadow_lst_light">
+		<text>Light</text>
+	</string>
+	<string id="npcsub_shadow_lst_dark">
+		<text>Dark</text>
+	</string>
+	<string id="ui_mcm_npcsub_name_color">
+		<text>Speaker name: faction color</text>
+	</string>
+	<string id="ui_mcm_npcsub_name_color_desc">
+		<text>The name has the color of the faction. Off: all names are gray. Needs "Speaker name".</text>
 	</string>
 	<string id="ui_mcm_npcsub_font">
 		<text>Text size</text>

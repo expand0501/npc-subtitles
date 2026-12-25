@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.0
+
+- Subtitles of NPCs who stand close together no longer cover each other: they are stacked.
+- Subtitles fade in and out.
+- Combat lines are orange (MCM "Combat lines: own color", on).
+- MCM "Combat lines" now has three choices: everyone, no enemies, off. They also have their own distance (15 m).
+- Letters have a dark outline (MCM "Outline", on), and a soft shadow lies behind the text (MCM "Soft shadow": off, light,
+  dark; light).
+- MCM "Speaker name" (off): the NPC's name above the text; "Speaker name: faction color" (on).
+- Long texts break into lines of about the same length; no single word is left over.
+- The MCM page has sections.
+- Russian readme: repeated and outdated paragraphs removed.
+- Autotest 2026-12-24: the new look and its options work in game (`docs/history.md`).
+
 ## 0.3.0
 
 - Subtitles for most recordings that voice mods add or replace: GAMMA's mercenary voice mods (Better Mercs Voices,

@@ -1,4 +1,4 @@
--- NPC Subtitles 0.3.0 by Expand
+-- NPC Subtitles 0.4.0 by Expand
 -- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
 --
 -- How it works
@@ -8,7 +8,8 @@
 --  * The callback comes when a line is queued; the engine may start it seconds later, so a text waits until its
 --    NPC really makes a sound.
 --  * While somebody with a text is talking: 4 times a second the speakers are chosen (texts already shown, then
---    the nearest), and every frame the shown texts follow the head. A line starts only if its NPC is in range and
+--    the nearest), and every frame the shown texts follow the head; where two would overlap,
+--    the later one moves out of the way. A line starts only if its NPC is in range and
 --    visible (one ray each) and then stays until it ends, also behind an obstacle or out of range. Nothing runs when
 --    nobody talks. Nothing is saved.
 
@@ -16,13 +17,19 @@ local TAG = "[NPCSub]"
 
 -- Settings (MCM: npcsub_mcm.script reads this table for its defaults)
 defaults = {
-	enabled  = true,
-	combat   = true,     -- texts for combat lines (COMBAT)
-	max      = 3,        -- subtitles at once
-	distance = 15,       -- m
-	font     = "medium",
-	lang     = "auto",
-	debug    = false,
+	enabled         = true,
+	max             = 3,         -- subtitles at once
+	distance        = 15,        -- m
+	combat_lines    = "all",     -- texts for combat lines (COMBAT): all, friends (none from enemies), off
+	combat_distance = 15,        -- m
+	combat_color    = true,
+	names           = false,     -- speaker's name above the text
+	name_color      = true,      -- names in the color of the faction
+	outline         = true,      -- dark edge around the letters; off: a thin shadow on one side
+	shadow          = "light",   -- soft dark area behind the text (SHADOWS)
+	font            = "medium",
+	lang            = "auto",
+	debug           = false,
 }
 MAX_SLOTS = 6            -- upper end of the MCM option "max"
 
@@ -32,22 +39,48 @@ local MAX_WAIT_MS  = 65000 -- longest engine delay before a queued line starts (
 local LENGTH_TOL   = 60    -- ms a recording may differ from the one the text belongs to
 local FILE_COUNT   = 64    -- files per sound prefix the engine looks for (xr_sound: add_sound(path, 64, ...))
 local HEAD_OFFSET  = 0.35  -- m above the head bone
-local WIDTH        = 300   -- text width in 1024x768 units on a 4:3 screen
+local WIDTH        = 300   -- longest line in 1024x768 units on a 4:3 screen
+local FADE_MS      = 200   -- a text fades in and out
+local PAD          = 2     -- units left and right of the text
+local SHADOW_MARGIN = 10   -- pixels the soft shadow reaches past the text (tools/build_shadow.py)
+local SHADOWS      = { off = 0, light = 0.35, dark = 0.5 } -- strength
+local OUTLINE      = 0.86  -- strength of the letters' dark edge
+local GAP          = 3     -- units between stacked texts
+local KEEP_X, KEEP_Y = 12, 6 -- a moved text goes back only when this far (units) from the one it made way for
 local RAY_TARGETS  = 1 + 2 -- collide::rq_target: objects + static geometry
 local SEE_THROUGH  = 0.5   -- static materials (glass, wire mesh) at least this transparent don't hide an NPC
 
--- Folders of the recordings that the "combat" option hides
+-- Folders of the recordings that count as combat lines
 local COMBAT = { "\\fight\\", "\\alife\\", "\\states\\panic_" }
 
+local TEXT_COLOR   = { 240, 235, 215 }
+local COMBAT_COLOR = { 255, 180, 95 }
+local NAME_COLOR   = { 200, 200, 200 } -- option off, or a faction not listed below
+local NAME_COLORS  = {
+	stalker  = { 235, 205, 100 },
+	bandit   = { 190, 150, 115 },
+	csky     = { 115, 195, 235 },
+	army     = { 160, 180, 100 },
+	dolg     = { 230, 100, 85 },
+	freedom  = { 115, 210, 100 },
+	killer   = { 125, 145, 235 },
+	ecolog   = { 240, 165, 80 },
+	monolith = { 190, 170, 245 },
+	greh     = { 200, 110, 150 },
+	isg      = { 120, 210, 190 },
+	renegade = { 200, 130, 75 },
+	zombied  = { 150, 160, 140 },
+}
+
 local time_global, game, level, device = time_global, game, level, device
-local sort = table.sort
+local sort, floor, min, max = table.sort, math.floor, math.min, math.max
 
 local cfg = {}
 for k, v in pairs(defaults) do cfg[k] = v end
-local radius_sqr = cfg.distance * cfg.distance
+local radius_sqr, combat_radius_sqr = 0, 0 -- set by load_settings
 local lang_suffix = "_en"
 
-local active = {}        -- [npc id] = { rec, queued, start (nil until audible), idx (current line), held (line allowed on screen), shown (has a place), dist }
+local active = {}        -- [npc id] = { rec, combat, queued, start (nil until audible), idx (current line), held (line allowed on screen), shown (has a place), dist }
 local hud = nil
 local files = {}         -- [path prefix] = numbers of the existing files, in engine order
 local resolved = {}      -- [sound name] = recording or false
@@ -158,13 +191,22 @@ local function is_combat(sound_name)
 	return false
 end
 
+local function combat_allowed(npc)
+	if cfg.combat_lines == "friends" then
+		return db.actor ~= nil and npc:relation(db.actor) ~= game_object.enemy
+	end
+	return cfg.combat_lines == "all"
+end
+
 local function on_phrase(sound_name, npc)
 	if not (cfg.enabled and hud and sound_name and npc and IsStalker(npc)) then return end
 	local id = npc:id()
 	active[id] = nil -- a new line replaces the old one
 	local rec = find_recording(sound_name)
-	if rec and (cfg.combat or not is_combat(sound_name)) then
-		active[id] = { rec = rec, queued = time_global(), idx = 0 }
+	if not rec then return end
+	local combat = is_combat(sound_name)
+	if not combat or combat_allowed(npc) then
+		active[id] = { rec = rec, combat = combat, queued = time_global(), idx = 0 }
 		hud.next_check = 0
 		dbg("%s says %s", npc:name(), rec.id)
 	end
@@ -249,7 +291,7 @@ local function choose(now)
 				a.dist = npc:position():distance_to_sqr(actor_pos)
 				advance(a, now)
 				a.kept, a.shown = a.shown == true, false -- by recording: its next part keeps the place
-				if a.held == a.idx or a.dist <= radius_sqr then near[#near + 1] = a end
+				if a.held == a.idx or a.dist <= (a.combat and combat_radius_sqr or radius_sqr) then near[#near + 1] = a end
 			end
 		end
 	end
@@ -279,138 +321,322 @@ end
 local FONTS = { small = GetFontLetterica16Russian, medium = GetFontLetterica18Russian, large = GetFontLetterica25 }
 local wnd_pos, wnd_size = vector2(), vector2()
 
+local function argb(alpha, color)
+	return GetARGB(alpha, color[1], color[2], color[3])
+end
+
+-- The y where a text overlaps none of the texts before it in the order: the wanted one, else the nearest free place
+-- above, else below. Texts already on screen therefore never move for a new one.
+-- A text that made way in the last frame keeps its side and needs KEEP_X or KEEP_Y of distance to go back; without that,
+-- an NPC's breathing makes it jump up and down where two texts only just touch.
+-- slot.over: [other slot] = last frame it was in the way. The extra height counts once per frame and slot, so the loop ends.
+-- shortcut: a moved text jumps back when the other one is gone; move it gradually if that is noticeable in game
+local function free_top(order, slot, frame)
+	local over, first = slot.over, slot.side or -1
+	for dir = first, -first, -2 * first do
+		local top, side, moved = slot.top, nil, true
+		while moved do
+			moved = false
+			for i = 1, #order do
+				local o = order[i]
+				if o == slot then break end
+				local last = over[o] or -1
+				local keep_x, keep_y = last >= frame - 1 and KEEP_X or 0, last == frame - 1 and KEEP_Y or 0
+				if o.visible and slot.left < o.left + o.box_width + keep_x and o.left < slot.left + slot.box_width + keep_x
+					and top < o.top + o.box_height + keep_y and o.top < top + slot.box_height + keep_y then
+					top = dir < 0 and o.top - slot.box_height - GAP or o.top + o.box_height + GAP
+					over[o], side, moved = frame, dir, true
+				end
+			end
+		end
+		if top >= 0 and top + slot.box_height <= 768 then
+			slot.side = side
+			return top
+		end
+	end
+	slot.side = nil
+	return slot.top
+end
+
+-- One text: black copies behind it make the outline (all four) or the thin shadow (only the first).
+local CORNERS = { { 1, 1 }, { -1, -1 }, { 1, -1 }, { -1, 1 } }
+
+local function new_text(xml, parent)
+	local t = { copies = {} }
+	for i = 1, #CORNERS do t.copies[i] = xml:InitTextWnd("line", parent) end
+	t.text = xml:InitTextWnd("line", parent)
+	return t
+end
+
+local function show_text(t, visible)
+	for i = 1, #t.copies do t.copies[i]:Show(visible and (i == 1 or cfg.outline)) end
+	t.text:Show(visible)
+end
+
+local function set_font(t, font)
+	for i = 1, #t.copies do t.copies[i]:SetFont(font) end
+	t.text:SetFont(font)
+end
+
+local function set_color(t, alpha, color)
+	t.text:SetTextColor(argb(alpha, color))
+	local dark = GetARGB(cfg.outline and floor(alpha * OUTLINE) or alpha, 0, 0, 0)
+	for i = 1, #t.copies do t.copies[i]:SetTextColor(dark) end
+end
+
+local function move(window, x, y)
+	wnd_pos:set(x, y)
+	window:SetWndPos(wnd_pos)
+end
+
+local function height_at(window, width)
+	wnd_size:set(width, 20)
+	window:SetWndSize(wnd_size)
+	window:AdjustHeightToText()
+	return window:GetHeight()
+end
+
+-- Lays a text out in at most max_width. A long one gets the narrowest width that needs no extra line, so its lines are
+-- about equally long and no single word is left over.
+local function layout(t, str, max_width)
+	local text = t.text
+	text:SetText(str)
+	text:AdjustWidthToText()
+	local width = text:GetWidth()
+	local one_line = height_at(text, width * 2)
+	t.width, t.height = max_width, height_at(text, max_width)
+	if t.height > one_line * 1.5 then
+		local lines = floor(t.height / one_line + 0.5)
+		-- not below 0.6: a long word could be cut
+		local low, high = min(max(width / lines, max_width * 0.6), max_width), max_width
+		for _ = 1, 6 do
+			local middle = (low + high) / 2
+			if height_at(text, middle) > t.height then low = middle else high = middle end
+		end
+		t.width, width = high, high
+		height_at(text, high)
+	end
+	for i = 1, #t.copies do
+		t.copies[i]:SetText(str)
+		height_at(t.copies[i], t.width)
+	end
+	return width
+end
+
 class "npcsub_hud" (CUIScriptWnd)
 
 function npcsub_hud:__init() super()
 	self:SetWndRect(Frect():set(0, 0, 1024, 768))
-	self.width = WIDTH * (1024 / 768) / (device().width / device().height)
+	self:Measure()
 	self.next_check = 0
+	self.frame = 1
 	self.slots = {}
+	self.order = {} -- the same slots, the longest shown first
 	local xml = CScriptXmlInit()
 	xml:ParseFile("ui_npcsub.xml")
 	for i = 1, MAX_SLOTS do
-		-- the shadow is a black copy one unit lower right, drawn first
-		local slot = { shadow = xml:InitTextWnd("line", self), text = xml:InitTextWnd("line", self) }
-		slot.shadow:SetTextColor(GetARGB(255, 0, 0, 0))
-		slot.text:SetTextColor(GetARGB(255, 240, 235, 215))
-		slot.shadow:Show(false)
-		slot.text:Show(false)
-		self.slots[i] = slot
+		-- drawn in this order
+		local slot = { visible = true, over = {}, shadow = xml:InitFrame("shadow", self) }
+		slot.name, slot.line = new_text(xml, self), new_text(xml, self)
+		self:ShowSlot(slot, false)
+		self.slots[i], self.order[i] = slot, slot
 	end
-	self:SetFonts()
+	self:ApplySettings()
 end
 
-function npcsub_hud:SetFonts()
+function npcsub_hud:Measure()
+	local width, height = device().width, device().height
+	self.width = WIDTH * (1024 / 768) / (width / height)
+	self.pixel_x, self.pixel_y = 1024 / width, 768 / height
+end
+
+-- Texts on screen are laid out again: the next check assigns them anew.
+function npcsub_hud:ApplySettings()
 	local font = FONTS[cfg.font]()
 	for _, slot in ipairs(self.slots) do
-		slot.shadow:SetFont(font)
-		slot.text:SetFont(font)
-		slot.string_id = nil -- measure the text again
+		set_font(slot.name, font)
+		set_font(slot.line, font)
 	end
+	self:HideAll()
+	self.next_check = 0
 end
 
 function npcsub_hud:ShowSlot(slot, visible)
 	if slot.visible == visible then return end
 	slot.visible = visible
-	slot.shadow:Show(visible)
-	slot.text:Show(visible)
+	slot.shadow:Show(visible and SHADOWS[cfg.shadow] > 0)
+	show_text(slot.name, visible and cfg.names)
+	show_text(slot.line, visible)
+end
+
+function npcsub_hud:FreeSlot(slot)
+	slot.entry, slot.leaving = nil, nil
+	self:ShowSlot(slot, false)
 end
 
 function npcsub_hud:HideAll()
-	for _, slot in ipairs(self.slots) do
-		slot.entry = nil
-		self:ShowSlot(slot, false)
-	end
+	for _, slot in ipairs(self.slots) do self:FreeSlot(slot) end
 	self.shown = false
 end
 
+function npcsub_hud:FillSlot(slot, entry, now)
+	self:ShowSlot(slot, false)
+	slot.entry, slot.leaving, slot.since = entry, nil, now
+	slot.string_id, slot.alpha = nil, nil -- lay out and color again
+	slot.side = nil
+	local order = self.order
+	for i = 1, #order do
+		if order[i] == slot then table.remove(order, i) break end
+	end
+	order[#order + 1] = slot
+end
+
+-- Starts fading out, from the brightness the text has now.
+function npcsub_hud:Leave(slot, now)
+	if not slot.leaving then slot.leaving = now - FADE_MS * (1 - (slot.alpha or 0) / 255) end
+end
+
 -- An entry keeps its slot, so texts aren't laid out again when the order changes.
-function npcsub_hud:Assign(show)
-	local wanted = {}
+function npcsub_hud:Assign(show, now)
+	local wanted, speaking = {}, {}
 	for i = 1, #show do wanted[show[i]] = true end
 	for _, slot in ipairs(self.slots) do
-		if slot.entry and wanted[slot.entry] then
-			wanted[slot.entry] = nil
-		else
-			slot.entry = nil
-			self:ShowSlot(slot, false)
+		local a = slot.entry
+		if a and wanted[a] then
+			wanted[a] = nil
+			if slot.leaving then -- back before it was gone
+				slot.leaving, slot.since = nil, now - FADE_MS * (slot.alpha or 0) / 255
+			end
+		elseif a then
+			self:Leave(slot, now)
+			speaking[a.id] = slot
+		end
+	end
+	-- the old text of the same NPC goes at once; first, or another NPC could take that slot
+	for i = 1, #show do
+		local a = show[i]
+		if wanted[a] and speaking[a.id] then
+			self:FillSlot(speaking[a.id], a, now)
+			wanted[a] = nil
 		end
 	end
 	for i = 1, #show do
-		if wanted[show[i]] then
+		local a = show[i]
+		if wanted[a] then
+			-- a free slot, else one that is fading out
+			local free
 			for _, slot in ipairs(self.slots) do
-				if not slot.entry then
-					slot.entry = show[i]
-					break
-				end
+				if free then break end
+				if not slot.entry then free = slot end
 			end
+			for _, slot in ipairs(self.slots) do
+				if free then break end
+				if slot.leaving then free = slot end
+			end
+			if free then self:FillSlot(free, a, now) end
 		end
 	end
-	self.shown = #show > 0
+	self.shown = false
+	for _, slot in ipairs(self.slots) do
+		if slot.entry then self.shown = true end
+	end
 end
 
-function npcsub_hud:SetSlotText(slot, string_id)
+function npcsub_hud:SetSlotText(slot, npc)
+	local string_id = slot.entry.string_id
 	if slot.string_id == string_id then return end
 	slot.string_id = string_id
 	local text = game.translate_string(string_id)
 	slot.known = text ~= string_id
 	if not slot.known then return end
-	wnd_size:set(self.width, 20)
+	local width = layout(slot.line, text, self.width)
+	slot.name_height = 0
+	if cfg.names then
+		width = max(width, layout(slot.name, npc:character_name() or "", self.width))
+		slot.name_height = slot.name.height
+		slot.name_color = cfg.name_color and NAME_COLORS[npc:character_community()] or NAME_COLOR
+	end
+	slot.box_width, slot.box_height = width + 2 * PAD, slot.line.height + slot.name_height
+	wnd_size:set(slot.box_width + 2 * SHADOW_MARGIN * self.pixel_x, slot.box_height + 2 * SHADOW_MARGIN * self.pixel_y)
 	slot.shadow:SetWndSize(wnd_size)
-	slot.text:SetWndSize(wnd_size)
-	slot.shadow:SetText(text)
-	slot.text:SetText(text)
-	slot.shadow:AdjustHeightToText()
-	slot.text:AdjustHeightToText()
-	slot.height = slot.text:GetHeight()
+end
+
+function npcsub_hud:SetAlpha(slot, share)
+	local alpha = floor(255 * share)
+	if slot.alpha == alpha then return end
+	slot.alpha = alpha
+	set_color(slot.line, alpha, slot.entry.combat and cfg.combat_color and COMBAT_COLOR or TEXT_COLOR)
+	if cfg.names then set_color(slot.name, alpha, slot.name_color) end
+	slot.shadow:SetColor(GetARGB(floor(alpha * SHADOWS[cfg.shadow]), 0, 0, 0))
+end
+
+function npcsub_hud:MoveText(t, center, top)
+	local x = center - t.width / 2
+	if cfg.outline then
+		local size = max(1, device().height / 1080) -- one pixel at 1080p, two at 4K
+		for i = 1, #CORNERS do
+			move(t.copies[i], x + CORNERS[i][1] * size * self.pixel_x, top + CORNERS[i][2] * size * self.pixel_y)
+		end
+	else
+		move(t.copies[1], x + 1, top + 1)
+	end
+	move(t.text, x, top)
 end
 
 function npcsub_hud:Place(slot, now)
 	local a = slot.entry
-	local npc = active[a.id] == a and level.object_by_id(a.id)
+	local npc = level.object_by_id(a.id)
 	local pos = npc and head_position(npc)
-	if not pos then return self:ShowSlot(slot, false) end
+	if not pos then return self:FreeSlot(slot) end
 
-	advance(a, now)
-	if a.held ~= a.idx then -- the next line started: check the NPC again on the next frame
-		self.next_check = 0
-		return -- the old line stays for that frame, so a visible NPC's lines don't blink
+	if active[a.id] ~= a then self:Leave(slot, now) end
+	local share
+	if slot.leaving then
+		share = 1 - (now - slot.leaving) / FADE_MS
+		if share <= 0 or not slot.string_id then return self:FreeSlot(slot) end
+	else
+		share = min(1, (now - slot.since) / FADE_MS)
+		advance(a, now)
+		if a.held ~= a.idx then -- the next line started: check the NPC again on the next frame
+			self.next_check = 0
+			return -- the old line stays for that frame, so a visible NPC's lines don't blink
+		end
+		self:SetSlotText(slot, npc)
 	end
-	self:SetSlotText(slot, a.string_id)
 
 	pos.y = pos.y + HEAD_OFFSET
 	local ui = game.world2ui(pos)
 	if ui.x == -9999 or not slot.known then return self:ShowSlot(slot, false) end
 
-	-- shortcut: texts of NPCs who stand close together may overlap; stack them if that happens in play
-	local x = clamp(ui.x - self.width / 2, 0, 1024 - self.width)
-	local y = clamp(ui.y - slot.height, 0, 768 - slot.height)
-	wnd_pos:set(x + 1, y + 1)
-	slot.shadow:SetWndPos(wnd_pos)
-	wnd_pos:set(x, y)
-	slot.text:SetWndPos(wnd_pos)
+	slot.left = clamp(ui.x - slot.box_width / 2, 0, 1024 - slot.box_width)
+	slot.top = clamp(ui.y - slot.box_height, 0, 768 - slot.box_height)
+	slot.top = free_top(self.order, slot, self.frame)
+	local center = slot.left + slot.box_width / 2
+	if cfg.names then self:MoveText(slot.name, center, slot.top) end
+	self:MoveText(slot.line, center, slot.top + slot.name_height)
+	move(slot.shadow, slot.left - SHADOW_MARGIN * self.pixel_x, slot.top - SHADOW_MARGIN * self.pixel_y)
+	self:SetAlpha(slot, share)
 	self:ShowSlot(slot, true)
 end
 
 -- Called by the engine every frame.
 function npcsub_hud:Update()
-	if not next(active) then
-		if self.shown then self:HideAll() end
-		return
-	end
+	if not (self.shown or next(active)) then return end
 	if not (db.actor and db.actor:alive()) then
 		active = {}
+		self:HideAll()
 		return
 	end
 	local now = time_global()
 	if now >= self.next_check then
 		self.next_check = now + CHECK_MS
 		start_queued(now)
-		if main_hud_shown() then self:Assign(choose(now)) else self:HideAll() end
+		if main_hud_shown() then self:Assign(choose(now), now) else self:HideAll() end
 	end
 	if not self.shown then return end
+	self.frame = self.frame + 1
 	for i = 1, MAX_SLOTS do
-		local slot = self.slots[i]
+		local slot = self.order[i]
 		if slot.entry then self:Place(slot, now) end
 	end
 end
@@ -426,12 +652,20 @@ local function load_settings()
 		cfg[k] = v
 	end
 	radius_sqr = cfg.distance * cfg.distance
+	combat_radius_sqr = cfg.combat_distance * cfg.combat_distance
 	local lang = cfg.lang
 	if lang == "auto" then lang = game.translate_string("npcsub_game_language") end
 	lang_suffix = lang == "ru" and "_ru" or "_en"
 	if not cfg.enabled then active = {} end
-	-- texts on screen change with their next line
-	if hud then hud:SetFonts() end
+	-- a new language counts from the next line on
+	if hud then hud:ApplySettings() end
+end
+
+local function on_screen_resolution_changed()
+	if hud then
+		hud:Measure()
+		hud:ApplySettings()
+	end
 end
 
 local function on_gui_change()
@@ -460,6 +694,7 @@ function on_game_start()
 	RegisterScriptCallback("actor_on_first_update", actor_on_first_update)
 	RegisterScriptCallback("actor_on_net_destroy", actor_on_net_destroy)
 	RegisterScriptCallback("on_option_change", load_settings)
+	RegisterScriptCallback("on_screen_resolution_changed", on_screen_resolution_changed)
 	RegisterScriptCallback("GUI_on_show", on_gui_change)
 	RegisterScriptCallback("GUI_on_hide", on_gui_change)
 end

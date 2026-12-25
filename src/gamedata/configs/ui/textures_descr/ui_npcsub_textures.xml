@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<!-- NPC Subtitles by Expand: written by tools/build_shadow.py -->
+<w>
+	<file name="ui\npcsub_shadow">
+		<texture id="npcsub_shadow_back" x="20" y="20" width="88" height="88"/>
+		<texture id="npcsub_shadow_l" x="0" y="20" width="20" height="88"/>
+		<texture id="npcsub_shadow_r" x="108" y="20" width="20" height="88"/>
+		<texture id="npcsub_shadow_t" x="20" y="0" width="88" height="20"/>
+		<texture id="npcsub_shadow_b" x="20" y="108" width="88" height="20"/>
+		<texture id="npcsub_shadow_lt" x="0" y="0" width="20" height="20"/>
+		<texture id="npcsub_shadow_rt" x="108" y="0" width="20" height="20"/>
+		<texture id="npcsub_shadow_lb" x="0" y="108" width="20" height="20"/>
+		<texture id="npcsub_shadow_rb" x="108" y="108" width="20" height="20"/>
+	</file>
+</w>

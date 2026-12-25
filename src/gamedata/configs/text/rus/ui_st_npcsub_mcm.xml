@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1251"?>
-<!-- NPC Subtitles 0.3.0 by Expand -->
+<!-- NPC Subtitles 0.4.0 by Expand -->
 <string_table>
 	<string id="npcsub_game_language">
 		<text>ru</text>
@@ -11,19 +11,13 @@
 		<text>Субтитры NPC</text>
 	</string>
 	<string id="ui_mcm_npcsub_credits">
-		<text>NPC Subtitles от Expand. Показывает реплики NPC над головой. Эта версия охватывает все наборы голосов базовой игры; у записей, заменённых голосовыми модами (в GAMMA это почти все реплики наёмников), текста нет.</text>
+		<text>NPC Subtitles от Expand. Показывает реплики NPC над головой. Охватывает все наборы голосов базовой игры и большинство записей из голосовых модов GAMMA; у записей из других голосовых модов текста нет.</text>
 	</string>
 	<string id="ui_mcm_npcsub_enabled">
 		<text>Показывать субтитры</text>
 	</string>
 	<string id="ui_mcm_npcsub_enabled_desc">
 		<text>Показывает текст реплики над говорящим NPC.</text>
-	</string>
-	<string id="ui_mcm_npcsub_combat">
-		<text>Боевые реплики</text>
-	</string>
-	<string id="ui_mcm_npcsub_combat_desc">
-		<text>Субтитры к выкрикам в бою, командам атаки и обороны и к панике. Выкл.: у этих реплик нет текста, остальные показываются.</text>
 	</string>
 	<string id="ui_mcm_npcsub_max">
 		<text>Субтитров одновременно</text>
@@ -35,7 +29,76 @@
 		<text>Дистанция (м)</text>
 	</string>
 	<string id="ui_mcm_npcsub_distance_desc">
-		<text>Субтитры видны только у NPC в пределах этого расстояния в метрах.</text>
+		<text>Субтитры видны только у NPC в пределах этого расстояния в метрах. У боевых реплик своя дистанция.</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_lines">
+		<text>Боевые реплики</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_lines_desc">
+		<text>У кого есть субтитры к боевым репликам: выкрикам в бою, командам атаки и обороны, панике. «Кроме врагов»: у врагов их нет, поэтому текст не выдаёт врагов и не занимает место. На остальные реплики не влияет.</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_all">
+		<text>У всех</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_friends">
+		<text>Кроме врагов</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_off">
+		<text>Выкл.</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_distance">
+		<text>Боевые реплики: дистанция (м)</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_distance_desc">
+		<text>Субтитры боевых реплик видны только у NPC в пределах этого расстояния в метрах.</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_color">
+		<text>Боевые реплики: свой цвет</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_color_desc">
+		<text>Боевые реплики оранжевые. Выкл.: белые, как все остальные.</text>
+	</string>
+	<string id="ui_mcm_npcsub_names">
+		<text>Имя говорящего</text>
+	</string>
+	<string id="ui_mcm_npcsub_names_desc">
+		<text>Показывает над текстом имя NPC.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_look">
+		<text>Внешний вид</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_combat">
+		<text>Боевые реплики</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_debug">
+		<text>Для поиска ошибок</text>
+	</string>
+	<string id="ui_mcm_npcsub_outline">
+		<text>Обводка</text>
+	</string>
+	<string id="ui_mcm_npcsub_outline_desc">
+		<text>Тёмный контур вокруг букв: они остаются чёткими на светлом фоне. Выкл.: только тонкая тень с одной стороны.</text>
+	</string>
+	<string id="ui_mcm_npcsub_shadow">
+		<text>Мягкая тень</text>
+	</string>
+	<string id="ui_mcm_npcsub_shadow_desc">
+		<text>Тёмное пятно без краёв под текстом: его легче читать на фоне снега, неба или огня.</text>
+	</string>
+	<string id="npcsub_shadow_lst_off">
+		<text>Выкл.</text>
+	</string>
+	<string id="npcsub_shadow_lst_light">
+		<text>Слабая</text>
+	</string>
+	<string id="npcsub_shadow_lst_dark">
+		<text>Тёмная</text>
+	</string>
+	<string id="ui_mcm_npcsub_name_color">
+		<text>Имя говорящего: цвет группировки</text>
+	</string>
+	<string id="ui_mcm_npcsub_name_color_desc">
+		<text>Имя окрашено в цвет группировки. Выкл.: все имена серые. Работает, если включено «Имя говорящего».</text>
 	</string>
 	<string id="ui_mcm_npcsub_font">
 		<text>Размер текста</text>

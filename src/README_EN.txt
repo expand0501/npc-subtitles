@@ -1,4 +1,4 @@
-NPC Subtitles 0.3.0 by Expand (prototype)
+NPC Subtitles 0.4.0 by Expand (prototype)
 
 Shows what NPCs say as text above their heads, in English or Russian.
 This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,
@@ -13,6 +13,10 @@ Many lines contain strong language, most of all the bandits'.
 A line appears only when the NPC is visible and close enough. Once shown, it stays until it ends, also if the NPC
 goes behind a wall or walks away; the next line waits until you can see the NPC again. A nearer speaker does not
 take the place of a subtitle already on screen.
+Combat lines are orange by default and have their own distance; you can turn them off for enemies or for everyone.
+When NPCs stand close together, their subtitles are stacked instead of covering each other.
+The look is set in MCM: text size, outline, soft shadow behind the text (off, light, dark), the speaker's name (off by
+default) and its faction color, the color of combat lines.
 No subtitles while the HUD is hidden, which includes aiming through a scope or binoculars.
 
 Install: MO2, any priority. Needs the modded exes (GAMMA ships them).

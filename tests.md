@@ -1,4 +1,4 @@
-# In-game tests, 0.2.0
+# In-game tests, 0.4.0
 
 Setup: enable `NPC Subtitles (Claude live)`, keep Anomaly Subtitles off, MCM "Debug log" on. Campfire Expanded on.
 All vanilla voice sets have texts.
@@ -21,8 +21,22 @@ All vanilla voice sets have texts.
 Covers items 1, 4, 5 (language and size by log/state, not looks) and 6 (save and load; not the level change), plus part of 2 and 3
 (turned away, distance). By hand: readability, transcription, walls, combat, level change.
 
+## New in 0.4.0
+
+- Several NPCs talking close together: no text covers another; the first one doesn't jump when a second appears.
+- Two NPCs side by side whose texts only just touch: the upper text doesn't hop up and down.
+- Change the resolution while an NPC talks: text, outline and shadow keep their proportions.
+- Text fades in and out; no flash or leftover.
+- MCM "Speaker name" on: name above the text in the faction color; "faction color" off: gray.
+- Outline on and off; soft shadow off, light, dark: no visible edges or seams, readable against sky, snow and fire, in all
+  three text sizes.
+- Long texts: two lines of about the same length, no single word on the last line.
+- Combat lines are orange and readable; "own color" off: white.
+- "Combat lines: distance" 40, "Distance" 10: at 25 m only combat lines have a text.
+
 ## Combat lines switch
 
+- MCM "No enemies": in a fight only friends and neutrals have combat subtitles.
 - MCM "Combat lines" off: in a fight no subtitles for shouts, attack or defence calls and panic; wounded help, "lower your
   gun" warnings and jokes still have them. On: all back after the next line. Name and hint are text in both languages.
 
