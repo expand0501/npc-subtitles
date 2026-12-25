@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1251"?>
-<!-- NPC Subtitles 0.4.0 by Expand -->
+<!-- NPC Subtitles 0.5.0 by Expand -->
 <string_table>
 	<string id="npcsub_game_language">
 		<text>ru</text>
@@ -135,5 +135,62 @@
 	</string>
 	<string id="ui_mcm_npcsub_debug_desc">
 		<text>Пишет распознанные реплики в лог игры с меткой [NPCSub]. Нужно только для поиска ошибок.</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen">
+		<text>Говорящие вне экрана</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_desc">
+		<text>Показывает и реплики NPC сбоку, сзади, выше или ниже вас: у края экрана, со стрелкой. Только тех NPC, которых вы увидели бы, повернувшись к ним.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_kinds">
+		<text>Виды реплик</text>
+	</string>
+	<string id="ui_mcm_npcsub_campfire">
+		<text>У костра: анекдоты и истории</text>
+	</string>
+	<string id="ui_mcm_npcsub_campfire_desc">
+		<text>Анекдоты, истории и ответы слушателей.</text>
+	</string>
+	<string id="ui_mcm_npcsub_idle">
+		<text>Разговоры от скуки</text>
+	</string>
+	<string id="ui_mcm_npcsub_idle_desc">
+		<text>Что NPC говорят себе и друг другу: замечания, сбор добычи, торговля, музыка.</text>
+	</string>
+	<string id="ui_mcm_npcsub_meet">
+		<text>Приветствия и предупреждения</text>
+	</string>
+	<string id="ui_mcm_npcsub_meet_desc">
+		<text>Приветствия, прощания, требования остановиться или убрать оружие, а также слова торговцев и других сюжетных персонажей, когда вы подходите или уходите. Выкл.: можно пропустить предупреждение.</text>
+	</string>
+	<string id="ui_mcm_npcsub_wounded">
+		<text>Раненые</text>
+	</string>
+	<string id="ui_mcm_npcsub_wounded_desc">
+		<text>Просьбы о помощи и благодарности раненых NPC.</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_faint">
+		<text>Дальние тексты бледнее</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_faint_desc">
+		<text>Чем дальше говорящий, тем бледнее текст.</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_small">
+		<text>Дальние тексты мельче</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_small_desc">
+		<text>Тексты дальних NPC на один размер меньше. При размере текста «Мелкий» ничего не меняет.</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_names">
+		<text>Говорящие вне экрана: имя</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_names_desc">
+		<text>Показывает имя у этих текстов, даже если «Имя говорящего» выключено. Работает, если включено «Говорящие вне экрана».</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_alpha">
+		<text>Дальние тексты: яркость на полной дистанции, %</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_alpha_desc">
+		<text>Насколько ярким остаётся текст говорящего на предельном расстоянии. Меньше: бледнее; 100: не меняется с расстоянием. Работает, если включено «Дальние тексты бледнее».</text>
 	</string>
 </string_table>

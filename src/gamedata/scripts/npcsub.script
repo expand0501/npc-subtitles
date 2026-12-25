@@ -1,4 +1,4 @@
--- NPC Subtitles 0.4.0 by Expand
+-- NPC Subtitles 0.5.0 by Expand
 -- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
 --
 -- How it works
@@ -12,6 +12,8 @@
 --    the later one moves out of the way. A line starts only if its NPC is in range and
 --    visible (one ray each) and then stays until it ends, also behind an obstacle or out of range. Nothing runs when
 --    nobody talks. Nothing is saved.
+--  * With MCM "Speakers out of view", an NPC with nothing between them and the camera may also be outside the screen:
+--    their text stands at its edge, with an arrow and (MCM) the name, and slides along it as they move.
 
 local TAG = "[NPCSub]"
 
@@ -20,7 +22,13 @@ defaults = {
 	enabled         = true,
 	max             = 3,         -- subtitles at once
 	distance        = 15,        -- m
-	combat_lines    = "all",     -- texts for combat lines (COMBAT): all, friends (none from enemies), off
+	offscreen       = false,     -- texts of speakers out of view, at the screen edge
+	offscreen_names = true,      -- with the speaker's name, also when "names" is off
+	campfire        = true,      -- kinds of lines (KINDS)
+	idle            = true,
+	meet            = true,
+	wounded         = true,
+	combat_lines    = "all",     -- texts for combat lines (KINDS): all, friends (none from enemies), off
 	combat_distance = 15,        -- m
 	combat_color    = true,
 	names           = false,     -- speaker's name above the text
@@ -28,6 +36,9 @@ defaults = {
 	outline         = true,      -- dark edge around the letters; off: a thin shadow on one side
 	shadow          = "light",   -- soft dark area behind the text (SHADOWS)
 	font            = "medium",
+	far_faint       = true,      -- the farther the speaker, the fainter the text
+	far_alpha       = 60,        -- %, strength at the full distance
+	far_small       = true,      -- far speakers' texts one size smaller
 	lang            = "auto",
 	debug           = false,
 }
@@ -50,8 +61,26 @@ local KEEP_X, KEEP_Y = 12, 6 -- a moved text goes back only when this far (units
 local RAY_TARGETS  = 1 + 2 -- collide::rq_target: objects + static geometry
 local SEE_THROUGH  = 0.5   -- static materials (glass, wire mesh) at least this transparent don't hide an NPC
 
--- Folders of the recordings that count as combat lines
-local COMBAT = { "\\fight\\", "\\alife\\", "\\states\\panic_" }
+local FAR_FROM     = 0.33  -- share of the distance option from which far texts get fainter
+local SMALL_FROM, SMALL_UNTIL = 0.55, 0.45 -- share of it where far texts turn smaller, and back
+local ARROW        = 24    -- pixels at 1080p, with its transparent border (tools/build_shadow.py)
+local EDGE_SIDE    = 8     -- units between the screen edge and a text of a speaker out of view
+local EDGE_BOTTOM  = 30    -- above the compass
+local EDGE_HALF    = 330   -- top and bottom: units from the middle a text's middle can go (HUD in the corners)
+local SIDE_TOP, SIDE_BOTTOM = 110, 580 -- left and right: heights a text's middle can have
+local TURN_KEEP    = 40    -- units the other side of a text has to be nearer before a neighbor changes sides
+local SIDE_GAP     = 14    -- units between texts side by side
+local CORNER       = math.rad(135) -- a speaker farther behind than this is at the bottom, else at the side
+local EDGE_KEEP    = 30    -- units a speaker has to be inside the screen again before the text returns to the head
+local EDGE_TURN    = 1.25  -- how clearly the direction has to change before the text goes to another edge
+
+-- Kind of a line by the folder of its recording; the first match counts, everything else is "idle"
+local KINDS = {
+	{ "\\fight\\", "combat" }, { "\\alife\\", "combat" }, { "\\states\\panic_", "combat" },
+	{ "\\help\\", "wounded" },
+	{ "\\threat\\", "meet" }, { "\\states\\meet\\", "meet" }, { "\\talk\\use\\", "meet" }, { "\\meet_", "meet" }, { "\\scenario\\", "meet" },
+	{ "\\talk\\", "campfire" }, { "\\reactions\\joke", "campfire" }, { "\\reactions\\story", "campfire" }, { "\\human\\story\\", "campfire" },
+}
 
 local TEXT_COLOR   = { 240, 235, 215 }
 local COMBAT_COLOR = { 255, 180, 95 }
@@ -80,7 +109,7 @@ for k, v in pairs(defaults) do cfg[k] = v end
 local radius_sqr, combat_radius_sqr = 0, 0 -- set by load_settings
 local lang_suffix = "_en"
 
-local active = {}        -- [npc id] = { rec, combat, queued, start (nil until audible), idx (current line), held (line allowed on screen), shown (has a place), dist }
+local active = {}        -- [npc id] = { rec, combat, queued, start (nil until audible), idx (current line), held (line allowed on screen), shown (has a place), dist, far (share of the distance option) }
 local hud = nil
 local files = {}         -- [path prefix] = numbers of the existing files, in engine order
 local resolved = {}      -- [sound name] = recording or false
@@ -183,12 +212,12 @@ function find_recording(sound_name)
 	return false
 end
 
-local function is_combat(sound_name)
+local function line_kind(sound_name)
 	local name = sound_name:lower()
-	for i = 1, #COMBAT do
-		if name:find(COMBAT[i], 1, true) then return true end
+	for i = 1, #KINDS do
+		if name:find(KINDS[i][1], 1, true) then return KINDS[i][2] end
 	end
-	return false
+	return "idle"
 end
 
 local function combat_allowed(npc)
@@ -204,8 +233,9 @@ local function on_phrase(sound_name, npc)
 	active[id] = nil -- a new line replaces the old one
 	local rec = find_recording(sound_name)
 	if not rec then return end
-	local combat = is_combat(sound_name)
-	if not combat or combat_allowed(npc) then
+	local kind = line_kind(sound_name)
+	local combat = kind == "combat"
+	if combat and combat_allowed(npc) or not combat and cfg[kind] then
 		active[id] = { rec = rec, combat = combat, queued = time_global(), idx = 0 }
 		hud.next_check = 0
 		dbg("%s says %s", npc:name(), rec.id)
@@ -289,9 +319,11 @@ local function choose(now)
 			else
 				a.id = id
 				a.dist = npc:position():distance_to_sqr(actor_pos)
+				a.far = math.sqrt(a.dist) / (a.combat and cfg.combat_distance or cfg.distance)
 				advance(a, now)
 				a.kept, a.shown = a.shown == true, false -- by recording: its next part keeps the place
-				if a.held == a.idx or a.dist <= (a.combat and combat_radius_sqr or radius_sqr) then near[#near + 1] = a end
+				-- idx 0: a recording that starts with a pause has no text yet
+				if a.idx > 0 and (a.held == a.idx or a.dist <= (a.combat and combat_radius_sqr or radius_sqr)) then near[#near + 1] = a end
 			end
 		end
 	end
@@ -301,10 +333,10 @@ local function choose(now)
 	for i = 1, #near do
 		if #show >= cfg.max then break end
 		local a = near[i]
-		if a.held ~= a.idx then -- a new line: its NPC has to be visible
+		if a.held ~= a.idx then -- a new line: its NPC has to be visible, or would be if the player turned around
 			local npc = level.object_by_id(a.id)
 			local head = head_position(npc)
-			if head and on_screen(head) and in_sight(npc, head) then a.held = a.idx end
+			if head and (cfg.offscreen or on_screen(head)) and in_sight(npc, head) then a.held = a.idx end
 		end
 		if a.held == a.idx then
 			a.shown = true
@@ -318,6 +350,7 @@ end
 -- HUD
 ----------------------------------------------------------------------------------------------------
 
+local SMALLER = { small = "small", medium = "small", large = "medium" }
 local FONTS = { small = GetFontLetterica16Russian, medium = GetFontLetterica18Russian, large = GetFontLetterica25 }
 local wnd_pos, wnd_size = vector2(), vector2()
 
@@ -358,6 +391,38 @@ local function free_top(order, slot, frame)
 	return slot.top
 end
 
+-- Texts at the top or bottom edge stand side by side: the left position nearest to the wanted one that is free of the
+-- texts shown before; nil if the row is full. A text that made way stays on that side unless the other one is clearly nearer.
+local function free_left(order, slot)
+	local best, best_way, best_dir
+	for dir = -1, 1, 2 do
+		local left, moved = slot.left, true
+		while moved do
+			moved = false
+			for i = 1, #order do
+				local o = order[i]
+				if o == slot then break end
+				-- 0.01 less than the gap: rounding must not make a text that has just made way overlap again (endless loop)
+				if o.visible and left < o.left + o.box_width + SIDE_GAP - 0.01 and o.left < left + slot.box_width + SIDE_GAP - 0.01
+					and slot.top < o.top + o.box_height and o.top < slot.top + slot.box_height then
+					left = dir < 0 and o.left - slot.box_width - SIDE_GAP or o.left + o.box_width + SIDE_GAP
+					moved = true
+				end
+			end
+		end
+		if left == slot.left then
+			slot.turn = nil
+			return left
+		end
+		local way = math.abs(left - slot.left) - (slot.turn == dir and TURN_KEEP or 0)
+		if left >= EDGE_SIDE and left + slot.box_width <= 1024 - EDGE_SIDE and (not best or way < best_way) then
+			best, best_way, best_dir = left, way, dir
+		end
+	end
+	slot.turn = best_dir
+	return best
+end
+
 -- One text: black copies behind it make the outline (all four) or the thin shadow (only the first).
 local CORNERS = { { 1, 1 }, { -1, -1 }, { 1, -1 }, { -1, 1 } }
 
@@ -382,6 +447,11 @@ local function set_color(t, alpha, color)
 	t.text:SetTextColor(argb(alpha, color))
 	local dark = GetARGB(cfg.outline and floor(alpha * OUTLINE) or alpha, 0, 0, 0)
 	for i = 1, #t.copies do t.copies[i]:SetTextColor(dark) end
+end
+
+local function align(t, how)
+	for i = 1, #t.copies do t.copies[i]:SetTextAlignment(how) end
+	t.text:SetTextAlignment(how)
 end
 
 local function move(window, x, y)
@@ -423,6 +493,45 @@ local function layout(t, str, max_width)
 	return width
 end
 
+-- A point as the camera has it: m to the right, up and ahead.
+local function from_camera(pos)
+	local d = device()
+	local eye, ahead, right, top = d.cam_pos, d.cam_dir, d.cam_right, d.cam_top
+	local x, y, z = pos.x - eye.x, pos.y - eye.y, pos.z - eye.z
+	return x * right.x + y * right.y + z * right.z, x * top.x + y * top.y + z * top.z, x * ahead.x + y * ahead.y + z * ahead.z
+end
+
+-- The screen edge nearest to a point out of view: left, right, up, or down (also: behind the camera). The last edge
+-- stays until the direction has clearly changed.
+local function edge_towards(side, up, front, last)
+	local other = front < 0 and -front or math.abs(up)
+	if last == "up" or last == "down" then other = other * EDGE_TURN elseif last then other = other / EDGE_TURN end
+	if math.abs(side) >= other then return side < 0 and "left" or "right" end
+	return front >= 0 and up > 0 and "up" or "down"
+end
+
+-- Where along that edge the middle of the text belongs: x at the top and bottom, y at the sides. A speaker who walks
+-- around the player from the left goes down the left side, along the bottom from left to right and up the right side.
+local function along_edge(edge, side, up, front)
+	local d = device()
+	local tan_up = math.tan(math.rad(d.fov) / 2) -- the engine's angle of view is the vertical one
+	local tan_side = tan_up * d.width / d.height
+	local yaw = math.abs(math.atan2(side, front)) -- 0 ahead, pi behind
+	if edge == "left" or edge == "right" then
+		local seen = math.atan(tan_side)
+		local height = math.atan2(up, math.sqrt(side * side + front * front)) / math.atan(tan_up)
+		local y = clamp(384 - 384 * height, SIDE_TOP, SIDE_BOTTOM)
+		return y + (SIDE_BOTTOM - y) * clamp((yaw - seen) / (CORNER - seen), 0, 1)
+	end
+	local share
+	if front < 0 then
+		share = (math.pi - yaw) / (math.pi - CORNER)
+	else
+		share = math.abs(side) / max(front, 0.01) / tan_side * 512 / EDGE_HALF
+	end
+	return 512 + (side < 0 and -1 or 1) * EDGE_HALF * min(share, 1)
+end
+
 class "npcsub_hud" (CUIScriptWnd)
 
 function npcsub_hud:__init() super()
@@ -436,7 +545,7 @@ function npcsub_hud:__init() super()
 	xml:ParseFile("ui_npcsub.xml")
 	for i = 1, MAX_SLOTS do
 		-- drawn in this order
-		local slot = { visible = true, over = {}, shadow = xml:InitFrame("shadow", self) }
+		local slot = { visible = true, over = {}, shadow = xml:InitFrame("shadow", self), arrow = xml:InitStatic("arrow", self) }
 		slot.name, slot.line = new_text(xml, self), new_text(xml, self)
 		self:ShowSlot(slot, false)
 		self.slots[i], self.order[i] = slot, slot
@@ -448,15 +557,13 @@ function npcsub_hud:Measure()
 	local width, height = device().width, device().height
 	self.width = WIDTH * (1024 / 768) / (width / height)
 	self.pixel_x, self.pixel_y = 1024 / width, 768 / height
+	local arrow = ARROW * height / 1080
+	self.arrow_x, self.arrow_y = arrow * self.pixel_x, arrow * self.pixel_y
 end
 
 -- Texts on screen are laid out again: the next check assigns them anew.
 function npcsub_hud:ApplySettings()
-	local font = FONTS[cfg.font]()
-	for _, slot in ipairs(self.slots) do
-		set_font(slot.name, font)
-		set_font(slot.line, font)
-	end
+	for _, slot in ipairs(self.slots) do slot.font = nil end
 	self:HideAll()
 	self.next_check = 0
 end
@@ -465,7 +572,8 @@ function npcsub_hud:ShowSlot(slot, visible)
 	if slot.visible == visible then return end
 	slot.visible = visible
 	slot.shadow:Show(visible and SHADOWS[cfg.shadow] > 0)
-	show_text(slot.name, visible and cfg.names)
+	slot.arrow:Show(visible and slot.edge ~= nil)
+	show_text(slot.name, visible and slot.named)
 	show_text(slot.line, visible)
 end
 
@@ -483,7 +591,8 @@ function npcsub_hud:FillSlot(slot, entry, now)
 	self:ShowSlot(slot, false)
 	slot.entry, slot.leaving, slot.since = entry, nil, now
 	slot.string_id, slot.alpha = nil, nil -- lay out and color again
-	slot.side = nil
+	slot.side, slot.share = nil, 0
+	slot.edge, slot.turn, slot.small = nil, nil, false
 	local order = self.order
 	for i = 1, #order do
 		if order[i] == slot then table.remove(order, i) break end
@@ -493,7 +602,7 @@ end
 
 -- Starts fading out, from the brightness the text has now.
 function npcsub_hud:Leave(slot, now)
-	if not slot.leaving then slot.leaving = now - FADE_MS * (1 - (slot.alpha or 0) / 255) end
+	if not slot.leaving then slot.leaving = now - FADE_MS * (1 - slot.share) end
 end
 
 -- An entry keeps its slot, so texts aren't laid out again when the order changes.
@@ -505,7 +614,7 @@ function npcsub_hud:Assign(show, now)
 		if a and wanted[a] then
 			wanted[a] = nil
 			if slot.leaving then -- back before it was gone
-				slot.leaving, slot.since = nil, now - FADE_MS * (slot.alpha or 0) / 255
+				slot.leaving, slot.since = nil, now - FADE_MS * slot.share
 			end
 		elseif a then
 			self:Leave(slot, now)
@@ -542,36 +651,72 @@ function npcsub_hud:Assign(show, now)
 	end
 end
 
-function npcsub_hud:SetSlotText(slot, npc)
-	local string_id = slot.entry.string_id
-	if slot.string_id == string_id then return end
-	slot.string_id = string_id
-	local text = game.translate_string(string_id)
-	slot.known = text ~= string_id
+-- edge: where a speaker out of view is, nil for a text above the head.
+function npcsub_hud:SetSlotText(slot, npc, edge)
+	local a, small = slot.entry, false
+	if cfg.far_small then small = a.far > (slot.small and SMALL_UNTIL or SMALL_FROM) end
+	if slot.string_id == a.string_id and slot.edge == edge and slot.small == small then return end
+	self:ShowSlot(slot, false) -- shown again in the same frame, with the parts it then has
+	if slot.edge ~= edge then slot.side, slot.turn = nil, nil end
+	slot.string_id, slot.edge, slot.small, slot.alpha = a.string_id, edge, small, nil
+	local text = game.translate_string(a.string_id)
+	slot.known = text ~= a.string_id
 	if not slot.known then return end
+
+	local font = small and SMALLER[cfg.font] or cfg.font
+	if slot.font ~= font then
+		slot.font = font
+		set_font(slot.name, FONTS[font]())
+		set_font(slot.line, FONTS[font]())
+	end
+	local how = edge == "left" and CGameFont.alLeft or edge == "right" and CGameFont.alRight or CGameFont.alCenter
+	if slot.align ~= how then
+		slot.align = how
+		align(slot.name, how)
+		align(slot.line, how)
+	end
+
 	local width = layout(slot.line, text, self.width)
 	slot.name_height = 0
-	if cfg.names then
+	slot.named = cfg.names
+	if edge then slot.named = cfg.offscreen_names end
+	slot.name_color = cfg.name_color and NAME_COLORS[npc:character_community()] or NAME_COLOR -- the arrow's color, too
+	if slot.named then
 		width = max(width, layout(slot.name, npc:character_name() or "", self.width))
 		slot.name_height = slot.name.height
-		slot.name_color = cfg.name_color and NAME_COLORS[npc:character_community()] or NAME_COLOR
 	end
 	slot.box_width, slot.box_height = width + 2 * PAD, slot.line.height + slot.name_height
+	if edge then
+		slot.arrow:InitTexture("npcsub_arrow_" .. edge)
+		wnd_size:set(self.arrow_x, self.arrow_y)
+		slot.arrow:SetWndSize(wnd_size)
+		if edge == "left" or edge == "right" then
+			slot.box_width = slot.box_width + self.arrow_x
+		else
+			slot.box_height = slot.box_height + self.arrow_y
+		end
+	end
 	wnd_size:set(slot.box_width + 2 * SHADOW_MARGIN * self.pixel_x, slot.box_height + 2 * SHADOW_MARGIN * self.pixel_y)
 	slot.shadow:SetWndSize(wnd_size)
 end
 
 function npcsub_hud:SetAlpha(slot, share)
-	local alpha = floor(255 * share)
+	slot.share = share
+	local far = 1
+	if cfg.far_faint then
+		far = 1 - (1 - cfg.far_alpha / 100) * clamp((slot.entry.far - FAR_FROM) / (1 - FAR_FROM), 0, 1)
+		far = floor(far * 32 + 0.5) / 32 -- in steps, or a walking NPC's text would be colored again at every check
+	end
+	local alpha = floor(255 * share * far)
 	if slot.alpha == alpha then return end
 	slot.alpha = alpha
 	set_color(slot.line, alpha, slot.entry.combat and cfg.combat_color and COMBAT_COLOR or TEXT_COLOR)
-	if cfg.names then set_color(slot.name, alpha, slot.name_color) end
+	if slot.named then set_color(slot.name, alpha, slot.name_color) end
+	if slot.edge then slot.arrow:SetTextureColor(argb(alpha, slot.name_color)) end
 	slot.shadow:SetColor(GetARGB(floor(alpha * SHADOWS[cfg.shadow]), 0, 0, 0))
 end
 
-function npcsub_hud:MoveText(t, center, top)
-	local x = center - t.width / 2
+function npcsub_hud:MoveText(t, x, top)
 	if cfg.outline then
 		local size = max(1, device().height / 1080) -- one pixel at 1080p, two at 4K
 		for i = 1, #CORNERS do
@@ -583,15 +728,41 @@ function npcsub_hud:MoveText(t, center, top)
 	move(t.text, x, top)
 end
 
+-- Texts and arrow of a placed box.
+function npcsub_hud:MoveSlot(slot)
+	local edge, left, top = slot.edge, slot.left, slot.top
+	local first, last = left + PAD, left + slot.box_width - PAD -- where the texts begin and end
+	if edge == "left" then
+		first = first + self.arrow_x
+		move(slot.arrow, left, top + (slot.box_height - self.arrow_y) / 2)
+	elseif edge == "right" then
+		last = last - self.arrow_x
+		move(slot.arrow, last + PAD, top + (slot.box_height - self.arrow_y) / 2)
+	elseif edge then
+		move(slot.arrow, left + (slot.box_width - self.arrow_x) / 2, edge == "up" and top or top + slot.box_height - self.arrow_y)
+		if edge == "up" then top = top + self.arrow_y end
+	end
+	for i = slot.named and 1 or 2, 2 do
+		local t = i == 1 and slot.name or slot.line
+		-- a one-line text window is wider than its text: put the side the text is aligned to in place
+		local x = edge == "left" and first or edge == "right" and last - t.width or (first + last - t.width) / 2
+		self:MoveText(t, x, i == 1 and top or top + slot.name_height)
+	end
+	move(slot.shadow, left - SHADOW_MARGIN * self.pixel_x, slot.top - SHADOW_MARGIN * self.pixel_y)
+end
+
 function npcsub_hud:Place(slot, now)
 	local a = slot.entry
 	local npc = level.object_by_id(a.id)
 	local pos = npc and head_position(npc)
 	if not pos then return self:FreeSlot(slot) end
 
+	pos.y = pos.y + HEAD_OFFSET
+	local ui = game.world2ui(pos)
+	local outside = ui.x == -9999
 	if active[a.id] ~= a then self:Leave(slot, now) end
 	local share
-	if slot.leaving then
+	if slot.leaving then -- a text that fades out keeps its look and edge
 		share = 1 - (now - slot.leaving) / FADE_MS
 		if share <= 0 or not slot.string_id then return self:FreeSlot(slot) end
 	else
@@ -601,20 +772,30 @@ function npcsub_hud:Place(slot, now)
 			self.next_check = 0
 			return -- the old line stays for that frame, so a visible NPC's lines don't blink
 		end
-		self:SetSlotText(slot, npc)
+		local edge
+		if cfg.offscreen and (outside or slot.edge and (ui.x < EDGE_KEEP or ui.x > 1024 - EDGE_KEEP or ui.y < EDGE_KEEP or ui.y > 768 - EDGE_KEEP)) then
+			local side, up, front = from_camera(pos)
+			edge = edge_towards(side, up, front, slot.edge)
+		end
+		self:SetSlotText(slot, npc, edge)
 	end
 
-	pos.y = pos.y + HEAD_OFFSET
-	local ui = game.world2ui(pos)
-	if ui.x == -9999 or not slot.known then return self:ShowSlot(slot, false) end
+	local edge = slot.edge
+	if outside and not edge or not slot.known then return self:ShowSlot(slot, false) end
 
-	slot.left = clamp(ui.x - slot.box_width / 2, 0, 1024 - slot.box_width)
-	slot.top = clamp(ui.y - slot.box_height, 0, 768 - slot.box_height)
+	if edge == "left" or edge == "right" then
+		slot.left = edge == "left" and EDGE_SIDE or 1024 - EDGE_SIDE - slot.box_width
+		slot.top = along_edge(edge, from_camera(pos)) - slot.box_height / 2
+	elseif edge then
+		slot.left = clamp(along_edge(edge, from_camera(pos)) - slot.box_width / 2, EDGE_SIDE, 1024 - EDGE_SIDE - slot.box_width)
+		slot.top = edge == "up" and EDGE_SIDE or 768 - EDGE_BOTTOM - slot.box_height
+		slot.left = free_left(self.order, slot) or slot.left
+	else
+		slot.left = clamp(ui.x - slot.box_width / 2, 0, 1024 - slot.box_width)
+		slot.top = clamp(ui.y - slot.box_height, 0, 768 - slot.box_height)
+	end
 	slot.top = free_top(self.order, slot, self.frame)
-	local center = slot.left + slot.box_width / 2
-	if cfg.names then self:MoveText(slot.name, center, slot.top) end
-	self:MoveText(slot.line, center, slot.top + slot.name_height)
-	move(slot.shadow, slot.left - SHADOW_MARGIN * self.pixel_x, slot.top - SHADOW_MARGIN * self.pixel_y)
+	self:MoveSlot(slot)
 	self:SetAlpha(slot, share)
 	self:ShowSlot(slot, true)
 end

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0
+
+- Traders and other story characters have subtitles for what they say when you come and go (Barkeep, Sakharov, Sultan,
+  Nimble, guards and others).
+- MCM "Speakers out of view" (off): lines of NPCs beside, behind, above or below you appear at the edge of the screen,
+  with an arrow and their name, and slide along it as the speaker moves (name: "Speakers out of view: name", on). A speaker behind a wall gets no text.
+- MCM "Kinds of lines": a switch each for campfire jokes and stories, idle talk, greetings and warnings, the wounded (all on).
+- MCM "Far texts are fainter" and "Far texts are smaller" (both on); a slider sets how faint (60 % at the full distance).
+
 ## 0.4.0
 
 - Subtitles of NPCs who stand close together no longer cover each other: they are stacked.

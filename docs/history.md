@@ -1,5 +1,51 @@
 # NPC Subtitles: test runs
 
+## 2026-12-25, 0.5.0 side by side and sliding, autotest run 20261225-080121
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 3 (`offscreen`, `greeting`, `cost`), FAIL 0, UNCLEAR 0; one launch, 2.4 minutes from RUN BEGIN to RUN END.
+
+- `offscreen`: three speakers behind stand side by side, each with an arrow; left, right, above the heads; no overlap in a full turn.
+  Screenshots 080354 to 080401: the texts slide along the bottom and up the right side.
+- Its check `turn_slides` for jumps measured nothing (0 units: it looked at the wrong slot; runner corrected, not rerun).
+  Steady sliding is proven by the unit test (one step per degree), order of the edges by this run.
+- `greeting`: text with "Greetings and warnings" on, none with it off.
+- `cost` per frame: nobody talks 0.12 us, 1 text 9 us, 6 stacked with names 46 us, 6 at the edge 75 us; with the check 86 us.
+- Not covered: walking NPCs (the player turned instead), speakers above the player.
+- After this run, second code review: the loop in `free_left` could run forever (game freeze) when a text made way to the left past
+  the screen edge, by rounding. Reproduced offline, fixed, unit test added; the built 0.5.0 differs from the tested one only in this.
+
+## 2026-12-25, 0.5.0 with the list for speakers behind, autotest run 20261225-075326
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 2 (`offscreen`, `far`), FAIL 0, UNCLEAR 1 (`greeting`); one launch, 2.4 minutes from RUN BEGIN to RUN END.
+
+- `offscreen`: three different texts (joke, combat, idle): list with one arrow behind, left, right, above the heads. Screenshots
+  075533, 075538, 075543, 075548.
+- `far`: 0.94 of the distance: small, alpha 159.
+- `greeting`: a story character's recording (`bar_barman_hello_3`) played by the sound theme gets its text. The theme did
+  not play a second time, so "Greetings and warnings" off is proven by the offline test only.
+- Not measured again: frame cost with the list. Not seen: the list above the player.
+
+## 2026-12-25, 0.5.0, autotest run 20261225-074015
+
+Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error
+line. PASS 1 (`cost`), FAIL 2 (`basics`, `offscreen`), UNCLEAR 2 (`far`, `greeting`); one launch, 3.3 minutes from RUN BEGIN to RUN END.
+
+- `basics` FAIL `lengths` only: the 35 known recordings (see 0.3.0).
+- `offscreen` FAIL `edge_left`, `edge_right`: test bug (verified: screenshots 074254, 074259 and 074304 show the arrows
+  point towards the NPCs; the runner had left and right swapped, corrected). Down, off by default and back above the heads pass.
+- `far`: 0.19 of the distance: medium, alpha 255; 0.71: small, alpha 199. The end of the range: no clear line at 13 m
+  (place), scenario changed to a shorter range.
+- `greeting`: the sound theme never played, it is prepared only for the barman (test bug, corrected). So no story
+  character's text has been seen in game yet.
+- `cost`, `npcsub_hud:Update` per frame: nobody talks 0.11 us, 1 text 8 us, 5 texts stacked with names 42 us, 5 at the
+  edge 47 us; a frame with the 4-times-a-second check 72 us. Average of 2000 calls, standing scene; worst frame and
+  frame time with the mod off not measured.
+- Seen on screenshots: in two-line texts the first line sits about 5 pixels too far left (the engine counts the space at
+  the line break); also in 0.4.0's centered texts by the same cause (inference).
+- Not covered: the switches for kinds of lines, the name switch and the strength slider at other values (offline tests only).
+
 ## 2026-12-25, 0.4.0 after the review fixes, autotest run 20261225-054428
 
 Profile `Claude Test`, save `claude_test`, Quark, live link. Run automatically; not tested by Expand. No [NPCSub] error

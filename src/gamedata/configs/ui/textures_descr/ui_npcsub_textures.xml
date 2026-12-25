@@ -12,4 +12,10 @@
 		<texture id="npcsub_shadow_lb" x="0" y="108" width="20" height="20"/>
 		<texture id="npcsub_shadow_rb" x="108" y="108" width="20" height="20"/>
 	</file>
+	<file name="ui\npcsub_arrow">
+		<texture id="npcsub_arrow_left" x="0" y="0" width="32" height="32"/>
+		<texture id="npcsub_arrow_right" x="32" y="0" width="32" height="32"/>
+		<texture id="npcsub_arrow_up" x="64" y="0" width="32" height="32"/>
+		<texture id="npcsub_arrow_down" x="96" y="0" width="32" height="32"/>
+	</file>
 </w>

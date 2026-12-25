@@ -17,7 +17,8 @@ local function vec(x, y, z) return setmetatable({ x = x or 0, y = y or 0, z = z 
 local function window()
 	return {
 		Show = function(s, v) s.on = v end, SetText = function(s, t) s.str = t end, SetWndPos = function(s, p) s.px, s.py = p.x, p.y end,
-		SetWndSize = function(s, p) s.w, s.h = p.x, p.y end, SetFont = function() end, SetTextColor = function(s, c) s.color = c end,
+		SetWndSize = function(s, p) s.w, s.h = p.x, p.y end, SetFont = function(s, f) s.font = f end, SetTextAlignment = function(s, a) s.align = a end,
+		InitTexture = function(s, t) s.texture = t end, SetTextureColor = function(s, c) s.color = c end, SetTextColor = function(s, c) s.color = c end,
 		SetColor = function(s, c) s.color = c end, AdjustWidthToText = function(s) s.w = 6 * #s.str end, GetWidth = function(s) return s.w end,
 		-- wraps at words like the engine: 6 units per letter
 		AdjustHeightToText = function(s)
@@ -43,11 +44,11 @@ local function world(existing, lengths, mcm)
 		IsStalker = function() return true end, IsMonster = function() return false end,
 		clamp = function(v, a, b) return math.max(a, math.min(b, v)) end,
 		main_hud_shown = function() return w.shown_hud end,
-		GetARGB = function(a, r, g, b) return { a = a, r = r, g = g, b = b } end, game_object = { enemy = 2 }, CUIScriptWnd = {},
+		GetARGB = function(a, r, g, b) return { a = a, r = r, g = g, b = b } end, game_object = { enemy = 2 }, CGameFont = { alLeft = 0, alRight = 1, alCenter = 2 }, CUIScriptWnd = {},
 		GetFontLetterica16Russian = function() return 16 end, GetFontLetterica18Russian = function() return 18 end, GetFontLetterica25 = function() return 25 end,
 		game = { world2ui = function(p) return { x = p.x < 0 and -9999 or w.by_distance and p.x * 200 or 500, y = w.screen_y or 300 } end, translate_string = function(s) return s == "npcsub_game_language" and "ru" or w.long or "T:" .. s end },
 		level = { object_by_id = function(id) return w.npcs[id] end },
-		device = function() return { cam_pos = vec(), width = w.screen_w or 1920, height = w.screen_h or 1080 } end,
+		device = function() return { cam_pos = vec(), cam_dir = vec(1), cam_top = vec(0, 1), cam_right = vec(0, 0, -1), fov = 67, width = w.screen_w or 1920, height = w.screen_h or 1080 } end,
 		db = { actor = { position = function() return vec() end, alive = function() return true end } },
 		ray_pick = function()
 			w.rays = w.rays + 1
@@ -58,7 +59,7 @@ local function world(existing, lengths, mcm)
 			function pick:get_result() return { material_vis_transparency_factor = 0 } end
 			return pick
 		end,
-		CScriptXmlInit = function() return { ParseFile = function() end, InitTextWnd = window, InitFrame = window } end,
+		CScriptXmlInit = function() return { ParseFile = function() end, InitTextWnd = window, InitFrame = window, InitStatic = window } end,
 		get_hud = function() return { AddDialogToRender = function(_, h) w.hud = h end, RemoveDialogToRender = function() w.hud = nil end } end,
 		RegisterScriptCallback = function(n, f) w.cb[n] = f end,
 		npcsub_lines = { lines = {
@@ -92,8 +93,8 @@ local function world(existing, lengths, mcm)
 		function n:relation() return self.enemy and 2 or 0 end
 		function n:name() return "npc" .. id end
 		function n:alive() return self.live end
-		function n:position() return vec(self.x) end
-		function n:bone_position() return vec(self.x, 1.7) end
+		function n:position() return vec(self.x, 0, self.z) end
+		function n:bone_position() return vec(self.x, self.y or 1.7, self.z) end
 		function n:active_sound_count(only_playing) return only_playing and self.waiting and 0 or self.sounds end
 		w.npcs[id] = n
 		return n
@@ -297,7 +298,7 @@ local function no_overlap(w)
 		for j = 1, i - 1 do
 			local b = w.hud.slots[j]
 			if a.visible and b.visible then
-				T.eq(a.top + a.box_height <= b.top or b.top + b.box_height <= a.top, true)
+				T.eq(a.top + a.box_height <= b.top or b.top + b.box_height <= a.top or a.edge ~= nil and (a.left + a.box_width <= b.left or b.left + b.box_width <= a.left), true)
 			end
 		end
 	end
@@ -435,6 +436,215 @@ T.test("all six places taken: a new speaker isn't overwritten by an NPC's next r
 	T.eq(slot(w, 7) ~= nil and not slot(w, 7).leaving, true)
 	T.eq(slot(w, 1) ~= nil and not slot(w, 1).leaving, true)
 	T.eq(slot(w, 2), nil)
+end)
+
+-- 0.5.0
+T.test("each kind of line has its switch; story characters count as greetings", function()
+	local names = { campfire = "talk\\jokes\\a_", idle = "states\\idle\\a_", meet = "states\\meet\\a_", wounded = "help\\wounded\\a_" }
+	local also = { campfire = "reactions\\joke\\a_", idle = "states\\loot\\a_", meet = "talk\\use\\a_", wounded = "help\\combat\\a_" }
+	local function says(kind, off, folder)
+		local name = "characters_voice\\" .. folder
+		local w = world({ [name .. "1.ogg"] = true }, { [name .. "1"] = 3000 }, off and { ["npcsub/" .. off] = false })
+		w.lines[name] = { ["1"] = { { len = 3000, id = kind, at = { 0 } } } }
+		w.cb.on_phrase_callback(name .. "1", w.npc(1, 5)) w.tick()
+		return w.texts() ~= ""
+	end
+	for _, list in ipairs({ names, also }) do
+		for kind, folder in pairs(list) do
+			folder = "human\\stalker_1\\" .. folder
+			T.eq(says(kind, nil, folder), true)
+			for off in pairs(names) do T.eq(says(kind, off, folder), off ~= kind) end
+		end
+	end
+	T.eq(says("meet", "meet", "scenario\\bar\\barman\\bar_barman_hello_"), false)
+	T.eq(says("meet", "idle", "scenario\\bar\\barman\\bar_barman_hello_"), true)
+	T.eq(says("campfire", "campfire", "human\\story\\reactions\\continue_"), false)
+end)
+
+local function away(mcm, x, z, y)
+	local set = { ["npcsub/offscreen"] = true }
+	for k, v in pairs(mcm or {}) do set[k] = v end
+	local w = world(FILES, LEN, set)
+	local n = w.npc(1, x)
+	n.z, n.y = z, y
+	w.cb.on_phrase_callback("v\\joke_1", n) w.tick() w.tick(200)
+	return w, slot(w, 1), n
+end
+
+T.test("a speaker out of view: at the edge on their side, with name and arrow; off by default", function()
+	local w = away({ ["npcsub/offscreen"] = false }, -3, 0)
+	T.eq(w.texts(), "")
+	for edge, at in pairs({ left = { -1, 6 }, right = { -1, -6 }, down = { -6, 1 }, up = { -0.0001, 0, 6 } }) do
+		local w, s = away(nil, at[1], at[2], at[3])
+		if edge == "up" then w.npcs[1].x = 0.5 w.stubs.game.world2ui = function() return { x = -9999, y = 0 } end w.tick(10) end
+		T.eq(w.texts(), "T:a1_1_ru")
+		T.eq(s.edge, edge) T.eq(s.arrow.on, true) T.eq(s.arrow.texture, "npcsub_arrow_" .. edge)
+		T.eq(s.name.text.on, true) T.eq(s.name.text.str, "Name1") T.eq(s.arrow.color.r, 235)
+		T.eq(s.left >= 0 and s.top >= 0 and s.left + s.box_width <= 1024 and s.top + s.box_height <= 768, true)
+		T.eq(s.arrow.px >= s.left - 0.01 and s.arrow.px + s.arrow.w <= s.left + s.box_width + 0.01, true)
+		T.eq(s.arrow.py >= s.top - 0.01 and s.arrow.py + s.arrow.h <= s.top + s.box_height + 0.01, true)
+		if edge == "left" then T.eq(s.left < 20, true) T.eq(s.line.text.align, 0) T.eq(s.line.text.px >= s.arrow.px + s.arrow.w, true) end
+		if edge == "right" then T.eq(s.left + s.box_width > 1000, true) T.eq(s.line.text.align, 1) T.eq(s.line.text.px + s.line.width <= s.arrow.px, true) end
+		if edge == "up" then T.eq(s.name.text.py >= s.arrow.py + s.arrow.h, true) end
+		if edge == "down" then T.eq(s.line.text.py + s.line.height <= s.arrow.py + 0.01, true) end
+	end
+end)
+
+T.test("a speaker behind a wall gets no text out of view either", function()
+	local w = world(FILES, LEN, { ["npcsub/offscreen"] = true })
+	w.blocked[w.npc(1, -5)] = true
+	w.cb.on_phrase_callback("v\\joke_1", w.npcs[1]) w.tick() w.tick(300)
+	T.eq(w.texts(), "")
+end)
+
+T.test("turning towards and away: the text goes to the head and back, without the name and arrow, no hopping at the border", function()
+	local w, s, n = away(nil, -3, 5)
+	local x = 500
+	w.stubs.game.world2ui = function() return { x = x, y = 300 } end
+	x = 10 w.tick(10) T.eq(s.edge ~= nil, true) -- only just inside the screen
+	x = 500 w.tick(10) T.eq(s.edge, nil) T.eq(s.arrow.on, false) T.eq(s.name.text.on, false) T.eq(s.line.text.align, 2)
+	T.eq(math.abs(s.left + s.box_width / 2 - 500) < 0.01, true) T.eq(w.texts(), "T:a1_1_ru")
+	x = 10 w.tick(10) T.eq(s.edge, nil)
+	x = -9999 w.tick(10) T.eq(s.edge, "left") T.eq(s.arrow.on, true) T.eq(s.visible, true)
+	n.sounds = 0 w.tick(500) T.eq(s.edge, "left") T.eq(s.leaving ~= nil, true)
+	w.tick(300) T.eq(slot(w, 1), nil) T.eq(s.arrow.on, false) T.eq(s.name.text.on, false)
+	w.npc(2, 5) w.npcs[1] = nil x = 500
+	w.cb.on_phrase_callback("v\\joke_2", w.npcs[2]) w.tick() w.tick(200)
+	T.eq(slot(w, 2).edge, nil) T.eq(slot(w, 2).arrow.on, false)
+end)
+
+T.test("between left and behind: a small sway doesn't change the edge", function()
+	local w, s, n = away(nil, -5, 5.5)
+	T.eq(s.edge, "left")
+	n.x, n.z = -5.5, 5 w.tick(10) T.eq(s.edge, "left")
+	n.x, n.z = -5, 2 w.tick(10) T.eq(s.edge, "down")
+	n.x, n.z = -5, 5.5 w.tick(10) T.eq(s.edge, "down")
+end)
+
+T.test("several speakers at the same edge don't overlap", function()
+	local w = world(FILES, LEN, { ["npcsub/offscreen"] = true, ["npcsub/max"] = 6 })
+	for i = 1, 6 do w.cb.on_phrase_callback("v\\joke_1", w.npc(i, -i - 1)) end
+	w.tick() w.tick(200)
+	T.eq(slot(w, 6).edge, "down")
+	no_overlap(w)
+end)
+
+T.test("far texts: fainter and one size smaller, each with its switch", function()
+	local function far(mcm, x)
+		local w = world(FILES, LEN, mcm)
+		w.cb.on_phrase_callback("v\\joke_1", w.npc(1, x)) w.tick() w.tick(200)
+		local s = slot(w, 1)
+		return s.line.text.color.a, s.line.text.font, w, s
+	end
+	local a, f = far(nil, 3) T.eq(a, 255) T.eq(f, 18)
+	a, f = far(nil, 15) T.eq(a >= 150 and a <= 156, true) T.eq(f, 16)
+	a, f = far({ ["npcsub/far_faint"] = false }, 15) T.eq(a, 255) T.eq(f, 16)
+	a, f = far({ ["npcsub/far_small"] = false, ["npcsub/font"] = "large" }, 15) T.eq(a < 160, true) T.eq(f, 25)
+	a, f = far({ ["npcsub/font"] = "small" }, 15) T.eq(f, 16)
+	local _, _, w, s = far(nil, 7.4) T.eq(s.line.text.font, 18) -- 0.49 of the distance: keeps the size it had
+	w.npcs[1].x = 9 w.tick(300) T.eq(s.line.text.font, 16) T.eq(s.visible, true)
+	w.npcs[1].x = 7.4 w.tick(300) T.eq(s.line.text.font, 16)
+	w.npcs[1].x = 6 w.tick(300) T.eq(s.line.text.font, 18)
+end)
+
+T.test("a far text fades out from its own strength, without a jump", function()
+	local w = world(FILES, LEN)
+	local n = w.npc(1, 14)
+	w.cb.on_phrase_callback("v\\joke_1", n) w.tick() w.tick(700)
+	local full = slot(w, 1).line.text.color.a
+	n.sounds = 0 w.tick(300) T.eq(slot(w, 1).line.text.color.a, full)
+	w.tick(100) T.eq(math.abs(slot(w, 1).line.text.color.a - full / 2) <= 1, true)
+end)
+
+T.test("a recording that starts with a pause: no text until its first line", function()
+	local w = world({ ["v\\late_1.ogg"] = true }, { ["v\\late_1"] = 3000 })
+	w.lines["v\\late_"] = { ["1"] = { { len = 3000, id = "late", at = { 1500 } } } }
+	w.cb.on_phrase_callback("v\\late_1", w.npc(1, 5)) w.tick() w.tick(1000)
+	T.eq(w.texts(), "") T.eq(slot(w, 1), nil)
+	w.tick(600) w.tick(100) T.eq(w.texts(), "T:late_1_ru")
+end)
+
+T.test("name of a speaker out of view: its own switch, apart from the name above the head", function()
+	local _, s = away({ ["npcsub/offscreen_names"] = false, ["npcsub/names"] = true }, -1, 6)
+	T.eq(s.edge, "left") T.eq(s.name.text.on, false) T.eq(s.arrow.on, true) T.eq(s.arrow.color.r, 235)
+	T.eq(s.name_height, 0)
+	_, s = away({ ["npcsub/names"] = true }, 5, 0)
+	T.eq(s.edge, nil) T.eq(s.name.text.on, true)
+end)
+
+T.test("strength of far texts: the slider", function()
+	for percent, want in pairs({ [20] = 51, [60] = 153, [100] = 255 }) do
+		local w = world(FILES, LEN, { ["npcsub/far_alpha"] = percent })
+		w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 15)) w.tick() w.tick(200)
+		T.eq(math.abs(slot(w, 1).line.text.color.a - want) <= 4, true)
+	end
+end)
+
+T.test("speakers behind stand side by side, each on their own side, with their own arrow", function()
+	local w = world(FILES, LEN, { ["npcsub/offscreen"] = true })
+	for i, z in ipairs({ 0.3, 0, -0.3 }) do -- left, middle, right (the camera's right is -z)
+		w.npc(i, -5).z = z
+		w.cb.on_phrase_callback("v\\joke_1", w.npcs[i])
+	end
+	w.tick() w.tick(200)
+	local a, b, c = slot(w, 1), slot(w, 2), slot(w, 3)
+	for _, s in ipairs({ a, b, c }) do T.eq(s.edge, "down") T.eq(s.arrow.on, true) T.eq(s.top + s.box_height, a.top + a.box_height) end
+	no_overlap(w)
+	T.eq(a.left < c.left, true)
+	w.npcs[1].z, w.npcs[3].z = 3, -3 w.tick(10) -- farther apart: each at their own place, in order
+	T.eq(a.left + a.box_width < b.left and b.left + b.box_width < c.left, true)
+	T.eq(math.abs(b.left + b.box_width / 2 - 512) < 1, true)
+end)
+
+T.test("a row that is full goes on above", function()
+	local w = world(FILES, LEN, { ["npcsub/offscreen"] = true, ["npcsub/max"] = 6, ["npcsub/font"] = "large" })
+	w.lines["v\\joke_"]["1"][1].id = "a1_a_long_text_that_needs_a_lot_of_room_in_a_row_at_the_bottom_edge"
+	for i = 1, 6 do w.cb.on_phrase_callback("v\\joke_1", w.npc(i, -4 - i)) end
+	w.tick() w.tick(200)
+	no_overlap(w)
+	for i = 1, 6 do local s = slot(w, i) T.eq(s.left >= 0 and s.left + s.box_width <= 1024 and s.top >= 0, true) end
+end)
+
+T.test("a speaker walks around the player: the text slides along the border without a jump", function()
+	local w, s, n = away(nil, 5, 5)
+	local seen, last, last_edge = {}, nil, nil
+	for degrees = 50, 310 do
+		local a = math.rad(degrees)
+		n.x, n.z = 5 * math.cos(a), 5 * math.sin(a) -- ahead, left, behind, right
+		w.stubs.game.world2ui = function() return { x = -9999, y = 0 } end
+		w.tick(10)
+		local x, y = s.left + s.box_width / 2, s.top + s.box_height / 2
+		if s.edge ~= last_edge then seen[#seen + 1] = s.edge
+		elseif last then T.eq(math.abs(x - last[1]) < 12 and math.abs(y - last[2]) < 12, true) end
+		if s.edge == last_edge and last then
+			if s.edge == "left" then T.eq(y >= last[2], true) elseif s.edge == "down" then T.eq(x >= last[1], true) else T.eq(y <= last[2], true) end
+		end
+		last, last_edge = { x, y }, s.edge
+	end
+	T.eq(table.concat(seen, " "), "left down right")
+end)
+
+-- 0.5.0 before its release: rounding made a text that had just made way "overlap" again, and the loop never ended
+T.test("making way near the left end always ends", function()
+	local w = world(FILES, LEN, { ["npcsub/offscreen"] = true })
+	w.lines["v\\joke_"]["1"][1].id = "a1_a_text_nearly_as_wide_as_it_gets"
+	local a, b = w.npc(1, -5), w.npc(2, -5)
+	a.z, b.z = 3, 3
+	w.cb.on_phrase_callback("v\\joke_1", a) w.tick() w.tick(100)
+	w.cb.on_phrase_callback("v\\joke_1", b) w.tick() w.tick(200)
+	-- widths as the game measures them, not whole numbers
+	slot(w, 1).box_width, slot(w, 2).box_width = 226 + 1 / 3, 229 + 1 / 7
+	jit.off() jit.flush()
+	debug.sethook(function() error("endless loop") end, "", 50000000)
+	local ok, why = pcall(function()
+		for i = 0, 1500 do
+			a.z = 3.4 + i * 0.00107 b.z = a.z + 0.05
+			w.tick(1)
+		end
+	end)
+	debug.sethook() jit.on()
+	T.eq(ok or tostring(why), true)
+	T.eq(slot(w, 1).edge, "down")
 end)
 
 return T.run()

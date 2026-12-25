@@ -21,6 +21,14 @@ All vanilla voice sets have texts.
 Covers items 1, 4, 5 (language and size by log/state, not looks) and 6 (save and load; not the level change), plus part of 2 and 3
 (turned away, distance). By hand: readability, transcription, walls, combat, level change.
 
+## New in 0.5.0
+
+- MCM "Speakers out of view" on: somebody talks behind you: text at the bottom with a down arrow, several speakers side by side; it slides as the speaker walks; turn slowly: it goes to the side,
+  then above the head, without flicker.
+- A trader (Barkeep, Sidorovich's neighbours, Sakharov): text when you come and when you leave.
+- Each switch under "Kinds of lines" off: those lines have no text, all others still do.
+- An NPC walks away while telling a joke: the text gets fainter and one size smaller, readable up to the full distance.
+
 ## New in 0.4.0
 
 - Several NPCs talking close together: no text covers another; the first one doesn't jump when a second appears.

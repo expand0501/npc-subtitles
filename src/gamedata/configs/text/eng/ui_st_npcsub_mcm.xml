@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1251"?>
-<!-- NPC Subtitles 0.4.0 by Expand -->
+<!-- NPC Subtitles 0.5.0 by Expand -->
 <string_table>
 	<string id="npcsub_game_language">
 		<text>en</text>
@@ -135,5 +135,62 @@
 	</string>
 	<string id="ui_mcm_npcsub_debug_desc">
 		<text>Writes the detected voice lines to the game log, marked [NPCSub]. Only for finding problems.</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen">
+		<text>Speakers out of view</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_desc">
+		<text>Also shows lines of NPCs beside, behind, above or below you: at the edge of the screen, with an arrow. Only NPCs you would see if you turned to them.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_kinds">
+		<text>Kinds of lines</text>
+	</string>
+	<string id="ui_mcm_npcsub_campfire">
+		<text>Campfire: jokes and stories</text>
+	</string>
+	<string id="ui_mcm_npcsub_campfire_desc">
+		<text>Jokes, stories and the listeners' answers.</text>
+	</string>
+	<string id="ui_mcm_npcsub_idle">
+		<text>Idle talk</text>
+	</string>
+	<string id="ui_mcm_npcsub_idle_desc">
+		<text>What NPCs say to themselves and each other: remarks, looting, trade, music.</text>
+	</string>
+	<string id="ui_mcm_npcsub_meet">
+		<text>Greetings and warnings</text>
+	</string>
+	<string id="ui_mcm_npcsub_meet_desc">
+		<text>Greetings, farewells, orders to stop or to lower your weapon; also what traders and other story characters say when you come or go. Off: you may miss a warning.</text>
+	</string>
+	<string id="ui_mcm_npcsub_wounded">
+		<text>Wounded</text>
+	</string>
+	<string id="ui_mcm_npcsub_wounded_desc">
+		<text>Calls for help and thanks of wounded NPCs.</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_faint">
+		<text>Far texts are fainter</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_faint_desc">
+		<text>The farther away the speaker, the fainter the text.</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_small">
+		<text>Far texts are smaller</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_small_desc">
+		<text>Texts of far speakers are one size smaller. No effect with the text size "Small".</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_names">
+		<text>Speakers out of view: name</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_names_desc">
+		<text>Shows the name with these texts, also when "Speaker name" is off. Needs "Speakers out of view".</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_alpha">
+		<text>Far texts: strength at full distance, %</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_alpha_desc">
+		<text>How strong the text of a speaker at the maximum distance still is. Lower: fainter; 100: no change with distance. Needs "Far texts are fainter".</text>
 	</string>
 </string_table>

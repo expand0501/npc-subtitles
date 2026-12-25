@@ -78841,6 +78841,990 @@
 	<string id="npcsub_monolith_3_states_loot_loot_good_3_1_ru">
 		<text>Да укрепится этим Монолит.</text>
 	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_prohodi_1_1_en">
+		<text>I said: come in! Don't stand there.</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_prohodi_1_1_ru">
+		<text>Проходи, не задерживайся.</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_stop_1_1_en">
+		<text>You can't go there!</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_stop_1_1_ru">
+		<text>Тебе сюда нельзя!</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_stop_2_1_en">
+		<text>Talk to the Barkeep.</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_stop_2_1_ru">
+		<text>Поговори с Барменом.</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_stop_3_1_en">
+		<text>Stop! I can't let you in here right now.</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_guard_bar_guard_stop_3_1_ru">
+		<text>Стой! Сейчас сюда нельзя.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_1_1_en">
+		<text>Hey there!</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_1_1_ru">
+		<text>Давай уже, подходи.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_2_1_en">
+		<text>What's up, man? How goes it?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_2_1_ru">
+		<text>Ну что, дружище? Как оно?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_3_1_en">
+		<text>Still alive? That's great.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_3_1_ru">
+		<text>Жив ещё? Ну и отлично.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_4_1_en">
+		<text>How's it going?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_4_1_ru">
+		<text>Как оно?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_5_1_en">
+		<text>What's up?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_hello_5_1_ru">
+		<text>Как делишки?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_1_1_en">
+		<text>What's taking you so long, eh?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_1_1_ru">
+		<text>Чего так долго, а?</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_2_1_en">
+		<text>Come on already. Get over here.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_2_1_ru">
+		<text>Давай уже, подходи.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_3_1_en">
+		<text>What are you standing around for? Come on, get over here.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_3_1_ru">
+		<text>Ну, чего стоишь? Давай, подходи.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_4_1_en">
+		<text>Get over here. We haven't got much time.</text>
+	</string>
+	<string id="npcsub_scenario_bar_barman_bar_barman_wait_4_1_ru">
+		<text>Давай, подходи. Времени мало.</text>
+	</string>
+	<string id="npcsub_scenario_bar_dolg_guard_duty_hangar_1_1_en">
+		<text>Get out of here, stalker.</text>
+	</string>
+	<string id="npcsub_scenario_bar_dolg_guard_duty_hangar_1_1_ru">
+		<text>Иди своей дорогой, сталкер.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_1_1_en">
+		<text>Well? What do you want?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_1_1_ru">
+		<text>Ну? Чего тебе?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_2_1_en">
+		<text>What is it again?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_2_1_ru">
+		<text>Что ещё?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_3_1_en">
+		<text>Will you ever just leave me alone? You all think I enjoy getting bothered like this, don't you?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_3_1_ru">
+		<text>Ну не дадут отдохнуть. Всё ходят и ходят, прямо, как мёдом тут намазано.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_bye_1_1_en">
+		<text>Okay, bye.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_bye_1_1_ru">
+		<text>Всё, бывай.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_bye_2_1_en">
+		<text>So you're 1? Finally.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_bye_2_1_ru">
+		<text>Уходишь? Ну наконец-то.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_bye_3_1_en">
+		<text>Finally, you leave me alone. It brings me happiness.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_mech_meet_bye_3_1_ru">
+		<text>Неужели ты меня покидаешь? Боже, какое счастье.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_1_1_en">
+		<text>Hello, stalker. Thinking of placing an order?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_1_1_ru">
+		<text>Приветствую, сталкер. Решил сделать заказ?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_2_1_en">
+		<text>What's up? Decided to order something?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_2_1_ru">
+		<text>Здоров! Решил что-нибудь заказать?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_3_1_en">
+		<text>Hey! You need something?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_3_1_ru">
+		<text>Привет! Товар какой-нибудь нужен?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_not_ready_1_1_en">
+		<text>Don't worry. You'll get the goods a bit later.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_not_ready_1_1_ru">
+		<text>Товар всяко будет, не волнуйся, просто позже.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_not_ready_2_1_en">
+		<text>Come back later. I don't have the goods yet.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_not_ready_2_1_ru">
+		<text>Зайди попозже, товар пока не пришёл.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_not_ready_3_1_en">
+		<text>Drop by later. I'll have your order by then.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_not_ready_3_1_ru">
+		<text>Заказ ещё не готов. Подойди попозже, ладно?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_ready_1_1_en">
+		<text>That's your order complete. Collect your goods.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_ready_1_1_ru">
+		<text>Заказ выполнен. Забирай товар.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_ready_2_1_en">
+		<text>I have the goods. Take them!</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_ready_2_1_ru">
+		<text>Товар у меня. Можно забрать.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_ready_3_1_en">
+		<text>Take your goods, stalker! As you can see, I keep my word.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_nimble_greeting_order_ready_3_1_ru">
+		<text>Забирай товар, сталкер! Я своё дело сделал.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_farewell_1_1_en">
+		<text>See you again some time, stalker!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_farewell_1_1_ru">
+		<text>До встречи, сталкер!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_farewell_2_1_en">
+		<text>Okay, that's us. Have a good one!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_farewell_2_1_ru">
+		<text>Это всё. Можешь идти.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_greeting_1_1_en">
+		<text>Hello, stalker.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_greeting_1_1_ru">
+		<text>Здравствуй, сталкер.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_greeting_2_1_en">
+		<text>What's your business here?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_duty_leader_greeting_2_1_ru">
+		<text>Ты по какому делу?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_farewell_1_1_en">
+		<text>Good luck!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_farewell_1_1_ru">
+		<text>Ну, попутного ветра.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_farewell_2_1_en">
+		<text>Take care!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_farewell_2_1_ru">
+		<text>Лёгкой дороги!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_greeting_1_1_en">
+		<text>Hey, man! What's up?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_greeting_1_1_ru">
+		<text>А, здравствуй, мэн.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_greeting_2_1_en">
+		<text>Come on in, man, relax. Take your load off.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_freedom_leader_greeting_2_1_ru">
+		<text>Заходи, мэн, отдохни с дороги.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_farewell_1_1_en">
+		<text>Pop in some time. It can be fun around here.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_farewell_1_1_ru">
+		<text>Ты заглядывай. Тут весело бывает.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_farewell_2_1_en">
+		<text>See you!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_farewell_2_1_ru">
+		<text>Покедова!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_greeting_1_1_en">
+		<text>Come on over, bro! I've got all the shit you're ever gonna need.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_greeting_1_1_ru">
+		<text>Подходи, брат! У меня, как в Греции, всё есть.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_greeting_2_1_en">
+		<text>Aloha!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_barmen_greeting_2_1_ru">
+		<text>Алоха!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_farewell_1_1_en">
+		<text>Next! ...er... I mean... take care and stay healthy!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_farewell_1_1_ru">
+		<text>Счастливо! Не болей!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_farewell_2_1_en">
+		<text>Stay out of trouble!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_farewell_2_1_ru">
+		<text>Будь здоров!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_greeting_1_1_en">
+		<text>You're a touch pale, buddy. How about a little injection or two?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_greeting_1_1_ru">
+		<text>Что-то ты бледный. Может, укольчик сделать?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_greeting_2_1_en">
+		<text>Wounded again? You don't waste any time, do you.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_a6_stalker_medik_greeting_2_1_ru">
+		<text>Ну вы как дети прямо! Опять дырка?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_farewell_1_1_en">
+		<text>Later!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_farewell_1_1_ru">
+		<text>Бывай!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_farewell_2_1_en">
+		<text>See you around!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_farewell_2_1_ru">
+		<text>Бай!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_greeting_1_1_en">
+		<text>Hey there!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_greeting_1_1_ru">
+		<text>А, привет!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_greeting_2_1_en">
+		<text>'Sup!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b217_stalker_tech_greeting_2_1_ru">
+		<text>Хаюшки!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_farewell_1_1_en">
+		<text>Have a good one!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_farewell_1_1_ru">
+		<text>Ну, ни пуха!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_farewell_2_1_en">
+		<text>Happy hunting!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_farewell_2_1_ru">
+		<text>Ну, чтоб без осечек!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_greeting_1_1_en">
+		<text>Howdy!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_greeting_1_1_ru">
+		<text>Здоров!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_greeting_2_1_en">
+		<text>How goes the hunt?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b220_trapper_greeting_2_1_ru">
+		<text>Как дела охотничьи?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_farewell_1_1_en">
+		<text>See you next time!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_farewell_1_1_ru">
+		<text>До встречи!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_farewell_2_1_en">
+		<text>Don't be a stranger!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_farewell_2_1_ru">
+		<text>Заходите ещё!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_greeting_1_1_en">
+		<text>Hello! It's always nice to see a new face in our bunker.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_greeting_1_1_ru">
+		<text>Здравствуйте! Всегда рад видеть нового человека в нашем бункере.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_greeting_2_1_en">
+		<text>Oh... hello!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_biochemist_greeting_2_1_ru">
+		<text>Здравствуйте, здравствуйте!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_farewell_1_1_en">
+		<text>Good luck!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_farewell_1_1_ru">
+		<text>Удачи тебе!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_farewell_2_1_en">
+		<text>Bye!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_farewell_2_1_ru">
+		<text>Пока!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_greeting_1_1_en">
+		<text>Hello!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_greeting_1_1_ru">
+		<text>Здравствуй!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_greeting_2_1_en">
+		<text>Hey!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_medic_greeting_2_1_ru">
+		<text>Привет!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_farewell_1_1_en">
+		<text>Thank you for your time.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_farewell_1_1_ru">
+		<text>Не смею вас задерживать.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_farewell_2_1_en">
+		<text>Is that everything? Good bye then.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_farewell_2_1_ru">
+		<text>Мм-м, у вас всё? Тогда будьте здоровы.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_greeting_1_1_en">
+		<text>Ehh... very well, come on over. What can I do for you?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_greeting_1_1_ru">
+		<text>А, подходите. Что у вас?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_greeting_2_1_en">
+		<text>Yes, you have my undivided attention.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_scientist_nuclear_physicist_greeting_2_1_ru">
+		<text>Да-да, я слушаю.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_stalker_1_first_measurement_begin_1_en">
+		<text>Okay, let's do this fast. The quicker we finish the more chance we have of staying alive.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_b6_stalker_1_first_measurement_begin_1_ru">
+		<text>Парни, всё делаем в темпе. Чем раньше закончим, тем целее будем.</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_1_1_en">
+		<text>Greetings, young man!</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_1_1_ru">
+		<text>Здравствуйте, молодой человек!</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_2_1_en">
+		<text>I welcome you to our scientific base!</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_2_1_ru">
+		<text>Приветствую на нашей научной базе!</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_3_1_en">
+		<text>What do you bring to my humble laboratory?</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_3_1_ru">
+		<text>С чем пожаловали в мою скромную лабораторию?</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_bye_1_1_en">
+		<text>Best wishes to you!</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_bye_1_1_ru">
+		<text>Всего наилучшего!</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_bye_2_1_en">
+		<text>It's been nice meeting you.</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_bye_2_1_ru">
+		<text>Рад был с Вами пообщаться.</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_bye_3_1_en">
+		<text>Come back if you need anything else!</text>
+	</string>
+	<string id="npcsub_scenario_yantar_yan_sakharov_meet_bye_3_1_ru">
+		<text>Заходите ещё!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_1_1_en">
+		<text>Drop in if something interesting comes up. Skadovsk won't be going anywhere, that's for sure...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_1_1_ru">
+		<text>Будет чего интересного - заходи. Наш «Скадовск» всегда на месте. Никуда не уплывёт...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_2_1_en">
+		<text>Drop in if you find any artefacts, and we'll see what we can do.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_2_1_ru">
+		<text>Найдёшь артефакты - заглядывай, посмотрим.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_angry_1_1_en">
+		<text>Are we done here? ... Yes? Good... The exit is over there.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_angry_1_1_ru">
+		<text>Это всё? Выход - вон там.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_angry_2_1_en">
+		<text>Yeah, yeah... You go on now. Dealing with leeches is not high on my list of priorities.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_farewell_angry_2_1_ru">
+		<text>Иди себе, иди. У меня и без пиявок всяких забот хватает.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_1_1_en">
+		<text>Hello! What brings you to our humble vessel?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_1_1_ru">
+		<text>Ну, здорово! Какими судьбами на нашу посудину?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_2_1_en">
+		<text>Welcome aboard our swamp, icebreaker!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_2_1_ru">
+		<text>Как говорится, добро пожаловать на борт нашего болотного ледокола!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_angry_1_1_en">
+		<text>The ship has been ashore a long time, but it's still full of rats. To what do we owe this dubious pleasure?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_angry_1_1_ru">
+		<text>Кораблик-то давно не на плаву, а вот крысы на борту не все перевелись. Ты по какому поводу здесь?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_angry_2_1_en">
+		<text>What do you want?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_a2_stalker_barmen_greeting_angry_2_1_ru">
+		<text>Что тебе нужно?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_go_away_1_en">
+		<text>Then beat it, weirdo!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_go_away_1_ru">
+		<text>Тогда вали отсюда, псих!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_greetings_1_1_en">
+		<text>Go to hell, freakin' muties!!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_greetings_1_1_ru">
+		<text>Пошли вон, мутанты долбаные!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_greetings_2_1_en">
+		<text>Get out of here you bastards, or I'll take you all out!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_greetings_2_1_ru">
+		<text>Убирайтесь, твари, сейчас перестреляю всех!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_greetings_3_1_en">
+		<text>Mutant assholes... Piss off!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_greetings_3_1_ru">
+		<text>Мутанты... А ну пошли отсюда, ублюдки!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_no_talk_1_1_en">
+		<text>Leave me alone.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_no_talk_1_1_ru">
+		<text>Отстань.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_no_talk_2_1_en">
+		<text>Keep moving.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_no_talk_2_1_ru">
+		<text>Иди, куда шёл.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_no_talk_3_1_en">
+		<text>Clear off.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b18_noah_no_talk_3_1_ru">
+		<text>Проваливай.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_farewell_1_1_en">
+		<text>Well, good luck to you!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_farewell_1_1_ru">
+		<text>Ну, удачи тебе!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_farewell_2_1_en">
+		<text>Good hunting!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_farewell_2_1_ru">
+		<text>Попутного ветра!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_greeting_1_1_en">
+		<text>Hello.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_greeting_1_1_ru">
+		<text>Здравствуй.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_greeting_2_1_en">
+		<text>Hey, stalker. How are you?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b215_stalker_guide_greeting_2_1_ru">
+		<text>Здравствуй, сталкер.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_farewell_1_1_en">
+		<text>That's right, get on outta here!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_farewell_1_1_ru">
+		<text>Иди, иди, нечего тебе тут делать!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_farewell_2_1_en">
+		<text>Don't let the door hit you...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_farewell_2_1_ru">
+		<text>Давай, давай, не задерживайся...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_greeting_1_1_en">
+		<text>So, you got anything new?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_greeting_1_1_ru">
+		<text>Ну что, есть что-то новое?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_greeting_2_1_en">
+		<text>What are you, a statue? If you got something, spill the beans. If not, take a hike!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b30_owl_stalker_trader_greeting_2_1_ru">
+		<text>Да чего ты топчешься? Если есть что, выкладывай, нет - проваливай!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_drink_no_more_1_en">
+		<text>How's it hanging, stalker?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_drink_no_more_1_ru">
+		<text>Ну, как оно, сталкер?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_drunk_1_en">
+		<text>Uhh... What do you want...?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_drunk_1_ru">
+		<text>Ну и чё надо...?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_drunk_discount_1_en">
+		<text>Uhm... Did you forget something?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_drunk_discount_1_ru">
+		<text>Ты, это... Забыл чего?</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_no_sleep_1_1_en">
+		<text>Mm? What...? Let me sleep...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_no_sleep_1_1_ru">
+		<text>М-м? Чего ты, ну...? Дай поспать... Будь человеком.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_no_sleep_2_1_en">
+		<text>Come on, leave me alone...!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_no_sleep_2_1_ru">
+		<text>Н-ну... сгинь!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_no_sleep_3_1_en">
+		<text>It's over there... Help yourself to a drink!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_no_sleep_3_1_ru">
+		<text>Там, вон... Ты наливай!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_realy_drunk_1_en">
+		<text>What... What can I do you for?...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_realy_drunk_1_ru">
+		<text>Стоп! Вы п-по процедурному вопросу?..</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_realy_drunk_discount_1_en">
+		<text>Aah... Eh, it's you... Come in!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_realy_drunk_discount_1_ru">
+		<text>А-а... Ты... Ну, заходи!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_sleep_2_1_en">
+		<text>...I'm telling you, there's not enough juice...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_sleep_2_1_ru">
+		<text>...Я говорю им... мало, мало...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_sleep_4_1_en">
+		<text>Hey, guys, where are you going...? Nah, I'll... I'll stay here...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_sleep_4_1_ru">
+		<text>Ребята, куда...? Да ну... Остаюсь я, остаюсь...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_sober_1_en">
+		<text>Howdy...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_sober_1_ru">
+		<text>М-м, здорово...</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_take_first_dose_1_en">
+		<text>Here's to a steady hand!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_take_first_dose_1_ru">
+		<text>Ну, чтоб руки не дрожали!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_take_second_dose_1_en">
+		<text>Here's to a good day's work!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_take_second_dose_1_ru">
+		<text>Это, чтоб работа спорилась!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_take_third_dose_1_en">
+		<text>Here's to our common goal!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b3_tech_take_third_dose_1_ru">
+		<text>Ну-у, за общее дело!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_farewell_1_1_en">
+		<text>See you... If you manage to stay in one piece, that is.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_farewell_1_1_ru">
+		<text>Живы будем - пересечёмся.</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_farewell_2_1_en">
+		<text>Drop by some time. We'll have a good time!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_farewell_2_1_ru">
+		<text>Ты заваливай. Перетрём!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_greeting_1_1_en">
+		<text>The man himself!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_greeting_1_1_ru">
+		<text>Оп-па! Нарисовался!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_greeting_2_1_en">
+		<text>So, you managed to drag your ass over here? Bravo!</text>
+	</string>
+	<string id="npcsub_scenario_zaton_zat_b7_bandit_boss_sultan_greeting_2_1_ru">
+		<text>И кто ж это к нам колёса катит ?!</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_informer_1_1_en">
+		<text>Come over, stalker. I always have something interesting for people like you.</text>
+	</string>
+	<string id="npcsub_scenario_bar_bar_informer_1_1_ru">
+		<text>Подходи, сталкер. Для таких, как ты, у меня всегда есть кое-что интересное.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_1_1_en">
+		<text>Need something fixed?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_1_1_ru">
+		<text>Что-то починить требуется?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_2_1_en">
+		<text>Want something upgraded? Or something repaired?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_2_1_ru">
+		<text>Решил улучшить что? Или поломку исправить?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_3_1_en">
+		<text>How can I help you?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_3_1_ru">
+		<text>Чем тебе помочь?</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_bye_1_1_en">
+		<text>If you need anything else, drop by.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_bye_1_1_ru">
+		<text>Если что ещё понадобится, заходи.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_bye_2_1_en">
+		<text>Sorry if I wasn't much help.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_bye_2_1_ru">
+		<text>Извини, если не сильно помог.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_bye_3_1_en">
+		<text>If you find any parts for upgrades, bring them over, we'll think of something.</text>
+	</string>
+	<string id="npcsub_scenario_escape_esc_stalker_mechanic_meet_bye_3_1_ru">
+		<text>Найдёшь какие детали для апгрейда - подтаскивай, помозгуем.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_1_1_en">
+		<text>Listen, you're in luck today, my friend. Right now only: I buy high and sell low.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_1_1_ru">
+		<text>Слушай, повезло тебе сегодня, дорогой. Только сейчас куплю задорого, продам задёшево.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_2_1_en">
+		<text>Hey, come over, if you know how to haggle.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_2_1_ru">
+		<text>Эй, подходи, если торговаться умеешь.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_3_1_en">
+		<text>Well, show me what the Zone has given you.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_3_1_ru">
+		<text>Ну, показывай, чем Зона наградила.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_1_1_en">
+		<text>And so we part, like ships at sea.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_1_1_ru">
+		<text>И разошлись, как в море корабли.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_2_1_en">
+		<text>Oh, well done! Oh, you've tricked Ashot!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_2_1_ru">
+		<text>Ай, молодец! Ай, обманул Ашота!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_2_2_en">
+		<text>Ashot will be more careful with you from now on!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_2_2_ru">
+		<text>Будет Ашот с тобой теперь внимательнее!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_3_1_en">
+		<text>I'll tell you one clever thing, just don't be offended.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_3_1_ru">
+		<text>Я тебе один умный вещь скажу, только ты не обижайся.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_3_2_en">
+		<text>Listen, money isn't everything, you understand, yes?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_3_2_ru">
+		<text>Слушай, деньги не главное, понимаешь, да?</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_3_3_en">
+		<text>Go, my friend.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_ashot_trader_meet_bye_3_3_ru">
+		<text>Иди, дорогой.</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_bye_1_1_en">
+		<text>See you!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_bye_1_1_ru">
+		<text>Бывай!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_bye_2_1_en">
+		<text>See you!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_bye_2_1_ru">
+		<text>Бывай!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_bye_3_1_en">
+		<text>Bye!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_bye_3_1_ru">
+		<text>Бай!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_greet_1_1_en">
+		<text>Ah, hi!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_greet_1_1_ru">
+		<text>А, привет!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_greet_2_1_en">
+		<text>Hiya!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_greet_2_1_ru">
+		<text>Хаюшки!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_greet_3_1_en">
+		<text>Hiya!</text>
+	</string>
+	<string id="npcsub_scenario_jupiter_jup_tech_meet_greet_3_1_ru">
+		<text>Хаюшки!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_bye_1_1_en">
+		<text>Drop by if you feel like a chat.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_bye_1_1_ru">
+		<text>Ты заходи, если потрепаться охота придёт.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_bye_2_1_en">
+		<text>Well, whenever you're in our swamps, you're welcome, as they say.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_bye_2_1_ru">
+		<text>Ну, как будешь у нас на болотах, как говорится, милости просим.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_bye_3_1_en">
+		<text>Come again, it's deadly boring here, nobody to chat with all day long.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_bye_3_1_ru">
+		<text>Заходи ещё, а то скукотища тут, потрепаться целыми днями не с кем.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_greet_1_1_en">
+		<text>Good health to you! How about a drink and a bite?</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_greet_1_1_ru">
+		<text>Здрав буди! Как насчёт выпить-закусить?</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_greet_2_1_en">
+		<text>Hello, hello!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_greet_2_1_ru">
+		<text>Здравствуй, здравствуй!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_greet_3_1_en">
+		<text>Look who's here in our swamp!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_barman_meet_greet_3_1_ru">
+		<text>Какие люди на нашем болоте!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_bye_1_1_en">
+		<text>If anything comes up, you know where to find me.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_bye_1_1_ru">
+		<text>Если что, вы знаете, где меня искать.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_bye_2_1_en">
+		<text>Well, if that's all, I think I'll get on with my work.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_bye_2_1_ru">
+		<text>Что ж, если это всё, то я, пожалуй, займусь своей работой.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_bye_3_1_en">
+		<text>I'll be very glad if my findings turn out to be useful to all of us.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_bye_3_1_ru">
+		<text>Я буду очень рад, если мои выводы окажутся полезными для всех нас.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_greet_1_1_en">
+		<text>Yes, yes.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_greet_1_1_ru">
+		<text>Да-да.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_greet_2_1_en">
+		<text>Sorry, I didn't notice you come in.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_greet_2_1_ru">
+		<text>Извините, я и не заметил, как вы вошли.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_greet_3_1_en">
+		<text>Is that you? Well, good day.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_doctor_meet_greet_3_1_ru">
+		<text>Это вы? Что ж, день добрый.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_1_1_en">
+		<text>Remember, a good shooter is one whose gun only speaks when there's a reason.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_1_1_ru">
+		<text>Запомни, хороший стрелок тот, у которого ствол говорит только по делу.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_2_1_en">
+		<text>If you have any other problem, come over.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_2_1_ru">
+		<text>Будет ещё какая проблема, подходи.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_2_2_en">
+		<text>I always help good people.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_2_2_ru">
+		<text>Хорошим людям я всегда помогу.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_3_1_en">
+		<text>Well, break a leg.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_bye_3_1_ru">
+		<text>Ну, ни пуха ни пера.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_1_1_en">
+		<text>If you have anything to fix, hand it over.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_1_1_ru">
+		<text>Если есть что починить, давай сюда.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_2_1_en">
+		<text>Upgrade or repair?</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_2_1_ru">
+		<text>Апгрейд или ремонт?</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_2_2_en">
+		<text>We'll slap it all together with blue duct tape.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_2_2_ru">
+		<text>Всё захреначим синей изолентой.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_3_1_en">
+		<text>Mind you, I fix hardware in no time, but I can't fix an owner's clumsy hands.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_tech_meet_greet_3_1_ru">
+		<text>Учти, проблемы с железом я устраняю на раз, но кривые руки хозяину не правлю.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_bye_1_1_en">
+		<text>Fair winds!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_bye_1_1_ru">
+		<text>Попутного ветра!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_bye_2_1_en">
+		<text>Safe travels!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_bye_2_1_ru">
+		<text>Доброй тебе дороги!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_bye_3_1_en">
+		<text>If you're nearby, drop in!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_bye_3_1_ru">
+		<text>Будешь неподалёку - заглядывай!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_greet_1_1_en">
+		<text>Welcome back, friend!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_greet_1_1_ru">
+		<text>С возвращением, друг!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_greet_2_1_en">
+		<text>Greetings!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_greet_2_1_ru">
+		<text>Приветствую!</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_greet_3_1_en">
+		<text>Good for you, you came back alive. Glad to see you.</text>
+	</string>
+	<string id="npcsub_scenario_marsh_mar_csky_trader_meet_greet_3_1_ru">
+		<text>Вот молодец, живой пришёл. Рад тебя видеть.</text>
+	</string>
+	<string id="npcsub_scenario_military_mil_freedom_guards_warning_actor_1_1_en">
+		<text>Put that damn piece away!</text>
+	</string>
+	<string id="npcsub_scenario_military_mil_freedom_guards_warning_actor_1_1_ru">
+		<text>Убирай волыну к чёрту!</text>
+	</string>
+	<string id="npcsub_scenario_military_mil_freedom_guards_warning_actor_2_1_en">
+		<text>Hey, you, behave yourself!</text>
+	</string>
+	<string id="npcsub_scenario_military_mil_freedom_guards_warning_actor_2_1_ru">
+		<text>Ты это, не безобразничай!</text>
+	</string>
+	<string id="npcsub_scenario_military_mil_freedom_guards_warning_actor_2_2_en">
+		<text>Put the gun away, will you!</text>
+	</string>
+	<string id="npcsub_scenario_military_mil_freedom_guards_warning_actor_2_2_ru">
+		<text>Ствол спрячь, а!</text>
+	</string>
 	<string id="npcsub_stalker_1_ce_intro_1_1_en">
 		<text>Just remembered one.</text>
 	</string>

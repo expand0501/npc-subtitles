@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPC Subtitles: check the texts</title>
+<style>
+:root { --bg:#16181a; --card:#1f2225; --line:#34393d; --text:#e6e3d8; --dim:#9b9d98; --accent:#e0a458; --bad:#e2705f; --warn:#d9b44a; --ok:#7fb77e; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 "Segoe UI",system-ui,sans-serif; }
+button, select, input, textarea { font:inherit; color:inherit; background:#2a2e32; border:1px solid var(--line); border-radius:6px; padding:6px 10px; }
+button { cursor:pointer; } button:hover { border-color:var(--accent); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+header { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); padding:10px 16px; }
+.wrap { max-width:1160px; margin:0 auto; }
+.bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; } .bar + .bar { margin-top:8px; }
+.bar .grow { flex:1; min-width:180px; }
+h1 { font-size:18px; margin:0 12px 0 0; }
+main { padding:12px 16px 80px; }
+details { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 14px; margin-bottom:12px; }
+summary { cursor:pointer; font-weight:600; } details li { margin:4px 0; }
+.item { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--line); border-radius:8px; padding:10px 12px; margin-bottom:10px; }
+.item.u2 { border-left-color:var(--bad); } .item.u1 { border-left-color:var(--warn); } .item.done { border-left-color:var(--ok); }
+.top { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:6px; }
+.tag { font-size:12px; border-radius:10px; padding:1px 8px; border:1px solid currentColor; } .tag.u2 { color:var(--bad); } .tag.u1 { color:var(--warn); } .tag.done { color:var(--ok); }
+small, .dim { color:var(--dim); font-size:13px; }
+.seg { display:grid; grid-template-columns:52px 1fr 1fr; gap:8px; margin-top:6px; }
+.seg span { color:var(--dim); font-size:13px; padding-top:8px; text-align:right; }
+textarea { width:100%; min-height:38px; resize:vertical; field-sizing:content; } textarea.edited { border-color:var(--accent); } textarea.wrong { border-color:var(--bad); }
+.foot { display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; align-items:center; } .foot input[type=text] { flex:1; min-width:180px; }
+.play { min-width:86px; } .on { background:#31513a; border-color:var(--ok); } #msg { color:var(--accent); }
+.main { background:var(--accent); color:#1b1710; border-color:var(--accent); font-weight:600; }
+@media (max-width:700px) { .seg { grid-template-columns:1fr; } .seg span { text-align:left; padding:0; } header { position:static; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="bar"><h1 data-t="title"></h1><span id="count" class="dim grow"></span>
+    <button id="lang"></button><button id="load" data-t="load"></button><button id="save" class="main" data-t="save"></button></div>
+  <div class="bar"><input id="q" class="grow" type="search">
+    <select id="level"></select><select id="voice"></select><select id="type"></select><select id="state"></select></div>
+  <div class="bar"><button id="pickdb" data-t="pickdb"></button><button id="pickmods" data-t="pickmods"></button><span id="msg" role="status"></span></div>
+</div></header>
+<main class="wrap">
+  <details id="help"><summary data-t="how"></summary><div id="howto"></div></details>
+  <div id="list"></div><button id="more" data-t="more"></button>
+</main>
+<input id="dbfile" type="file" accept=".db0" hidden><input id="fixfile" type="file" accept=".json" hidden><input id="modsdir" type="file" webkitdirectory hidden>
+<script>
+"use strict";
+const PAGE = /*DATA*/null;
+const DATA = PAGE.items, STEP = 40, KEY = "npcsub-check";
+const $ = id => document.getElementById(id);
+const el = (tag, props, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+
+const T = {
+en: { title:"NPC Subtitles: check the texts", load:"Open a fixes file", save:"Save my fixes", pickdb:"1. Choose sounds_voices.db0", pickmods:"2. Choose the GAMMA mods folder",
+  more:"Show more", how:"How this works", search:"Search text or file name", play:"Play", stop:"Stop", ok:"Correct", okd:"Marked correct", reset:"Undo my changes", none:"No words in it", note:"Comment (optional)",
+  allv:"All voices", allt:"All kinds of lines", u2:"very unsure", u1:"unsure", lv:["All texts","Unsure and very unsure","Very unsure only"], st:["Checked and not","Not checked yet","Checked by me","Changed by me"],
+  heard:"Speech recognition heard: ", spokenEn:"spoken in English", spokenUk:"spoken in Ukrainian", caption:"game's own caption", also:n => "used in " + n + " files", nothing:"Nothing matches these filters.",
+  count:(n,a,d,c) => n + " of " + a + " shown · " + d + " checked · " + c + " changed", needdb:"To listen, first choose Anomaly\\db\\sounds\\sounds_voices.db0 (button 1).",
+  needmods:"This recording is from a voice mod. Choose the folder GAMMA\\mods (button 2).", nopick:"No folder was opened. If the browser refused the folder, choose the folder of one voice mod inside it.", onemod:"This browser opens voice mods one at a time. Choose the folder of one mod (press again for the next): ", loose:n => n ? n + " recordings found." : "No voice recordings in this folder. Choose the mod's own folder, the one that contains gamedata.", dbok:"Game voices ready.", dbbad:"This is not the sounds_voices.db0 of Anomaly 1.5.3.",
+  modsok:"Mods folder ready.", nofile:m => "Not found in your mods folder: " + m, noplay:"This recording cannot be played.", who:"Your name for the credits (may stay empty):", saved:n => n + " entries saved. Send the file npcsub_fixes_….json back.", empty:"Nothing checked yet.",
+  bad:"Some texts are empty, contain | or letters the game cannot show (marked red). Fix them first.", opened:(n,s) => n + " entries opened" + (s ? ", " + s + " skipped (the text has changed since)" : "") + ".", notfix:"This is not a fixes file.", nostore:"This browser does not keep your work. Save the file before closing the page.",
+  help:["To listen, press button 1 and choose <b>Anomaly\\db\\sounds\\sounds_voices.db0</b>. For lines of voice mods, press button 2 and choose the <b>GAMMA\\mods</b> folder; if your browser cannot open it, the page asks for each voice mod's folder instead. Your files stay on your PC; nothing is uploaded.",
+    "Play a line. If both texts are right, press <b>Correct</b>. If not, change the Russian (left) or English (right) text; your change is kept at once, <b>Correct</b> is not needed then.",
+    "The Russian text should match the voice word for word. The English one is a translation (for English voices it is the other way round).",
+    "Red = most likely wrong, yellow = maybe wrong. These come first.", "The page remembers your work in this browser. When you stop, press <b>Save my fixes</b> and send back the file. You don't need to check everything."] },
+ru: { title:"NPC Subtitles: проверка текстов", load:"Открыть файл правок", save:"Сохранить правки", pickdb:"1. Выбрать sounds_voices.db0", pickmods:"2. Выбрать папку mods из GAMMA",
+  more:"Показать ещё", how:"Как это работает", search:"Поиск по тексту или имени файла", play:"Слушать", stop:"Стоп", ok:"Всё верно", okd:"Отмечено: верно", reset:"Отменить мои правки", none:"Слов нет", note:"Комментарий (необязательно)",
+  allv:"Все голоса", allt:"Все виды реплик", u2:"очень сомнительно", u1:"сомнительно", lv:["Все тексты","Сомнительные и очень сомнительные","Только очень сомнительные"], st:["Проверенные и нет","Ещё не проверенные","Проверенные мной","Изменённые мной"],
+  heard:"Распознавание речи услышало: ", spokenEn:"озвучено на английском", spokenUk:"озвучено на украинском", caption:"субтитр из самой игры", also:n => "файлов с этой репликой: " + n, nothing:"По этим фильтрам ничего нет.",
+  count:(n,a,d,c) => "Показано " + n + " из " + a + " · проверено " + d + " · изменено " + c, needdb:"Чтобы слушать, сначала выберите Anomaly\\db\\sounds\\sounds_voices.db0 (кнопка 1).",
+  needmods:"Эта запись из мода на озвучку. Выберите папку GAMMA\\mods (кнопка 2).", nopick:"Папка не открыта. Если браузер отказался её открыть, выберите внутри неё папку одного мода на озвучку.", onemod:"Этот браузер открывает моды на озвучку по одному. Выберите папку одного мода (для следующего нажмите ещё раз): ", loose:n => n ? "Найдено записей: " + n + "." : "В этой папке нет записей голосов. Выберите папку самого мода, в которой лежит gamedata.", dbok:"Голоса игры подключены.", dbbad:"Это не sounds_voices.db0 из Anomaly 1.5.3.",
+  modsok:"Папка модов подключена.", nofile:m => "Не найдено в вашей папке модов: " + m, noplay:"Эту запись не удалось воспроизвести.", who:"Ваше имя для благодарностей (можно не указывать):", saved:n => "Сохранено записей: " + n + ". Отправьте файл npcsub_fixes_….json обратно.", empty:"Пока ничего не проверено.",
+  bad:"Некоторые тексты пустые, содержат | или буквы, которых нет в игре (отмечены красным). Сначала исправьте их.", opened:(n,s) => "Открыто записей: " + n + (s ? ", пропущено: " + s + " (текст с тех пор изменился)" : "") + ".", notfix:"Это не файл правок.", nostore:"Этот браузер не сохраняет вашу работу. Сохраните файл, прежде чем закрыть страницу.",
+  help:["Чтобы слушать, нажмите кнопку 1 и выберите <b>Anomaly\\db\\sounds\\sounds_voices.db0</b>. Для реплик из модов на озвучку нажмите кнопку 2 и выберите папку <b>GAMMA\\mods</b>; если браузер не умеет её открывать, страница попросит папку каждого мода на озвучку. Файлы остаются на вашем ПК, никуда ничего не отправляется.",
+    "Прослушайте реплику. Если оба текста верны, нажмите <b>Всё верно</b>. Если нет, исправьте русский (слева) или английский (справа) текст; правка сохраняется сразу, <b>Всё верно</b> нажимать не нужно.",
+    "Русский текст должен дословно совпадать с голосом. Английский — перевод (у английских голосов наоборот).",
+    "Красное — скорее всего ошибка, жёлтое — возможно ошибка. Они идут первыми.", "Страница помнит вашу работу в этом браузере. Когда закончите, нажмите <b>Сохранить правки</b> и отправьте файл обратно. Проверять всё не обязательно."] } };
+const TYPES = { combat:["Combat","Бой"], campfire:["Campfire: jokes, stories","У костра: анекдоты, истории"], idle:["Idle talk","Разговоры от скуки"], meet:["Greetings and warnings","Приветствия и предупреждения"], wounded:["Wounded","Раненые"], story:["Story characters","Сюжетные персонажи"] };
+
+let lang = (navigator.language || "").startsWith("ru") ? "ru" : "en", work = {}, shown = STEP, filtered = [], stored = true;
+const t = k => T[lang][k], byId = new Map(DATA.map(d => [d.ids[0], d]));
+try { const s = JSON.parse(localStorage.getItem(KEY) || "{}"); work = s.work || {}; lang = s.lang || lang; } catch { stored = false; }
+for (const k of Object.keys(work)) { const d = byId.get(k); if (!d || JSON.stringify(work[k].was) !== JSON.stringify(texts(d))) delete work[k]; }
+function keep() { try { localStorage.setItem(KEY, JSON.stringify({ lang, work })); } catch { if (stored) say(t("nostore")); stored = false; } }
+function say(s) { $("msg").textContent = s; }
+function texts(d) { return d.l.map(x => [x[1], x[2]]); }
+const touched = w => w && (w.ok || w.now || w.note);
+
+// ---- Sound: the player's own files --------------------------------------------------------------
+let db = null, mods = null, player = new Audio(), playing = null, url = null;
+
+function unpack(b, size) { // LZO1X
+  const out = new Uint8Array(size); let i = 0, o = 0, s = 0, c = b[0];
+  const lit = n => { if (i + n > b.length || o + n > size) throw Error("lzo"); out.set(b.subarray(i, i + n), o); i += n; o += n; };
+  const long = base => { let n = 0; while (b[i] === 0) { n += 255; i++; } return n + base + b[i++]; };
+  if (c > 17) { i = 1; c -= 17; lit(c); s = c < 4 ? c : 4; }
+  while (i < b.length) {
+    c = b[i++]; let n, dist;
+    if (c < 16) {
+      if (s === 0) { lit((c || long(15)) + 3); s = 4; continue; }
+      dist = (c >> 2) + (b[i++] << 2) + (s < 4 ? 1 : 2049); n = s < 4 ? 2 : 3; s = c & 3;
+    } else if (c >= 64) { dist = ((c >> 2) & 7) + (b[i++] << 3) + 1; n = (c >> 5) + 1; s = c & 3; }
+    else {
+      const mask = c >= 32 ? 31 : 7; n = ((c & mask) || long(mask)) + 2;
+      const low = b[i] | b[i + 1] << 8; i += 2; dist = (low >> 2) + 1; s = low & 3;
+      if (c < 32) { dist += ((c & 8) << 11) + 16383; if (dist === 16384) break; }
+    }
+    if (dist > o || o + n > size) throw Error("lzo");
+    while (n--) { out[o] = out[o - dist]; o++; }
+    if (s) lit(s);
+  }
+  if (o !== size) throw Error("lzo");
+  return out;
+}
+
+const loose = new Map(); // folders chosen one by one (browsers without showDirectoryPicker): "mod folder/path" -> File
+async function modFile(mod, path) {
+  const has = [mod.toLowerCase(), path.toLowerCase()];
+  for (const [k, f] of loose) { const [m, q] = k.split("|"); if (q === has[1] && m.includes(has[0])) return f; }
+  if (!mods) return null;
+  let dir = null;
+  try { dir = await mods.getDirectoryHandle(mod); } catch {
+    for await (const [name, h] of mods.entries()) if (h.kind === "directory" && name.toLowerCase().includes(mod.toLowerCase())) { dir = h; break; }
+  }
+  if (!dir) return null;
+  try {
+    const p = ("gamedata/sounds/characters_voice/" + path + ".ogg").split("/");
+    for (const x of p.slice(0, -1)) dir = await dir.getDirectoryHandle(x);
+    return await (await dir.getFileHandle(p.at(-1))).getFile();
+  } catch { return null; }
+}
+
+async function play(d, button) {
+  const again = playing === button;
+  player.pause(); if (playing) playing.textContent = t("play"); playing = null;
+  if (again) return;
+  let blob;
+  try {
+    if (d.a[0] === 0) {
+      if (!db) return say(t("needdb"));
+      const [, at, packed, size] = d.a;
+      const raw = new Uint8Array(await db.slice(at, at + (packed || size)).arrayBuffer());
+      const ogg = packed ? unpack(raw, size) : raw;
+      if (ogg[0] !== 79 || ogg[1] !== 103) throw Error("ogg");
+      blob = new Blob([ogg], { type: "audio/ogg" });
+    } else {
+      if (!mods && !loose.size) return say(t("needmods") + " " + d.a[1]);
+      const f = await modFile(d.a[1], d.a[2]);
+      if (!f) return say(t("nofile")(d.a[1] + " / " + d.a[2]));
+      blob = new Blob([f], { type: "audio/ogg" });
+    }
+    if (url) URL.revokeObjectURL(url);
+    player.src = url = URL.createObjectURL(blob);
+    playing = button; button.textContent = t("stop"); say("");
+    await player.play();
+  } catch (e) { if (e.name !== "AbortError") { say(t("noplay")); button.textContent = t("play"); playing = null; } }
+}
+player.onended = () => { if (playing) playing.textContent = t("play"); playing = null; };
+$("pickdb").onclick = () => $("dbfile").click();
+$("dbfile").onchange = e => { const f = e.target.files[0]; if (!f) return; const good = f.size === PAGE.dbsize; if (good) db = f; say(t(good ? "dbok" : "dbbad")); $("pickdb").classList.toggle("on", !!db); };
+const MODS = [...new Set(DATA.filter(d => d.a[0]).map(d => d.a[1]))];
+$("pickmods").onclick = async () => {
+  if (window.showDirectoryPicker) {
+    try { mods = await showDirectoryPicker({ id: "npcsub-mods" }); say(t("modsok")); $("pickmods").classList.add("on"); return; }
+    catch (e) { if (e.name === "AbortError") return say(t("nopick")); }
+  }
+  say(t("onemod") + MODS.join("; ")); $("modsdir").click();
+};
+$("modsdir").onchange = e => {
+  let n = 0;
+  for (const f of e.target.files) {
+    const m = /(?:^|\/)([^/]+)\/gamedata\/sounds\/characters_voice\/(.+)\.ogg$/i.exec(f.webkitRelativePath);
+    if (m) { loose.set((m[1] + "|" + m[2]).toLowerCase(), f); n++; }
+  }
+  e.target.value = ""; say(t("loose")(n)); if (n) $("pickmods").classList.add("on");
+};
+
+// ---- Checks and edits ----------------------------------------------------------------------------
+// letters the game font has: Windows-1251 for Russian, plain ASCII for English
+const RU_BAD = /[^\x20-\x7e\u0401\u0404\u0406\u0407\u040e\u0410-\u044f\u0451\u0454\u0456\u0457\u045e\u0490\u0491\u00a0\u00ab\u00bb\u00b0\u00b7\u2013\u2014\u2018-\u201a\u201c-\u201e\u2022\u2026\u2116]/, EN_BAD = /[^\x20-\x7e]/;
+const wrong = (s, i) => !s.trim() || s.includes("|") || (i ? EN_BAD : RU_BAD).test(s);
+const clean = s => s.replace(/\s+/g, " ").trim();
+function change(d, f) {
+  const k = d.ids[0], w = work[k] || { was: texts(d) };
+  f(w);
+  if (w.now && JSON.stringify(w.now) === JSON.stringify(w.was)) delete w.now;
+  if (touched(w)) work[k] = w; else delete work[k];
+  keep(); count();
+}
+
+function card(d) {
+  const root = el("div", {}), w = () => work[d.ids[0]] || {};
+  const paint = () => { root.className = "item" + (touched(w()) ? " done" : d.u ? " u" + d.u : ""); ok.textContent = t(w().ok ? "okd" : "ok"); ok.classList.toggle("on", !!w().ok);
+    none.checked = !!w().now && !w().now.length; areas.forEach(([a, n, i]) => { a.disabled = none.checked; const v = clean(a.value); a.classList.toggle("edited", v !== d.l[n][i + 1]); a.classList.toggle("wrong", wrong(v, i)); }); };
+  const areas = [], listen = el("button", { className: "play", textContent: t("play") });
+  listen.onclick = () => play(d, listen);
+  const top = el("div", { className: "top" }, listen);
+  if (d.u) top.append(el("span", { className: "tag u" + d.u, textContent: t("u" + d.u) }));
+  top.append(el("small", { textContent: [d.v.join(", "), TYPES[d.t][lang === "ru" ? 1 : 0], d.n, d.s.toFixed(1) + " s", d.ids.length > 1 ? t("also")(d.ids.length) : "",
+    d.g === "en" ? t("spokenEn") : d.g === "uk" ? t("spokenUk") : "", d.t === "story" && d.c ? t("caption") : ""].filter(Boolean).join(" · ") }));
+  root.append(top);
+  if (d.h) root.append(el("small", { textContent: t("heard") + d.h }));
+  const now = w().now && w().now.length ? w().now : texts(d);
+  d.l.forEach((x, n) => {
+    const row = el("div", { className: "seg" }, el("span", { textContent: x[0] + " s" }));
+    [0, 1].forEach(i => { const a = el("textarea", { value: now[n][i], rows: 1, lang: i ? "en" : "ru", ariaLabel: i ? "English" : "Русский" });
+      a.oninput = () => { change(d, w => { w.now = d.l.map(() => []); areas.forEach(([b, m, j]) => w.now[m][j] = clean(b.value)); delete w.ok; }); paint(); };
+      areas.push([a, n, i]); row.append(a); });
+    root.append(row);
+  });
+  const ok = el("button", {}), none = el("input", { type: "checkbox" }), note = el("input", { type: "text", placeholder: t("note"), value: w().note || "", maxLength: 500 });
+  ok.onclick = () => { change(d, w => { if (w.ok) delete w.ok; else w.ok = true; }); paint(); };  // confirms the texts as they are now, with the reader's changes
+  none.onchange = () => { change(d, w => { delete w.ok; if (none.checked) w.now = []; else delete w.now; }); if (!none.checked) areas.forEach(([a, n, i]) => a.value = d.l[n][i + 1]); paint(); };
+  note.oninput = () => { change(d, w => { if (note.value.trim()) w.note = note.value.trim(); else delete w.note; }); paint(); };
+  const undo = el("button", { textContent: t("reset") });
+  undo.onclick = () => { delete work[d.ids[0]]; keep(); count(); areas.forEach(([a, n, i]) => a.value = d.l[n][i + 1]); note.value = ""; paint(); };
+  root.append(el("div", { className: "foot" }, ok, el("label", {}, none, " " + t("none")), note, undo));
+  paint(); return root;
+}
+
+// ---- List ----------------------------------------------------------------------------------------
+function options(sel, rows) { const v = sel.value; sel.replaceChildren(...rows.map(([value, textContent]) => el("option", { value, textContent }))); if (rows.some(r => r[0] === v)) sel.value = v; }
+function count() { const all = Object.values(work); $("count").textContent = t("count")(filtered.length, DATA.length, all.filter(touched).length, all.filter(w => w.now).length); }
+function draw() { $("list").replaceChildren(...filtered.slice(0, shown).map(card)); if (!filtered.length) $("list").textContent = t("nothing"); $("more").hidden = shown >= filtered.length; count(); }
+function filter() {
+  const q = $("q").value.trim().toLowerCase(), lv = +$("level").value, v = $("voice").value, ty = $("type").value, st = $("state").value;
+  filtered = DATA.filter(d => { const w = work[d.ids[0]];
+    return d.u >= lv && (!v || d.v.includes(v)) && (!ty || d.t === ty) && (st === "0" || (st === "1" ? !touched(w) : st === "2" ? touched(w) : w && w.now)) &&
+      (!q || (d.n + " " + d.l.map(x => x[1] + " " + x[2]).join(" ") + " " + (w && w.now ? w.now.flat().join(" ") : "")).toLowerCase().includes(q)); });
+  shown = STEP; draw();
+}
+function language() {
+  document.documentElement.lang = lang; document.title = t("title");
+  document.querySelectorAll("[data-t]").forEach(n => n.textContent = t(n.dataset.t));
+  $("lang").textContent = lang === "ru" ? "English" : "Русский"; $("q").placeholder = t("search"); $("q").ariaLabel = t("search");
+  $("howto").replaceChildren(el("ol", {}, ...t("help").map(h => el("li", { innerHTML: h }))));
+  options($("level"), t("lv").map((x, i) => [String(i), x])); options($("state"), t("st").map((x, i) => [String(i), x]));
+  options($("type"), [["", t("allt")], ...Object.entries(TYPES).map(([k, x]) => [k, x[lang === "ru" ? 1 : 0]])]);
+  options($("voice"), [["", t("allv")], ...[...new Set(DATA.flatMap(d => d.v))].sort().map(x => [x, x])]);
+}
+$("lang").onclick = () => { lang = lang === "ru" ? "en" : "ru"; keep(); language(); draw(); };
+["level", "voice", "type", "state"].forEach(i => $(i).onchange = filter);
+let wait; $("q").oninput = () => { clearTimeout(wait); wait = setTimeout(filter, 200); };
+$("more").onclick = () => { const from = shown; shown += STEP; $("list").append(...filtered.slice(from, shown).map(card)); $("more").hidden = shown >= filtered.length; };
+
+// ---- Fixes file ----------------------------------------------------------------------------------
+$("save").onclick = () => {
+  const rows = Object.entries(work).filter(([, w]) => touched(w));
+  if (!rows.length) return say(t("empty"));
+  if (rows.some(([, w]) => w.now && w.now.some(r => r.some(wrong)))) { $("state").value = "3"; filter(); return say(t("bad")); }
+  const by = prompt(t("who"), ""); if (by === null) return;
+  const items = rows.map(([k, w]) => ({ ids: byId.get(k).ids, was: w.was, ...(w.now ? { now: w.now } : {}), ...(w.ok ? { ok: true } : {}), ...(w.note ? { note: w.note } : {}) }));
+  const day = new Date().toISOString().slice(0, 10), file = JSON.stringify({ format: "npcsub-fixes", version: 1, texts: PAGE.version, by: by.trim().slice(0, 60), date: day, items }, null, 1);
+  const a = el("a", { href: URL.createObjectURL(new Blob([file], { type: "application/json" })), download: "npcsub_fixes_" + (by.trim().replace(/[^\p{L}\p{N}_-]+/gu, "_").slice(0, 40) || "anon") + "_" + day + ".json" });
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 10000); say(t("saved")(items.length));
+};
+$("load").onclick = () => $("fixfile").click();
+$("fixfile").onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+  let n = 0, skipped = 0;
+  try {
+    const x = JSON.parse(await f.text()); if (x.format !== "npcsub-fixes" || !Array.isArray(x.items)) throw 0;
+    for (const i of x.items) {
+      const d = Array.isArray(i.ids) && byId.get(i.ids[0]), okNow = !i.now || (Array.isArray(i.now) && (!i.now.length || d && i.now.length === d.l.length && i.now.every(r => Array.isArray(r) && r.length === 2 && r.every(s => typeof s === "string"))));
+      if (!d || !okNow || JSON.stringify(i.was) !== JSON.stringify(texts(d))) { skipped++; continue; }
+      work[d.ids[0]] = { was: texts(d), ...(i.now ? { now: i.now } : {}), ...(i.ok ? { ok: true } : {}), ...(typeof i.note === "string" ? { note: i.note } : {}) }; n++;
+    }
+  } catch { return say(t("notfix")); }
+  keep(); $("state").value = "2"; $("level").value = "0"; filter(); say(t("opened")(n, skipped));
+};
+
+language(); $("level").value = "1"; $("help").open = !Object.keys(work).length; filter(); if (!stored) say(t("nostore"));
+</script>
+</body>
+</html>

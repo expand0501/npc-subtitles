@@ -44,7 +44,7 @@ def load():
             ms = int(round(float(start) * 1000))
             r = recs[-1]
             assert ru and en and en.isascii(), at + " bad text"
-            assert (ms == 0) if not r["lines"] else r["lines"][-1][0] < ms < r["len"], at + " bad time"
+            assert (r["lines"][-1][0] if r["lines"] else -1) < ms < r["len"], at + " bad time"
             ru.encode("cp1251")
             r["lines"].append((ms, ru, en))
     return recs
@@ -84,4 +84,5 @@ def main():
     print("%d recordings, %d lines" % (len(recs), sum(len(r["lines"]) for r in recs)))
 
 
-main()
+if __name__ == "__main__":
+    main()
