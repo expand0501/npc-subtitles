@@ -1,4 +1,4 @@
-NPC Subtitles 0.6.1 by Expand (prototype)
+NPC Subtitles 0.6.2 by Expand (prototype)
 
 Shows what NPCs say as text above their heads, in English or Russian.
 This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,

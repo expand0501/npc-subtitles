@@ -21,6 +21,11 @@ All vanilla voice sets have texts.
 Covers items 1, 4, 5 (language and size by log/state, not looks) and 6 (save and load; not the level change), plus part of 2 and 3
 (turned away, distance). By hand: readability, transcription, walls, combat, level change.
 
+## New in 0.6.2
+
+- "Speakers out of view" off, crouch about 1.3 m from a talking NPC and look straight ahead: the text stays at the top edge.
+  The same with the option on: no arrow while the head is visible.
+
 ## New in 0.6.1
 
 - Sit in a car within 10 m of a talking NPC with an open view: the text appears.

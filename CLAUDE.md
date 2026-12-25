@@ -75,6 +75,7 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 - Autotest of 0.2.0 done (`docs/history.md`); by hand: readability, transcription, walls, level change (`tests.md`).
 - Bandit and mercenary `fight/threat`, `enemy_down`, `enemy_hit`, `fire`, `threat/`: the vanilla recordings are silent
   placeholders, zombies have none (checked 2026-12-25); nothing to write. Voice mods' versions have texts.
+- 0.6.2 ZIP built 2026-12-25 (both findings of the 0.6.1 review), not released, not seen in game. By hand: `tests.md`, "New in 0.6.2".
 - 0.6.1 ZIP built 2026-12-25 (review fixes), not released, not seen in game. By hand: `tests.md`, "New in 0.6.1".
 - **0.6.0 ZIP built 2026-12-25, not released, not seen in game:** unit tests and one review done. By hand: `tests.md`, "New in 0.6.0".
 - Sidorovich (`tools/lines/trader.txt`): 49 texts, speech-to-text, nobody listened.

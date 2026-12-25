@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1251"?>
-<!-- NPC Subtitles 0.6.1 by Expand -->
+<!-- NPC Subtitles 0.6.2 by Expand -->
 <string_table>
 	<string id="npcsub_game_language">
 		<text>ru</text>
@@ -23,7 +23,7 @@
 		<text>Субтитров одновременно</text>
 	</string>
 	<string id="ui_mcm_npcsub_max_desc">
-		<text>У скольких NPC субтитры видны одновременно. Сначала показываются ближайшие видимые NPC.</text>
+		<text>У скольких NPC субтитры видны одновременно. Сначала NPC в поле зрения, затем уже показанные тексты, затем ближайшие NPC.</text>
 	</string>
 	<string id="ui_mcm_npcsub_distance">
 		<text>Дистанция (м)</text>

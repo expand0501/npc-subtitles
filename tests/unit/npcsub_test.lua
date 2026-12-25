@@ -663,6 +663,18 @@ T.test("making way near the left end always ends", function()
 end)
 
 
+-- 0.6.2
+T.test("the point above the head is off screen, the head is not: the text stays, without an arrow", function()
+	for _, off in ipairs({ true, false }) do
+		local w = world(FILES, LEN, { ["npcsub/offscreen"] = off })
+		w.stubs.game.world2ui = function(p) if p.y > 1.9 then return { x = -9999, y = 0 } end return { x = 500, y = 200 } end
+		w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 1)) w.tick() w.tick(200)
+		T.eq(w.texts(), "T:a1_1_ru")
+		T.eq(slot(w, 1).edge, nil)
+		T.eq(slot(w, 1).top, 0)
+	end
+end)
+
 -- 0.6.0
 T.test("Sidorovich: his script's sound gets a text at once; the engine is never asked whether he talks", function()
 	local w = world(FILES, LEN, { ["npcsub/meet"] = false })

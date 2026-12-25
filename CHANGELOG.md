@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.2
+
+- Fixed: the text of an NPC close to you could vanish, or move to the screen edge with an arrow, while their head was
+  still in view (found in a code review, not seen in game).
+- The hint of MCM "Subtitles at once" now says which NPCs come first.
+
 ## 0.6.1
 
 - Fixed: probably no subtitles while you sat in a vehicle (found in a code review, not seen in game).

@@ -1,4 +1,4 @@
--- NPC Subtitles 0.6.1 by Expand
+-- NPC Subtitles 0.6.2 by Expand
 -- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
 --
 -- How it works
@@ -821,6 +821,13 @@ function npcsub_hud:Place(slot, now)
 	pos.y = pos.y + HEAD_OFFSET
 	local ui = game.world2ui(pos)
 	local outside = ui.x == -9999
+	local raised_off = outside
+	if outside then -- the head itself may still be on screen: the text is then kept at the top edge
+		pos.y = pos.y - HEAD_OFFSET
+		ui = game.world2ui(pos)
+		outside = ui.x == -9999
+		pos.y = pos.y + HEAD_OFFSET
+	end
 	if active[a.id] ~= a then self:Leave(slot, now) end
 	local share
 	if slot.leaving then -- a text that fades out keeps its look and edge
@@ -857,7 +864,8 @@ function npcsub_hud:Place(slot, now)
 		slot.left = free_left(self.order, slot, lane) or slot.left
 	else
 		slot.left = clamp(ui.x - slot.box_width / 2, 0, 1024 - slot.box_width)
-		slot.top = clamp(ui.y - slot.box_height, 0, 768 - slot.box_height)
+		-- upper half with the raised point gone: it left over the top, so stay there instead of dropping to the head
+		slot.top = raised_off and ui.y < 384 and 0 or clamp(ui.y - slot.box_height, 0, 768 - slot.box_height)
 	end
 	slot.top = free_top(self.order, slot, self.frame)
 	self:MoveSlot(slot)
