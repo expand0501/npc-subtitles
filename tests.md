@@ -21,6 +21,11 @@ All vanilla voice sets have texts.
 Covers items 1, 4, 5 (language and size by log/state, not looks) and 6 (save and load; not the level change), plus part of 2 and 3
 (turned away, distance). By hand: readability, transcription, walls, combat, level change.
 
+## New in 0.6.1
+
+- Sit in a car within 10 m of a talking NPC with an open view: the text appears.
+- Three NPCs talk behind you, a fourth in front of you starts: it gets a text, the farthest one behind loses its own.
+
 ## New in 0.6.0
 
 - Sidorovich: walk up to him the first time, end a trade (with and without a deal): the text appears above his head

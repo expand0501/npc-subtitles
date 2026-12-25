@@ -1,4 +1,4 @@
--- NPC Subtitles 0.6.0 by Expand
+-- NPC Subtitles 0.6.1 by Expand
 -- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
 --
 -- How it works
@@ -9,8 +9,8 @@
 --    NPC really makes a sound.
 --  * Sidorovich and the Forester are no stalkers for the engine and never reach that callback: their sounds are
 --    taken from their script (mob_trader), which starts them at once.
---  * While somebody with a text is talking: 4 times a second the speakers are chosen (texts already shown, then
---    the nearest), and every frame the shown texts follow the head; where two would overlap,
+--  * While somebody with a text is talking: 4 times a second the speakers are chosen (speakers in view, then texts
+--    already shown, then the nearest), and every frame the shown texts follow the head; where two would overlap,
 --    the later one moves out of the way. A line starts only if its NPC is in range and
 --    visible (one ray each) and then stays until it ends, also behind an obstacle or out of range. Nothing runs when
 --    nobody talks. Nothing is saved.
@@ -308,6 +308,8 @@ local function in_sight(npc, head)
 	pick:set_flags(RAY_TARGETS)
 	pick:set_ignore_object(db.actor)
 	pick:set_ignore_object(npc)
+	local car = db.actor:get_attached_vehicle() -- else the player's own car hides everybody
+	if car then pick:set_ignore_object(car) end
 	if not pick:query() then return true end
 
 	-- shortcut: only the first hit counts, so a wall behind another NPC or behind glass doesn't hide the text;
@@ -317,8 +319,19 @@ local function in_sight(npc, head)
 	return hit.material_vis_transparency_factor >= SEE_THROUGH
 end
 
--- Texts already on screen keep their places; the others go to the nearest.
+-- A speaker at the screen edge counts as in view again only EDGE_KEEP inside it, so two don't take turns at a place.
+local function in_view(a)
+	local npc = level.object_by_id(a.id)
+	local head = npc and head_position(npc)
+	if not head then return false end
+	local ui, m = game.world2ui(head), a.front == false and EDGE_KEEP or 0
+	if ui.x == -9999 then return false end
+	return m == 0 or ui.x >= m and ui.x <= 1024 - m and ui.y >= m and ui.y <= 768 - m
+end
+
+-- Speakers in view come first; then texts already shown keep their places, and the others go to the nearest.
 local function before(a, b)
+	if a.front ~= b.front then return a.front end
 	if a.kept ~= b.kept then return a.kept end
 	return a.dist < b.dist
 end
@@ -347,7 +360,7 @@ local function start_queued(now)
 	end
 end
 
--- Ends finished lines and returns the entries to show: those on screen first, then the nearest.
+-- Ends finished lines and returns the entries to show, in the order of before().
 local function choose(now)
 	local actor_pos = db.actor:position()
 	local near = {}
@@ -367,6 +380,11 @@ local function choose(now)
 				if a.idx > 0 and (a.held == a.idx or a.dist <= (a.combat and combat_radius_sqr or radius_sqr)) then near[#near + 1] = a end
 			end
 		end
+	end
+	local crowded = #near > cfg.max
+	for i = 1, #near do
+		local a = near[i]
+		if crowded then a.front = in_view(a) else a.front = nil end
 	end
 	if #near > 1 then sort(near, before) end
 

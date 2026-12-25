@@ -24,6 +24,8 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
   that corner; texts above heads are not affected). **Fixed:** corner size (`CORNER_*`). Dropped: texts curving around the corners, reading the HUD's position.
 - Sidorovich and the Forester are the engine's `CAI_Trader`: no `on_phrase_callback`, and `active_sound_count` is a script error on
   them. `follow_traders` wraps `mob_sound.pick_sound_from_set` and `mob_trader.mob_trader.reset_scheme`; the text ends by its length.
+- 0.6.1 (Expand, 2026-12-25, **fixed**): speakers in view come before texts at the screen edge, which give up their place when
+  none is free (`in_view`); among speakers of the same sort a shown text keeps its place. The player's car is ignored by the ray.
 - A speaker behind a wall gets no text, also out of view (Claude's choice, told Expand).
 - Always on (2026-12-22): a line starts only if the NPC is visible and in range; once shown it stays until it ends,
   also behind walls or out of range; it keeps its place when a nearer NPC speaks. A queued line waits for its voice. Gone when the NPC stops talking. Off screen nothing is drawn unless "Speakers out of view" is on.
@@ -73,6 +75,7 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 - Autotest of 0.2.0 done (`docs/history.md`); by hand: readability, transcription, walls, level change (`tests.md`).
 - Bandit and mercenary `fight/threat`, `enemy_down`, `enemy_hit`, `fire`, `threat/`: the vanilla recordings are silent
   placeholders, zombies have none (checked 2026-12-25); nothing to write. Voice mods' versions have texts.
+- 0.6.1 ZIP built 2026-12-25 (review fixes), not released, not seen in game. By hand: `tests.md`, "New in 0.6.1".
 - **0.6.0 ZIP built 2026-12-25, not released, not seen in game:** unit tests and one review done. By hand: `tests.md`, "New in 0.6.0".
 - Sidorovich (`tools/lines/trader.txt`): 49 texts, speech-to-text, nobody listened.
 - 0.5.0 ZIP built 2026-12-25, not released: unit tests and two reviews done. Autotests 20261225-074015, -075326 and -080121 fine (`docs/history.md`).

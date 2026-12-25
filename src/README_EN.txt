@@ -1,4 +1,4 @@
-NPC Subtitles 0.6.0 by Expand (prototype)
+NPC Subtitles 0.6.1 by Expand (prototype)
 
 Shows what NPCs say as text above their heads, in English or Russian.
 This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,
@@ -15,6 +15,7 @@ Many lines contain strong language, most of all the bandits'.
 A line appears only when the NPC is visible and close enough. Once shown, it stays until it ends, also if the NPC
 goes behind a wall or walks away; the next line waits until you can see the NPC again. A nearer speaker does not
 take the place of a subtitle already on screen.
+An NPC in view comes first: it takes the place of a text at the screen edge when no place is free.
 Combat lines are orange by default and have their own distance; you can turn them off for enemies or for everyone.
 Jokes and stories, idle talk, greetings and warnings, and the wounded each have a switch, too.
 MCM "Speakers out of view" (on by default): lines of NPCs beside, behind, above or below you appear at the edge of

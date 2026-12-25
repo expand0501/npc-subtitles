@@ -38,7 +38,7 @@ local BASE = { ["npcsub/distance"] = 15, ["npcsub/offscreen"] = false, ["npcsub/
 
 local function world(existing, lengths, mcm)
 	local w = { now = 1000, npcs = {}, blocked = {}, cb = {}, rays = 0, shown_hud = true }
-	local ignored
+	local ignored = {}
 	local stubs = {
 		vector = vec, vector2 = vec, Frect = function() return { set = function(s) return s end } end,
 		time_global = function() return w.now end, printf = function() end, ui_mcm = { get = function(p)
@@ -59,13 +59,18 @@ local function world(existing, lengths, mcm)
 		game = { world2ui = function(p) return { x = p.x < 0 and -9999 or w.by_distance and p.x * 200 or 500, y = w.screen_y or 300 } end, translate_string = function(s) return s == "npcsub_game_language" and "ru" or w.long or "T:" .. s end },
 		level = { object_by_id = function(id) return w.npcs[id] end },
 		device = function() return { cam_pos = vec(), cam_dir = vec(1), cam_top = vec(0, 1), cam_right = vec(0, 0, -1), fov = 67, width = w.screen_w or 1920, height = w.screen_h or 1080 } end,
-		db = { actor = { position = function() return vec() end, alive = function() return true end } },
+		db = { actor = { position = function() return vec() end, alive = function() return true end, get_attached_vehicle = function() return w.car end } },
 		ray_pick = function()
 			w.rays = w.rays + 1
+			ignored = {}
 			local pick = {}
 			for _, k in ipairs({ "set_position", "set_direction", "set_range", "set_flags" }) do pick[k] = function() end end
-			function pick:set_ignore_object(o) ignored = o end
-			function pick:query() return w.blocked[ignored] end
+			function pick:set_ignore_object(o) ignored[o] = true end
+			function pick:query()
+				if w.car and not ignored[w.car] then return true end
+				for o in pairs(ignored) do if w.blocked[o] then return true end end
+				return false
+			end
 			function pick:get_result() return { material_vis_transparency_factor = 0 } end
 			return pick
 		end,
@@ -726,6 +731,26 @@ T.test("defaults: names, 40 m, small text, speakers out of view", function()
 	w.cb.on_phrase_callback("v\\joke_2", w.npc(2, -5)) w.tick() w.tick(200)
 	T.eq(w.texts(), "T:a1_1_ru T:a3_1_ru")
 	T.eq(slot(w, 1).name.text.on, true) T.eq(slot(w, 1).line.text.font, 16) T.eq(slot(w, 2).edge ~= nil, true)
+end)
+
+T.test("the car the player sits in does not hide a speaker", function()
+	local w = world(FILES, LEN)
+	w.car = {}
+	w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 5)) w.tick() w.tick(200)
+	T.eq(w.texts(), "T:a1_1_ru")
+end)
+
+T.test("a speaker in view takes the place of a text at the screen edge, none of one in view", function()
+	local w = world(FILES, LEN, { ["npcsub/offscreen"] = true })
+	for i = 1, 3 do w.cb.on_phrase_callback("v\\joke_1", w.npc(i, -i - 1)) end
+	w.tick() w.tick(200)
+	w.cb.on_phrase_callback("v\\joke_2", w.npc(4, 2)) w.tick(300) w.tick(300)
+	T.eq(w.texts(), "T:a1_1_ru T:a1_1_ru T:a3_1_ru")
+	T.eq(slot(w, 3), nil) -- the farthest of those behind
+	for i = 5, 7 do w.cb.on_phrase_callback("v\\joke_2", w.npc(i, 2 + i)) end
+	w.tick(300) w.tick(300)
+	T.eq(slot(w, 4) ~= nil and slot(w, 5) ~= nil and slot(w, 6) ~= nil, true)
+	T.eq(slot(w, 7), nil)
 end)
 
 return T.run()

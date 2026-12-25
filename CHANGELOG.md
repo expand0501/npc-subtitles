@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1
+
+- Fixed: probably no subtitles while you sat in a vehicle (found in a code review, not seen in game).
+- Fixed: NPCs talking behind you could hold all the places, so the one in front of you had no text. Speakers in view now
+  come first; a text at the screen edge gives up its place to them.
+
 ## 0.6.0
 
 - Fixed: Sidorovich and the Forester had no subtitles. 55 recordings have a text now; Sidorovich's are speech-to-text,
