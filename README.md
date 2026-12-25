@@ -1,6 +1,6 @@
 # NPC Subtitles
 
-Shows what NPCs say above their heads in S.T.A.L.K.E.R. Anomaly G.A.M.M.A., in English or Russian: the
+Shows what NPCs say above their heads in S.T.A.L.K.E.R. Anomaly G.A.M.M.A., in English, Russian or Spanish: the
 spoken lines of all 29 voice sets of the base game, the campfire jokes of base Anomaly and Campfire Expanded, traders and
 other story characters, and most recordings that GAMMA's voice mods add or replace (mercenaries among them).
 
@@ -25,7 +25,7 @@ License: [GNU GPL version 3](LICENSE).
 
 ## По-русски
 
-Показывает реплики NPC над головой, на русском или английском: реплики всех 29 наборов голосов
+Показывает реплики NPC над головой, на русском, английском или испанском: реплики всех 29 наборов голосов
 базовой игры, анекдоты у костра из Anomaly и Campfire Expanded, торговцы и другие сюжетные персонажи, а также большинство
 записей, которые добавляют или заменяют голосовые моды GAMMA (в том числе для наёмников).
 

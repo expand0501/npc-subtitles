@@ -21,6 +21,12 @@ All vanilla voice sets have texts.
 Covers items 1, 4, 5 (language and size by log/state, not looks) and 6 (save and load; not the level change), plus part of 2 and 3
 (turned away, distance). By hand: readability, transcription, walls, combat, level change.
 
+## Spanish
+
+- Game language Spanish (with GAMMA's Spanish mod, 343): subtitles and every MCM name and hint are Spanish; look at ¿ ¡ ñ and the accents.
+- MCM "Subtitle language" lists only the game's language and English; English works from the next line on.
+- Game language English or Russian: nothing changed, the list still has English and Russian.
+
 ## New in 0.6.2
 
 - "Speakers out of view" off, crouch about 1.3 m from a talking NPC and look straight ahead: the text stays at the top edge.

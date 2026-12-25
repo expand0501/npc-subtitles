@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- NPC Subtitles 1.1.0 by Expand -->
+<string_table>
+	<string id="npcsub_game_language">
+		<text>es</text>
+	</string>
+	<string id="ui_mcm_menu_npcsub">
+		<text>NPC Subtitles</text>
+	</string>
+	<string id="ui_mcm_npcsub_title">
+		<text>NPC Subtitles</text>
+	</string>
+	<string id="ui_mcm_npcsub_credits">
+		<text>NPC Subtitles, de Expand. Muestra sobre la cabeza de los PNJ lo que dicen. Incluye todas las voces del juego base y la mayoría de las grabaciones de los mods de voces de GAMMA; las de otros mods de voces no tienen texto.</text>
+	</string>
+	<string id="ui_mcm_npcsub_enabled">
+		<text>Mostrar subtítulos</text>
+	</string>
+	<string id="ui_mcm_npcsub_enabled_desc">
+		<text>Muestra el texto de la frase sobre el PNJ que está hablando.</text>
+	</string>
+	<string id="ui_mcm_npcsub_max">
+		<text>Subtítulos a la vez</text>
+	</string>
+	<string id="ui_mcm_npcsub_max_desc">
+		<text>Cuántos PNJ pueden tener subtítulo al mismo tiempo. Primero van los PNJ a la vista, luego los textos que ya están en pantalla y después los PNJ más cercanos.</text>
+	</string>
+	<string id="ui_mcm_npcsub_distance">
+		<text>Distancia (m)</text>
+	</string>
+	<string id="ui_mcm_npcsub_distance_desc">
+		<text>Solo se muestran subtítulos de los PNJ que estén a esta distancia o menos, en metros. Las frases de combate tienen su propia distancia.</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_lines">
+		<text>Frases de combate</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_lines_desc">
+		<text>De quién se subtitulan las frases de combate: gritos en la lucha, avisos de ataque y defensa, pánico. "Sin enemigos": los enemigos no tienen subtítulo, así que su texto no los delata ni ocupa sitio. No afecta a las demás frases.</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_all">
+		<text>Todos</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_friends">
+		<text>Sin enemigos</text>
+	</string>
+	<string id="npcsub_combat_lines_lst_off">
+		<text>Desactivado</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_distance">
+		<text>Frases de combate: distancia (m)</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_distance_desc">
+		<text>Las frases de combate solo se muestran si el PNJ está a esta distancia o menos, en metros.</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_color">
+		<text>Frases de combate: color propio</text>
+	</string>
+	<string id="ui_mcm_npcsub_combat_color_desc">
+		<text>Las frases de combate son naranjas. Desactivado: blancas, como todas las demás.</text>
+	</string>
+	<string id="ui_mcm_npcsub_names">
+		<text>Nombre del que habla</text>
+	</string>
+	<string id="ui_mcm_npcsub_names_desc">
+		<text>Muestra el nombre del PNJ encima del texto.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_look">
+		<text>Aspecto</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_combat">
+		<text>Frases de combate</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_debug">
+		<text>Para buscar problemas</text>
+	</string>
+	<string id="ui_mcm_npcsub_outline">
+		<text>Contorno</text>
+	</string>
+	<string id="ui_mcm_npcsub_outline_desc">
+		<text>Un borde oscuro alrededor de las letras las mantiene nítidas sobre fondos claros. Desactivado: solo una sombra fina a un lado.</text>
+	</string>
+	<string id="ui_mcm_npcsub_shadow">
+		<text>Sombra suave</text>
+	</string>
+	<string id="ui_mcm_npcsub_shadow_desc">
+		<text>Una zona oscura sin bordes detrás del texto, para leerlo mejor sobre nieve, cielo o fuego.</text>
+	</string>
+	<string id="npcsub_shadow_lst_off">
+		<text>Desactivada</text>
+	</string>
+	<string id="npcsub_shadow_lst_light">
+		<text>Clara</text>
+	</string>
+	<string id="npcsub_shadow_lst_dark">
+		<text>Oscura</text>
+	</string>
+	<string id="ui_mcm_npcsub_name_color">
+		<text>Nombre: color de la facción</text>
+	</string>
+	<string id="ui_mcm_npcsub_name_color_desc">
+		<text>El nombre tiene el color de la facción. Desactivado: todos los nombres son grises. Requiere "Nombre del que habla".</text>
+	</string>
+	<string id="ui_mcm_npcsub_font">
+		<text>Tamaño del texto</text>
+	</string>
+	<string id="ui_mcm_npcsub_font_desc">
+		<text>Tamaño del texto de los subtítulos.</text>
+	</string>
+	<string id="npcsub_font_lst_small">
+		<text>Pequeño</text>
+	</string>
+	<string id="npcsub_font_lst_medium">
+		<text>Mediano</text>
+	</string>
+	<string id="npcsub_font_lst_large">
+		<text>Grande</text>
+	</string>
+	<string id="ui_mcm_npcsub_lang">
+		<text>Idioma de los subtítulos</text>
+	</string>
+	<string id="ui_mcm_npcsub_lang_desc">
+		<text>Idioma de los subtítulos. No cambia las voces. Un subtítulo que ya está en pantalla cambia con su siguiente frase.</text>
+	</string>
+	<string id="npcsub_lang_lst_auto">
+		<text>El del juego (español)</text>
+	</string>
+	<string id="npcsub_lang_lst_en">
+		<text>Inglés</text>
+	</string>
+	<string id="npcsub_lang_lst_ru">
+		<text>Ruso</text>
+	</string>
+	<string id="ui_mcm_npcsub_debug">
+		<text>Registro de depuración</text>
+	</string>
+	<string id="ui_mcm_npcsub_debug_desc">
+		<text>Escribe en el registro del juego las frases detectadas, con la marca [NPCSub]. Solo para buscar problemas.</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen">
+		<text>PNJ fuera de la vista</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_desc">
+		<text>Muestra también las frases de los PNJ que están a tu lado, detrás, encima o debajo: en el borde de la pantalla, con una flecha. Solo los PNJ que verías si te giraras hacia ellos.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_kinds">
+		<text>Tipos de frases</text>
+	</string>
+	<string id="ui_mcm_npcsub_campfire">
+		<text>Hoguera: chistes e historias</text>
+	</string>
+	<string id="ui_mcm_npcsub_campfire_desc">
+		<text>Chistes, historias y las respuestas de los que escuchan.</text>
+	</string>
+	<string id="ui_mcm_npcsub_idle">
+		<text>Charla ociosa</text>
+	</string>
+	<string id="ui_mcm_npcsub_idle_desc">
+		<text>Lo que los PNJ se dicen a sí mismos y entre ellos: comentarios, saqueo, comercio, música.</text>
+	</string>
+	<string id="ui_mcm_npcsub_meet">
+		<text>Saludos y avisos</text>
+	</string>
+	<string id="ui_mcm_npcsub_meet_desc">
+		<text>Saludos, despedidas, órdenes de parar o de bajar el arma; también lo que dicen los comerciantes y otros personajes de la historia cuando llegas o te vas. Desactivado: puedes perderte un aviso.</text>
+	</string>
+	<string id="ui_mcm_npcsub_wounded">
+		<text>Heridos</text>
+	</string>
+	<string id="ui_mcm_npcsub_wounded_desc">
+		<text>Peticiones de ayuda y agradecimientos de los PNJ heridos.</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_faint">
+		<text>Textos lejanos más tenues</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_faint_desc">
+		<text>Cuanto más lejos está el que habla, más tenue es el texto.</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_small">
+		<text>Textos lejanos más pequeños</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_small_desc">
+		<text>Los textos de los PNJ lejanos son un tamaño más pequeños. No tiene efecto con el tamaño del texto "Pequeño".</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_names">
+		<text>PNJ fuera de la vista: nombre</text>
+	</string>
+	<string id="ui_mcm_npcsub_offscreen_names_desc">
+		<text>Muestra el nombre en estos textos, aunque "Nombre del que habla" esté desactivado. Requiere "PNJ fuera de la vista".</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_alpha">
+		<text>Textos lejanos: intensidad a la distancia máxima, %</text>
+	</string>
+	<string id="ui_mcm_npcsub_far_alpha_desc">
+		<text>Qué intensidad conserva el texto de un PNJ a la distancia máxima. Más bajo: más tenue; 100: no cambia con la distancia. Requiere "Textos lejanos más tenues".</text>
+	</string>
+	<string id="ui_mcm_npcsub_no_hud">
+		<text>Subtítulos con el HUD oculto</text>
+	</string>
+	<string id="ui_mcm_npcsub_no_hud_desc">
+		<text>Muestra los subtítulos también cuando juegas sin HUD (comando de consola "hud_draw 0"). Desactivado: sin HUD no hay subtítulos.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_corners">
+		<text>Esquinas que quedan libres</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_left">
+		<text>Arriba a la izquierda</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_left_desc">
+		<text>Los textos del borde de la pantalla (personajes fuera de la vista) no ocupan esta esquina. Desactívalo si tu HUD no tiene nada ahí. No afecta a los textos sobre las cabezas.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_right">
+		<text>Arriba a la derecha</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_right_desc">
+		<text>Los textos del borde de la pantalla (personajes fuera de la vista) no ocupan esta esquina. Desactívalo si tu HUD no tiene nada ahí. No afecta a los textos sobre las cabezas.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_left">
+		<text>Abajo a la izquierda</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_left_desc">
+		<text>Los textos del borde de la pantalla (personajes fuera de la vista) no ocupan esta esquina. Desactívalo si tu HUD no tiene nada ahí. No afecta a los textos sobre las cabezas.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_right">
+		<text>Abajo a la derecha</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_right_desc">
+		<text>Los textos del borde de la pantalla (personajes fuera de la vista) no ocupan esta esquina. Desactívalo si tu HUD no tiene nada ahí. No afecta a los textos sobre las cabezas.</text>
+	</string>
+</string_table>

@@ -1,6 +1,6 @@
-NPC Subtitles 1.0.0 by Expand
+NPC Subtitles 1.1.0 by Expand
 
-Shows what NPCs say as text above their heads, in English or Russian.
+Shows what NPCs say as text above their heads, in English, Russian or Spanish.
 This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,
 Clear Sky, ecologists, Sin, Monolith, zombies, women, the campfire storytellers and the build_1, 3 sets. Traders and
 other story characters have texts for what they say when you come and go, Sidorovich also for what he says about
@@ -34,6 +34,7 @@ without a HUD (console command "hud_draw 0"), subtitles are still shown; MCM "Su
 Install: MO2, any priority. Needs the modded exes (GAMMA ships them).
 Disable "Anomaly Subtitles" by AntGlobes if you use it (off by default in GAMMA), or you see two subtitles.
 Settings: MCM > NPC Subtitles.
+Spanish: used when the game language is Spanish. The texts are translated from English and no Spanish speaker has checked them.
 Mid-playthrough: safe to add and remove, nothing is saved.
 
 Part of the English text of the loner voices is from Anomaly Subtitles by AntGlobes, VodoXleb, Lin and tehanow (GPL-3),

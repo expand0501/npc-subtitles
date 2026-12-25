@@ -1,6 +1,6 @@
 # NPC Subtitles
 
-Goal: show what NPCs say as text above their heads, in English and Russian, starting with campfire jokes.
+Goal: show what NPCs say as text above their heads, in English, Russian and Spanish, starting with campfire jokes.
 Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23).
 
 ## Decisions (Expand, 2026-12-22)
@@ -33,6 +33,8 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
   during a fade; one ray per candidate NPC 4 times a
   second, only while they talk within range.
 - **Fixed** (constants in `npcsub.script`): check 250 ms, longest wait for a queued line 65 s, length tolerance 60 ms, fade 200 ms, width, head offset, colors.
+- Spanish (Expand, 2026-12-26): translated from the English texts by Claude, not checked in game or by a Spanish speaker. Folder `text/spa`,
+  Windows-1252. Only in a game set to Spanish (`npcsub_game_language` = `es`); there MCM offers no Russian, the font lacks its letters.
 - Ukrainian recordings get a Russian and an English translation, no Ukrainian text.
 - License: GPL-3 (Expand, 2026-12-22), so texts from Anomaly Subtitles (AntGlobes, GPL-3) may be used. When the first are
   added: credit AntGlobes, VodoXleb, Lin and tehanow in the readmes, keep their notices and say what we changed.
@@ -45,7 +47,9 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 
 - `src/gamedata/scripts/npcsub.script`: everything at runtime (log tag `[NPCSub]`); `npcsub_mcm.script`: MCM page.
 - `tools/lines/<voice set>.txt`: the texts (edit here), then `python tools/build_lines.py` writes `npcsub_lines.script` and
-  `st_npcsub_lines.xml` (eng + rus, both with both languages). Never edit those by hand.
+  `st_npcsub_lines.xml` (eng + rus, both with both languages; spa with Spanish and English). Never edit those by hand.
+- `tools/spanish.txt`: the Spanish text of each distinct English one (`English | Spanish`). After changing an English text change its key here;
+  `build_lines.py` names lines without Spanish (they show English).
 - `tools/build_shadow.py` writes the soft shadow and arrow textures and their slices (`ui_npcsub_textures.xml`); never edit those by hand.
 - `tools/edit_lines.py <voice set>`: edit the texts in the browser (saves the txt and builds); `view_lines.py`: read-only
   page in `reports\`.
@@ -69,6 +73,9 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 - 305- Dux Characters Kit Voices Pack (disabled): replaces the same joke files; the length check then drops the text.
 
 ## Open items
+
+- **1.1.0 released 2026-12-26**: Spanish added, not seen in game. GAMMA's Spanish mod (343) selects the font set `_cent`, which has other
+  letters in place of ¿ ¡ ñ (rendered from the vanilla font textures, not seen in game); `_west` has them all. By hand: `tests.md`, "Spanish".
 
 - **1.0.0 released 2026-12-25** (first public release, repository public; Expand). Same code as 0.6.2. The release also carries
   `NPC_Subtitles_check_texts.html` as a separate file (Expand); run `make_check_page.py` again for each release that changes texts.

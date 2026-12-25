@@ -56,7 +56,7 @@ local function world(existing, lengths, mcm)
 		mob_trader = { mob_trader = { reset_scheme = function(self) if not self.quiet then w.stubs.mob_sound.pick_sound_from_set("set") end end } },
 		GetARGB = function(a, r, g, b) return { a = a, r = r, g = g, b = b } end, game_object = { enemy = 2 }, CGameFont = { alLeft = 0, alRight = 1, alCenter = 2 }, CUIScriptWnd = {},
 		GetFontLetterica16Russian = function() return 16 end, GetFontLetterica18Russian = function() return 18 end, GetFontLetterica25 = function() return 25 end,
-		game = { world2ui = function(p) return { x = p.x < 0 and -9999 or w.by_distance and p.x * 200 or 500, y = w.screen_y or 300 } end, translate_string = function(s) return s == "npcsub_game_language" and "ru" or w.long or "T:" .. s end },
+		game = { world2ui = function(p) return { x = p.x < 0 and -9999 or w.by_distance and p.x * 200 or 500, y = w.screen_y or 300 } end, translate_string = function(s) return s == "npcsub_game_language" and (mcm and mcm.game_lang or "ru") or w.long or "T:" .. s end },
 		level = { object_by_id = function(id) return w.npcs[id] end },
 		device = function() return { cam_pos = vec(), cam_dir = vec(1), cam_top = vec(0, 1), cam_right = vec(0, 0, -1), fov = 67, width = w.screen_w or 1920, height = w.screen_h or 1080 } end,
 		db = { actor = { position = function() return vec() end, alive = function() return true end, get_attached_vehicle = function() return w.car end } },
@@ -750,6 +750,21 @@ T.test("the car the player sits in does not hide a speaker", function()
 	w.car = {}
 	w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 5)) w.tick() w.tick(200)
 	T.eq(w.texts(), "T:a1_1_ru")
+end)
+
+T.test("language: a Spanish game shows Spanish, English on request, never Russian", function()
+	local function text(game_lang, lang)
+		local w = world(FILES, LEN, { game_lang = game_lang, ["npcsub/lang"] = lang })
+		w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 5))
+		w.tick()
+		return w.texts()
+	end
+	T.eq(text("es", "auto"), "T:a1_1_es")
+	T.eq(text("es", "en"), "T:a1_1_en")
+	T.eq(text("es", "ru"), "T:a1_1_es")
+	T.eq(text("en", "auto"), "T:a1_1_en")
+	T.eq(text("en", "ru"), "T:a1_1_ru")
+	T.eq(text("npcsub_game_language", "auto"), "T:a1_1_en")
 end)
 
 T.test("a speaker in view takes the place of a text at the screen edge, none of one in view", function()

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- New: Spanish. All subtitles and the MCM page are in Spanish when the game language is Spanish; MCM "Subtitle language" can switch
+  the subtitles to English. Translated from the English texts, not checked by a Spanish speaker yet.
+- English and Russian texts are the same as in 1.0.0.
+
 ## 1.0.0
 
 First public release.

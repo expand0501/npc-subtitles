@@ -1,4 +1,4 @@
--- NPC Subtitles 1.0.0 by Expand
+-- NPC Subtitles 1.1.0 by Expand
 -- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
 --
 -- How it works
@@ -114,6 +114,7 @@ local sort, floor, min, max = table.sort, math.floor, math.min, math.max
 local cfg = {}
 for k, v in pairs(defaults) do cfg[k] = v end
 local radius_sqr, combat_radius_sqr = 0, 0 -- set by load_settings
+local LANG_SUFFIX = { ru = "_ru", es = "_es" }
 local lang_suffix = "_en"
 
 local lanes = {}         -- [edge] = { from, to }: the part of it texts may cover, set by load_settings
@@ -924,9 +925,11 @@ local function load_settings()
 		up    = { cfg.free_top_left and CORNER_WIDTH or left, cfg.free_top_right and 1024 - CORNER_WIDTH or right },
 		down  = { cfg.free_bottom_left and CORNER_WIDTH or left, cfg.free_bottom_right and 1024 - CORNER_WIDTH or right },
 	}
+	local game_lang = game.translate_string("npcsub_game_language")
 	local lang = cfg.lang
-	if lang == "auto" then lang = game.translate_string("npcsub_game_language") end
-	lang_suffix = lang == "ru" and "_ru" or "_en"
+	-- the font of a Spanish game has no Russian letters
+	if lang == "auto" or (lang == "ru" and game_lang == "es") then lang = game_lang end
+	lang_suffix = LANG_SUFFIX[lang] or "_en"
 	if not cfg.enabled then active = {} end
 	-- a new language counts from the next line on
 	if hud then hud:ApplySettings() end

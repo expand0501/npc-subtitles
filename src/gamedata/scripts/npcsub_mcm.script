@@ -5,6 +5,8 @@ end
 
 function on_mcm_load()
 	local d = npcsub.defaults
+	local langs = { {"auto", "auto"}, {"en", "en"} }
+	if game.translate_string("npcsub_game_language") ~= "es" then langs[3] = {"ru", "ru"} end -- no Russian letters in that font
 	return {
 		id = "npcsub", sh = true, gr = {
 			{ id = "title", type = "slide", link = "ui_options_slider_player", text = "ui_mcm_npcsub_title", size = {512, 50}, spacing = 20 },
@@ -15,7 +17,7 @@ function on_mcm_load()
 			{ id = "offscreen", type = "check", val = 1, def = d.offscreen },
 			{ id = "offscreen_names", type = "check", val = 1, def = d.offscreen_names },
 			{ id = "no_hud", type = "check", val = 1, def = d.no_hud },
-			{ id = "lang", type = "list", val = 0, def = d.lang, content = { {"auto", "auto"}, {"en", "en"}, {"ru", "ru"} } },
+			{ id = "lang", type = "list", val = 0, def = d.lang, content = langs },
 			header("header_kinds"),
 			{ id = "campfire", type = "check", val = 1, def = d.campfire },
 			{ id = "idle", type = "check", val = 1, def = d.idle },
