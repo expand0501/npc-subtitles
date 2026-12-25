@@ -33,17 +33,27 @@ local function window()
 	}
 end
 
+-- What the tests play with unless they say otherwise (0.6.0 has other defaults); mcm.defaults = true: the mod's own.
+local BASE = { ["npcsub/distance"] = 15, ["npcsub/offscreen"] = false, ["npcsub/names"] = false, ["npcsub/font"] = "medium" }
+
 local function world(existing, lengths, mcm)
 	local w = { now = 1000, npcs = {}, blocked = {}, cb = {}, rays = 0, shown_hud = true }
 	local ignored
 	local stubs = {
 		vector = vec, vector2 = vec, Frect = function() return { set = function(s) return s end } end,
-		time_global = function() return w.now end, printf = function() end, ui_mcm = { get = function(p) return mcm and mcm[p] end },
+		time_global = function() return w.now end, printf = function() end, ui_mcm = { get = function(p)
+			if mcm and mcm[p] ~= nil then return mcm[p] end
+			if not (mcm and mcm.defaults) then return BASE[p] end
+		end },
 		getFS = function() return { exist = function(_, _, p) return existing[p] end } end,
 		sound_object = function(p) return { length = function() return lengths[p] or 0 end } end,
 		IsStalker = function() return true end, IsMonster = function() return false end,
 		clamp = function(v, a, b) return math.max(a, math.min(b, v)) end,
 		main_hud_shown = function() return w.shown_hud end,
+		get_console_cmd = function() return not w.hud_draw_off end, _HUD_STATE = true, Check_UI = function() return w.window end,
+		actor_menu = { last_mode = 0 }, pda = { dialog_closed = true }, axr_main = {},
+		mob_sound = { pick_sound_from_set = function() return w.pick end },
+		mob_trader = { mob_trader = { reset_scheme = function(self) if not self.quiet then w.stubs.mob_sound.pick_sound_from_set("set") end end } },
 		GetARGB = function(a, r, g, b) return { a = a, r = r, g = g, b = b } end, game_object = { enemy = 2 }, CGameFont = { alLeft = 0, alRight = 1, alCenter = 2 }, CUIScriptWnd = {},
 		GetFontLetterica16Russian = function() return 16 end, GetFontLetterica18Russian = function() return 18 end, GetFontLetterica25 = function() return 25 end,
 		game = { world2ui = function(p) return { x = p.x < 0 and -9999 or w.by_distance and p.x * 200 or 500, y = w.screen_y or 300 } end, translate_string = function(s) return s == "npcsub_game_language" and "ru" or w.long or "T:" .. s end },
@@ -645,6 +655,77 @@ T.test("making way near the left end always ends", function()
 	debug.sethook() jit.on()
 	T.eq(ok or tostring(why), true)
 	T.eq(slot(w, 1).edge, "down")
+end)
+
+
+-- 0.6.0
+T.test("Sidorovich: his script's sound gets a text at once; the engine is never asked whether he talks", function()
+	local w = world(FILES, LEN, { ["npcsub/meet"] = false })
+	local n, trader = w.npc(1, 3), w.stubs.mob_trader.mob_trader
+	n.active_sound_count = function() error("not for traders") end
+	w.pick = "V\\joke_1"
+	trader.reset_scheme({ object = n }) w.tick() w.tick(200)
+	T.eq(w.texts(), "T:a1_1_ru")
+	trader.reset_scheme({ object = n, quiet = true }) w.tick(1900) -- another animation, the voice goes on
+	T.eq(w.texts(), "T:a1_2_ru")
+	w.pick = "v\\other" -- a new sound without a text ends the old one
+	trader.reset_scheme({ object = n }) w.tick(300)
+	T.eq(w.texts(), "")
+	w.pick = "v\\joke_3" -- the file itself, not the third one that exists
+	trader.reset_scheme({ object = n }) w.tick(300)
+	T.eq(w.texts(), "T:a3_1_ru")
+	w.tick(4100) T.eq(w.texts(), "")
+end)
+
+T.test("HUD off with hud_draw 0: texts stay, with the option off they don't; an open window hides them", function()
+	for on, text in pairs({ [true] = "T:a1_1_ru", [false] = "" }) do
+		local w = world(FILES, LEN, { ["npcsub/no_hud"] = on })
+		w.shown_hud, w.hud_draw_off = false, true
+		w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 5)) w.tick() w.tick(200)
+		T.eq(w.texts(), text)
+		w.window = true w.tick(300) T.eq(w.texts(), "")
+	end
+	local w = world(FILES, LEN)
+	w.shown_hud = false -- hidden for another reason
+	w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 5)) w.tick() w.tick(200)
+	T.eq(w.texts(), "")
+end)
+
+T.test("corners: a free one is never entered, the others are used", function()
+	local CORNERS = { "top_left", "top_right", "bottom_left", "bottom_right" }
+	for mask = 0, 15 do
+		local set, used, bits = { ["npcsub/max"] = 6 }, {}, mask
+		for _, c in ipairs(CORNERS) do set["npcsub/free_" .. c] = bits % 2 == 1 bits = math.floor(bits / 2) end
+		for deg = 0, 355, 5 do
+			for _, up in ipairs({ -9, 0, 9 }) do
+				local a = math.rad(deg)
+				local w = away(set, math.cos(a) * 5, math.sin(a) * 5, up)
+				w.stubs.game.world2ui = function() return { x = -9999, y = 0 } end
+				for id = 2, 3 do
+					local n = w.npc(id, math.cos(a) * 5) n.z, n.y = math.sin(a) * 5, up
+					w.cb.on_phrase_callback("v\\joke_1", n)
+				end
+				w.tick(300) w.tick(300)
+				no_overlap(w)
+				for id = 1, 3 do
+					local s = slot(w, id)
+					T.eq(s.left >= 0 and s.top >= 0 and s.left + s.box_width <= 1024 and s.top + s.box_height <= 768, true)
+					local v = s.top < 80 and "top" or s.top + s.box_height > 608 and "bottom"
+					local h = s.left < 150 and "left" or s.left + s.box_width > 874 and "right"
+					if v and h then used[v .. "_" .. h] = true end
+				end
+			end
+		end
+		for _, c in ipairs(CORNERS) do T.eq(used[c] or false, not set["npcsub/free_" .. c]) end
+	end
+end)
+
+T.test("defaults: names, 40 m, small text, speakers out of view", function()
+	local w = world(FILES, LEN, { defaults = true })
+	w.cb.on_phrase_callback("v\\joke_1", w.npc(1, 39))
+	w.cb.on_phrase_callback("v\\joke_2", w.npc(2, -5)) w.tick() w.tick(200)
+	T.eq(w.texts(), "T:a1_1_ru T:a3_1_ru")
+	T.eq(slot(w, 1).name.text.on, true) T.eq(slot(w, 1).line.text.font, 16) T.eq(slot(w, 2).edge ~= nil, true)
 end)
 
 return T.run()

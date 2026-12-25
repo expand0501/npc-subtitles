@@ -1,0 +1,102 @@
+# NPC Subtitles source text: Sidorovich (UTF-8). Format: see stalker_1.txt.
+# Speech-to-text (2026-12-25), corrected from context; nobody listened. The game has no captions for these.
+
+== quests_trader_act_hasnt_weapon | scenario/trader/quests/trader_act_hasnt_weapon | vanilla
+0 | Куда ты без оружия, придурок? | Where are you going without a weapon, you idiot?
+== quests_trader_bye_give_habar | scenario/trader/quests/trader_bye_give_habar | vanilla
+0 | Эй, ты куда? А ну отдай кейс! | Hey, where are you going? Hand over that case!
+== quests_trader_bye_habar_1 | scenario/trader/quests/trader_bye_habar_1 | vanilla
+0 | Ты с кейсом не тяни. | Don't take too long with that case.
+== quests_trader_bye_habar_2 | scenario/trader/quests/trader_bye_habar_2 | vanilla
+0 | Найдёшь кейс, быстро тащи его мне. | When you find the case, bring it to me right away.
+== quests_trader_bye_habar_3 | scenario/trader/quests/trader_bye_habar_3 | vanilla
+0 | Про кейс не забудь. | Don't forget about the case.
+== quests_trader_come_here_1 | scenario/trader/quests/trader_come_here_1 | vanilla
+0 | Подойди-ка, надо тебе ситуацию прояснить. | Come over here, I need to explain the situation to you.
+== quests_trader_come_here_2 | scenario/trader/quests/trader_come_here_2 | vanilla
+0 | Ну что стоишь? Подходи, я не кусаюсь. | What are you standing there for? Come closer, I don't bite.
+== quests_trader_greet_first | scenario/trader/quests/trader_greet_first | vanilla
+0 | Здорово, рад тебя видеть. | Hello, good to see you.
+2.66 | Ну что, давай о деле поговорим? | So, shall we talk business?
+== quests_trader_greet_habar | scenario/trader/quests/trader_greet_habar | vanilla
+0 | Принёс-таки? Я знал, что на тебя можно положиться. | So you did bring it? I knew I could count on you.
+== quests_trader_habar_greet_1 | scenario/trader/quests/trader_habar_greet_1 | vanilla
+0 | Есть новости по нашему делу? | Any news about our business?
+== quests_trader_habar_greet_2 | scenario/trader/quests/trader_habar_greet_2 | vanilla
+0 | Ты кейс принёс? | Did you bring the case?
+== quests_trader_habar_greet_3 | scenario/trader/quests/trader_habar_greet_3 | vanilla
+0 | Ну что, добыл кейс? | Well, did you get the case?
+== quests_trader_habar_request | scenario/trader/quests/trader_habar_request | vanilla
+0 | Отлично, наёмник. Жду тебя с кейсом. | Excellent, mercenary. I'll be waiting for you with the case.
+== trader_bad_trade_1 | scenario/trader/trader_bad_trade_1 | vanilla
+0 | Ты бы ещё консервных банок насобирал. | Why didn't you collect some tin cans while you were at it?
+== trader_bad_trade_2 | scenario/trader/trader_bad_trade_2 | vanilla
+0 | Нафига ты эту дрянь тягаешь? | Why the hell are you hauling this junk around?
+== trader_bad_trade_3 | scenario/trader/trader_bad_trade_3 | vanilla
+0 | Что за бодягу ты мне приволок? | What kind of garbage have you dragged in here?
+== trader_bad_trade_4 | scenario/trader/trader_bad_trade_4 | vanilla
+0 | Братан, ты не врубаешься? Мне нужен реальный товар. | Don't you get it, brother? I need real goods.
+== trader_bye_1 | scenario/trader/trader_bye_1 | vanilla
+0 | Удачи! | Good luck!
+== trader_bye_2 | scenario/trader/trader_bye_2 | vanilla
+0 | Зона сведёт, увидимся. | If the Zone brings us together, we'll meet again.
+== trader_bye_3 | scenario/trader/trader_bye_3 | vanilla
+0 | Ну, будь здоров! | Well, take care!
+== trader_bye_4 | scenario/trader/trader_bye_4 | vanilla
+0 | Иди, не мозоль глаза! | Go on, get out of my sight!
+== trader_bye_5 | scenario/trader/trader_bye_5 | vanilla
+0 | Ну, проветришься, заходи. | Well, get some fresh air and drop by again.
+== trader_bye_6 | scenario/trader/trader_bye_6 | vanilla
+0 | Ну, удачной охоты, сталкер. | Well, good hunting, stalker.
+== trader_bye_7 | scenario/trader/trader_bye_7 | vanilla
+0 | Будет ещё что-то нужно, заходи. | If you need anything else, drop by.
+== trader_exchanged | scenario/trader/trader_exchanged | vanilla
+0 | Неплохо. Хороший товар. | Not bad. Good stuff.
+== trader_good_trade_1 | scenario/trader/trader_good_trade_1 | vanilla
+0 | Хорошо. Ну, будет ещё, заходи. | Good. If you get more, drop by.
+== trader_good_trade_2 | scenario/trader/trader_good_trade_2 | vanilla
+0 | Молодец. Я доволен. | Well done. I'm pleased.
+== trader_good_trade_3 | scenario/trader/trader_good_trade_3 | vanilla
+0 | Вот так бы всегда. | If only it was always like this.
+== trader_good_trade_4 | scenario/trader/trader_good_trade_4 | vanilla
+0 | Неплохо. Хороший товар. | Not bad. Good stuff.
+== trader_greet_1 | scenario/trader/trader_greet_1 | vanilla
+0 | Есть что-то стоящее? | Got anything worthwhile?
+== trader_greet_2 | scenario/trader/trader_greet_2 | vanilla
+0 | Как дела? | How are things?
+== trader_greet_3 | scenario/trader/trader_greet_3 | vanilla
+0 | Ну, здорово! | Well, hello!
+== trader_greet_4 | scenario/trader/trader_greet_4 | vanilla
+0 | Что притащил? | What have you brought?
+== trader_greet_5 | scenario/trader/trader_greet_5 | vanilla
+0 | Ну, здорово! | Well, hello!
+== trader_greet_6 | scenario/trader/trader_greet_6 | vanilla
+0 | Вернулся? | You're back?
+== trader_greet_7 | scenario/trader/trader_greet_7 | vanilla
+0 | Хабар принёс? | Did you bring any loot?
+== trader_greet_8 | scenario/trader/trader_greet_8 | vanilla
+0 | Есть что-то стоящее? | Got anything worthwhile?
+== trader_greet_9 | scenario/trader/trader_greet_9 | vanilla
+0 | Что притащил? | What have you brought?
+== trader_greet_10 | scenario/trader/trader_greet_10 | vanilla
+0 | Как дела, сталкер? | How are things, stalker?
+== trader_start_trade_1 | scenario/trader/trader_start_trade_1 | vanilla
+0 | Так, что интересует? | So, what are you interested in?
+== trader_wait_1 | scenario/trader/trader_wait_1 | vanilla
+0 | Ну, чего стоишь? | Well, what are you standing there for?
+== trader_wait_2 | scenario/trader/trader_wait_2 | vanilla
+0 | Ты говори давай, с чем пришёл? | Come on, talk. What brings you here?
+== trader_wait_3 | scenario/trader/trader_wait_3 | vanilla
+0 | Не стесняйся, выкладывай, зачем пришёл. | Don't be shy, tell me why you came.
+== trader_wait_4 | scenario/trader/trader_wait_4 | vanilla
+0 | Ты что, уснул, что ли? | Did you fall asleep or something?
+== trader_wait_5 | scenario/trader/trader_wait_5 | vanilla
+0 | Не стой как истукан. Давай, что принёс, и вали. | Don't stand there like a statue. Hand over what you brought and get lost.
+== trader_wait_6 | scenario/trader/trader_wait_6 | vanilla
+0 | Ты что, уснул? | Did you fall asleep?
+== trader_wait_7 | scenario/trader/trader_wait_7 | vanilla
+0 | Да что с тобой такое сегодня? | What's the matter with you today?
+== trader_wait_8 | scenario/trader/trader_wait_8 | vanilla
+0 | Ты что, пьян? | Are you drunk?
+== trader_wait_9 | scenario/trader/trader_wait_9 | vanilla
+0 | Ну что стоишь? Подходи, я не кусаюсь. | What are you standing there for? Come closer, I don't bite.

@@ -21,6 +21,14 @@ All vanilla voice sets have texts.
 Covers items 1, 4, 5 (language and size by log/state, not looks) and 6 (save and load; not the level change), plus part of 2 and 3
 (turned away, distance). By hand: readability, transcription, walls, combat, level change.
 
+## New in 0.6.0
+
+- Sidorovich: walk up to him the first time, end a trade (with and without a deal): the text appears above his head
+  with the voice and ends with it. The same for the Forester when you come and leave.
+- `hud_draw 0` in the console: texts still appear, none over the inventory or PDA; MCM "Subtitles with the HUD off" off: none.
+- Speakers behind you, turn slowly: no text covers BHS or the minimap. Switch a corner off: texts now go into it.
+- MCM > Default: the values of 0.6.0; the new names and hints are text in English and Russian.
+
 ## New in 0.5.0
 
 - MCM "Speakers out of view" on: somebody talks behind you: text at the bottom with a down arrow, several speakers side by side; it slides as the speaker walks; turn slowly: it goes to the side,

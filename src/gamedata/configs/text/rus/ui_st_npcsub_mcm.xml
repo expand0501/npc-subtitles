@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1251"?>
-<!-- NPC Subtitles 0.5.0 by Expand -->
+<!-- NPC Subtitles 0.6.0 by Expand -->
 <string_table>
 	<string id="npcsub_game_language">
 		<text>ru</text>
@@ -192,5 +192,38 @@
 	</string>
 	<string id="ui_mcm_npcsub_far_alpha_desc">
 		<text>Насколько ярким остаётся текст говорящего на предельном расстоянии. Меньше: бледнее; 100: не меняется с расстоянием. Работает, если включено «Дальние тексты бледнее».</text>
+	</string>
+	<string id="ui_mcm_npcsub_no_hud">
+		<text>Субтитры без HUD</text>
+	</string>
+	<string id="ui_mcm_npcsub_no_hud_desc">
+		<text>Показывает субтитры и при игре без HUD (консольная команда "hud_draw 0"). Выключено: нет HUD, нет и субтитров.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_corners">
+		<text>Свободные углы экрана</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_left">
+		<text>Верхний левый</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_left_desc">
+		<text>Тексты у края экрана (говорящие вне экрана) не заходят в этот угол. Выключите, если у вас там нет элементов HUD. На тексты над головами не влияет.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_right">
+		<text>Верхний правый</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_right_desc">
+		<text>Тексты у края экрана (говорящие вне экрана) не заходят в этот угол. Выключите, если у вас там нет элементов HUD. На тексты над головами не влияет.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_left">
+		<text>Нижний левый</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_left_desc">
+		<text>Тексты у края экрана (говорящие вне экрана) не заходят в этот угол. Выключите, если у вас там нет элементов HUD. На тексты над головами не влияет.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_right">
+		<text>Нижний правый</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_right_desc">
+		<text>Тексты у края экрана (говорящие вне экрана) не заходят в этот угол. Выключите, если у вас там нет элементов HUD. На тексты над головами не влияет.</text>
 	</string>
 </string_table>

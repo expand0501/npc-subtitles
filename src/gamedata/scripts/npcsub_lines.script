@@ -12695,6 +12695,16 @@ lines = {
 		["1"] = { { len = 1364, id = "npcsub_scenario_military_mil_freedom_guards_warning_actor_1", at = { 0 } } },
 		["2"] = { { len = 3738, id = "npcsub_scenario_military_mil_freedom_guards_warning_actor_2", at = { 0, 2680 } } },
 	},
+	["characters_voice\\scenario\\red_forest\\red_forester_hello_bye_"] = {
+		["0"] = { { len = 2229, id = "npcsub_scenario_red_forest_red_forester_hello_bye_0", at = { 0 } } },
+		["1"] = { { len = 2007, id = "npcsub_scenario_red_forest_red_forester_hello_bye_1", at = { 0 } } },
+		["2"] = { { len = 2201, id = "npcsub_scenario_red_forest_red_forester_hello_bye_2", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\red_forest\\red_forester_meet_hello_"] = {
+		["0"] = { { len = 2069, id = "npcsub_scenario_red_forest_red_forester_meet_hello_0", at = { 0 } } },
+		["1"] = { { len = 3605, id = "npcsub_scenario_red_forest_red_forester_meet_hello_1", at = { 0 } } },
+		["2"] = { { len = 3462, id = "npcsub_scenario_red_forest_red_forester_meet_hello_2", at = { 0 } } },
+	},
 	["characters_voice\\human\\stalker_1\\talk\\intros\\intro_joke_"] = {
 		["1"] = { { len = 880, id = "npcsub_stalker_1_ce_intro_1", at = { 0 } }, { len = 880, id = "npcsub_stalker_1_talk_intros_intro_joke_1", at = { 0 } } },
 		["2"] = { { len = 1381, id = "npcsub_stalker_1_ce_intro_2", at = { 0 } }, { len = 1381, id = "npcsub_stalker_1_talk_intros_intro_joke_2", at = { 0 } } },
@@ -14989,6 +14999,85 @@ lines = {
 		["6"] = { { len = 24114, id = "npcsub_story_story11_part_6", at = { 0, 2660, 6180, 9300, 11060, 13680, 15720, 17360, 21180 } } },
 		["7"] = { { len = 61447, id = "npcsub_story_story11_part_7", at = { 0, 2060, 4060, 6420, 11660, 12700, 14540, 17700, 19660, 21680, 23420, 26980, 30000, 31600, 33020, 34820, 36660, 39320, 41520, 42960, 44080, 47340, 48540, 49760, 51960, 54620, 56540, 57880, 60540 } } },
 		["8"] = { { len = 26590, id = "npcsub_story_story11_part_8", at = { 0, 4060, 6460, 8940, 10580, 11820, 13360, 16260, 18480, 20540, 22540, 24740 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_act_hasnt_weapon"] = {
+		[""] = { { len = 2443, id = "npcsub_trader_quests_trader_act_hasnt_weapon", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_bye_give_habar"] = {
+		[""] = { { len = 3177, id = "npcsub_trader_quests_trader_bye_give_habar", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_bye_habar_"] = {
+		["1"] = { { len = 1722, id = "npcsub_trader_quests_trader_bye_habar_1", at = { 0 } } },
+		["2"] = { { len = 3064, id = "npcsub_trader_quests_trader_bye_habar_2", at = { 0 } } },
+		["3"] = { { len = 1370, id = "npcsub_trader_quests_trader_bye_habar_3", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_come_here_"] = {
+		["1"] = { { len = 3212, id = "npcsub_trader_quests_trader_come_here_1", at = { 0 } } },
+		["2"] = { { len = 3237, id = "npcsub_trader_quests_trader_come_here_2", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_greet_first"] = {
+		[""] = { { len = 5132, id = "npcsub_trader_quests_trader_greet_first", at = { 0, 2660 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_greet_habar"] = {
+		[""] = { { len = 4083, id = "npcsub_trader_quests_trader_greet_habar", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_habar_greet_"] = {
+		["1"] = { { len = 1829, id = "npcsub_trader_quests_trader_habar_greet_1", at = { 0 } } },
+		["2"] = { { len = 1443, id = "npcsub_trader_quests_trader_habar_greet_2", at = { 0 } } },
+		["3"] = { { len = 1613, id = "npcsub_trader_quests_trader_habar_greet_3", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\quests\\trader_habar_request"] = {
+		[""] = { { len = 3310, id = "npcsub_trader_quests_trader_habar_request", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\trader_bad_trade_"] = {
+		["1"] = { { len = 2556, id = "npcsub_trader_trader_bad_trade_1", at = { 0 } } },
+		["2"] = { { len = 2417, id = "npcsub_trader_trader_bad_trade_2", at = { 0 } } },
+		["3"] = { { len = 2028, id = "npcsub_trader_trader_bad_trade_3", at = { 0 } } },
+		["4"] = { { len = 4362, id = "npcsub_trader_trader_bad_trade_4", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\trader_bye_"] = {
+		["1"] = { { len = 802, id = "npcsub_trader_trader_bye_1", at = { 0 } } },
+		["2"] = { { len = 2288, id = "npcsub_trader_trader_bye_2", at = { 0 } } },
+		["3"] = { { len = 1898, id = "npcsub_trader_trader_bye_3", at = { 0 } } },
+		["4"] = { { len = 1880, id = "npcsub_trader_trader_bye_4", at = { 0 } } },
+		["5"] = { { len = 1941, id = "npcsub_trader_trader_bye_5", at = { 0 } } },
+		["6"] = { { len = 3073, id = "npcsub_trader_trader_bye_6", at = { 0 } } },
+		["7"] = { { len = 2406, id = "npcsub_trader_trader_bye_7", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\trader_exchanged"] = {
+		[""] = { { len = 2974, id = "npcsub_trader_trader_exchanged", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\trader_good_trade_"] = {
+		["1"] = { { len = 3584, id = "npcsub_trader_trader_good_trade_1", at = { 0 } } },
+		["2"] = { { len = 2443, id = "npcsub_trader_trader_good_trade_2", at = { 0 } } },
+		["3"] = { { len = 1654, id = "npcsub_trader_trader_good_trade_3", at = { 0 } } },
+		["4"] = { { len = 2974, id = "npcsub_trader_trader_good_trade_4", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\trader_greet_"] = {
+		["1"] = { { len = 1421, id = "npcsub_trader_trader_greet_1", at = { 0 } } },
+		["2"] = { { len = 802, id = "npcsub_trader_trader_greet_2", at = { 0 } } },
+		["3"] = { { len = 1310, id = "npcsub_trader_trader_greet_3", at = { 0 } } },
+		["4"] = { { len = 1230, id = "npcsub_trader_trader_greet_4", at = { 0 } } },
+		["5"] = { { len = 969, id = "npcsub_trader_trader_greet_5", at = { 0 } } },
+		["6"] = { { len = 1005, id = "npcsub_trader_trader_greet_6", at = { 0 } } },
+		["7"] = { { len = 1381, id = "npcsub_trader_trader_greet_7", at = { 0 } } },
+		["8"] = { { len = 1477, id = "npcsub_trader_trader_greet_8", at = { 0 } } },
+		["9"] = { { len = 986, id = "npcsub_trader_trader_greet_9", at = { 0 } } },
+		["10"] = { { len = 1121, id = "npcsub_trader_trader_greet_10", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\trader_start_trade_"] = {
+		["1"] = { { len = 2124, id = "npcsub_trader_trader_start_trade_1", at = { 0 } } },
+	},
+	["characters_voice\\scenario\\trader\\trader_wait_"] = {
+		["1"] = { { len = 1386, id = "npcsub_trader_trader_wait_1", at = { 0 } } },
+		["2"] = { { len = 1948, id = "npcsub_trader_trader_wait_2", at = { 0 } } },
+		["3"] = { { len = 2734, id = "npcsub_trader_trader_wait_3", at = { 0 } } },
+		["4"] = { { len = 1476, id = "npcsub_trader_trader_wait_4", at = { 0 } } },
+		["5"] = { { len = 3613, id = "npcsub_trader_trader_wait_5", at = { 0 } } },
+		["6"] = { { len = 1117, id = "npcsub_trader_trader_wait_6", at = { 0 } } },
+		["7"] = { { len = 2016, id = "npcsub_trader_trader_wait_7", at = { 0 } } },
+		["8"] = { { len = 1151, id = "npcsub_trader_trader_wait_8", at = { 0 } } },
+		["9"] = { { len = 3237, id = "npcsub_trader_trader_wait_9", at = { 0 } } },
 	},
 	["characters_voice\\human\\woman\\fight\\attack\\attack_"] = {
 		["1"] = { { len = 1034, id = "npcsub_woman_fight_attack_attack_1", at = { 0 } } },

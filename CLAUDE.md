@@ -6,19 +6,24 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 ## Decisions (Expand, 2026-12-22)
 
 - Own display script; Anomaly Subtitles (AntGlobes) has crash reports and grows slower during a session (`docs/notes.md`).
-- **MCM:** on/off (on), subtitles at once (3, nearest first), distance (15 m), combat lines (everyone / no enemies / off;
+- **MCM:** on/off (on), subtitles at once (3, nearest first), distance (40 m, up to 50), combat lines (everyone / no enemies / off;
   combat = `fight/`, `alife/`, `states/panic_*`; `help/`, `threat/`, `reactions/` always show, Expand 2026-12-23), their
-  distance (15 m) and own color (on, orange), speaker name (off, on its own line above the text) and
-  its faction color (on), outline (on; off = thin shadow on one side), soft shadow (off / light / dark; light), text size (medium), language (game), debug log (off).
+  distance (15 m) and own color (on, orange), speaker name (on, on its own line above the text) and
+  its faction color (on), outline (on; off = thin shadow on one side), soft shadow (off / light / dark; light), text size (small), language (game), debug log (off).
 - 0.4.0 (Expand, 2026-12-24: "add your proposals"): overlapping texts are stacked; the one already on screen keeps its
   place, the later one moves above it (below at the top edge) and goes back only with some room to spare (no hopping). Look chosen from mockups (outline + soft shadow, no box):
   `tools/mockup_background.py`. Long texts get the narrowest width that needs no extra line.
 - 0.5.0 (Expand, 2026-12-25), all **MCM**: a switch per kind of line (campfire, idle, meet = greetings, warnings and story
-  characters, wounded; all on; `KINDS` in `npcsub.script`); speakers out of view (off): text at the screen edge with an arrow (down = behind) and the name (own switch, on);
+  characters, wounded; all on; `KINDS` in `npcsub.script`); speakers out of view (on since 0.6.0): text at the screen edge with an arrow (down = behind) and the name (own switch, on);
   speakers behind or above stand side by side, each with an arrow (mockup A, `tools/mockup_behind.py`; the list B was built, then dropped); the text
   slides along the border with its speaker's direction (`along_edge`);
   far texts fainter, far texts smaller (both on). Not wanted: finer text size, loudspeakers, scopes. Strength at the
   full distance: slider, 60 %. **Fixed:** smaller from about half of it. The engine has only fixed fonts (Letterica 16, 18, 25), no scaling.
+- 0.6.0 (Expand, 2026-12-25): defaults from Expand's MCM screenshots. **MCM:** "Subtitles with the HUD off" (`no_hud`, on: also with `hud_draw 0`;
+  still none in windows, scopes or when a script hides the HUD); four corner switches (`free_*`, all on; off = texts at the edge may use
+  that corner; texts above heads are not affected). **Fixed:** corner size (`CORNER_*`). Dropped: texts curving around the corners, reading the HUD's position.
+- Sidorovich and the Forester are the engine's `CAI_Trader`: no `on_phrase_callback`, and `active_sound_count` is a script error on
+  them. `follow_traders` wraps `mob_sound.pick_sound_from_set` and `mob_trader.mob_trader.reset_scheme`; the text ends by its length.
 - A speaker behind a wall gets no text, also out of view (Claude's choice, told Expand).
 - Always on (2026-12-22): a line starts only if the NPC is visible and in range; once shown it stays until it ends,
   also behind walls or out of range; it keeps its place when a nearer NPC speaks. A queued line waits for its voice. Gone when the NPC stops talking. Off screen nothing is drawn unless "Speakers out of view" is on.
@@ -52,7 +57,7 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 
 ## Dependencies and conflicts
 
-- Modded exes (`on_phrase_callback`). No required mods. Two sets of subtitles together with Anomaly Subtitles.
+- Modded exes (`on_phrase_callback`). Vanilla `mob_trader.script`, `mob_sound.script` (no installed mod ships or patches them, 2026-12-25). No required mods. Two sets of subtitles together with Anomaly Subtitles.
 
 ## Related installed mods
 
@@ -68,7 +73,9 @@ Covered: all 29 vanilla voice sets (`tools/lines/`), as Expand asked (2026-12-23
 - Autotest of 0.2.0 done (`docs/history.md`); by hand: readability, transcription, walls, level change (`tests.md`).
 - Bandit and mercenary `fight/threat`, `enemy_down`, `enemy_hit`, `fire`, `threat/`: the vanilla recordings are silent
   placeholders, zombies have none (checked 2026-12-25); nothing to write. Voice mods' versions have texts.
-- **0.5.0 ZIP built 2026-12-25, not released:** unit tests and two reviews done. Autotests 20261225-074015, -075326 and -080121 fine (`docs/history.md`).
+- **0.6.0 ZIP built 2026-12-25, not released, not seen in game:** unit tests and one review done. By hand: `tests.md`, "New in 0.6.0".
+- Sidorovich (`tools/lines/trader.txt`): 49 texts, speech-to-text, nobody listened.
+- 0.5.0 ZIP built 2026-12-25, not released: unit tests and two reviews done. Autotests 20261225-074015, -075326 and -080121 fine (`docs/history.md`).
   By hand: `tests.md`, "New in 0.5.0".
 - Story characters (`tools/lines/scenario.txt`): 113 texts are the game's own captions; 45 are speech-to-text nobody checked by ear.
 - `view` scenario failed once with no text visible, passed on rerun; cause unknown.

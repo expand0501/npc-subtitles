@@ -1,9 +1,10 @@
-NPC Subtitles 0.5.0 by Expand (prototype)
+NPC Subtitles 0.6.0 by Expand (prototype)
 
 Shows what NPCs say as text above their heads, in English or Russian.
 This version covers all 29 voice sets of the base game: loners, bandits, mercenaries, the military, Duty, Freedom,
 Clear Sky, ecologists, Sin, Monolith, zombies, women, the campfire storytellers and the build_1, 3 sets. Traders and
-other story characters have texts for what they say when you come and go. They have
+other story characters have texts for what they say when you come and go, Sidorovich also for what he says about
+the trade. They have
 text for the spoken lines (combat, talk, greetings, idle talk, jokes, stories); stalker_1 also for the jokes of
 Campfire Expanded (Ukrainian ones are shown in translation). Screams, coughs, laughter and music have no text.
 Voice mods: there are also texts for most recordings that GAMMA's voice mods add or replace, among them the
@@ -16,13 +17,15 @@ goes behind a wall or walks away; the next line waits until you can see the NPC 
 take the place of a subtitle already on screen.
 Combat lines are orange by default and have their own distance; you can turn them off for enemies or for everyone.
 Jokes and stories, idle talk, greetings and warnings, and the wounded each have a switch, too.
-MCM "Speakers out of view" (off by default): lines of NPCs beside, behind, above or below you appear at the edge of
+MCM "Speakers out of view" (on by default): lines of NPCs beside, behind, above or below you appear at the edge of
 the screen, with an arrow and their name (the name has its own switch), if nothing stands between you and them. The text slides along the edge as the speaker moves.
+These texts stay out of the corners of the screen, where the HUD is; MCM has a switch for each corner.
 When NPCs stand close together, their subtitles are stacked instead of covering each other.
-The look is set in MCM: text size, outline, soft shadow behind the text (off, light, dark), the speaker's name (off by
+The look is set in MCM: text size, outline, soft shadow behind the text (off, light, dark), the speaker's name (on by
 default) and its faction color, the color of combat lines. Texts of far speakers are fainter and smaller
 (two switches; how faint: MCM slider).
-No subtitles while the HUD is hidden, which includes aiming through a scope or binoculars.
+No subtitles while a window is open, a script hides the HUD, or you aim through a scope or binoculars. If you play
+without a HUD (console command "hud_draw 0"), subtitles are still shown; MCM "Subtitles with the HUD off" changes that.
 
 Install: MO2, any priority. Needs the modded exes (GAMMA ships them).
 Disable "Anomaly Subtitles" by AntGlobes if you use it (off by default in GAMMA), or you see two subtitles.

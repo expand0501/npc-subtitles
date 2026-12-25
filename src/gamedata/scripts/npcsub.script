@@ -1,4 +1,4 @@
--- NPC Subtitles 0.5.0 by Expand
+-- NPC Subtitles 0.6.0 by Expand
 -- Shows what an NPC says as text above their head. Texts and timings: npcsub_lines.script (generated).
 --
 -- How it works
@@ -7,6 +7,8 @@
 --    installed recording matches the one it was written for.
 --  * The callback comes when a line is queued; the engine may start it seconds later, so a text waits until its
 --    NPC really makes a sound.
+--  * Sidorovich and the Forester are no stalkers for the engine and never reach that callback: their sounds are
+--    taken from their script (mob_trader), which starts them at once.
 --  * While somebody with a text is talking: 4 times a second the speakers are chosen (texts already shown, then
 --    the nearest), and every frame the shown texts follow the head; where two would overlap,
 --    the later one moves out of the way. A line starts only if its NPC is in range and
@@ -21,9 +23,14 @@ local TAG = "[NPCSub]"
 defaults = {
 	enabled         = true,
 	max             = 3,         -- subtitles at once
-	distance        = 15,        -- m
-	offscreen       = false,     -- texts of speakers out of view, at the screen edge
+	distance        = 40,        -- m
+	offscreen       = true,      -- texts of speakers out of view, at the screen edge
 	offscreen_names = true,      -- with the speaker's name, also when "names" is off
+	free_top_left     = true,    -- corners that the texts at the screen edge keep clear of (HUD)
+	free_top_right    = true,
+	free_bottom_left  = true,
+	free_bottom_right = true,
+	no_hud          = true,      -- subtitles also with the console command "hud_draw 0"
 	campfire        = true,      -- kinds of lines (KINDS)
 	idle            = true,
 	meet            = true,
@@ -31,11 +38,11 @@ defaults = {
 	combat_lines    = "all",     -- texts for combat lines (KINDS): all, friends (none from enemies), off
 	combat_distance = 15,        -- m
 	combat_color    = true,
-	names           = false,     -- speaker's name above the text
+	names           = true,      -- speaker's name above the text
 	name_color      = true,      -- names in the color of the faction
 	outline         = true,      -- dark edge around the letters; off: a thin shadow on one side
 	shadow          = "light",   -- soft dark area behind the text (SHADOWS)
-	font            = "medium",
+	font            = "small",
 	far_faint       = true,      -- the farther the speaker, the fainter the text
 	far_alpha       = 60,        -- %, strength at the full distance
 	far_small       = true,      -- far speakers' texts one size smaller
@@ -66,8 +73,8 @@ local SMALL_FROM, SMALL_UNTIL = 0.55, 0.45 -- share of it where far texts turn s
 local ARROW        = 24    -- pixels at 1080p, with its transparent border (tools/build_shadow.py)
 local EDGE_SIDE    = 8     -- units between the screen edge and a text of a speaker out of view
 local EDGE_BOTTOM  = 30    -- above the compass
-local EDGE_HALF    = 330   -- top and bottom: units from the middle a text's middle can go (HUD in the corners)
-local SIDE_TOP, SIDE_BOTTOM = 110, 580 -- left and right: heights a text's middle can have
+local CORNER_WIDTH = 150   -- size of a corner that stays free: BHS with its messages, or the minimap
+local CORNER_TOP, CORNER_BOTTOM = 80, 160
 local TURN_KEEP    = 40    -- units the other side of a text has to be nearer before a neighbor changes sides
 local SIDE_GAP     = 14    -- units between texts side by side
 local CORNER       = math.rad(135) -- a speaker farther behind than this is at the bottom, else at the side
@@ -109,7 +116,8 @@ for k, v in pairs(defaults) do cfg[k] = v end
 local radius_sqr, combat_radius_sqr = 0, 0 -- set by load_settings
 local lang_suffix = "_en"
 
-local active = {}        -- [npc id] = { rec, combat, queued, start (nil until audible), idx (current line), held (line allowed on screen), shown (has a place), dist, far (share of the distance option) }
+local lanes = {}         -- [edge] = { from, to }: the part of it texts may cover, set by load_settings
+local active = {}        -- [npc id] = { rec, combat, queued, start (nil until audible), trader (the engine can't say if they are talking), idx (current line), held (line allowed on screen), shown (has a place), dist, far (share of the distance option) }
 local hud = nil
 local files = {}         -- [path prefix] = numbers of the existing files, in engine order
 local resolved = {}      -- [sound name] = recording or false
@@ -169,6 +177,19 @@ local function file_at(paths, position)
 	end
 end
 
+-- The text of a sound file, or nil if it has none or the installed recording has another length.
+function recording_of(file)
+	local prefix, number = split_number(file)
+	local group = npcsub_lines.lines[prefix]
+	local variants = group and group[number]
+	if not variants then return end
+	local length = sound_object(file):length()
+	for i = 1, #variants do
+		if math.abs(variants[i].len - length) <= LENGTH_TOL then return variants[i] end
+	end
+	dbg("%s is another recording (%s ms)", file, length)
+end
+
 -- The engine reports "<prefix><position + 1>", counted over the files that exist, not the number in the file name.
 -- A prefix may end in a digit itself ("story1_part_1" + "1"), so the longest position with a file wins.
 function find_recording(sound_name)
@@ -191,25 +212,13 @@ function find_recording(sound_name)
 			if path then break end
 		end
 	end
-	local variants
-	if path then
-		local prefix, file_number = split_number(path .. number)
-		local group = npcsub_lines.lines[prefix]
-		variants = group and group[file_number]
-	end
-	if not variants then
+	local rec = path and recording_of(path .. number)
+	if not rec then
 		dbg("no text for %s (file %s%s)", sound_name, tostring(path), tostring(number))
 		return false
 	end
-	local length = sound_object(path .. number):length()
-	for i = 1, #variants do
-		if math.abs(variants[i].len - length) <= LENGTH_TOL then
-			resolved[sound_name] = variants[i]
-			return variants[i]
-		end
-	end
-	dbg("%s%s is another recording (%s ms)", path, number, length)
-	return false
+	resolved[sound_name] = rec
+	return rec
 end
 
 local function line_kind(sound_name)
@@ -227,18 +236,50 @@ local function combat_allowed(npc)
 	return cfg.combat_lines == "all"
 end
 
-local function on_phrase(sound_name, npc)
-	if not (cfg.enabled and hud and sound_name and npc and IsStalker(npc)) then return end
+-- start: when the recording began, nil if the engine may still delay it
+local function add_line(npc, sound_name, rec, start)
 	local id = npc:id()
 	active[id] = nil -- a new line replaces the old one
-	local rec = find_recording(sound_name)
 	if not rec then return end
 	local kind = line_kind(sound_name)
 	local combat = kind == "combat"
 	if combat and combat_allowed(npc) or not combat and cfg[kind] then
-		active[id] = { rec = rec, combat = combat, queued = time_global(), idx = 0 }
+		active[id] = { rec = rec, combat = combat, queued = time_global(), start = start, trader = start ~= nil, idx = 0 }
 		hud.next_check = 0
 		dbg("%s says %s", npc:name(), rec.id)
+	end
+end
+
+local function on_phrase(sound_name, npc)
+	if not (cfg.enabled and hud and sound_name and npc and IsStalker(npc)) then return end
+	add_line(npc, sound_name, find_recording(sound_name))
+end
+
+-- Traders of the engine's own trader class (Sidorovich, the Forester): their script picks a file and plays it at once.
+local traders_followed = false
+local function follow_traders()
+	if traders_followed then return end
+	local class = mob_trader and mob_trader.mob_trader
+	local reset, pick = class and class.reset_scheme, mob_sound and mob_sound.pick_sound_from_set
+	if not (reset and pick) then
+		printf(TAG .. " mob_trader or mob_sound not found: no subtitles for Sidorovich and the Forester")
+		return
+	end
+	traders_followed = true
+
+	local picked
+	mob_sound.pick_sound_from_set = function(...)
+		picked = pick(...)
+		return picked
+	end
+	class.reset_scheme = function(self, ...)
+		picked = nil
+		local result = reset(self, ...)
+		local sound_name, npc = picked, self.object
+		if sound_name and npc and cfg.enabled and hud then
+			add_line(npc, sound_name, recording_of(sound_name:lower()), time_global())
+		end
+		return result
 	end
 end
 
@@ -314,7 +355,7 @@ local function choose(now)
 		if a.start then
 			local npc = level.object_by_id(id)
 			local age = now - a.start
-			if not (npc and npc:alive()) or age > a.rec.len or (age > START_MS and npc:active_sound_count() <= 0) then
+			if not (npc and npc:alive()) or age > a.rec.len or (age > START_MS and not a.trader and npc:active_sound_count() <= 0) then
 				active[id] = nil
 			else
 				a.id = id
@@ -382,7 +423,7 @@ local function free_top(order, slot, frame)
 				end
 			end
 		end
-		if top >= 0 and top + slot.box_height <= 768 then
+		if top >= slot.min_top and top + slot.box_height <= slot.max_bottom then
 			slot.side = side
 			return top
 		end
@@ -393,7 +434,7 @@ end
 
 -- Texts at the top or bottom edge stand side by side: the left position nearest to the wanted one that is free of the
 -- texts shown before; nil if the row is full. A text that made way stays on that side unless the other one is clearly nearer.
-local function free_left(order, slot)
+local function free_left(order, slot, lane)
 	local best, best_way, best_dir
 	for dir = -1, 1, 2 do
 		local left, moved = slot.left, true
@@ -415,7 +456,7 @@ local function free_left(order, slot)
 			return left
 		end
 		local way = math.abs(left - slot.left) - (slot.turn == dir and TURN_KEEP or 0)
-		if left >= EDGE_SIDE and left + slot.box_width <= 1024 - EDGE_SIDE and (not best or way < best_way) then
+		if left >= lane[1] and left + slot.box_width <= lane[2] and (not best or way < best_way) then
 			best, best_way, best_dir = left, way, dir
 		end
 	end
@@ -510,9 +551,10 @@ local function edge_towards(side, up, front, last)
 	return front >= 0 and up > 0 and "up" or "down"
 end
 
--- Where along that edge the middle of the text belongs: x at the top and bottom, y at the sides. A speaker who walks
--- around the player from the left goes down the left side, along the bottom from left to right and up the right side.
-local function along_edge(edge, side, up, front)
+-- Where along that edge the middle of the text belongs, between from and to: x at the top and bottom, y at the sides.
+-- A speaker who walks around the player from the left goes down the left side, along the bottom from left to right and
+-- up the right side.
+local function along_edge(edge, from, to, side, up, front)
 	local d = device()
 	local tan_up = math.tan(math.rad(d.fov) / 2) -- the engine's angle of view is the vertical one
 	local tan_side = tan_up * d.width / d.height
@@ -520,16 +562,17 @@ local function along_edge(edge, side, up, front)
 	if edge == "left" or edge == "right" then
 		local seen = math.atan(tan_side)
 		local height = math.atan2(up, math.sqrt(side * side + front * front)) / math.atan(tan_up)
-		local y = clamp(384 - 384 * height, SIDE_TOP, SIDE_BOTTOM)
-		return y + (SIDE_BOTTOM - y) * clamp((yaw - seen) / (CORNER - seen), 0, 1)
+		local y = clamp(384 - 384 * height, from, to)
+		return y + (to - y) * clamp((yaw - seen) / (CORNER - seen), 0, 1)
 	end
-	local share
+	local reach = side < 0 and 512 - from or to - 512
+	local way
 	if front < 0 then
-		share = (math.pi - yaw) / (math.pi - CORNER)
+		way = reach * min((math.pi - yaw) / (math.pi - CORNER), 1)
 	else
-		share = math.abs(side) / max(front, 0.01) / tan_side * 512 / EDGE_HALF
+		way = min(math.abs(side) / max(front, 0.01) / tan_side * 512, reach)
 	end
-	return 512 + (side < 0 and -1 or 1) * EDGE_HALF * min(share, 1)
+	return 512 + (side < 0 and -way or way)
 end
 
 class "npcsub_hud" (CUIScriptWnd)
@@ -783,13 +826,17 @@ function npcsub_hud:Place(slot, now)
 	local edge = slot.edge
 	if outside and not edge or not slot.known then return self:ShowSlot(slot, false) end
 
+	slot.min_top, slot.max_bottom = 0, 768
 	if edge == "left" or edge == "right" then
+		local lane, half = lanes[edge], slot.box_height / 2
+		slot.min_top, slot.max_bottom = lane[1], lane[2]
 		slot.left = edge == "left" and EDGE_SIDE or 1024 - EDGE_SIDE - slot.box_width
-		slot.top = along_edge(edge, from_camera(pos)) - slot.box_height / 2
+		slot.top = along_edge(edge, lane[1] + half, lane[2] - half, from_camera(pos)) - half
 	elseif edge then
-		slot.left = clamp(along_edge(edge, from_camera(pos)) - slot.box_width / 2, EDGE_SIDE, 1024 - EDGE_SIDE - slot.box_width)
+		local lane, half = lanes[edge], slot.box_width / 2
+		slot.left = along_edge(edge, lane[1] + half, lane[2] - half, from_camera(pos)) - half
 		slot.top = edge == "up" and EDGE_SIDE or 768 - EDGE_BOTTOM - slot.box_height
-		slot.left = free_left(self.order, slot) or slot.left
+		slot.left = free_left(self.order, slot, lane) or slot.left
 	else
 		slot.left = clamp(ui.x - slot.box_width / 2, 0, 1024 - slot.box_width)
 		slot.top = clamp(ui.y - slot.box_height, 0, 768 - slot.box_height)
@@ -798,6 +845,15 @@ function npcsub_hud:Place(slot, now)
 	self:MoveSlot(slot)
 	self:SetAlpha(slot, share)
 	self:ShowSlot(slot, true)
+end
+
+-- main_hud_shown() also says no with "hud_draw 0", the way to play without a HUD; the engine still draws script windows
+-- then, so with MCM "Subtitles with the HUD off" only its other conditions count (same list as in _g.script).
+local function texts_allowed()
+	if main_hud_shown() then return true end
+	return cfg.no_hud and not get_console_cmd(1, "hud_draw") and _HUD_STATE and actor_menu.last_mode == 0
+		and pda.dialog_closed == true and not Check_UI()
+		and not axr_main.binoc_is_zoomed and not axr_main.scoped_weapon_is_zoomed
 end
 
 -- Called by the engine every frame.
@@ -812,7 +868,7 @@ function npcsub_hud:Update()
 	if now >= self.next_check then
 		self.next_check = now + CHECK_MS
 		start_queued(now)
-		if main_hud_shown() then self:Assign(choose(now), now) else self:HideAll() end
+		if texts_allowed() then self:Assign(choose(now), now) else self:HideAll() end
 	end
 	if not self.shown then return end
 	self.frame = self.frame + 1
@@ -834,6 +890,14 @@ local function load_settings()
 	end
 	radius_sqr = cfg.distance * cfg.distance
 	combat_radius_sqr = cfg.combat_distance * cfg.combat_distance
+	local left, right = EDGE_SIDE, 1024 - EDGE_SIDE
+	local top, bottom = EDGE_SIDE, 768 - EDGE_SIDE
+	lanes = {
+		left  = { cfg.free_top_left and CORNER_TOP or top, cfg.free_bottom_left and 768 - CORNER_BOTTOM or bottom },
+		right = { cfg.free_top_right and CORNER_TOP or top, cfg.free_bottom_right and 768 - CORNER_BOTTOM or bottom },
+		up    = { cfg.free_top_left and CORNER_WIDTH or left, cfg.free_top_right and 1024 - CORNER_WIDTH or right },
+		down  = { cfg.free_bottom_left and CORNER_WIDTH or left, cfg.free_bottom_right and 1024 - CORNER_WIDTH or right },
+	}
 	local lang = cfg.lang
 	if lang == "auto" then lang = game.translate_string("npcsub_game_language") end
 	lang_suffix = lang == "ru" and "_ru" or "_en"
@@ -871,6 +935,7 @@ local function actor_on_net_destroy()
 end
 
 function on_game_start()
+	follow_traders()
 	RegisterScriptCallback("on_phrase_callback", on_phrase)
 	RegisterScriptCallback("actor_on_first_update", actor_on_first_update)
 	RegisterScriptCallback("actor_on_net_destroy", actor_on_net_destroy)

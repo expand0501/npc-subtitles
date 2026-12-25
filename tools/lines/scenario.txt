@@ -1,6 +1,6 @@
 # NPC Subtitles source text: what story characters say out loud (UTF-8). Format: see stalker_1.txt.
 # Russian and English: the game's own captions (st_closecaption.xml); not compared with the recordings.
-# The last 45 blocks (from bar_bar_informer_1 on) have no caption: speech-to-text, corrected from context, nobody listened.
+# The 45 blocks from bar_bar_informer_1 on have no caption: speech-to-text, corrected from context, nobody listened.
 
 == bar_bar_guard_bar_guard_prohodi_1 | scenario/bar/bar_guard/bar_guard_prohodi_1 | vanilla
 0 | Проходи, не задерживайся. | I said: come in! Don't stand there.
@@ -324,3 +324,16 @@
 == military_mil_freedom_guards_warning_actor_2 | scenario/military/mil_freedom_guards_warning_actor_2 | vanilla
 0 | Ты это, не безобразничай! | Hey, you, behave yourself!
 2.68 | Ствол спрячь, а! | Put the gun away, will you!
+# The Forester: captions, as above.
+== red_forest_red_forester_hello_bye_0 | scenario/red_forest/red_forester_hello_bye_0 | vanilla
+0 | Доброго пути, сынок. | Farewell, lad.
+== red_forest_red_forester_hello_bye_1 | scenario/red_forest/red_forester_hello_bye_1 | vanilla
+0 | Не забывай старика. | Don't forget the old man.
+== red_forest_red_forester_hello_bye_2 | scenario/red_forest/red_forester_hello_bye_2 | vanilla
+0 | Прямой дороги тебе, парень. | Wish you a straight road, boy.
+== red_forest_red_forester_meet_hello_0 | scenario/red_forest/red_forester_meet_hello_0 | vanilla
+0 | Здорово, живая душа. | Greetings, living soul.
+== red_forest_red_forester_meet_hello_1 | scenario/red_forest/red_forester_meet_hello_1 | vanilla
+0 | Что, молодо-зелено? Чего ты тут ищешь? | What is it, young one? What are you looking for here?
+== red_forest_red_forester_meet_hello_2 | scenario/red_forest/red_forester_meet_hello_2 | vanilla
+0 | Случайным гостем забрёл ко мне или как? | Was it chance that brought you to this place, or what?

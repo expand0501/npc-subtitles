@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.6.0
+
+- Fixed: Sidorovich and the Forester had no subtitles. 55 recordings have a text now; Sidorovich's are speech-to-text,
+  nobody has checked them by ear. While the trade or dialogue window is open there are still no subtitles.
+- MCM "Subtitles with the HUD off" (on): subtitles also with the console command `hud_draw 0`. Before, there were none.
+- MCM "Corners to keep free": a switch for each corner of the screen (all on). Texts of speakers out of view never cover a
+  free corner; before, a long text could reach into it.
+- New defaults: distance 40 m, speakers out of view on, speaker name on, small text. Settings you have already saved stay.
+- MCM "Distance" goes up to 50 m.
+
 ## 0.5.0
 
 - Traders and other story characters have subtitles for what they say when you come and go (Barkeep, Sakharov, Sultan,

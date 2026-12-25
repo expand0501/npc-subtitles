@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="windows-1251"?>
-<!-- NPC Subtitles 0.5.0 by Expand -->
+<!-- NPC Subtitles 0.6.0 by Expand -->
 <string_table>
 	<string id="npcsub_game_language">
 		<text>en</text>
@@ -192,5 +192,38 @@
 	</string>
 	<string id="ui_mcm_npcsub_far_alpha_desc">
 		<text>How strong the text of a speaker at the maximum distance still is. Lower: fainter; 100: no change with distance. Needs "Far texts are fainter".</text>
+	</string>
+	<string id="ui_mcm_npcsub_no_hud">
+		<text>Subtitles with the HUD off</text>
+	</string>
+	<string id="ui_mcm_npcsub_no_hud_desc">
+		<text>Shows subtitles also when you play without a HUD (console command "hud_draw 0"). Off: no HUD, no subtitles.</text>
+	</string>
+	<string id="ui_mcm_npcsub_header_corners">
+		<text>Corners to keep free</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_left">
+		<text>Top left</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_left_desc">
+		<text>Texts at the screen edge (speakers out of view) stay out of this corner. Turn it off if your HUD has nothing there. Texts above heads are not affected.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_right">
+		<text>Top right</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_top_right_desc">
+		<text>Texts at the screen edge (speakers out of view) stay out of this corner. Turn it off if your HUD has nothing there. Texts above heads are not affected.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_left">
+		<text>Bottom left</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_left_desc">
+		<text>Texts at the screen edge (speakers out of view) stay out of this corner. Turn it off if your HUD has nothing there. Texts above heads are not affected.</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_right">
+		<text>Bottom right</text>
+	</string>
+	<string id="ui_mcm_npcsub_free_bottom_right_desc">
+		<text>Texts at the screen edge (speakers out of view) stay out of this corner. Turn it off if your HUD has nothing there. Texts above heads are not affected.</text>
 	</string>
 </string_table>

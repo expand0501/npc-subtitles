@@ -79825,6 +79825,42 @@
 	<string id="npcsub_scenario_military_mil_freedom_guards_warning_actor_2_2_ru">
 		<text>Ствол спрячь, а!</text>
 	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_hello_bye_0_1_en">
+		<text>Farewell, lad.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_hello_bye_0_1_ru">
+		<text>Доброго пути, сынок.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_hello_bye_1_1_en">
+		<text>Don't forget the old man.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_hello_bye_1_1_ru">
+		<text>Не забывай старика.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_hello_bye_2_1_en">
+		<text>Wish you a straight road, boy.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_hello_bye_2_1_ru">
+		<text>Прямой дороги тебе, парень.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_meet_hello_0_1_en">
+		<text>Greetings, living soul.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_meet_hello_0_1_ru">
+		<text>Здорово, живая душа.</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_meet_hello_1_1_en">
+		<text>What is it, young one? What are you looking for here?</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_meet_hello_1_1_ru">
+		<text>Что, молодо-зелено? Чего ты тут ищешь?</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_meet_hello_2_1_en">
+		<text>Was it chance that brought you to this place, or what?</text>
+	</string>
+	<string id="npcsub_scenario_red_forest_red_forester_meet_hello_2_1_ru">
+		<text>Случайным гостем забрёл ко мне или как?</text>
+	</string>
 	<string id="npcsub_stalker_1_ce_intro_1_1_en">
 		<text>Just remembered one.</text>
 	</string>
@@ -97602,6 +97638,306 @@
 	</string>
 	<string id="npcsub_story_mods_reactions_final_tragic_5_733_1_ru">
 		<text>Эх.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_act_hasnt_weapon_1_en">
+		<text>Where are you going without a weapon, you idiot?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_act_hasnt_weapon_1_ru">
+		<text>Куда ты без оружия, придурок?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_give_habar_1_en">
+		<text>Hey, where are you going? Hand over that case!</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_give_habar_1_ru">
+		<text>Эй, ты куда? А ну отдай кейс!</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_habar_1_1_en">
+		<text>Don't take too long with that case.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_habar_1_1_ru">
+		<text>Ты с кейсом не тяни.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_habar_2_1_en">
+		<text>When you find the case, bring it to me right away.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_habar_2_1_ru">
+		<text>Найдёшь кейс, быстро тащи его мне.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_habar_3_1_en">
+		<text>Don't forget about the case.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_bye_habar_3_1_ru">
+		<text>Про кейс не забудь.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_come_here_1_1_en">
+		<text>Come over here, I need to explain the situation to you.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_come_here_1_1_ru">
+		<text>Подойди-ка, надо тебе ситуацию прояснить.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_come_here_2_1_en">
+		<text>What are you standing there for? Come closer, I don't bite.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_come_here_2_1_ru">
+		<text>Ну что стоишь? Подходи, я не кусаюсь.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_greet_first_1_en">
+		<text>Hello, good to see you.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_greet_first_1_ru">
+		<text>Здорово, рад тебя видеть.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_greet_first_2_en">
+		<text>So, shall we talk business?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_greet_first_2_ru">
+		<text>Ну что, давай о деле поговорим?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_greet_habar_1_en">
+		<text>So you did bring it? I knew I could count on you.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_greet_habar_1_ru">
+		<text>Принёс-таки? Я знал, что на тебя можно положиться.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_greet_1_1_en">
+		<text>Any news about our business?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_greet_1_1_ru">
+		<text>Есть новости по нашему делу?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_greet_2_1_en">
+		<text>Did you bring the case?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_greet_2_1_ru">
+		<text>Ты кейс принёс?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_greet_3_1_en">
+		<text>Well, did you get the case?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_greet_3_1_ru">
+		<text>Ну что, добыл кейс?</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_request_1_en">
+		<text>Excellent, mercenary. I'll be waiting for you with the case.</text>
+	</string>
+	<string id="npcsub_trader_quests_trader_habar_request_1_ru">
+		<text>Отлично, наёмник. Жду тебя с кейсом.</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_1_1_en">
+		<text>Why didn't you collect some tin cans while you were at it?</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_1_1_ru">
+		<text>Ты бы ещё консервных банок насобирал.</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_2_1_en">
+		<text>Why the hell are you hauling this junk around?</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_2_1_ru">
+		<text>Нафига ты эту дрянь тягаешь?</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_3_1_en">
+		<text>What kind of garbage have you dragged in here?</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_3_1_ru">
+		<text>Что за бодягу ты мне приволок?</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_4_1_en">
+		<text>Don't you get it, brother? I need real goods.</text>
+	</string>
+	<string id="npcsub_trader_trader_bad_trade_4_1_ru">
+		<text>Братан, ты не врубаешься? Мне нужен реальный товар.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_1_1_en">
+		<text>Good luck!</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_1_1_ru">
+		<text>Удачи!</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_2_1_en">
+		<text>If the Zone brings us together, we'll meet again.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_2_1_ru">
+		<text>Зона сведёт, увидимся.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_3_1_en">
+		<text>Well, take care!</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_3_1_ru">
+		<text>Ну, будь здоров!</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_4_1_en">
+		<text>Go on, get out of my sight!</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_4_1_ru">
+		<text>Иди, не мозоль глаза!</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_5_1_en">
+		<text>Well, get some fresh air and drop by again.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_5_1_ru">
+		<text>Ну, проветришься, заходи.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_6_1_en">
+		<text>Well, good hunting, stalker.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_6_1_ru">
+		<text>Ну, удачной охоты, сталкер.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_7_1_en">
+		<text>If you need anything else, drop by.</text>
+	</string>
+	<string id="npcsub_trader_trader_bye_7_1_ru">
+		<text>Будет ещё что-то нужно, заходи.</text>
+	</string>
+	<string id="npcsub_trader_trader_exchanged_1_en">
+		<text>Not bad. Good stuff.</text>
+	</string>
+	<string id="npcsub_trader_trader_exchanged_1_ru">
+		<text>Неплохо. Хороший товар.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_1_1_en">
+		<text>Good. If you get more, drop by.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_1_1_ru">
+		<text>Хорошо. Ну, будет ещё, заходи.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_2_1_en">
+		<text>Well done. I'm pleased.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_2_1_ru">
+		<text>Молодец. Я доволен.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_3_1_en">
+		<text>If only it was always like this.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_3_1_ru">
+		<text>Вот так бы всегда.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_4_1_en">
+		<text>Not bad. Good stuff.</text>
+	</string>
+	<string id="npcsub_trader_trader_good_trade_4_1_ru">
+		<text>Неплохо. Хороший товар.</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_1_1_en">
+		<text>Got anything worthwhile?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_1_1_ru">
+		<text>Есть что-то стоящее?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_2_1_en">
+		<text>How are things?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_2_1_ru">
+		<text>Как дела?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_3_1_en">
+		<text>Well, hello!</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_3_1_ru">
+		<text>Ну, здорово!</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_4_1_en">
+		<text>What have you brought?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_4_1_ru">
+		<text>Что притащил?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_5_1_en">
+		<text>Well, hello!</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_5_1_ru">
+		<text>Ну, здорово!</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_6_1_en">
+		<text>You're back?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_6_1_ru">
+		<text>Вернулся?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_7_1_en">
+		<text>Did you bring any loot?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_7_1_ru">
+		<text>Хабар принёс?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_8_1_en">
+		<text>Got anything worthwhile?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_8_1_ru">
+		<text>Есть что-то стоящее?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_9_1_en">
+		<text>What have you brought?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_9_1_ru">
+		<text>Что притащил?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_10_1_en">
+		<text>How are things, stalker?</text>
+	</string>
+	<string id="npcsub_trader_trader_greet_10_1_ru">
+		<text>Как дела, сталкер?</text>
+	</string>
+	<string id="npcsub_trader_trader_start_trade_1_1_en">
+		<text>So, what are you interested in?</text>
+	</string>
+	<string id="npcsub_trader_trader_start_trade_1_1_ru">
+		<text>Так, что интересует?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_1_1_en">
+		<text>Well, what are you standing there for?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_1_1_ru">
+		<text>Ну, чего стоишь?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_2_1_en">
+		<text>Come on, talk. What brings you here?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_2_1_ru">
+		<text>Ты говори давай, с чем пришёл?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_3_1_en">
+		<text>Don't be shy, tell me why you came.</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_3_1_ru">
+		<text>Не стесняйся, выкладывай, зачем пришёл.</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_4_1_en">
+		<text>Did you fall asleep or something?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_4_1_ru">
+		<text>Ты что, уснул, что ли?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_5_1_en">
+		<text>Don't stand there like a statue. Hand over what you brought and get lost.</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_5_1_ru">
+		<text>Не стой как истукан. Давай, что принёс, и вали.</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_6_1_en">
+		<text>Did you fall asleep?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_6_1_ru">
+		<text>Ты что, уснул?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_7_1_en">
+		<text>What's the matter with you today?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_7_1_ru">
+		<text>Да что с тобой такое сегодня?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_8_1_en">
+		<text>Are you drunk?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_8_1_ru">
+		<text>Ты что, пьян?</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_9_1_en">
+		<text>What are you standing there for? Come closer, I don't bite.</text>
+	</string>
+	<string id="npcsub_trader_trader_wait_9_1_ru">
+		<text>Ну что стоишь? Подходи, я не кусаюсь.</text>
 	</string>
 	<string id="npcsub_woman_fight_attack_attack_1_1_en">
 		<text>Hurrah!</text>
